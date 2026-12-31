@@ -1,0 +1,1970 @@
+{
+  "id": "bai-05-tha",
+  "title": "Bài 5. Tăng huyết áp",
+  "category": "Tim mạch",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · VSH/VNHA 2024 · ESC 2024",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Huyết áp động mạch được quyết định bởi hai đại lượng chính nào?",
+      "options": [
+        "Cung lượng tim (CO) và kháng lực mạch máu ngoại biên (PVR)",
+        "Nhịp tim và thể tích nhát bóp",
+        "Huyết áp tâm thu và huyết áp tâm trương",
+        "Renin và aldosteron"
+      ],
+      "answer": 0,
+      "explanation": "Huyết áp = CO × PVR.",
+      "page": "Tr. 124",
+      "id": "tha-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng chẩn đoán tăng huyết áp tại phòng khám (HAPK) theo VSH/VNHA 2024 là bao nhiêu?",
+      "options": [
+        "≥ 140/90 mmHg",
+        "≥ 135/85 mmHg",
+        "≥ 130/80 mmHg",
+        "≥ 120/70 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "HAPK ≥ 140/90 mmHg.",
+      "page": "Bảng 5.1, Tr. 125",
+      "id": "tha-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Khoảng huyết áp nào được xếp vào 'Tiền tăng huyết áp' theo VSH/VNHA 2024?",
+      "options": [
+        "120–139/70–89 mmHg",
+        "< 120/70 mmHg",
+        "140–159/90–99 mmHg",
+        "≥ 160/100 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "VSH/VNHA 2024 hạ ngưỡng tiền THA xuống 120–139/70–89 mmHg.",
+      "page": "Bảng 5.3, Tr. 127",
+      "id": "tha-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Tăng huyết áp thứ phát thường chiếm tỷ lệ bao nhiêu?",
+      "options": [
+        "< 10%, thường gặp ở người trẻ (< 40 tuổi)",
+        "> 50%, chỉ ở người > 80 tuổi",
+        "30–40%, chỉ ở thai phụ",
+        "100% ở người ĐTĐ"
+      ],
+      "answer": 0,
+      "explanation": "THA thứ phát chiếm < 10%.",
+      "page": "Tr. 125",
+      "id": "tha-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Tăng huyết áp áo choàng trắng là tình trạng nào?",
+      "options": [
+        "HAPK ≥ 140/90 nhưng HATN < 135/85 mmHg",
+        "HAPK < 140/90 nhưng HATN ≥ 135/85 mmHg",
+        "HAPK ≥ 180/120 mmHg",
+        "HALĐ 24h ≥ 135/85 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Đo ngoài phòng khám bình thường khi HAPK tăng.",
+      "page": "Tr. 127",
+      "id": "tha-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Cơn tăng huyết áp được xác định khi đo tại phòng khám đạt ngưỡng nào?",
+      "options": [
+        "HATT ≥ 180 và/hoặc HATTr ≥ 120 mmHg",
+        "HATT ≥ 160 và/hoặc HATTr ≥ 100 mmHg",
+        "HATT ≥ 140 và/hoặc HATTr ≥ 90 mmHg",
+        "HATT ≥ 135 và/hoặc HATTr ≥ 85 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Ngưỡng cơn THA theo VSH/VNHA 2024.",
+      "page": "Tr. 128",
+      "id": "tha-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Cơ chế điều hòa huyết áp dài hạn chủ yếu liên quan đến hệ thống nào?",
+      "options": [
+        "Thận, hệ RAA, vasopressin, peptid lợi niệu và nội mô",
+        "Chỉ xoang động mạch cảnh",
+        "Chỉ tuyến giáp",
+        "Chỉ phó giao cảm"
+      ],
+      "answer": 0,
+      "explanation": "Điều hòa dài hạn qua cân bằng muối–nước và thể dịch.",
+      "page": "Tr. 124",
+      "id": "tha-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Tăng huyết áp ẩn giấu có đặc điểm nào đáng lưu ý?",
+      "options": [
+        "HAPK < 140/90 nhưng HATN ≥ 135/85 mmHg; tiên lượng xấu do phát hiện muộn",
+        "Luôn lành tính hơn THA áo choàng trắng",
+        "Chỉ ở người > 85 tuổi",
+        "Không liên quan HMOD"
+      ],
+      "answer": 0,
+      "explanation": "Tỷ lệ 10–20%, nguy cơ tim mạch tương đương HAPK tăng.",
+      "page": "Tr. 127–128",
+      "id": "tha-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính giữa THA khẩn cấp và THA cấp cứu là gì?",
+      "options": [
+        "Có hay không HMOD cấp tính đe dọa tính mạng",
+        "HATT > 220 mmHg",
+        "Tuổi > 70",
+        "Dùng lợi tiểu"
+      ],
+      "answer": 0,
+      "explanation": "THA cấp cứu cần IV có kiểm soát trong bệnh viện.",
+      "page": "Tr. 129",
+      "id": "tha-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Khi THA kéo dài, cơ chế nào nổi bật hơn?",
+      "options": [
+        "Tăng kháng lực mạch máu ngoại biên (PVR)",
+        "Giảm nhịp tim < 40",
+        "Giảm thể tích tối thiểu",
+        "Ức chế RAA hoàn toàn"
+      ],
+      "answer": 0,
+      "explanation": "Tái cấu trúc và cứng động mạch làm tăng PVR.",
+      "page": "Tr. 130",
+      "id": "tha-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Hoạt hóa hệ RAA làm tăng huyết áp qua cơ chế nào?",
+      "options": [
+        "Ang II co mạch và aldosteron giữ Na+/nước",
+        "Giãn tiểu động mạch",
+        "Tăng thải Na+ mạnh",
+        "Giảm thể tích dịch"
+      ],
+      "answer": 0,
+      "explanation": "Cơ chế RAA trong Hình 5.1–5.2.",
+      "page": "Tr. 124, 130",
+      "id": "tha-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Peptid lợi niệu BNP có vai trò sinh lý nào?",
+      "options": [
+        "Lợi tiểu, giãn mạch giảm tiền tải và hậu tải",
+        "Co mạch mạnh",
+        "Kích thích renin",
+        "Giữ nước"
+      ],
+      "answer": 0,
+      "explanation": "BNP là cơ chế bù trừ có lợi.",
+      "page": "Tr. 124",
+      "id": "tha-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Chất nào có thể gây THA thứ phát do hoạt tính giống mineralocorticoid?",
+      "options": [
+        "Cam thảo (ức chế 11β-HSD2)",
+        "Paracetamol 500 mg",
+        "Bisoprolol",
+        "Amlodipin"
+      ],
+      "answer": 0,
+      "explanation": "Cam thảo làm tăng HATT 3–14 mmHg.",
+      "page": "Bảng 5.2, Tr. 126",
+      "id": "tha-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Thuốc ức chế tạo mạch trong ung thư gây THA ở tỷ lệ khoảng bao nhiêu?",
+      "options": [
+        "20–90% người bệnh",
+        "< 1%",
+        "Chỉ ở trẻ em",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.2 ghi nhận 20–90%.",
+      "page": "Tr. 126",
+      "id": "tha-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 34t dùng phenylephrin xịt mũi + NSAID có HA 178/108 mmHg. Ưu tiên xử trí là gì?",
+      "options": [
+        "Ngưng/điều chỉnh thuốc gây THA thứ phát và loại trừ HMOD cấp tính",
+        "Khởi trị 3 thuốc liều tối đa ngay",
+        "Theo dõi 6 tháng",
+        "Kê thêm ibuprofen"
+      ],
+      "answer": 0,
+      "explanation": "Xử trí nguyên nhân và thuốc gây THA thứ phát.",
+      "page": "Tr. 125, 129",
+      "id": "tha-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 68t HAPK 132/82 mmHg nhưng có dày thất trái và albumin niệu. Cần tầm soát gì?",
+      "options": [
+        "Tăng huyết áp ẩn giấu",
+        "THA áo choàng trắng",
+        "Huyết áp không tăng",
+        "Hạ HA tư thế"
+      ],
+      "answer": 0,
+      "explanation": "HMOD kèm HAPK bình thường gợi ý THA ẩn giấu.",
+      "page": "Bảng 5.4, Tr. 128",
+      "id": "tha-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "HA 188/118 mmHg kèm xuất huyết võng mạc, phù gai thị xử trí thế nào?",
+      "options": [
+        "THA cấp cứu — nhập viện, hạ áp IV có kiểm soát",
+        "THA khẩn cấp — ngoại trú",
+        "Tiền THA",
+        "THA áo choàng trắng"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh võng mạc tiến triển là HMOD cấp tính.",
+      "page": "Tr. 129",
+      "id": "tha-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "Từ ngưỡng ≥ 115/75 mmHg, tăng 20 mmHg HATT hoặc 10 mmHg HATTr làm nguy cơ tử vong tim mạch thay đổi ra sao?",
+      "options": [
+        "Tăng gấp đôi",
+        "Giảm một nửa",
+        "Không đổi",
+        "Giảm 10%"
+      ],
+      "answer": 0,
+      "explanation": "Mối tương quan thuận rõ rệt với biến cố tim mạch.",
+      "page": "Tr. 125",
+      "id": "tha-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "Vì sao VSH/VNHA 2024 hạ ngưỡng tiền THA xuống 120–139/70–89 mmHg?",
+      "options": [
+        "Can thiệp sớm trên nhóm nguy cơ tim mạch cao",
+        "Máy đo đọc thấp hơn 10 mmHg",
+        "Tăng kê lợi tiểu",
+        "Đổi đơn vị kPa"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ tăng ngay cả khi dưới 140/90 mmHg.",
+      "page": "Tr. 127",
+      "id": "tha-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Khó",
+      "question": "Dùng MAOI ăn phô mai ủ lâu ngày gây cơn THA qua cơ chế nào?",
+      "options": [
+        "Tương tác tyramin",
+        "Tăng aldosteron bẩm sinh",
+        "Hẹp ĐM thận",
+        "Thiếu NO"
+      ],
+      "answer": 0,
+      "explanation": "Tương tác MAOI với tyramin.",
+      "page": "Bảng 5.2, Tr. 126",
+      "id": "tha-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Cần đo HAPK ít nhất ở bao nhiêu lần khám (≤ 4 tuần) để chẩn đoán?",
+      "options": [
+        "≥ 2 lần khám, mỗi lần ≥ 2 lần cách 1–2 phút",
+        "1 lần",
+        "5 lần/ngày",
+        "Sau chạy bộ"
+      ],
+      "answer": 0,
+      "explanation": "Lấy trung bình các lần đo đạt chuẩn.",
+      "page": "Tr. 131",
+      "id": "tha-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Quy tắc đo HATN 3,7-2-2 theo VSH/VNHA 2024 là gì?",
+      "options": [
+        "3–7 ngày, 2 thời điểm/ngày (sáng, tối), mỗi lần 2 lần đo",
+        "3 lần/ngày trong 7 tháng",
+        "2 tay trong 2 giờ",
+        "7 lần mỗi sáng"
+      ],
+      "answer": 0,
+      "explanation": "Hướng dẫn đo HATN tại nhà.",
+      "page": "Hình 5.3, Tr. 132",
+      "id": "tha-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Ngồi nghỉ tối thiểu bao lâu trước khi đo huyết áp?",
+      "options": [
+        "5 phút",
+        "1 phút",
+        "30 giây",
+        "60 phút"
+      ],
+      "answer": 0,
+      "explanation": "Tránh cà phê, thuốc lá, vận động mạnh trong 30 phút.",
+      "page": "Hình 5.3, Tr. 132",
+      "id": "tha-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Công cụ tính nguy cơ tuyệt đối cho người 40–69 tuổi là gì?",
+      "options": [
+        "SCORE-2",
+        "CHA2DS2-VASc",
+        "HAS-BLED",
+        "APACHE II"
+      ],
+      "answer": 0,
+      "explanation": "SCORE-2OP dùng cho ≥ 70 tuổi.",
+      "page": "Tr. 134",
+      "id": "tha-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Chiều dài túi hơi máy đo HA nên bằng bao nhiêu vòng cánh tay?",
+      "options": [
+        "75–100%",
+        "20–30%",
+        "150–200%",
+        "10–20%"
+      ],
+      "answer": 0,
+      "explanation": "Chiều rộng 35–50% vòng cánh tay.",
+      "page": "Tr. 131",
+      "id": "tha-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Hai tay chênh lệch > 10 mmHg thì các lần sau đo ở tay nào?",
+      "options": [
+        "Tay có trị số cao hơn",
+        "Luôn tay trái",
+        "Luôn cổ tay",
+        "Không đo lại"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi ở tay có trị số cao hơn.",
+      "page": "Hình 5.3, Tr. 132",
+      "id": "tha-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Hai lần đo liên tiếp chênh lệch ≥ 10 mmHg thì xử trí ra sao?",
+      "options": [
+        "Đo thêm 1 lần nữa",
+        "Lấy số cao nhất",
+        "Ngừng 1 tháng",
+        "Thay pin"
+      ],
+      "answer": 0,
+      "explanation": "Đo thêm 1 lần nếu chênh lệch ≥ 10 mmHg.",
+      "page": "Hình 5.3, Tr. 132",
+      "id": "tha-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng nguy cơ tim mạch cao theo VSH/VNHA 2024 là gì?",
+      "options": [
+        "> 10%",
+        "< 5%",
+        "5–10%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Thấp < 5%, trung bình 5–10%, cao > 10%.",
+      "page": "Hình 5.4, Tr. 133",
+      "id": "tha-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "HMOD tại tim trong THA gồm biểu hiện nào?",
+      "options": [
+        "Dày thất trái, giãn nhĩ trái, rối loạn tâm thu",
+        "Sỏi mật",
+        "Viêm khớp",
+        "Đục thủy tinh thể"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá HMOD qua siêu âm tim/ECG.",
+      "page": "Hình 5.4, Tr. 133",
+      "id": "tha-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Băng quấn quá nhỏ làm kết quả đo thế nào?",
+      "options": [
+        "Cao hơn giá trị thực",
+        "Thấp hơn giá trị thực",
+        "Không đổi",
+        "Lỗi E1"
+      ],
+      "answer": 0,
+      "explanation": "Băng quá nhỏ gây đọc cao giả.",
+      "page": "Tr. 131",
+      "id": "tha-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Tầm soát THA áo choàng trắng ưu tiên ở nhóm nào?",
+      "options": [
+        "HAPK 140–159/90–99 không HMOD, người cao tuổi, nữ giới",
+        "HAPK bình thường có dày thất trái",
+        "Nam hút thuốc",
+        "ĐTĐ có albumin niệu"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.4 phân biệt đối tượng tầm soát.",
+      "page": "Tr. 128",
+      "id": "tha-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Tầm soát THA ẩn giấu ưu tiên ở nhóm nào?",
+      "options": [
+        "HAPK 130–139/85–89 kèm YTNC hoặc có HMOD",
+        "Phụ nữ > 80 tuổi không HMOD",
+        "Không hút thuốc",
+        "Không bệnh nền"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.4, Tr. 128",
+      "page": "",
+      "id": "tha-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Trang web tra cứu thiết bị đo HA đạt chuẩn được nêu là gì?",
+      "options": [
+        "stridebp.org / validatebp.org",
+        "who.int/maps",
+        "fda.gov/drugs",
+        "pubmed.gov"
+      ],
+      "answer": 0,
+      "explanation": "ESH/ISH/AMA công bố danh sách thiết bị đạt chuẩn.",
+      "page": "Tr. 131",
+      "id": "tha-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Khi khai thác tiền sử dùng thuốc ở bệnh nhân THA, cần hỏi thêm gì?",
+      "options": [
+        "Dược liệu, thuốc đông y, thực phẩm chức năng",
+        "Chỉ hỏi tên bác sĩ",
+        "Chỉ hỏi nhóm máu",
+        "Không cần hỏi"
+      ],
+      "answer": 0,
+      "explanation": "Dược sĩ hỗ trợ phát hiện tương tác và thuốc gây THA.",
+      "page": "Tr. 132",
+      "id": "tha-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 72t HAPK 136/86, ĐTĐ type 2, eGFR 52. Xử trí phù hợp là gì?",
+      "options": [
+        "Thay đổi lối sống + thuốc hạ áp, mục tiêu < 130/80 mmHg",
+        "Chỉ theo dõi 1 năm",
+        "Không điều trị",
+        "Lợi tiểu quai đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Tiền THA kèm ĐTĐ/CKD III–V cần thuốc sớm.",
+      "page": "Hình 5.5, Tr. 135",
+      "id": "tha-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Thời điểm đo HATN chuẩn trước tái khám là gì?",
+      "options": [
+        "Sáng và tối trong 3–7 ngày (7 ngày liên tục), mỗi lần 2 lần",
+        "1 lần sau ăn",
+        "Khi đau đầu",
+        "1 lần/năm"
+      ],
+      "answer": 0,
+      "explanation": "Lấy trị số trung bình.",
+      "page": "Tr. 132, 151",
+      "id": "tha-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Xét nghiệm nào giúp nhận diện sớm độc thận/tăng K+ của thuốc hạ áp?",
+      "options": [
+        "Creatinin/eGFR và kali máu",
+        "Amylase",
+        "Troponin đơn thuần",
+        "INR"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi chức năng thận và điện giải.",
+      "page": "Tr. 134, 139",
+      "id": "tha-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Hiệu áp là gì trong phân tầng nguy cơ?",
+      "options": [
+        "HATT − HATTr (≥ 60 mmHg lưu ý ở người cao tuổi)",
+        "HATT + HATTr",
+        "HATT/HATTr",
+        "MAP"
+      ],
+      "answer": 0,
+      "explanation": "Phản ánh độ cứng động mạch.",
+      "page": "Hình 5.4, Tr. 133",
+      "id": "tha-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Béo phì nặng không có băng quấn cánh tay phù hợp thì xử trí sao?",
+      "options": [
+        "Dùng máy cổ tay đạt chuẩn",
+        "Dùng băng trẻ em",
+        "Không đo",
+        "Ước lượng"
+      ],
+      "answer": 0,
+      "explanation": "Cân nhắc máy cổ tay khi không dùng được cánh tay.",
+      "page": "Tr. 131",
+      "id": "tha-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Vì sao đo HATN bổ trợ tốt cho HAPK?",
+      "options": [
+        "Giảm bỏ sót THA ẩn giấu và tránh điều trị quá mức THA áo choàng trắng",
+        "Thay thế hoàn toàn bác sĩ",
+        "Giảm giá thuốc",
+        "Không cần hiệu chuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá kiểm soát huyết áp sát thực tế.",
+      "page": "Tr. 128, 131",
+      "id": "tha-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Lượng muối ăn tối đa khuyến cáo mỗi ngày là bao nhiêu?",
+      "options": [
+        "< 5 g muối/ngày (< 1,5 g natri/ngày)",
+        "< 12 g",
+        "< 10 g",
+        "Không hạn chế"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.5, Tr. 136",
+      "page": "",
+      "id": "tha-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Thời lượng vận động trung bình khuyến cáo mỗi tuần là bao nhiêu?",
+      "options": [
+        "150–300 phút/tuần",
+        "30 phút",
+        "10 phút",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Kết hợp tập kháng lực 2–3 buổi/tuần.",
+      "page": "Tr. 136",
+      "id": "tha-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Giới hạn rượu bia tối đa ở nam giới là bao nhiêu?",
+      "options": [
+        "≤ 2 đơn vị cồn/ngày",
+        "≤ 5",
+        "≤ 4",
+        "Không giới hạn"
+      ],
+      "answer": 0,
+      "explanation": "Nữ ≤ 1 đơn vị cồn/ngày.",
+      "page": "Tr. 136",
+      "id": "tha-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu huyết áp chung theo VSH/VNHA 2024 (nếu dung nạp) là gì?",
+      "options": [
+        "< 130/80 mmHg (tối thiểu HATT < 140)",
+        "< 150/95",
+        "< 160/100",
+        "135–145/85–95"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng nguyên tắc ALARA.",
+      "page": "Tr. 134–135",
+      "id": "tha-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "ALARA có nghĩa là gì?",
+      "options": [
+        "Huyết áp thấp nhất có thể đạt được an toàn",
+        "Tăng liều tối đa",
+        "Ngừng thuốc",
+        "Lọc máu"
+      ],
+      "answer": 0,
+      "explanation": "Chú thích Hình 5.5, Tr. 135",
+      "page": "",
+      "id": "tha-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Giảm 5 mmHg HATT giảm khoảng bao nhiêu biến cố tim mạch chính?",
+      "options": [
+        "~10%",
+        "~1%",
+        "~70%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Phân tích gộp Wang 2025.",
+      "page": "Tr. 134",
+      "id": "tha-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Tiền THA nguy cơ thấp–trung bình theo dõi lại sau bao lâu?",
+      "options": [
+        "3–6 tháng",
+        "1 tuần",
+        "1 năm",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Hình 5.5, Tr. 135",
+      "page": "",
+      "id": "tha-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng vòng eo khuyến cáo ở người Việt Nam là gì?",
+      "options": [
+        "Nam < 90 cm, nữ < 80 cm",
+        "Nam < 110, nữ < 100",
+        "Nam < 70, nữ < 60",
+        "Không phân biệt"
+      ],
+      "answer": 0,
+      "explanation": "BMI mục tiêu 18–23 kg/m².",
+      "page": "Tr. 136",
+      "id": "tha-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Thận trọng tăng kali từ thực phẩm ở nhóm nào?",
+      "options": [
+        "Bệnh thận mạn hoặc dùng thuốc giữ K+",
+        "Người trẻ khỏe",
+        "Ăn chay không suy thận",
+        "Vận động viên"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tăng kali máu.",
+      "page": "Tr. 136",
+      "id": "tha-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Khởi trị thuốc cho đa số bệnh nhân THA xác định nên là gì?",
+      "options": [
+        "Phối hợp 2 thuốc liều thấp–chuẩn",
+        "Đơn trị liều tối đa",
+        "Lợi tiểu quai",
+        "Chờ 12 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Tăng hiệu quả và tuân thủ.",
+      "page": "Tr. 134, 150",
+      "id": "tha-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Thức ăn giàu kali, calci, magnesi hỗ trợ hạ áp gồm gì?",
+      "options": [
+        "Rau xanh, trái cây, đậu, hạt, sữa ít béo",
+        "Thịt nguội",
+        "Mì gói",
+        "Đồ chiên ngập dầu"
+      ],
+      "answer": 0,
+      "explanation": "Chế độ ăn DASH/Địa Trung Hải.",
+      "page": "Tr. 136",
+      "id": "tha-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Cai thuốc lá trong quản lý THA có ý nghĩa gì?",
+      "options": [
+        "Bắt buộc vì giảm nguy cơ tim mạch và hô hấp",
+        "Chỉ cần giảm 50%",
+        "Không cần nếu dùng statin",
+        "Chỉ áp dụng cho nam"
+      ],
+      "answer": 0,
+      "explanation": "Bao gồm cả thuốc lá thụ động.",
+      "page": "Tr. 136",
+      "id": "tha-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Ngưng thở khi ngủ cần xử trí thế nào trong quản lý THA?",
+      "options": [
+        "Điều trị rối loạn giấc ngủ/ngưng thở khi ngủ",
+        "Bỏ qua",
+        "Chỉ dùng thuốc ngủ",
+        "Tăng muối"
+      ],
+      "answer": 0,
+      "explanation": "Góp phần cải thiện huyết áp.",
+      "page": "Tr. 136",
+      "id": "tha-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Tỷ lệ vòng eo/chiều cao khuyến cáo theo ISH 2020 là bao nhiêu?",
+      "options": [
+        "< 0,5",
+        "> 0,8",
+        "< 0,1",
+        "= 1,0"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.5, Tr. 136",
+      "page": "",
+      "id": "tha-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "Người ≥ 85 tuổi, suy yếu trung bình–nặng, hạ HA tư thế nên khởi trị sao?",
+      "options": [
+        "Cân nhắc 1 thuốc liều thấp, theo dõi HA tư thế",
+        "3 thuốc liều cao",
+        "Lợi tiểu quai tối đa",
+        "Không theo dõi"
+      ],
+      "answer": 0,
+      "explanation": "Cá thể hóa theo mức độ suy yếu.",
+      "page": "Tr. 150",
+      "id": "tha-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "Phối hợp 2 thuốc liều chuẩn giảm HATT trung bình khoảng bao nhiêu?",
+      "options": [
+        "~14,9 mmHg (đơn trị ~8,7 mmHg)",
+        "~2 mmHg",
+        "~35 mmHg",
+        "Tương đương"
+      ],
+      "answer": 0,
+      "explanation": "Wang 2025, Tr. 149",
+      "page": "",
+      "id": "tha-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "1 đơn vị cồn tương đương khoảng nào theo Bảng 5.5?",
+      "options": [
+        "345 mL bia 5% hoặc 150 mL vang 12%",
+        "1 L bia 5%",
+        "500 mL rượu mạnh",
+        "50 mL vang"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.5, Tr. 136",
+      "page": "",
+      "id": "tha-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "Người không uống rượu có nên bắt đầu uống vì tim mạch không?",
+      "options": [
+        "Không khuyến khích",
+        "Có, bắt buộc",
+        "Chỉ cho nữ",
+        "Thay statin"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.5, Tr. 136",
+      "page": "",
+      "id": "tha-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "Tái khám tối thiểu sau khi kiểm soát ổn định HA là bao lâu?",
+      "options": [
+        "3–6 tháng (đánh giá toàn diện ≥ 1 lần/năm)",
+        "Mỗi ngày",
+        "Mỗi 5 năm",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 151",
+      "page": "",
+      "id": "tha-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Khó",
+      "question": "Mô hình bpmodel.org hỗ trợ lâm sàng ở điểm nào?",
+      "options": [
+        "Tiên đoán hiệu quả hạ áp của phối hợp thuốc theo nền và liều",
+        "Thay thế siêu âm tim",
+        "Đo ECG",
+        "Cấp cứu ngừng tim"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 151",
+      "page": "",
+      "id": "tha-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "5 nhóm thuốc hạ áp chính gồm những nhóm nào?",
+      "options": [
+        "ACEI, ARB, CCB, thiazid/giống thiazid, BB",
+        "ACEI, statin, fibrat, nitrat, digoxin",
+        "NSAID, corticoid, warfarin, heparin",
+        "α1, clonidin, hydralazin, minoxidil"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 137",
+      "page": "",
+      "id": "tha-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "Tác dụng phụ đặc trưng nhất của ACEI là gì?",
+      "options": [
+        "Ho khan do tăng bradykinin",
+        "Táo bón nặng",
+        "Rậm lông",
+        "Đỏ bừng mặt"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 139",
+      "page": "",
+      "id": "tha-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "Phối hợp thuốc hạ áp nào bị chống chỉ định?",
+      "options": [
+        "ACEI + ARB",
+        "ACEI + CCB DHP",
+        "ARB + thiazid",
+        "CCB DHP + thiazid"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 139",
+      "page": "",
+      "id": "tha-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "Tác dụng phụ thường gặp của CCB DHP là gì?",
+      "options": [
+        "Phù ngoại biên",
+        "Nhịp chậm < 45",
+        "Block AV độ III",
+        "Hạ K+ nặng"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 140",
+      "page": "",
+      "id": "tha-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "Thuốc ưu tiên thêm vào trong THA kháng trị là gì?",
+      "options": [
+        "MRA (spironolacton)",
+        "HCTZ liều cao",
+        "Furosemid đơn độc",
+        "Clonidin IV"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 144, 150",
+      "page": "",
+      "id": "tha-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Kiểm tra creatinin và K+ sau khởi trị/tăng liều ACEI/ARB khi nào?",
+      "options": [
+        "2–4 tuần",
+        "12 tháng",
+        "Khi có phù",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Nếu creatinin tăng > 30%, cân nhắc giảm/ngừng.",
+      "page": "Bảng 5.6, Tr. 139",
+      "id": "tha-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Liều trần của indapamid và chlorthalidon là bao nhiêu?",
+      "options": [
+        "2,5 mg và 25 mg/ngày",
+        "50 mg và 200 mg",
+        "10 mg và 100 mg",
+        "Không có"
+      ],
+      "answer": 0,
+      "explanation": "HCTZ tối đa 50 mg/ngày.",
+      "page": "Bảng 5.6, Tr. 142",
+      "id": "tha-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "CCB non-DHP chống chỉ định khi nào?",
+      "options": [
+        "HFrEF (EF < 40%), nhịp chậm, block AV độ II–III",
+        "THA + đau thắt ngực ổn định",
+        "Rung nhĩ EF bảo tồn",
+        "Người cao tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 141",
+      "page": "",
+      "id": "tha-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Vì sao không ngừng đột ngột BB?",
+      "options": [
+        "Tăng HA dội ngược, biến cố vành",
+        "Tiêu chảy",
+        "Hạ K+",
+        "Giảm lợi tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Giảm liều dần 1–2 tuần.",
+      "page": "Bảng 5.6, Tr. 143",
+      "id": "tha-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Lựa chọn lợi tiểu theo eGFR < 30 mL/phút là gì?",
+      "options": [
+        "Ưu tiên lợi tiểu quai",
+        "HCTZ",
+        "Mọi loại",
+        "Chống chỉ định"
+      ],
+      "answer": 0,
+      "explanation": "Hình 5.7, Tr. 150",
+      "page": "",
+      "id": "tha-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Thuốc nào là tiền dược trong nhóm ACEI (trừ captopril và lisinopril)?",
+      "options": [
+        "Enalapril, ramipril, perindopril...",
+        "Captopril",
+        "Lisinopril",
+        "Cả hai"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6 & 5.8, Tr. 139, 148",
+      "page": "",
+      "id": "tha-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Nước bưởi chùm ảnh hưởng thế nào đến CCB DHP?",
+      "options": [
+        "Thận trọng do tương tác CYP3A4",
+        "Tăng thải trừ",
+        "Không ảnh hưởng",
+        "Giảm phù"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 140",
+      "page": "",
+      "id": "tha-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Eplerenon thường dùng khi nào thay cho spironolacton?",
+      "options": [
+        "Không dung nạp tác dụng kháng androgen/vú to",
+        "Hạ K+ nặng",
+        "Suy thận giai đoạn 5",
+        "Thai kỳ"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 144",
+      "page": "",
+      "id": "tha-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Aliskiren không dùng chung với ACEI/ARB ở nhóm nào?",
+      "options": [
+        "ĐTĐ hoặc eGFR < 60 mL/phút",
+        "Người < 30 tuổi",
+        "Không bệnh nền",
+        "Người ăn nhạt"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 147",
+      "page": "",
+      "id": "tha-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 62t gout tái phát, ĐTĐ, THA. Tránh ưu tiên thuốc nào?",
+      "options": [
+        "Indapamid (hoặc HCTZ)",
+        "Amlodipin",
+        "Lisinopril",
+        "Losartan"
+      ],
+      "answer": 0,
+      "explanation": "Thiazid làm tăng acid uric.",
+      "page": "Bảng 5.2 & 5.6",
+      "id": "tha-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Nam 58t dùng amlodipin + HCTZ bị phù cổ chân, HA 128/78. Xử trí nào hợp lý?",
+      "options": [
+        "Chuyển/phối hợp ACEI hoặc ARB",
+        "Tăng amlodipin 10 mg",
+        "Furosemid 80 mg",
+        "Ngừng hết"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi lượng giá 3, Tr. 155",
+      "page": "",
+      "id": "tha-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Nam 60t THA + đau thắt ngực dùng lisinopril + bisoprolol. Theo dõi chính là gì?",
+      "options": [
+        "Huyết áp và nhịp tim",
+        "SpO2",
+        "INR",
+        "HbA1c"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi lượng giá 9, Tr. 156",
+      "page": "",
+      "id": "tha-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Ưu tiên hạ áp cho thai phụ là gì?",
+      "options": [
+        "Methyldopa, labetalol, nifedipin",
+        "ACEI",
+        "ARB",
+        "MRA"
+      ],
+      "answer": 0,
+      "explanation": "Hình 5.7, Tr. 150",
+      "page": "",
+      "id": "tha-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Ngừng clonidin phối hợp BB cần làm sao?",
+      "options": [
+        "Giảm/ngưng BB trước vài ngày rồi giảm clonidin",
+        "Ngừng clonidin trước",
+        "Ngừng đột ngột",
+        "Tăng liều"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tăng HA dội ngược.",
+      "page": "Bảng 5.7, Tr. 146",
+      "id": "tha-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Hydralazin liều cao kéo dài có nguy cơ đặc trưng nào?",
+      "options": [
+        "Hội chứng giống lupus",
+        "Tăng đường huyết",
+        "Giảm tiểu cầu miễn dịch",
+        "Tăng thị lực"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 147",
+      "page": "",
+      "id": "tha-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Bước đầu của chăm sóc dược lâm sàng là gì?",
+      "options": [
+        "Thu thập thông tin",
+        "Kê đơn",
+        "Phẫu thuật",
+        "Xuất viện"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 151–153",
+      "page": "",
+      "id": "tha-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Viên sủi paracetamol liều cao gây ảnh hưởng gì?",
+      "options": [
+        "Tăng HATT ~4 mmHg do natri",
+        "Hạ HA tư thế",
+        "Giảm K+",
+        "Chậm nhịp"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.2, Tr. 126",
+      "page": "",
+      "id": "tha-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Hạ HA tư thế đứng là HATT giảm ≥ 20 và/hoặc HATTr giảm ≥ bao nhiêu?",
+      "options": [
+        "≥ 10 mmHg",
+        "≥ 2 mmHg",
+        "≥ 50 mmHg",
+        "≥ 5 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Chú thích Bảng 5.7, Tr. 147",
+      "page": "",
+      "id": "tha-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Chế độ ăn nào khuyến cáo kiểm soát HA?",
+      "options": [
+        "DASH hoặc Địa Trung Hải",
+        "Ăn mặn",
+        "Kiêng rau",
+        "Nước ngọt"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.5, Tr. 136",
+      "page": "",
+      "id": "tha-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc ưu tiên cho nam THA kèm BPH là gì?",
+      "options": [
+        "α1-blocker",
+        "Lợi tiểu quai",
+        "Digoxin",
+        "Atropin"
+      ],
+      "answer": 0,
+      "explanation": "Hình 5.7, Tr. 150",
+      "page": "",
+      "id": "tha-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Ho khan do ACEI gây mất ngủ xử trí thế nào?",
+      "options": [
+        "Đổi sang ARB",
+        "Thêm codein",
+        "Tăng liều ACEI",
+        "Uống nước lạnh"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi lượng giá 8, Tr. 156",
+      "page": "",
+      "id": "tha-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nữ 55t dùng ibuprofen 400 mg × 3/ngày có HA 152/94. Xử trí đầu tiên?",
+      "options": [
+        "Đổi/ngưng NSAID và theo dõi lại HA",
+        "Thêm 2 thuốc HA",
+        "Tăng ibuprofen",
+        "Bỏ qua"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi lượng giá 1, Tr. 154",
+      "page": "",
+      "id": "tha-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Ưu tiên viên phối hợp cố định giúp gì?",
+      "options": [
+        "Tăng tuân thủ và kiểm soát HA sớm",
+        "Tăng giá gấp 10",
+        "Bỏ theo dõi",
+        "Thay lối sống"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 151",
+      "page": "",
+      "id": "tha-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "THA + CKD có albumin niệu ưu tiên nhóm nào?",
+      "options": [
+        "ACEI hoặc ARB",
+        "CCB non-DHP",
+        "Clonidin",
+        "Hydralazin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 139, 150",
+      "page": "",
+      "id": "tha-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tiền sử phù mạch do ACEI cần lưu ý gì khi dùng ARB?",
+      "options": [
+        "Thận trọng cao/đánh giá nguy cơ chéo",
+        "An toàn tuyệt đối",
+        "Bắt buộc phối hợp",
+        "Tăng ACEI"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.6, Tr. 139–140",
+      "page": "",
+      "id": "tha-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong bước Lập kế hoạch chăm sóc dược cần có gì?",
+      "options": [
+        "Mục tiêu, thuốc, giáo dục bệnh nhân và kế hoạch theo dõi",
+        "Chỉ ghi tên thuốc",
+        "Bỏ qua tư vấn",
+        "Không hẹn tái khám"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 152–153",
+      "page": "",
+      "id": "tha-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Khi tư vấn bệnh nhân uống lợi tiểu, cần dặn gì?",
+      "options": [
+        "Uống sáng/trưa, tránh uống tối gây tiểu đêm",
+        "Uống trước ngủ",
+        "Tự ý bỏ khi hết phù",
+        "Dùng chung NSAID"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 142, 152",
+      "page": "",
+      "id": "tha-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Dược sĩ có thể hỗ trợ gì trong khai thác tiền sử?",
+      "options": [
+        "Khai thác đầy đủ thuốc kê đơn, OTC, thảo dược, TDKMM",
+        "Chỉ đọc đơn thuốc",
+        "Không trao đổi với bác sĩ",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 132, 152",
+      "page": "",
+      "id": "tha-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Đánh giá hiệu quả chăm sóc dược dựa vào tiêu chí nào?",
+      "options": [
+        "Đạt mục tiêu HA, kiểm soát bệnh đồng mắc, HMOD, tuân thủ",
+        "Chỉ dựa vào cân nặng",
+        "Chỉ dựa vào tuổi",
+        "Không cần đánh giá"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 153",
+      "page": "",
+      "id": "tha-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Bà B. 50t HAPK 140/90, không HMOD, đã ăn DASH/tập thể dục. Giải pháp phù hợp?",
+      "options": [
+        "Đo lại HAPK/HATN và đánh giá toàn diện nguy cơ",
+        "3 thuốc IV",
+        "Phẫu thuật",
+        "Không đo lại"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi lượng giá 7, Tr. 155",
+      "page": "",
+      "id": "tha-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nam 65t THA kháng trị, K+ 5,2 mmol/L, eGFR 38. Lưu ý khi thêm spironolacton?",
+      "options": [
+        "Nguy cơ tăng K+ cao, hội chẩn và theo dõi sát K+/eGFR",
+        "200 mg/ngày ngay",
+        "Ngừng hết thuốc",
+        "Không xét nghiệm"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 144",
+      "page": "",
+      "id": "tha-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nữ 70t chóng mặt sau thêm doxazosin. Tư vấn thế nào?",
+      "options": [
+        "Uống tối, đứng dậy từ từ, đo HA nằm–đứng",
+        "Đứng thật nhanh",
+        "Tăng gấp đôi",
+        "Ngừng hết"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 5.7, Tr. 146",
+      "page": "",
+      "id": "tha-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Yếu tố nào ảnh hưởng mạnh đến tuân thủ điều trị THA?",
+      "options": [
+        "Chi phí, kiến thức, TDKMM, lịch uống",
+        "Chỉ tên bác sĩ",
+        "Chiều cao",
+        "Màu áo"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 151–152",
+      "page": "",
+      "id": "tha-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "HAPK 164/102, ĐTĐ type 2, albumin niệu. Khởi trị phù hợp?",
+      "options": [
+        "Phối hợp có ACEI/ARB liều thấp–chuẩn",
+        "Ăn nhạt 3 tháng",
+        "Aspirin đơn độc",
+        "Clonidin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Hình 5.5 & 5.7, Tr. 135, 150",
+      "page": "",
+      "id": "tha-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Bước Theo dõi trong chăm sóc dược xử trí thế nào nếu chưa đạt mục tiêu?",
+      "options": [
+        "Đánh giá lại biến chứng, dung nạp, tuân thủ và điều chỉnh kế hoạch",
+        "Giữ nguyên phác đồ mãi",
+        "Ngừng mọi thuốc",
+        "Không hẹn lại"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 153",
+      "page": "",
+      "id": "tha-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Huyết áp được quyết định bởi cung lượng tim và _____ mạch máu ngoại biên.",
+      "answerText": "kháng lực",
+      "acceptedAnswers": [
+        "kháng lực",
+        "khang luc",
+        "sức cản",
+        "suc can"
+      ],
+      "placeholder": "Nhập từ...",
+      "explanation": "Huyết áp = CO × PVR.",
+      "page": "Tr. 124",
+      "id": "tha-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng chẩn đoán tăng huyết áp tại phòng khám theo VSH/VNHA 2024 là ≥ _____ /90 mmHg.",
+      "answerText": "140",
+      "acceptedAnswers": [
+        "140"
+      ],
+      "placeholder": "Nhập số HATT...",
+      "explanation": "HAPK ≥ 140/90 mmHg.",
+      "page": "Bảng 5.1",
+      "id": "tha-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Tăng huyết áp áo choàng trắng có HAPK ≥ 140/90 mmHg nhưng HATN < _____ /85 mmHg.",
+      "answerText": "135",
+      "acceptedAnswers": [
+        "135"
+      ],
+      "placeholder": "Nhập số HATT...",
+      "explanation": "HATN < 135/85 mmHg.",
+      "page": "Tr. 127",
+      "id": "tha-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Cơn tăng huyết áp có HATT ≥ _____ mmHg và/hoặc HATTr ≥ 120 mmHg.",
+      "answerText": "180",
+      "acceptedAnswers": [
+        "180"
+      ],
+      "placeholder": "Nhập số HATT...",
+      "explanation": "Cơn THA ≥ 180/120 mmHg.",
+      "page": "Tr. 128",
+      "id": "tha-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Quy tắc đo huyết áp tại nhà theo VSH/VNHA 2024 là 3–7-2- _____ .",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Đo 2 lần mỗi thời điểm.",
+      "page": "Hình 5.3",
+      "id": "tha-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Ngồi nghỉ tối thiểu _____ phút trước khi đo huyết áp.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 phút",
+        "5 phut"
+      ],
+      "placeholder": "Nhập số phút...",
+      "explanation": "Nghỉ ≥ 5 phút trước đo.",
+      "page": "Hình 5.3",
+      "id": "tha-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Nếu hai tay chênh lệch > _____ mmHg, các lần sau đo ở tay có trị số cao hơn.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 mmhg"
+      ],
+      "placeholder": "Nhập số mmHg...",
+      "explanation": "Chênh lệch > 10 mmHg.",
+      "page": "Hình 5.3",
+      "id": "tha-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Lượng muối ăn tối đa khuyến cáo mỗi ngày là < _____ g.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 g",
+        "5g"
+      ],
+      "placeholder": "Nhập số gam...",
+      "explanation": "< 5 g muối/ngày.",
+      "page": "Bảng 5.5",
+      "id": "tha-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Mục tiêu huyết áp chung theo VSH/VNHA 2024 (nếu dung nạp) là < _____ /80 mmHg.",
+      "answerText": "130",
+      "acceptedAnswers": [
+        "130"
+      ],
+      "placeholder": "Nhập số HATT...",
+      "explanation": "< 130/80 mmHg.",
+      "page": "Tr. 134",
+      "id": "tha-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Tập thể dục cường độ trung bình tối thiểu _____ –300 phút/tuần.",
+      "answerText": "150",
+      "acceptedAnswers": [
+        "150"
+      ],
+      "placeholder": "Nhập số phút...",
+      "explanation": "150–300 phút/tuần.",
+      "page": "Bảng 5.5",
+      "id": "tha-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Dễ",
+      "question": "Ho khan do ACEI liên quan đến tích lũy _____ .",
+      "answerText": "bradykinin",
+      "acceptedAnswers": [
+        "bradykinin"
+      ],
+      "placeholder": "Nhập tên chất...",
+      "explanation": "ACEI làm tăng bradykinin.",
+      "page": "Bảng 5.6",
+      "id": "tha-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Cân nhắc giảm liều/ngừng ACEI nếu creatinin tăng > _____% trong 2–4 tuần.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30",
+        "30%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "Theo dõi creatinin và K+.",
+      "page": "Bảng 5.6",
+      "id": "tha-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Liều trần indapamid khuyến cáo là _____ mg/ngày.",
+      "answerText": "2,5",
+      "acceptedAnswers": [
+        "2,5",
+        "2.5"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "Ceiling effect indapamid 2,5 mg/ngày.",
+      "page": "Bảng 5.6",
+      "id": "tha-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Hạ huyết áp tư thế đứng: HATT giảm ≥ 20 mmHg và/hoặc HATTr giảm ≥ _____ mmHg.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 mmhg"
+      ],
+      "placeholder": "Nhập số mmHg...",
+      "explanation": "HATT giảm ≥ 20 và/hoặc HATTr ≥ 10 mmHg.",
+      "page": "Bảng 5.7",
+      "id": "tha-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Thuốc hạ áp ưu tiên trong nhóm MRA cho THA kháng trị là _____ .",
+      "answerText": "spironolacton",
+      "acceptedAnswers": [
+        "spironolacton",
+        "spironolactone"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Spironolacton ưu tiên trong THA kháng trị.",
+      "page": "Hình 5.7",
+      "id": "tha-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Phối hợp đồng thời ACEI và ARB được khuyến cáo thường quy cho mọi bệnh nhân THA.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không phối hợp ACEI + ARB.",
+      "page": "Bảng 5.6",
+      "id": "tha-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Sinh lý bệnh & Phân độ THA",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Tăng huyết áp ẩn giấu có nguy cơ tim mạch đáng kể và cần được tầm soát.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 128",
+      "id": "tha-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Trước khi đo huyết áp cần tránh cà phê, hút thuốc và vận động mạnh trong 30 phút.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Hình 5.3",
+      "id": "tha-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Đo huyết áp tại nhà nên thực hiện bằng máy đo ở cánh tay đạt chuẩn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 131",
+      "id": "tha-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Thay đổi lối sống chỉ cần áp dụng cho người đã dùng thuốc hạ áp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Áp dụng cho mọi người có HA ≥ 120/70 mmHg.",
+      "page": "Tr. 135",
+      "id": "tha-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị không dùng thuốc & Nguyên tắc",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Nguyên tắc ALARA nghĩa là hạ huyết áp đến mức thấp nhất có thể đạt được an toàn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 135",
+      "id": "tha-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Chẹn beta là lựa chọn đầu tay cho mọi bệnh nhân THA không biến chứng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Chỉ ưu tiên khi có chỉ định bắt buộc.",
+      "page": "Bảng 5.6",
+      "id": "tha-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Nhóm thuốc hạ áp & Tác dụng phụ",
+      "difficulty": "Khó",
+      "question": "Nhận định: CCB non-DHP an toàn cho bệnh nhân suy tim phân suất tống máu giảm (HFrEF).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Tránh ở HFrEF.",
+      "page": "Bảng 5.6 & 7.7",
+      "id": "tha-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Ngừng đột ngột thuốc chẹn beta có thể gây tăng huyết áp dội ngược.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Bảng 5.6",
+      "id": "tha-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Paracetamol là lựa chọn giảm đau ưu tiên hơn NSAID ở bệnh nhân THA cần giảm đau.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Bảng 5.2 & 5.6",
+      "id": "tha-125"
+    }
+  ]
+}

@@ -1,0 +1,1972 @@
+{
+  "id": "bai-07-suy-tim",
+  "title": "Bài 7. Suy tim mạn tính",
+  "category": "Tim mạch",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · ESC 2023/2026 · AHA/ACC/ESC/WHF 2026",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "EF thất trái của HFrEF là bao nhiêu?",
+      "options": [
+        "≤ 40%",
+        "41–49%",
+        "≥ 50%",
+        "≥ 65%"
+      ],
+      "answer": 0,
+      "explanation": "HFrEF: LVEF ≤ 40%.",
+      "page": "Bảng 7.1",
+      "id": "st-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Hai nguyên nhân chính dẫn tới suy tim mạn tính là gì?",
+      "options": [
+        "Bệnh mạch vành và tăng huyết áp",
+        "Sỏi thận và gout",
+        "Viêm dạ dày",
+        "Hen phế quản"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 199",
+      "page": "",
+      "id": "st-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Cung lượng tim bình thường khi nghỉ khoảng bao nhiêu?",
+      "options": [
+        "5–6 L/phút",
+        "1–2 L/phút",
+        "12–15 L/phút",
+        "0,5 L/phút"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 200",
+      "page": "",
+      "id": "st-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "NYHA độ IV đặc trưng bởi điều gì?",
+      "options": [
+        "Triệu chứng xuất hiện ngay cả khi nghỉ ngơi",
+        "Không hạn chế",
+        "Chỉ khi leo núi",
+        "Không triệu chứng"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.2",
+      "page": "",
+      "id": "st-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Giai đoạn A suy tim theo AHA/ACC 2022 là gì?",
+      "options": [
+        "Có nguy cơ suy tim, chưa có bệnh cấu trúc/triệu chứng",
+        "Suy tim tiến triển",
+        "Phù phổi cấp",
+        "EF < 20%"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.3",
+      "page": "",
+      "id": "st-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Suy tim trái biểu hiện nổi bật bằng gì?",
+      "options": [
+        "Khó thở, phù phổi",
+        "Phù mắt cá đơn thuần",
+        "Gan to đơn thuần",
+        "Báng bụng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 202",
+      "page": "",
+      "id": "st-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Suy tim phải biểu hiện nổi bật bằng gì?",
+      "options": [
+        "Tĩnh mạch cổ nổi, phù chi, gan to",
+        "Chỉ đau ngực",
+        "Khó thở khi nằm",
+        "Chậm nhịp xoang"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 203",
+      "page": "",
+      "id": "st-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Đa số cơ chế bù trừ kéo dài gây gì?",
+      "options": [
+        "Vòng luẩn quẩn làm suy tim nặng hơn",
+        "Tăng EF vĩnh viễn",
+        "Giảm nhịp quá mức",
+        "Không có tác dụng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 200–202",
+      "page": "",
+      "id": "st-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Cập nhật ESC 2026 xử trí HFmrEF ra sao?",
+      "options": [
+        "Gộp chung với HFrEF (EF < 50%)",
+        "Không điều trị",
+        "Dùng kháng sinh",
+        "Theo dõi 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 204",
+      "page": "",
+      "id": "st-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "remHF và recHF theo AHA/ACC/ESC/WHF 2026 là gì?",
+      "options": [
+        "Quỹ đạo thuyên giảm/lui bệnh và phục hồi",
+        "Chỉ suy tim cấp",
+        "Tử vong",
+        "Trẻ sơ sinh"
+      ],
+      "answer": 0,
+      "explanation": "Hình 7.2",
+      "page": "",
+      "id": "st-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Định luật Frank-Starling liên quan đến yếu tố nào?",
+      "options": [
+        "Tiền tải/độ dài sợi cơ tim và lực co bóp",
+        "Nhịp tim và K+",
+        "Furosemid và eGFR",
+        "CRP và EF"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 201",
+      "page": "",
+      "id": "st-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Giai đoạn B suy tim có đặc điểm gì?",
+      "options": [
+        "Có bệnh cấu trúc/biomarker nhưng chưa có triệu chứng",
+        "Phù phổi cấp",
+        "EF > 70%",
+        "Không YTNC"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.3",
+      "page": "",
+      "id": "st-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Thuốc ung thư nào có độc cơ tim gây suy tim?",
+      "options": [
+        "Anthracyclin, trastuzumab",
+        "Paracetamol",
+        "Omeprazol",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 199",
+      "page": "",
+      "id": "st-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Suy tim cung lượng cao có thể gặp ở đâu?",
+      "options": [
+        "Bão giáp, thai nghén",
+        "Suy tim do thiếu máu cục bộ",
+        "Hẹp van hai lá nặng",
+        "Nhồi máu cơ tim cũ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 203",
+      "page": "",
+      "id": "st-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "Nam 70t EF 30%, dày thất trái, THA 10 năm. Nguyên nhân chính?",
+      "options": [
+        "Tăng huyết áp",
+        "Tuổi cao đơn thuần",
+        "Hạ natri máu",
+        "Ít vận động"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 239–240",
+      "page": "",
+      "id": "st-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "Thuốc nào làm nặng thêm HFrEF do ức chế co bóp?",
+      "options": [
+        "Diltiazem/verapamil",
+        "Dapagliflozin",
+        "Bisoprolol",
+        "Sacubitril/valsartan"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 200, 234",
+      "page": "",
+      "id": "st-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "Dày thất trái ở suy tim mạn là biểu hiện gì?",
+      "options": [
+        "Cơ chế bù trừ phì đại kéo dài",
+        "Hạ K+",
+        "Độc digoxin",
+        "Giả dược"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 202, 240",
+      "page": "",
+      "id": "st-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "Tỷ lệ tử vong suy tim sau 1 năm và 5 năm khoảng bao nhiêu?",
+      "options": [
+        "~20% và ~53%",
+        "~1% và ~2%",
+        "~80% và ~95%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 198",
+      "page": "",
+      "id": "st-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "EF trước đây 28%, nay 45% gọi là gì?",
+      "options": [
+        "Suy tim cải thiện (impHF)",
+        "HFpEF",
+        "Suy tim cấp",
+        "Không phân loại"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 204, 206",
+      "page": "",
+      "id": "st-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Khó",
+      "question": "Vasopressin tăng ở giai đoạn muộn gây gì?",
+      "options": [
+        "Co mạch và giữ nước làm tăng tiền tải/hậu tải",
+        "Giảm aldosteron",
+        "Tăng ANP",
+        "Giảm catecholamin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 202",
+      "page": "",
+      "id": "st-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng loại trừ suy tim mạn ngoại trú của NT-proBNP là gì?",
+      "options": [
+        "< 125 pg/mL (hoặc BNP < 35)",
+        "< 500",
+        "< 1.800",
+        "< 10"
+      ],
+      "answer": 0,
+      "explanation": "Hình 7.3",
+      "page": "",
+      "id": "st-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "T1/2 của NT-proBNP và BNP lần lượt là gì?",
+      "options": [
+        "~1,5–2 giờ (không hoạt tính); ~20 phút (có hoạt tính)",
+        "5 phút; 24 giờ",
+        "48 giờ; 48 giờ",
+        "24 giờ; 5 phút"
+      ],
+      "answer": 0,
+      "explanation": "Hình 7.4",
+      "page": "",
+      "id": "st-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Dấu hiệu thực thể đặc hiệu của suy tim gồm gì?",
+      "options": [
+        "Tĩnh mạch cổ nổi, phản hồi gan–tĩnh mạch cổ (+), tiếng ngựa phi",
+        "Ho khan",
+        "Chóng mặt",
+        "Mất ngủ"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.4",
+      "page": "",
+      "id": "st-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm tầm soát thiếu sắt ở suy tim là gì?",
+      "options": [
+        "Ferritin và độ bão hòa transferrin",
+        "Amylase",
+        "Acid uric",
+        "CK-MB"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210, 212",
+      "page": "",
+      "id": "st-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng loại trừ suy tim cấp khi nhập viện của BNP là gì?",
+      "options": [
+        "< 100 pg/mL (NT-proBNP < 300)",
+        "< 50",
+        "< 500",
+        "Không có"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Dùng sacubitril/valsartan thì theo dõi đáp ứng bằng chất nào?",
+      "options": [
+        "NT-proBNP",
+        "BNP",
+        "CK",
+        "CRP"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 215",
+      "page": "",
+      "id": "st-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Cut-off NT-proBNP suy tim cấp ở người > 75 tuổi là gì?",
+      "options": [
+        "> 1.800 pg/mL",
+        "> 450",
+        "> 900",
+        "> 100"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "X-quang ngực bình thường có loại trừ suy tim không?",
+      "options": [
+        "Không",
+        "Có",
+        "Chỉ ở nữ",
+        "Chỉ khi EF < 30%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Tình huống nào dễ gây âm tính giả BNP/NT-proBNP?",
+      "options": [
+        "Béo phì",
+        "Suy thận nặng",
+        "Rung nhĩ",
+        "Tăng áp phổi"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 209",
+      "page": "",
+      "id": "st-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Thăm dò hình ảnh nào là tiêu chuẩn vàng mới khảo sát mô học cơ tim?",
+      "options": [
+        "CMR",
+        "Đo HA 24h",
+        "Siêu âm bụng",
+        "X-quang xoang"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 211",
+      "page": "",
+      "id": "st-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Siêu âm tim khảo sát thông số nào quan trọng nhất?",
+      "options": [
+        "LVEF, cấu trúc van, chức năng tâm trương và thất phải",
+        "Chỉ nhịp tim",
+        "Chỉ huyết áp",
+        "Chỉ cân nặng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm chuyển hóa/nội tiết thường quy ở suy tim gồm gì?",
+      "options": [
+        "Glucose/HbA1c, lipid, TSH/FT4",
+        "Amylase",
+        "Troponin I",
+        "Procalcitonin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Thở Cheyne–Stokes xuất hiện ở bệnh cảnh nào?",
+      "options": [
+        "Suy tim nặng/tiến triển",
+        "Viêm họng cấp",
+        "Sỏi thận",
+        "Gout cấp"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.4",
+      "page": "",
+      "id": "st-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Cut-off NT-proBNP suy tim cấp ở người < 50 tuổi là gì?",
+      "options": [
+        "> 450 pg/mL",
+        "> 1.800",
+        "> 900",
+        "> 100"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Nữ 62t khó thở cấp, NT-proBNP 1.150 pg/mL. Nhận định nào đúng?",
+      "options": [
+        "Vượt ngưỡng 900 pg/mL (50–75t), gợi ý suy tim cấp",
+        "Dưới ngưỡng",
+        "Bình thường",
+        "Chắc chắn NMCT"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210",
+      "page": "",
+      "id": "st-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Tăng cân > 2 kg trong 3 ngày gợi ý gì?",
+      "options": [
+        "Quá tải dịch/mất bù",
+        "Tăng cơ",
+        "Bình thường",
+        "Thiếu vitamin D"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 208, 212",
+      "page": "",
+      "id": "st-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Enzyme nào cắt proBNP?",
+      "options": [
+        "Corin và furin",
+        "ACE và renin",
+        "Amylase",
+        "CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Hình 7.4",
+      "page": "",
+      "id": "st-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Suy tim gây suy thận qua cơ chế nào?",
+      "options": [
+        "Giảm tưới máu thận và sung huyết tĩnh mạch",
+        "Tăng lọc quá mức",
+        "Thiếu calci",
+        "Giảm aldosteron"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 207, 239",
+      "page": "",
+      "id": "st-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Ferritin 70 ng/mL, TSAT < 20% ở suy tim xử trí sao?",
+      "options": [
+        "Đánh giá bổ sung sắt",
+        "Không xử trí",
+        "Ngừng BB",
+        "Tăng muối"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 210, 212",
+      "page": "",
+      "id": "st-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Khó",
+      "question": "Tầm soát amyloidosis cơ tim dùng kỹ thuật nào?",
+      "options": [
+        "Xạ hình xương Tc-99m PYP/DPD & chuỗi nhẹ",
+        "Đo thính lực",
+        "Nội soi",
+        "Siêu âm gan"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 211",
+      "page": "",
+      "id": "st-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "4 nhóm thuốc nền tảng (tứ trụ) của HFrEF là gì?",
+      "options": [
+        "ARNI/ACEI/ARB, BB, MRA, SGLT2i",
+        "Lợi tiểu quai, nitrat, digoxin, aspirin",
+        "Statin, fibrat, ezetimib",
+        "Clopidogrel, warfarin, heparin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 213",
+      "page": "",
+      "id": "st-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "Liều cố định dapagliflozin/empagliflozin ở suy tim là gì?",
+      "options": [
+        "10 mg × 1 lần/ngày",
+        "100 mg × 2",
+        "2,5 mg × 1",
+        "50 mg × 1"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222, 229",
+      "page": "",
+      "id": "st-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "Ngưng ACEI tối thiểu bao lâu trước khi dùng ARNI?",
+      "options": [
+        "36 giờ",
+        "0 giờ",
+        "6 giờ",
+        "12 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 216",
+      "page": "",
+      "id": "st-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "BB nào có bằng chứng trong HFrEF?",
+      "options": [
+        "Bisoprolol, carvedilol, metoprolol succinat, nebivolol",
+        "Atenolol",
+        "Propranolol",
+        "Sotalol"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 219, 228",
+      "page": "",
+      "id": "st-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "Lợi tiểu quai uống nào có sinh khả dụng cao hơn furosemid?",
+      "options": [
+        "Torsemid và bumetanid",
+        "HCTZ",
+        "Spironolacton",
+        "Amilorid"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 223",
+      "page": "",
+      "id": "st-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Chuyển từ ARB sang ARNI có cần chờ 36 giờ không?",
+      "options": [
+        "Không",
+        "Bắt buộc 72h",
+        "Bắt buộc 36h",
+        "Không được chuyển"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 216, 219",
+      "page": "",
+      "id": "st-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Khởi trị MRA an toàn khi nào?",
+      "options": [
+        "eGFR > 30 và K+ < 5 mEq/L",
+        "eGFR < 15 và K+ 6,0",
+        "Mọi mức K+",
+        "Sốc giảm thể tích"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 221",
+      "page": "",
+      "id": "st-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Ivabradin chỉ định cho nhóm nào?",
+      "options": [
+        "Nhịp xoang, EF ≤ 35%, NYHA II–III, nhịp ≥ 70",
+        "Rung nhĩ",
+        "Suy tim cấp",
+        "HA < 90/50"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 225",
+      "page": "",
+      "id": "st-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Nồng độ mục tiêu digoxin trong máu là bao nhiêu?",
+      "options": [
+        "0,5–0,9 ng/mL",
+        "2,5–3,5",
+        "5–8",
+        "0,05–0,1"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 226",
+      "page": "",
+      "id": "st-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Vericiguat khởi đầu và mục tiêu thế nào?",
+      "options": [
+        "2,5 mg/ngày → 10 mg/ngày",
+        "50 mg/ngày",
+        "100 mg/ngày",
+        "0,5 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 227–229",
+      "page": "",
+      "id": "st-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Liều mục tiêu sacubitril/valsartan là bao nhiêu?",
+      "options": [
+        "97/103 mg × 2 lần/ngày",
+        "24/26 mg × 1",
+        "200/200 mg",
+        "10/10 mg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.5",
+      "page": "",
+      "id": "st-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Liều mục tiêu bisoprolol ở HFrEF là bao nhiêu?",
+      "options": [
+        "10 mg × 1 lần/ngày",
+        "1,25 mg",
+        "50 mg",
+        "100 mg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.5",
+      "page": "",
+      "id": "st-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Sotagliflozin có cơ chế gì?",
+      "options": [
+        "Ức chế kép SGLT1/2",
+        "Ức chế ACE",
+        "Chẹn β1",
+        "Kháng vitamin K"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222",
+      "page": "",
+      "id": "st-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "CRT-D/CRT-P có ích khi nào?",
+      "options": [
+        "LVEF ≤ 35%, QRS ≥ 130–150 ms, nhịp xoang",
+        "EF 65%",
+        "QRS 70 ms",
+        "Không suy tim"
+      ],
+      "answer": 0,
+      "explanation": "Hình 7.5",
+      "page": "",
+      "id": "st-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Thời điểm uống lợi tiểu quai tránh tiểu đêm?",
+      "options": [
+        "Sáng hoặc trước 17h",
+        "Trước ngủ 30 phút",
+        "23h",
+        "Bất kỳ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 223",
+      "page": "",
+      "id": "st-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Giảm nhẹ eGFR sau 2–4 tuần dùng SGLT2i có phải ngừng thuốc ngay?",
+      "options": [
+        "Không",
+        "Có",
+        "Đổi insulin",
+        "Tăng gấp đôi"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222",
+      "page": "",
+      "id": "st-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Tụt HA quá mức khi dùng carvedilol cân nhắc đổi sang gì?",
+      "options": [
+        "Metoprolol succinat",
+        "Verapamil",
+        "Nifedipin IR",
+        "Clonidin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 220",
+      "page": "",
+      "id": "st-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "H/ISDN chống chỉ định phối hợp với thuốc nào?",
+      "options": [
+        "PDE-5i (sildenafil, tadalafil) và riociguat/vericiguat",
+        "Paracetamol",
+        "Bisoprolol",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 227",
+      "page": "",
+      "id": "st-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Ngừng SGLT2i tối thiểu bao lâu trước phẫu thuật?",
+      "options": [
+        "3 ngày",
+        "0 ngày",
+        "1 giờ",
+        "30 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222, 233",
+      "page": "",
+      "id": "st-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Kháng lợi tiểu quai phối hợp thêm gì?",
+      "options": [
+        "Thiazid/giống thiazid (metolazon) hoặc acetazolamid",
+        "NSAID",
+        "Digoxin liều độc",
+        "Ngừng lợi tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 224",
+      "page": "",
+      "id": "st-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Dễ",
+      "question": "Thuốc nền tảng loại I trong HFpEF/HFmrEF gồm gì?",
+      "options": [
+        "SGLT2i và lợi tiểu (ESC 2026: thêm MRA)",
+        "Digoxin liều cao",
+        "Nitrat",
+        "Chống đông đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 230–233",
+      "page": "",
+      "id": "st-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Dễ",
+      "question": "EMPEROR-preserved và DELIVER đánh giá nhóm nào?",
+      "options": [
+        "SGLT2i (EF > 40%)",
+        "ACEI",
+        "Warfarin",
+        "Statin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 231–232",
+      "page": "",
+      "id": "st-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Dễ",
+      "question": "NSAID ảnh hưởng thế nào đến suy tim?",
+      "options": [
+        "Giữ muối nước, giảm lợi tiểu/ACEI, tăng suy thận",
+        "Giảm phù",
+        "Bảo vệ thận",
+        "Không ảnh hưởng"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7–7.8",
+      "page": "",
+      "id": "st-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Dễ",
+      "question": "Thuốc gắn kết kali khi tăng K+ máu do MRA gồm gì?",
+      "options": [
+        "Patiromer hoặc sodium zirconium cyclosilicate",
+        "Furosemid",
+        "Digoxin",
+        "Captopril"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 221",
+      "page": "",
+      "id": "st-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Dễ",
+      "question": "Thiazolidinedion (glitazon) cần lưu ý gì ở suy tim?",
+      "options": [
+        "Giữ muối nước, gây phù",
+        "Tăng EF",
+        "Hạ K+",
+        "Không ảnh hưởng"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7",
+      "page": "",
+      "id": "st-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Nitrat hoặc ức chế PDE-5 dùng thường quy ở HFpEF xếp mức nào?",
+      "options": [
+        "Không lợi ích/có hại (loại III)",
+        "Loại I",
+        "Bắt buộc",
+        "Thay SGLT2i"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 233",
+      "page": "",
+      "id": "st-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Thuốc chống loạn nhịp ưu tiên ở suy tim là gì?",
+      "options": [
+        "Amiodaron",
+        "Nhóm I",
+        "Quinidin",
+        "Flecainid"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7",
+      "page": "",
+      "id": "st-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Lợi ích chính của MRA trong suy tim là gì?",
+      "options": [
+        "Giảm tái cấu trúc cơ tim",
+        "Tăng HA",
+        "Giảm Hb",
+        "Tăng K+"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 221",
+      "page": "",
+      "id": "st-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Chống chỉ định digoxin gồm tình trạng nào?",
+      "options": [
+        "Block AV (không máy tạo nhịp), nhịp chậm, WPW",
+        "Tăng HA",
+        "ĐTĐ",
+        "Thiếu sắt"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 226",
+      "page": "",
+      "id": "st-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Thuốc giải độc ngộ độc digoxin đặc hiệu là gì?",
+      "options": [
+        "Digibind (Fab miễn dịch)",
+        "Protamin",
+        "Naloxon",
+        "Flumazenil"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 226",
+      "page": "",
+      "id": "st-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Amiodaron tương tác với digoxin qua cơ chế nào?",
+      "options": [
+        "Ức chế chuyển hóa/thải trừ làm tăng digoxin",
+        "Giảm hấp thu",
+        "Tăng bài tiết",
+        "Không tương tác"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.8",
+      "page": "",
+      "id": "st-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Chủ vận β2 gây nguy cơ gì ở suy tim?",
+      "options": [
+        "Kích thích giao cảm, loạn nhịp, hạ K+",
+        "Hạ HA nặng",
+        "Giảm nhịp",
+        "Tăng calci"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7",
+      "page": "",
+      "id": "st-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Clozapin có nguy cơ tim mạch nào?",
+      "options": [
+        "Viêm cơ tim hoặc bệnh cơ tim",
+        "Hạ đường huyết",
+        "Sỏi thận",
+        "Đục thủy tinh thể"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7",
+      "page": "",
+      "id": "st-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Tránh dùng SGLT2i ở nhóm đái tháo đường nào?",
+      "options": [
+        "Đái tháo đường type 1",
+        "Type 2",
+        "Thai kỳ (nguy cơ)",
+        "CKD"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222",
+      "page": "",
+      "id": "st-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "HFpEF có THA, ĐTĐ, béo phì xử trí thế nào?",
+      "options": [
+        "SGLT2i, lợi tiểu (nếu phù) và kiểm soát bệnh nền",
+        "Chỉ digoxin",
+        "Ngừng HA",
+        "Verapamil"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 232–233",
+      "page": "",
+      "id": "st-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "Lợi tiểu quai + thiazid tăng độc digoxin do đâu?",
+      "options": [
+        "Hạ kali máu",
+        "Tăng albumin",
+        "Giảm creatinin",
+        "Tăng pH"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.8",
+      "page": "",
+      "id": "st-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "ACEI + MRA + TMP/SMX nguy cơ gì?",
+      "options": [
+        "Tăng K+ nặng hoặc AKI",
+        "Hạ Na+",
+        "Rụng tóc",
+        "Giảm cân"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.7",
+      "page": "",
+      "id": "st-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "FINEARTS-HF hỗ trợ nhóm thuốc nào ở EF ≥ 50%?",
+      "options": [
+        "MRA (finerenon)",
+        "Furosemid",
+        "Ivabradin",
+        "Clopidogrel"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 232",
+      "page": "",
+      "id": "st-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "Hạ magnesi máu ảnh hưởng thế nào đến digoxin?",
+      "options": [
+        "Tăng nguy cơ loạn nhịp/độc tính",
+        "Giảm độc tính",
+        "Không ảnh hưởng",
+        "Tăng EF"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 226",
+      "page": "",
+      "id": "st-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "Giảm liều digoxin ở nhóm nào?",
+      "options": [
+        "Người > 70 tuổi, suy thận, khối cơ thấp",
+        "Trẻ em",
+        "Vận động viên",
+        "Không giảm"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 226",
+      "page": "",
+      "id": "st-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu giảm cân khi dùng lợi tiểu quai là gì?",
+      "options": [
+        "450–900 g/ngày",
+        "5 kg/ngày",
+        "Không theo dõi",
+        "Tăng 3 kg"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 223",
+      "page": "",
+      "id": "st-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Vaccine khuyến cáo định kỳ cho suy tim mạn là gì?",
+      "options": [
+        "Cúm, phế cầu, COVID-19",
+        "MMR",
+        "Thủy đậu",
+        "Dại"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212",
+      "page": "",
+      "id": "st-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Hạn chế dịch 1,5–2 L/ngày cân nhắc ở đâu?",
+      "options": [
+        "Suy tim nặng hoặc hạ Na+",
+        "Mọi suy tim nhẹ",
+        "Chạy bộ",
+        "SXH"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212",
+      "page": "",
+      "id": "st-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Hạn chế muối ăn ở suy tim là bao nhiêu?",
+      "options": [
+        "≤ 5 g/ngày",
+        "≤ 15 g",
+        "≤ 20 g",
+        "Không hạn chế"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212",
+      "page": "",
+      "id": "st-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Rượu tối đa ở nam suy tim là bao nhiêu?",
+      "options": [
+        "≤ 2 đơn vị/ngày",
+        "≤ 6",
+        "≤ 8",
+        "Không giới hạn"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212",
+      "page": "",
+      "id": "st-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Ví dụ nhầm lẫn thuốc trong HFrEF là gì?",
+      "options": [
+        "Metoprolol tartrat thay metoprolol succinat",
+        "Dapagliflozin 10 mg",
+        "Spironolacton 25 mg",
+        "Ramipril"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 228, 237",
+      "page": "",
+      "id": "st-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Chỉnh liều BB trong HFrEF thường mỗi bao lâu?",
+      "options": [
+        "1–2 tuần",
+        "Mỗi 1 giờ",
+        "Mỗi 2 năm",
+        "Không chỉnh"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 220",
+      "page": "",
+      "id": "st-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhịp tim mục tiêu khi dùng ivabradin theo VNHA 2024 là gì?",
+      "options": [
+        "55–60 lần/phút",
+        "90–100",
+        "30–40",
+        "110–120"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 225",
+      "page": "",
+      "id": "st-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Kiểm soát phù cấp ở suy tim ưu tiên đường dùng nào?",
+      "options": [
+        "Lợi tiểu quai đường tĩnh mạch",
+        "Uống nước nhiều",
+        "Bổ sung kali đơn thuần",
+        "Ngừng ACEI"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 223",
+      "page": "",
+      "id": "st-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Dấu hiệu không an toàn của lợi tiểu quai gồm gì?",
+      "options": [
+        "HATT < 90, nhịp > 100, hạ K+/Mg2+, giảm cân quá nhanh",
+        "Tăng cân 100 g",
+        "Ngủ ngon",
+        "Da ấm"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 223",
+      "page": "",
+      "id": "st-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Bước Thực hiện kế hoạch chăm sóc dược gồm gì?",
+      "options": [
+        "Theo dõi TDKMM, giáo dục tư vấn, giải đáp thắc mắc",
+        "Chỉ kê đơn",
+        "Bỏ theo dõi",
+        "Không tư vấn"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 237",
+      "page": "",
+      "id": "st-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Bệnh cơ tim do rượu cần lưu ý gì về rượu?",
+      "options": [
+        "Kiêng rượu hoàn toàn",
+        "Uống 1 ly/ngày",
+        "Uống cuối tuần",
+        "Không ảnh hưởng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212",
+      "page": "",
+      "id": "st-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Liều khởi đầu furosemid uống thường là bao nhiêu?",
+      "options": [
+        "20–40 mg × 1–2 lần/ngày",
+        "400 mg",
+        "5 mg",
+        "1.000 mg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.6",
+      "page": "",
+      "id": "st-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tolvaptan có cơ chế gì?",
+      "options": [
+        "Đối kháng thụ thể vasopressin (V2)",
+        "Ức chế ACE",
+        "Chẹn β",
+        "Kháng aldosteron"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 7.6",
+      "page": "",
+      "id": "st-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nam 70t EF 30%, HA 145/95, eGFR 45, đang lisinopril 10 mg. Sau kiểm soát phù cần thêm gì?",
+      "options": [
+        "BB, MRA và SGLT2i theo dung nạp",
+        "Ngừng lisinopril",
+        "Chỉ aspirin",
+        "Tăng furosemid gấp 4"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 239–240",
+      "page": "",
+      "id": "st-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Spironolacton gây K+ 6,5 mEq/L xử trí sao?",
+      "options": [
+        "Can thiệp khẩn cấp, ngừng/giảm thuốc giữ K+, xử trí tăng K+",
+        "Tăng liều",
+        "Uống KCl",
+        "Bỏ qua"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 221, 237",
+      "page": "",
+      "id": "st-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Suy tim + ĐTĐ type 2 ưu tiên nhóm hạ đường huyết nào?",
+      "options": [
+        "SGLT2i",
+        "Sulfonylurea đơn độc",
+        "DPP-4i đơn độc",
+        "Glitazon"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 222, 240",
+      "page": "",
+      "id": "st-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Tăng cân > 2 kg/3 ngày cần làm gì?",
+      "options": [
+        "Báo bác sĩ/xử trí lợi tiểu theo kế hoạch",
+        "Tập nặng hơn",
+        "Bỏ thuốc",
+        "Uống thêm muối"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212, 236",
+      "page": "",
+      "id": "st-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Đánh giá thông tin chăm sóc dược nhằm phát hiện gì?",
+      "options": [
+        "DRP (thiếu thuốc, sai liều, tương tác, ADR, kém tuân thủ)",
+        "Hành chính",
+        "Không tư vấn",
+        "Thay bác sĩ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 236–237",
+      "page": "",
+      "id": "st-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Trầm cảm/lo âu ở suy tim ảnh hưởng thế nào?",
+      "options": [
+        "Giảm tuân thủ và tiên lượng, cần hỗ trợ tâm lý/đa ngành",
+        "Không ảnh hưởng",
+        "Tăng EF",
+        "Thay thế thuốc"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 212, 237",
+      "page": "",
+      "id": "st-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "HFrEF được định nghĩa khi phân suất tống máu thất trái ≤ _____% .",
+      "answerText": "40",
+      "acceptedAnswers": [
+        "40",
+        "40%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "HFrEF: LVEF ≤ 40%.",
+      "page": "Bảng 7.1",
+      "id": "st-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Cung lượng tim bình thường khi nghỉ khoảng _____ –6 L/phút.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "CO bình thường 5–6 L/phút.",
+      "page": "Tr. 200",
+      "id": "st-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Theo ESC 2026, nhóm HFmrEF được gộp chung với HFrEF với ngưỡng EF < _____% .",
+      "answerText": "50",
+      "acceptedAnswers": [
+        "50",
+        "50%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "Cập nhật ESC 2026.",
+      "page": "Tr. 204",
+      "id": "st-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng loại trừ suy tim mạn ngoại trú của NT-proBNP là < _____ pg/mL.",
+      "answerText": "125",
+      "acceptedAnswers": [
+        "125"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "NT-proBNP < 125 pg/mL.",
+      "page": "Hình 7.3",
+      "id": "st-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng loại trừ suy tim cấp khi nhập viện của BNP là < _____ pg/mL.",
+      "answerText": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "BNP < 100 pg/mL.",
+      "page": "Tr. 210",
+      "id": "st-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Enzym _____ và furin tách proBNP thành BNP và NT-proBNP.",
+      "answerText": "corin",
+      "acceptedAnswers": [
+        "corin"
+      ],
+      "placeholder": "Nhập tên enzym...",
+      "explanation": "Corin và furin.",
+      "page": "Hình 7.4",
+      "id": "st-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "Liều cố định của dapagliflozin trong suy tim là _____ mg/ngày.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 mg"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "10 mg × 1 lần/ngày.",
+      "page": "Tr. 222",
+      "id": "st-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Dễ",
+      "question": "Chuyển từ ACEI sang ARNI cần ngưng ACEI tối thiểu _____ giờ.",
+      "answerText": "36",
+      "acceptedAnswers": [
+        "36",
+        "36 giờ",
+        "36 gio"
+      ],
+      "placeholder": "Nhập số giờ...",
+      "explanation": "Washout ACEI ≥ 36 giờ.",
+      "page": "Tr. 216",
+      "id": "st-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Nồng độ mục tiêu digoxin trong máu ở suy tim là 0,5– _____ ng/mL.",
+      "answerText": "0,9",
+      "acceptedAnswers": [
+        "0,9",
+        "0.9"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "0,5–0,9 ng/mL.",
+      "page": "Tr. 226",
+      "id": "st-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Vericiguat khởi đầu với liều _____ mg/ngày.",
+      "answerText": "2,5",
+      "acceptedAnswers": [
+        "2,5",
+        "2.5"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "2,5 mg/ngày.",
+      "page": "Tr. 227",
+      "id": "st-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Thuốc chống loạn nhịp ưu tiên hơn ở bệnh nhân suy tim là _____ .",
+      "answerText": "amiodaron",
+      "acceptedAnswers": [
+        "amiodaron",
+        "amiodarone"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Amiodaron.",
+      "page": "Bảng 7.7",
+      "id": "st-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "Tạm ngừng SGLT2i ít nhất _____ ngày trước phẫu thuật theo chương trình.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 ngày",
+        "3 ngay"
+      ],
+      "placeholder": "Nhập số ngày...",
+      "explanation": "≥ 3 ngày trước phẫu thuật.",
+      "page": "Tr. 222, 233",
+      "id": "st-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu giảm cân khi dùng lợi tiểu quai điều trị phù là khoảng 450– _____ g/ngày.",
+      "answerText": "900",
+      "acceptedAnswers": [
+        "900"
+      ],
+      "placeholder": "Nhập số gam...",
+      "explanation": "450–900 g/ngày.",
+      "page": "Tr. 223",
+      "id": "st-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tăng cân đột ngột > 2 kg trong _____ ngày cần báo bác sĩ sớm.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 ngày",
+        "3 ngay"
+      ],
+      "placeholder": "Nhập số ngày...",
+      "explanation": "Cảnh báo quá tải dịch.",
+      "page": "Tr. 212",
+      "id": "st-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Theo dõi quan trọng nhất khi dùng spironolacton là nồng độ _____ máu.",
+      "answerText": "kali",
+      "acceptedAnswers": [
+        "kali",
+        "k+",
+        "potassium"
+      ],
+      "placeholder": "Nhập tên ion...",
+      "explanation": "Theo dõi kali máu và eGFR.",
+      "page": "Tr. 221, 240",
+      "id": "st-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Bệnh mạch vành và tăng huyết áp là hai nguyên nhân chính gây suy tim.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 199",
+      "id": "st-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Phân loại & Sinh lý bệnh",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Mọi cơ chế bù trừ trong suy tim đều có lợi lâu dài cho cơ tim.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 200–202",
+      "id": "st-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Khi dùng sacubitril/valsartan, nên dùng BNP để theo dõi đáp ứng điều trị.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Nên dùng NT-proBNP.",
+      "page": "Tr. 215",
+      "id": "st-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán & Cận lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Nhận định: X-quang ngực bình thường hoàn toàn loại trừ được suy tim.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 210",
+      "id": "st-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Chuyển từ ARB sang ARNI không bắt buộc ngưng 36 giờ như ACEI.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 219",
+      "id": "st-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị HFrEF (Nền tảng & Hàng hai)",
+      "difficulty": "Khó",
+      "question": "Nhận định: Giảm nhẹ eGFR trong 2–4 tuần đầu dùng SGLT2i là lý do bắt buộc ngừng thuốc.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 222",
+      "id": "st-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: NSAID có thể làm giảm hiệu quả lợi tiểu và tăng nguy cơ suy thận ở suy tim.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Bảng 7.7–7.8",
+      "id": "st-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị HFmrEF, HFpEF & Thuốc thận trọng",
+      "difficulty": "Khó",
+      "question": "Nhận định: Dùng thường quy nitrat được khuyến cáo loại I cho mọi bệnh nhân HFpEF.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 233",
+      "id": "st-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Tiêm phòng cúm, phế cầu và COVID-19 giúp phòng đợt cấp suy tim.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 212",
+      "id": "st-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Ca lâm sàng & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Metoprolol tartrat có thể thay thế trực tiếp metoprolol succinat trong HFrEF.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 219, 237",
+      "id": "st-125"
+    }
+  ]
+}

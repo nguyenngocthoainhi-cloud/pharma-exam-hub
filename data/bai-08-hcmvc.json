@@ -1,0 +1,1969 @@
+{
+  "id": "bai-08-hcmvc",
+  "title": "Bài 8. Hội chứng mạch vành cấp",
+  "category": "Tim mạch",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · ESC 2023/2026 · ACC/AHA 2025",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Dễ",
+      "question": "HCMVC bao gồm những thể nào?",
+      "options": [
+        "STEMI, NSTEMI và UA",
+        "Chỉ đau thắt ngực ổn định",
+        "Chỉ suy tim",
+        "Chỉ rung nhĩ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 242–243",
+      "page": "",
+      "id": "ac-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Dễ",
+      "question": "Cơ chế cốt lõi của NMCT typ 1 là gì?",
+      "options": [
+        "Nứt vỡ/bào mòn mảng xơ vữa gây huyết khối",
+        "Co thắt thực quản",
+        "Sốt đơn thuần",
+        "Áo choàng trắng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Dễ",
+      "question": "Thể nào thuộc NSTE-ACS?",
+      "options": [
+        "NSTEMI và UA",
+        "STEMI và sốc tim",
+        "Rung nhĩ",
+        "Viêm cơ tim"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng điển hình nhất của HCMVC là gì?",
+      "options": [
+        "Đau thắt ngực/nặng ngực cấp tính",
+        "Chóng mặt đơn thuần",
+        "Vã mồ hôi đơn thuần",
+        "Nhịp nhanh đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 244, 276",
+      "page": "",
+      "id": "ac-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "NMCT typ 2 là gì?",
+      "options": [
+        "Mất cân bằng cung–cầu oxy không do huyết khối vành cấp",
+        "Tắc stent",
+        "Bóc tách chủ",
+        "Viêm màng ngoài tim"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "MINOCA là gì?",
+      "options": [
+        "NMCT không có tắc nghẽn động mạch vành trên chụp vành",
+        "3 stent",
+        "Sốc tim",
+        "Đột quỵ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "Yếu tố kích hoạt tiểu cầu khi vỡ mảng xơ vữa là gì?",
+      "options": [
+        "Tiếp xúc lớp dưới nội mạc & thụ thể GP IIb/IIIa",
+        "Tăng albumin",
+        "Giảm Na+",
+        "Hạ thân nhiệt"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "Biến chứng cơ học của HCMVC gồm gì?",
+      "options": [
+        "Thủng vách liên thất, đứt cơ nhú, vỡ thành tự do",
+        "Ho khan",
+        "Táo bón",
+        "Mất ngủ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 251",
+      "page": "",
+      "id": "ac-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "Rối loạn nhịp nguy hiểm giai đoạn cấp gồm gì?",
+      "options": [
+        "Nhịp nhanh thất, rung thất, block AV",
+        "Ngoại tâm thu nhĩ lành tính",
+        "Nhịp xoang 70",
+        "Không có"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 250",
+      "page": "",
+      "id": "ac-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "Triệu chứng tương đương đau ngực hay gặp ở đâu?",
+      "options": [
+        "Người cao tuổi, nữ, ĐTĐ, suy thận",
+        "Chỉ nam 20t",
+        "Vận động viên",
+        "Không có"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 245",
+      "page": "",
+      "id": "ac-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Tiền sử gia đình mắc bệnh tim mạch do xơ vữa sớm là gì?",
+      "options": [
+        "Thân nhân thế hệ 1 < 55t (nam) hoặc < 65t (nữ)",
+        "Sau 80t",
+        "Anh chị em họ",
+        "Mọi tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 244",
+      "page": "",
+      "id": "ac-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Lóc tách động mạch vành tự phát có đặc điểm gì?",
+      "options": [
+        "Rách nội mạc tạo huyết khối không do xơ vữa",
+        "Do statin",
+        "Do aspirin",
+        "Do lợi tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 243",
+      "page": "",
+      "id": "ac-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Tỷ lệ tử vong tim mạch do bệnh thiếu máu cục bộ tại châu Âu khoảng bao nhiêu?",
+      "options": [
+        "38% ở nữ và 44% ở nam",
+        "5% và 5%",
+        "80% và 90%",
+        "1% và 2%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 242",
+      "page": "",
+      "id": "ac-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Nguy cơ biến cố MACE trong 1 năm đầu sau HCMVC có thể tới bao nhiêu?",
+      "options": [
+        "10–15%",
+        "0,1%",
+        "50–60%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 267",
+      "page": "",
+      "id": "ac-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân NSTE-ACS có sốc tim: PCI nhánh không thủ phạm cùng lúc xếp mức nào?",
+      "options": [
+        "Chống chỉ định/gây hại (loại III)",
+        "Ưu tiên loại I",
+        "Bắt buộc",
+        "Không ảnh hưởng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 258",
+      "page": "",
+      "id": "ac-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Tắc mạch vành cơ học sau can thiệp gồm gì?",
+      "options": [
+        "Tái hẹp hoặc huyết khối trong stent",
+        "Suy giáp",
+        "Viêm khớp",
+        "Sỏi mật"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 244",
+      "page": "",
+      "id": "ac-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Phân biệt NSTEMI và UA dựa vào yếu tố nào?",
+      "options": [
+        "Tăng động học hs-cTn ở NSTEMI",
+        "Chỉ tuổi",
+        "Chỉ giới",
+        "Chỉ HA"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247, 250",
+      "page": "",
+      "id": "ac-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân có đau thắt ngực kéo dài > 20 phút, không đỡ nghỉ ngơi cần nghĩ gì?",
+      "options": [
+        "HCMVC cấp tính",
+        "Đau cơ thành ngực đơn thuần",
+        "Trào ngược nhẹ",
+        "Mỏi cơ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 245",
+      "page": "",
+      "id": "ac-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Tái cấu trúc thất trái sau HCMVC dẫn đến nguy cơ gì?",
+      "options": [
+        "Suy tim và loạn nhịp mạn tính",
+        "Tăng chiều cao",
+        "Giảm mỡ máu",
+        "Hết THA"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 250",
+      "page": "",
+      "id": "ac-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Khó",
+      "question": "Thang điểm đánh giá nguy cơ xuất huyết sau PCI gồm gì?",
+      "options": [
+        "ARC-HBR và PRECISE-DAPT",
+        "GRACE và TIMI",
+        "CHA2DS2-VASc",
+        "NYHA"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 267–268",
+      "page": "",
+      "id": "ac-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Dễ",
+      "question": "Đo và đọc ECG 12 chuyển đạo trong bao lâu?",
+      "options": [
+        "≤ 10 phút",
+        "2 giờ",
+        "24 giờ",
+        "6 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 245",
+      "page": "",
+      "id": "ac-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Dễ",
+      "question": "Chỉ dấu sinh học ưu tiên hàng đầu là gì?",
+      "options": [
+        "hs-cTn",
+        "CK-MB",
+        "Myoglobin",
+        "CRP"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Biến đổi ECG thường gặp ở NSTE-ACS là gì?",
+      "options": [
+        "ST chênh xuống ≥ 0,5 mm và/hoặc T âm",
+        "ST chênh lên toàn bộ",
+        "QRS 200 ms",
+        "Không đổi"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 245–246",
+      "page": "",
+      "id": "ac-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Cách tiếp cận hs-cTn ưu tiên là gì?",
+      "options": [
+        "0h/1h (hoặc 0h/2h)",
+        "0h/12h",
+        "1 lần duy nhất",
+        "Mỗi 24h"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247–248",
+      "page": "",
+      "id": "ac-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Khi nghi ngờ NMCT thành sau (ST chênh xuống V1–V3), đo thêm gì?",
+      "options": [
+        "V7–V9",
+        "V1–V2",
+        "aVR",
+        "D1"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 246",
+      "page": "",
+      "id": "ac-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Nghi ngờ NMCT thất phải đo thêm chuyển đạo nào?",
+      "options": [
+        "V3R, V4R",
+        "V7–V9",
+        "aVL",
+        "V6"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 246",
+      "page": "",
+      "id": "ac-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Không nên đo thường quy chất nào thay hs-cTn?",
+      "options": [
+        "CK-MB, myoglobin, copeptin",
+        "ECG",
+        "Huyết áp",
+        "SpO2"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "BNP/NT-proBNP trong HCMVC có giá trị gì?",
+      "options": [
+        "Bổ sung thông tin tiên lượng suy tim/tử vong",
+        "Thay thế PCI",
+        "Chẩn đoán vi khuẩn",
+        "Giảm K+"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Tỷ lệ bệnh nhân có ECG bình thường lúc mới khởi phát khoảng bao nhiêu?",
+      "options": [
+        "> 20%",
+        "0%",
+        "100%",
+        "1%"
+      ],
+      "answer": 0,
+      "explanation": "Cần đo lặp lại mỗi 15–30 phút nếu triệu chứng dai dẳng.",
+      "page": "Tr. 245",
+      "id": "ac-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Tiêu chuẩn ST chênh lên ở V2–V3 ở nữ giới là bao nhiêu?",
+      "options": [
+        "≥ 1,5 mm",
+        "≥ 4 mm",
+        "≥ 5 mm",
+        "0 mm"
+      ],
+      "answer": 0,
+      "explanation": "Nam < 40t: ≥ 2,5 mm; nam ≥ 40t: ≥ 2 mm; nữ: ≥ 1,5 mm.",
+      "page": "Tr. 245",
+      "id": "ac-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "hs-cTn đạt đỉnh ở thời điểm nào?",
+      "options": [
+        "12–48 giờ",
+        "5 phút",
+        "30 ngày",
+        "1 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Bệnh cảnh nào ngoài xơ vữa vành có thể làm tăng hs-cTn?",
+      "options": [
+        "Thuyên tắc phổi, viêm cơ tim, suy thận, sốc NK",
+        "Viêm họng",
+        "Sâu răng",
+        "Mụn trứng cá"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Thuật toán 0h/1h loại trừ NSTEMI áp dụng khi nào?",
+      "options": [
+        "Khởi phát đau ngực > 3 giờ trước lấy mẫu 0h",
+        "Mọi thời điểm",
+        "Chỉ khi sốc tim",
+        "Không cần hs-cTn"
+      ],
+      "answer": 0,
+      "explanation": "Hình 8.3",
+      "page": "",
+      "id": "ac-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Trong UA, hs-cTn thay đổi thế nào?",
+      "options": [
+        "Không tăng động học hoại tử",
+        "Tăng 100 lần",
+        "Giảm về 0",
+        "Luôn > 500"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247, 250",
+      "page": "",
+      "id": "ac-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Sóng T đảo chiều gợi ý thiếu máu cần độ sâu tối thiểu bao nhiêu?",
+      "options": [
+        "> 1 mm (0,1 mV) ở ≥ 2 chuyển đạo liên tiếp có R chiếm ưu thế",
+        "0,1 mm",
+        "10 mm",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 246",
+      "page": "",
+      "id": "ac-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Thời gian hs-cTn có thể duy trì mức cao sau NMCT là bao lâu?",
+      "options": [
+        "7–14 ngày",
+        "1 giờ",
+        "24 giờ",
+        "6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 247",
+      "page": "",
+      "id": "ac-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Chụp CT mạch vành có vai trò gì ở nhóm nguy cơ thấp?",
+      "options": [
+        "Hỗ trợ phân tầng không xâm lấn",
+        "Thay thế thuốc chống đông",
+        "Ngừng aspirin",
+        "Không có giá trị"
+      ],
+      "answer": 0,
+      "explanation": "Hình 8.6",
+      "page": "",
+      "id": "ac-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Siêu âm tim qua thành ngực giúp đánh giá gì?",
+      "options": [
+        "Vận động vùng, chức năng thất trái, biến chứng cơ học",
+        "Nồng độ statin",
+        "INR",
+        "HbA1c"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 249",
+      "page": "",
+      "id": "ac-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Đo lặp lại ECG trong HCMVC nên thực hiện mỗi bao lâu nếu còn đau?",
+      "options": [
+        "15–30 phút trong 1–2 giờ đầu",
+        "Mỗi 12 giờ",
+        "Mỗi ngày",
+        "1 lần duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 245",
+      "page": "",
+      "id": "ac-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân có ST chênh lên thoáng qua thuộc nhóm nào theo ESC 2023?",
+      "options": [
+        "Nguy cơ cao",
+        "Không nguy cơ",
+        "Bình thường",
+        "Hết bệnh"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 255–256",
+      "page": "",
+      "id": "ac-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Oxy bổ sung chỉ định khi SpO2 thế nào?",
+      "options": [
+        "< 90%",
+        "≥ 90%",
+        "98%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 252",
+      "page": "",
+      "id": "ac-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Nitroglycerin ngậm/xịt dưới lưỡi liều thế nào?",
+      "options": [
+        "0,3–0,4 mg mỗi 5 phút (tối đa 3 liều)",
+        "10 mg/phút",
+        "1 viên/ngày",
+        "Chống chỉ định"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 252–253",
+      "page": "",
+      "id": "ac-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Statin cường độ cao dùng thế nào ở NSTE-ACS?",
+      "options": [
+        "Sớm ngay khi nhập viện",
+        "Chờ 6 tháng",
+        "Chỉ LDL > 200",
+        "Ngừng 7 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 255, 265",
+      "page": "",
+      "id": "ac-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "ESC 2023: nguy cơ rất cao can thiệp xâm lấn trong bao lâu?",
+      "options": [
+        "< 2 giờ",
+        "< 72 giờ",
+        "30 ngày",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 255–256",
+      "page": "",
+      "id": "ac-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Tránh nitroglycerin sau sildenafil/vardenafil bao lâu?",
+      "options": [
+        "24 giờ (tadalafil 48h, avanafil 12h)",
+        "1 giờ",
+        "5 phút",
+        "Không kiêng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Liều khởi đầu nitroglycerin IV thường là bao nhiêu?",
+      "options": [
+        "10 µg/phút",
+        "200 µg/phút",
+        "1 mg/phút",
+        "500 µg/phút"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Tachyphylaxis với nitroglycerin IV có thể xảy ra sau bao lâu?",
+      "options": [
+        "~24 giờ",
+        "5 phút",
+        "1 tuần",
+        "1 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Morphin sulfat IV dùng giảm đau ngực liều thế nào?",
+      "options": [
+        "2–4 mg lặp lại mỗi 5–15 phút (tối đa 10 mg)",
+        "50 mg",
+        "100 mg",
+        "0,1 mg"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Fentanyl IV thay thế morphin liều bao nhiêu?",
+      "options": [
+        "25–50 µg (tối đa 100 µg)",
+        "500 µg",
+        "5 mg",
+        "10 mg"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Thuốc dự phòng buồn nôn do opioid trong HCMVC là gì?",
+      "options": [
+        "Metoclopramid 10 mg IV",
+        "Aspirin",
+        "Warfarin",
+        "Digoxin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 254",
+      "page": "",
+      "id": "ac-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Trì hoãn BB trong 24h đầu khi có dấu hiệu nào?",
+      "options": [
+        "Suy tim tiến triển, nguy cơ sốc tim, PR > 0,24s, block AV II–III",
+        "HA 130/80",
+        "Nhịp 78",
+        "Đau nhẹ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 254",
+      "page": "",
+      "id": "ac-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "ACC/AHA 2025: nguy cơ trung bình NSTEMI chụp vành khi nào?",
+      "options": [
+        "< 72 giờ (trước xuất viện)",
+        "> 1 năm",
+        "Không cần",
+        "Ngay lập tức"
+      ],
+      "answer": 0,
+      "explanation": "Hình 8.6",
+      "page": "",
+      "id": "ac-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "ACC/AHA 2025: nguy cơ thấp NSTEMI đặc trưng bởi gì?",
+      "options": [
+        "GRACE < 109, TIMI < 2, men tim < bách phân vị 99",
+        "Sốc tim",
+        "ST chênh lên",
+        "Rung thất"
+      ],
+      "answer": 0,
+      "explanation": "Hình 8.6",
+      "page": "",
+      "id": "ac-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "ESC 2023: có nên dùng đáp ứng nitroglycerin để chẩn đoán HCMVC không?",
+      "options": [
+        "Không",
+        "Có",
+        "Bắt buộc",
+        "Thay hs-cTn"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 252",
+      "page": "",
+      "id": "ac-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Chống chỉ định nitroglycerin gồm gì?",
+      "options": [
+        "HATT < 90 mmHg, NMCT thất phải, hẹp van ĐMC nặng",
+        "Tăng HA",
+        "Đau ngực",
+        "Lo âu"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Tác dụng của BB trong 24h đầu NSTE-ACS là gì?",
+      "options": [
+        "Giảm nhu cầu oxy cơ tim và nguy cơ rung thất",
+        "Tăng nhịp tim",
+        "Tăng co bóp",
+        "Tăng huyết áp"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 254",
+      "page": "",
+      "id": "ac-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Có nên dùng BB IV thường quy cho mọi NSTE-ACS trước can thiệp?",
+      "options": [
+        "Không khuyến cáo thường quy",
+        "Có",
+        "Bắt buộc",
+        "Thay aspirin"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 254",
+      "page": "",
+      "id": "ac-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "NSAID dùng kèm HCMVC làm tăng nguy cơ gì?",
+      "options": [
+        "Tử vong, tái NMCT, tăng HA, suy tim",
+        "Giảm đau an toàn",
+        "Giảm chảy máu",
+        "Không hại"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 254, 272",
+      "page": "",
+      "id": "ac-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Mục tiêu giảm HATT khi dùng nitroglycerin IV ở người có THA nền là gì?",
+      "options": [
+        "Giảm 25–30% (không THA: giảm ~10%)",
+        "Giảm 80%",
+        "Không giảm",
+        "Tăng 20%"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253",
+      "page": "",
+      "id": "ac-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Khó",
+      "question": "Nhồi máu cơ tim thất phải có nên dùng opioid/nitrat không?",
+      "options": [
+        "Tránh vì dễ tụt huyết áp nặng",
+        "Có, ưu tiên",
+        "Bắt buộc",
+        "Không ảnh hưởng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 253–254",
+      "page": "",
+      "id": "ac-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Dễ",
+      "question": "Liều tải aspirin không bao phim ở NSTE-ACS là gì?",
+      "options": [
+        "150–300 mg (hoặc 162–325 mg)",
+        "25 mg",
+        "1.000 mg",
+        "500 mg IV"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.2",
+      "page": "",
+      "id": "ac-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Dễ",
+      "question": "Thuốc tiêu sợi huyết ở NSTE-ACS xếp mức nào?",
+      "options": [
+        "Chống chỉ định tuyệt đối",
+        "Đầu tay",
+        "Thay aspirin",
+        "Sau PCI"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 263",
+      "page": "",
+      "id": "ac-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Đường tiếp cận PCI tiêu chuẩn là gì?",
+      "options": [
+        "Động mạch quay",
+        "Động mạch cảnh",
+        "Tĩnh mạch đùi",
+        "Dưới đòn"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 258",
+      "page": "",
+      "id": "ac-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Ngừng prasugrel tối thiểu bao lâu trước CABG?",
+      "options": [
+        "7 ngày (clopidogrel ≥ 5 ngày, ticagrelor 3–5 ngày)",
+        "1 giờ",
+        "12 giờ",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 259",
+      "page": "",
+      "id": "ac-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Fondaparinux đơn độc khi PCI gây nguy cơ gì?",
+      "options": [
+        "Huyết khối ống thông",
+        "Tăng đường huyết",
+        "Giảm tiểu cầu",
+        "Chậm nhịp"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 263–264",
+      "page": "",
+      "id": "ac-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Liều tải ticagrelor là bao nhiêu?",
+      "options": [
+        "180 mg (duy trì 90 mg × 2/ngày)",
+        "60 mg",
+        "300 mg",
+        "5 mg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.2",
+      "page": "",
+      "id": "ac-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Liều tải prasugrel là bao nhiêu?",
+      "options": [
+        "60 mg (duy trì 10 mg/ngày; 5 mg nếu < 60 kg hoặc ≥ 75t)",
+        "180 mg",
+        "300 mg",
+        "75 mg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.2",
+      "page": "",
+      "id": "ac-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Prasugrel chống chỉ định ở nhóm nào?",
+      "options": [
+        "Tiền sử đột quỵ/TIA",
+        "Tăng HA",
+        "ĐTĐ",
+        "Rối loạn lipid"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.2, Tr. 261",
+      "page": "",
+      "id": "ac-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Clopidogrel ưu tiên khi nào?",
+      "options": [
+        "Chống chỉ định/không dung nạp ticagrelor, prasugrel hoặc nguy cơ chảy máu cao",
+        "Luôn ưu tiên hơn ticagrelor",
+        "Thay aspirin ở mọi ca",
+        "Không dùng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 261, Bảng 8.2",
+      "page": "",
+      "id": "ac-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "GP IIb/IIIa (eptifibatid, tirofiban) hiện dùng thế nào?",
+      "options": [
+        "Cứu vãn trong PCI khi huyết khối lớn/dòng chảy chậm",
+        "Thường quy trước chụp",
+        "Uống hàng ngày",
+        "Thay DAPT"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 259, 262",
+      "page": "",
+      "id": "ac-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Bivalirudin có lợi thế đặc biệt ở nhóm nào?",
+      "options": [
+        "Tiền sử giảm tiểu cầu do heparin (HIT)",
+        "Suy gan nặng",
+        "Không cần theo dõi",
+        "Thai kỳ"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.3",
+      "page": "",
+      "id": "ac-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Enoxaparin điều trị NSTE-ACS khi eGFR < 30 mL/phút chỉnh ra sao?",
+      "options": [
+        "1 mg/kg mỗi 24 giờ (thay vì mỗi 12 giờ)",
+        "2 mg/kg mỗi 6h",
+        "Ngừng hoàn toàn",
+        "4 mg/kg"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.3",
+      "page": "",
+      "id": "ac-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Nếu liều enoxaparin cuối cách PCI > 8 giờ, xử trí thế nào?",
+      "options": [
+        "Bổ sung bolus IV 0,3 mg/kg",
+        "Không cần",
+        "Đổi sang warfarin",
+        "Ngừng PCI"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.3",
+      "page": "",
+      "id": "ac-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Dự phòng dị ứng thuốc cản quang trước PCI dùng gì?",
+      "options": [
+        "Prednisolon và/hoặc diphenhydramin",
+        "Atropin",
+        "Digoxin",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 258–259",
+      "page": "",
+      "id": "ac-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "CABG ưu tiên trong trường hợp nào?",
+      "options": [
+        "Tổn thương nhiều nhánh (đặc biệt ĐTĐ), thân chung, SYNTAX cao",
+        "Hẹp nhẹ 1 nhánh",
+        "Không triệu chứng",
+        "Chống chỉ định mổ"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 259",
+      "page": "",
+      "id": "ac-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Sau CABG có ngừng DAPT trước mổ thì dùng lại thế nào?",
+      "options": [
+        "Tiếp tục DAPT sau mổ ≥ 12 tháng",
+        "Không dùng lại",
+        "Chỉ 1 ngày",
+        "Đổi sang NSAID"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 259",
+      "page": "",
+      "id": "ac-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Phác đồ mặc định sau PCI có rung nhĩ (cần OAC) là gì?",
+      "options": [
+        "TAT ≤ 1 tuần → DAT → NOAC đơn trị",
+        "DAPT 24 tháng",
+        "Chỉ aspirin",
+        "Chỉ warfarin"
+      ],
+      "answer": 0,
+      "explanation": "Hình 8.10",
+      "page": "",
+      "id": "ac-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Liều NOAC trong chiến lược kết hợp sau PCI (thận bình thường) gồm gì?",
+      "options": [
+        "Apixaban 5 mg×2, rivaroxaban 15–20 mg×1, edoxaban 60 mg×1, dabigatran 110–150 mg×2",
+        "Liều gấp 3",
+        "Không dùng",
+        "Chỉ IV"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 271",
+      "page": "",
+      "id": "ac-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Thuốc chống đông đường tiêm thường ngừng khi nào sau PCI thành công?",
+      "options": [
+        "Ngay sau khi kết thúc PCI (trừ chỉ định riêng)",
+        "Sau 30 ngày",
+        "Sau 6 tháng",
+        "Không ngừng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 263",
+      "page": "",
+      "id": "ac-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Trong lúc PCI, UFH chỉnh liều theo chỉ số nào?",
+      "options": [
+        "ACT",
+        "INR",
+        "aPTT đơn thuần",
+        "HbA1c"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.3",
+      "page": "",
+      "id": "ac-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Thuốc giảm đau ưu tiên sau HCMVC là gì?",
+      "options": [
+        "Paracetamol",
+        "Ibuprofen",
+        "Celecoxib",
+        "Etoricoxib"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265, 272, 277",
+      "page": "",
+      "id": "ac-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Vaccine khuyến cáo loại I hàng năm sau HCMVC là gì?",
+      "options": [
+        "Cúm mùa",
+        "Thủy đậu",
+        "Sởi",
+        "Uốn ván"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 272",
+      "page": "",
+      "id": "ac-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Mục tiêu LDL-C chung sau HCMVC là gì?",
+      "options": [
+        "< 1,4 mmol/L (< 55 mg/dL) và giảm ≥ 50%",
+        "< 3,4",
+        "< 2,6",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265",
+      "page": "",
+      "id": "ac-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "ARC-HBR nguy cơ xuất huyết cao khi có gì?",
+      "options": [
+        "≥ 1 tiêu chuẩn chính hoặc ≥ 2 tiêu chuẩn phụ",
+        "3 phụ",
+        "Không có",
+        "Tuổi > 90"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.4",
+      "page": "",
+      "id": "ac-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nguy cơ xuất huyết cao sau PCI (không OAC): DAPT kéo dài bao lâu?",
+      "options": [
+        "1–3 tháng rồi clopidogrel đơn trị",
+        "24 tháng",
+        "Không dùng",
+        "36 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 270, 277",
+      "page": "",
+      "id": "ac-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tái phát biến cố NMCT trong 2 năm dù statin tối ưu: mục tiêu LDL-C là gì?",
+      "options": [
+        "< 1,0 mmol/L (< 40 mg/dL)",
+        "< 2,6",
+        "< 3,0",
+        "< 5,0"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265",
+      "page": "",
+      "id": "ac-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "LDL-C ≥ 1,8 mmol/L dù statin tối đa: khuyến cáo gì?",
+      "options": [
+        "Bổ sung thuốc không statin (ezetimib, PCSK9i, inclisiran...)",
+        "Ngừng statin",
+        "Giảm liều",
+        "Bỏ qua"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265",
+      "page": "",
+      "id": "ac-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "PRECISE-DAPT ≥ bao nhiêu được xếp nguy cơ xuất huyết cao?",
+      "options": [
+        "25",
+        "5",
+        "10",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 268",
+      "page": "",
+      "id": "ac-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Thuốc hạ đường huyết ưu tiên ở bệnh nhân HCMVC có ĐTĐ/thừa cân/béo phì?",
+      "options": [
+        "SGLT2i và GLP-1 RA (như semaglutid)",
+        "Sulfonylurea đơn độc",
+        "Thiazolidinedion",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 272, 277",
+      "page": "",
+      "id": "ac-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Colchicin liều thấp dự phòng tim mạch dài hạn là bao nhiêu?",
+      "options": [
+        "0,5 mg/ngày",
+        "5 mg/ngày",
+        "2 mg/ngày",
+        "0,05 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 272",
+      "page": "",
+      "id": "ac-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Xuống thang DAPT (ticagrelor/prasugrel → clopidogrel) trong 30 ngày đầu xếp mức nào?",
+      "options": [
+        "Không khuyến cáo/có hại (loại III)",
+        "Ưu tiên loại I",
+        "Bắt buộc",
+        "Thường quy"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 270",
+      "page": "",
+      "id": "ac-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Phục hồi chức năng tim mạch sau HCMVC xếp mức nào?",
+      "options": [
+        "Loại I (bắt buộc)",
+        "Không cần",
+        "Chỉ tự chọn",
+        "Sau 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 272",
+      "page": "",
+      "id": "ac-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Vaccine phế cầu khuyến cáo cho nhóm tuổi nào sau HCMVC?",
+      "options": [
+        "≥ 65 tuổi",
+        "< 5 tuổi",
+        "Chỉ nữ",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 272",
+      "page": "",
+      "id": "ac-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Theo dõi lipid máu sau khởi trị/chỉnh liều statin ở mốc nào?",
+      "options": [
+        "4–12 tuần (hoặc 4–8 tuần)",
+        "Sau 2 năm",
+        "Sau 24h",
+        "Không cần"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265, 267",
+      "page": "",
+      "id": "ac-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhầm lẫn phổ biến khi dùng nitroglycerin tại nhà là gì?",
+      "options": [
+        "Nuốt/uống thay vì ngậm/xịt dưới lưỡi",
+        "Dùng quá 10 viên",
+        "Dùng khi HA cao",
+        "Bảo quản tủ lạnh"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 274",
+      "page": "",
+      "id": "ac-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Rà soát rào cản xã hội–tài chính có ý nghĩa gì?",
+      "options": [
+        "Giảm bỏ trị và tăng tuân thủ DAPT/statin",
+        "Không liên quan",
+        "Thay thế ECG",
+        "Giảm liều"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 273",
+      "page": "",
+      "id": "ac-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Sàng lọc tâm lý sau HCMVC nhằm mục đích gì?",
+      "options": [
+        "Phát hiện trầm cảm/lo âu ảnh hưởng tuân thủ",
+        "Thay thế siêu âm",
+        "Giảm LDL",
+        "Tăng INR"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 274",
+      "page": "",
+      "id": "ac-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "ACEI/ARB/ARNI/MRA sau HCMVC ưu tiên khi nào?",
+      "options": [
+        "LVEF ≤ 40%, ĐTĐ, THA, CKD",
+        "Mọi ca không chống chỉ định đều cân nhắc",
+        "Không dùng",
+        "Chỉ 1 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tr. 265–266",
+      "page": "",
+      "id": "ac-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Tiêu chuẩn phụ ARC-HBR gồm yếu tố nào?",
+      "options": [
+        "Tuổi ≥ 75, CKD 30–59, thiếu máu nhẹ, NSAID/GC mạn",
+        "Sốc tim",
+        "Ung thư hoạt động",
+        "Xuất huyết não"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.4",
+      "page": "",
+      "id": "ac-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Tiêu chuẩn chính ARC-HBR gồm yếu tố nào?",
+      "options": [
+        "eGFR < 30, Hb < 11 g/dL, tiểu cầu < 100 G/L, OAC dài hạn",
+        "Tuổi 50",
+        "Hút thuốc",
+        "Béo phì"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 8.4",
+      "page": "",
+      "id": "ac-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Dễ",
+      "question": "ECG 12 chuyển đạo cần được đo và đọc trong vòng _____ phút.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 phút",
+        "10 phut"
+      ],
+      "placeholder": "Nhập số phút...",
+      "explanation": "≤ 10 phút.",
+      "page": "Tr. 245",
+      "id": "ac-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Dễ",
+      "question": "Chỉ dấu sinh học ưu tiên hàng đầu trong nhồi máu cơ tim là _____ .",
+      "answerText": "hs-cTn",
+      "acceptedAnswers": [
+        "hs-cTn",
+        "hs-ctn",
+        "troponin siêu nhạy"
+      ],
+      "placeholder": "Nhập tên xét nghiệm...",
+      "explanation": "hs-cTn T/I.",
+      "page": "Tr. 247",
+      "id": "ac-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Bổ sung oxy được khuyến cáo khi SpO2 < _____% .",
+      "answerText": "90",
+      "acceptedAnswers": [
+        "90",
+        "90%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "SpO2 < 90%.",
+      "page": "Tr. 252",
+      "id": "ac-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng điểm GRACE gợi ý nguy cơ cao là > _____ .",
+      "answerText": "140",
+      "acceptedAnswers": [
+        "140"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "GRACE > 140.",
+      "page": "Tr. 255–257",
+      "id": "ac-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Dễ",
+      "question": "Liều tải aspirin không bao phim ở NSTE-ACS là 150– _____ mg.",
+      "answerText": "300",
+      "acceptedAnswers": [
+        "300"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "150–300 mg.",
+      "page": "Bảng 8.2",
+      "id": "ac-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Đường tiếp cận PCI tiêu chuẩn giảm xuất huyết là động mạch _____ .",
+      "answerText": "quay",
+      "acceptedAnswers": [
+        "quay",
+        "động mạch quay"
+      ],
+      "placeholder": "Nhập tên động mạch...",
+      "explanation": "Động mạch quay.",
+      "page": "Tr. 258",
+      "id": "ac-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Cần ngừng prasugrel ít nhất _____ ngày trước CABG theo chương trình.",
+      "answerText": "7",
+      "acceptedAnswers": [
+        "7",
+        "7 ngày"
+      ],
+      "placeholder": "Nhập số ngày...",
+      "explanation": "≥ 7 ngày.",
+      "page": "Tr. 259",
+      "id": "ac-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu LDL-C chuẩn sau HCMVC là < 1,4 mmol/L (< _____ mg/dL).",
+      "answerText": "55",
+      "acceptedAnswers": [
+        "55"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "< 55 mg/dL.",
+      "page": "Tr. 265",
+      "id": "ac-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tiêm vaccine phòng _____ hàng năm là khuyến cáo loại I sau HCMVC.",
+      "answerText": "cúm",
+      "acceptedAnswers": [
+        "cúm",
+        "cum",
+        "cúm mùa"
+      ],
+      "placeholder": "Nhập tên vaccine...",
+      "explanation": "Cúm mùa hàng năm.",
+      "page": "Tr. 272",
+      "id": "ac-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Ngưỡng điểm PRECISE-DAPT gợi ý nguy cơ xuất huyết cao là ≥ _____ .",
+      "answerText": "25",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "PRECISE-DAPT ≥ 25.",
+      "page": "Tr. 268",
+      "id": "ac-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Thuốc giảm đau ưu tiên thay thế NSAID sau HCMVC là _____ .",
+      "answerText": "paracetamol",
+      "acceptedAnswers": [
+        "paracetamol",
+        "acetaminophen"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Paracetamol.",
+      "page": "Tr. 272",
+      "id": "ac-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Liều tải ticagrelor ở NSTE-ACS là _____ mg.",
+      "answerText": "180",
+      "acceptedAnswers": [
+        "180"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "180 mg.",
+      "page": "Bảng 8.2",
+      "id": "ac-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Trung bình",
+      "question": "Liều tải prasugrel ở NSTE-ACS là _____ mg.",
+      "answerText": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "60 mg.",
+      "page": "Bảng 8.2",
+      "id": "ac-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Liều khởi đầu nitroglycerin IV thường là _____ µg/phút.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "10 µg/phút.",
+      "page": "Tr. 253",
+      "id": "ac-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Colchicin liều thấp dự phòng tim mạch là _____ mg/ngày.",
+      "answerText": "0,5",
+      "acceptedAnswers": [
+        "0,5",
+        "0.5"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "0,5 mg/ngày.",
+      "page": "Tr. 272",
+      "id": "ac-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Dễ",
+      "question": "Nhận định: HCMVC bao gồm STEMI, NSTEMI và đau thắt ngực không ổn định.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 242–243",
+      "id": "ac-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán ECG & hs-cTn",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Đo CK-MB thường quy vẫn được khuyến cáo ưu tiên hơn hs-cTn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 247",
+      "id": "ac-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Nên cho thở oxy 6 L/phút thường quy dù SpO2 đang 97%.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 252",
+      "id": "ac-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Thuốc tiêu sợi huyết bị chống chỉ định ở NSTE-ACS.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 263",
+      "id": "ac-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Chống huyết khối & Tái tưới máu (PCI/CABG)",
+      "difficulty": "Khó",
+      "question": "Nhận định: Fondaparinux có thể dùng đơn độc trong lúc PCI mà không cần UFH.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 263–264",
+      "id": "ac-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: NSAID nên được tránh dùng lâu dài sau HCMVC.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 265, 272",
+      "id": "ac-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Phục hồi chức năng tim mạch là khuyến cáo loại I sau HCMVC.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 272",
+      "id": "ac-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Cơ chế & Phân loại HCMVC",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: MINOCA luôn có tắc nghẽn nặng ≥ 70% động mạch vành.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI.",
+      "page": "Tr. 243",
+      "id": "ac-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Xử trí cấp cứu & Phân tầng nguy cơ",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Statin cường độ cao nên khởi trị sớm ngay khi nhập viện NSTE-ACS.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 255, 265",
+      "id": "ac-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị sau xuất viện & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: ARC-HBR xếp nguy cơ xuất huyết cao khi có ≥ 1 tiêu chuẩn chính hoặc ≥ 2 phụ.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Bảng 8.4",
+      "id": "ac-125"
+    }
+  ]
+}

@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharma Exam Hub · Cổng Luyện Thi Dược Lâm Sàng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B2C4A;
+      --navy-dark: #071E34;
+      --ink: #111827;
+      --muted: #5B6472;
+      --line: #E5E7EB;
+      --surface: #FFFFFF;
+      --bg: #F8FAFC;
+      --pill-bg: #E6F4EE;
+      --pill-ink: #0F6A47;
+      --accent: #0F4C81;
+      --accent-soft: #EBF3FA;
+      --danger: #B91C1C;
+      --danger-bg: #FEF2F2;
+      --ok: #15803D;
+      --ok-bg: #F0FDF4;
+      --warn: #B45309;
+      --warn-bg: #FFFBEB;
+      --radius: 12px;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top utility bar (mirrors Pharma News) */
+    .topbar {
+      background: var(--navy);
+      color: #E2E8F0;
+      font-size: 12.5px;
+      padding: 8px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0 16px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.5px;
+    }
+    .brand-name {
+      font-family: 'Lora', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 1.6px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      max-width: 480px;
+      justify-content: flex-end;
+    }
+    .search-box {
+      position: relative;
+      flex: 1;
+      max-width: 320px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 38px 10px 14px;
+      border: 1px solid #D1D5DB;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      background: #fff;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+    }
+    .search-icon {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    /* Horizontal Navigation */
+    .nav-bar {
+      border-top: 1px solid #F1F5F9;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 2px 0;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+    }
+    .nav-tab {
+      background: none;
+      border: none;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      color: #374151;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .nav-tab:hover { color: var(--navy); }
+    .nav-tab.active {
+      color: var(--navy);
+      font-weight: 700;
+      border-bottom-color: var(--navy);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--navy-dark); }
+    .btn-outline {
+      background: #fff;
+      color: var(--ink);
+      border-color: #D1D5DB;
+    }
+    .btn-outline:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+      background: #F8FAFC;
+    }
+    .btn-soft {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .btn-soft:hover { background: #DCEAF7; }
+    .btn-sm { padding: 6px 11px; font-size: 12.5px; }
+
+    /* Portal 2-column editorial grid */
+    main { padding: 28px 0 60px; }
+    .portal-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(300px, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .portal-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Featured Hero Card (Left Column) */
+    .featured-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .featured-banner {
+      background: linear-gradient(135deg, #0B2C4A 0%, #154B7A 60%, #1D6396 100%);
+      color: #fff;
+      padding: 26px 28px;
+      position: relative;
+    }
+    .banner-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .banner-journal {
+      font-family: 'Lora', serif;
+      font-size: 15px;
+      opacity: 0.92;
+      letter-spacing: 0.3px;
+    }
+    .banner-guideline {
+      font-size: 11.5px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+    .banner-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .stat-box {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat-label { font-size: 11.5px; opacity: 0.85; }
+    .stat-val { font-size: 20px; font-weight: 700; margin-top: 2px; }
+
+    .featured-body { padding: 24px 28px 26px; }
+    .tag-pill {
+      display: inline-block;
+      background: var(--pill-bg);
+      color: var(--pill-ink);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .featured-title {
+      font-family: 'Lora', serif;
+      font-size: 30px;
+      line-height: 1.25;
+      margin: 12px 0 10px;
+      color: var(--ink);
+      letter-spacing: -0.3px;
+    }
+    .featured-desc {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 18px;
+    }
+    .featured-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    /* Mixed Exam Strip under Hero */
+    .mixed-card {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+    .mixed-card h3 {
+      margin: 0 0 4px;
+      font-size: 16.5px;
+      color: var(--navy);
+    }
+    .mixed-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Right Sidebar: Recent Subjects (mirrors "Bài viết gần đây") */
+    .sidebar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--navy);
+      margin-bottom: 14px;
+    }
+    .sidebar-kicker {
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .sidebar-title {
+      font-family: 'Lora', serif;
+      font-size: 21px;
+      font-weight: 700;
+      margin: 2px 0 0;
+      color: var(--ink);
+    }
+    .subject-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .subject-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .subject-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+    .date-badge {
+      background: #F1F5F9;
+      border-radius: 8px;
+      text-align: center;
+      padding: 8px 4px;
+      height: fit-content;
+    }
+    .date-day {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .date-month {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .subject-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .subject-item-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 8px 0 6px;
+      text-transform: uppercase;
+      line-height: 1.38;
+    }
+    .subject-item-foot {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .score-chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #EEF2FF;
+      color: #3730A3;
+    }
+
+    /* View 2: Exam Matrix Builder & Quiz Workspace */
+    .hidden { display: none !important; }
+    .workspace-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 820px) {
+      .builder-grid { grid-template-columns: 1fr; }
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .topic-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      margin-bottom: 8px;
+      gap: 10px;
+    }
+    .topic-row input[type="number"] {
+      width: 68px;
+      padding: 6px 8px;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      font-family: inherit;
+      font-weight: 600;
+      text-align: center;
+    }
+    .chip-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .filter-chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid #CBD5E1;
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #374151;
+    }
+    .filter-chip.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    /* Quiz Layout */
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 22px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .quiz-layout { grid-template-columns: 1fr; }
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .diff-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .diff-De { background: #ECFDF5; color: #047857; }
+    .diff-TB { background: #FFFBEB; color: #B45309; }
+    .diff-Kho { background: #FEF2F2; color: #B91C1C; }
+
+    .q-text {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 18px;
+      line-height: 1.55;
+    }
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: #F8FBFF;
+    }
+    .option-key {
+      min-width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: #F1F5F9;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .option-btn.selected { border-color: var(--accent); background: var(--accent-soft); }
+    .option-btn.selected .option-key { background: var(--accent); color: #fff; }
+    .option-btn.correct { border-color: var(--ok); background: var(--ok-bg); }
+    .option-btn.correct .option-key { background: var(--ok); color: #fff; }
+    .option-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
+    .option-btn.wrong .option-key { background: var(--danger); color: #fff; }
+
+    .explain-box {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 10px;
+      background: #F8FAFC;
+      border-left: 4px solid var(--navy);
+      font-size: 14px;
+    }
+    .explain-page {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .note-box {
+      margin-top: 14px;
+    }
+    .note-box textarea {
+      width: 100%;
+      min-height: 64px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 13.5px;
+      resize: vertical;
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .pal-btn {
+      height: 36px;
+      border-radius: 7px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+    }
+    .pal-btn.current { border: 2px solid var(--navy); }
+    .pal-btn.answered { background: var(--accent-soft); color: var(--accent); border-color: #BFDBFE; }
+    .pal-btn.ok { background: var(--ok-bg); color: var(--ok); border-color: #86EFAC; }
+    .pal-btn.bad { background: var(--danger-bg); color: var(--danger); border-color: #FCA5A5; }
+    .pal-btn.marked::after {
+      content: '';
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #D97706;
+    }
+
+    .timer-pill {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 14px;
+    }
+    .progress-track {
+      height: 6px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--navy);
+      transition: width 0.2s;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal {
+      background: #fff;
+      border-radius: 14px;
+      max-width: 560px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    }
+    .modal textarea {
+      width: 100%;
+      min-height: 150px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      padding: 10px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+    }
+    .notice-bar {
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      color: #1E40AF;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+  
+    /* Firebase Auth Split-Screen Overlay */
+    #authOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #F6F2EA;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      min-height: 100vh;
+      overflow-y: auto;
+    }
+    @media (max-width: 860px) {
+      #authOverlay { grid-template-columns: 1fr; }
+      .auth-left { display: none; }
+    }
+    .auth-left {
+      background: linear-gradient(145deg, #071E34 0%, #0B2C4A 55%, #134673 100%);
+      color: #F8FAFC;
+      padding: 48px 52px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .auth-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 6px 12px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .auth-hero-title {
+      font-family: 'Lora', serif;
+      font-size: 36px;
+      line-height: 1.22;
+      margin: 22px 0 14px;
+    }
+    .auth-hero-desc {
+      font-size: 15px;
+      color: #CBD5E1;
+      max-width: 440px;
+      margin: 0;
+    }
+    .auth-pearl {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-size: 13.5px;
+      color: #E2E8F0;
+    }
+    .auth-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .auth-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 16px;
+      padding: 36px 32px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 12px 36px rgba(11, 44, 74, 0.08);
+    }
+    .auth-card h2 {
+      font-family: 'Lora', serif;
+      font-size: 26px;
+      color: var(--navy);
+      margin: 0 0 6px;
+    }
+    .auth-card p.auth-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 22px;
+    }
+    .auth-field {
+      margin-bottom: 14px;
+    }
+    .auth-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 6px;
+    }
+    .auth-field input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #D1D5DB;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14.5px;
+      outline: none;
+    }
+    .auth-field input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+    }
+    .auth-error {
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #B91C1C;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    .auth-info {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    .user-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+    .btn-logout {
+      background: rgba(255,255,255,0.18);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-logout:hover { background: rgba(255,255,255,0.28); }
+
+  </style>
+</head>
+<body>
+  <!-- Firebase Auth Split-Screen Overlay -->
+  <div id="authOverlay">
+    <div class="auth-left">
+      <div>
+        <div class="auth-badge">🔒 Protected · Single-Session</div>
+        <h1 class="auth-hero-title">Pharma Exam Hub<br/>Dược Lâm Sàng 2026</h1>
+        <p class="auth-hero-desc">
+          Hệ thống luyện thi trắc nghiệm đa học phần chuẩn giáo trình YDS 2026, hỗ trợ cấu hình ma trận đề theo chuyên đề, mức độ khó và theo dõi tiến độ cá nhân.
+        </p>
+      </div>
+      <div class="auth-pearl">
+        <strong style="display:block; margin-bottom:4px; color:#93C5FD;">Lưu ý bảo mật phiên đăng nhập</strong>
+        Mỗi tài khoản chỉ duy trì <strong>1 phiên hoạt động cùng lúc</strong>. Khi đăng nhập trên thiết bị mới, thiết bị trước đó sẽ tự động đăng xuất để bảo vệ tài khoản học tập của bạn.
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+          <div class="brand-mark" style="width:36px; height:36px; font-size:16px;">Rx</div>
+          <div style="font-size:12px; font-weight:700; letter-spacing:1.2px; color:var(--muted);">PHARMA EXAM HUB</div>
+        </div>
+        <h2>Đăng nhập học viên</h2>
+        <p class="auth-sub">Nhập tài khoản được cấp để truy cập ngân hàng đề.</p>
+
+        <div id="authNoticeBox" class="auth-info hidden"></div>
+        <div id="authErrorBox" class="auth-error hidden"></div>
+
+        <form id="loginForm">
+          <div class="auth-field">
+            <label for="loginEmail">Email tài khoản</label>
+            <input type="email" id="loginEmail" required placeholder="hocvien@pharma.vn" autocomplete="username" />
+          </div>
+          <div class="auth-field">
+            <label for="loginPassword">Mật khẩu</label>
+            <input type="password" id="loginPassword" required placeholder="••••••••" autocomplete="current-password" />
+          </div>
+          <button type="submit" class="btn btn-primary" id="btnLoginSubmit" style="width:100%; padding:12px; margin-top:6px;">
+            Đăng nhập vào hệ thống →
+          </button>
+        </form>
+        <p style="font-size:12px; color:var(--muted); text-align:center; margin:16px 0 0;">
+          Quản trị tài khoản qua Firebase Authentication
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span id="topBarLeft">Tri thức dược lâm sàng, luyện đề mỗi ngày</span>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <span id="topBarRight">Hệ thống ôn thi trắc nghiệm đa học phần</span>
+        <span id="userSessionPill" class="user-pill hidden">
+          <span id="userEmailLabel"></span>
+          <button class="btn-logout" id="btnLogout">Đăng xuất</button>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <a class="brand" id="brandHome" href="#home">
+          <div class="brand-mark">Rx</div>
+          <div>
+            <div class="brand-name" id="siteTitle">Pharma Exam Hub</div>
+            <div class="brand-sub" id="siteSubtitle">CLINICAL PHARMACY · YDS 2026</div>
+          </div>
+        </a>
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Tìm môn học, từ khóa, tên thuốc..." />
+            <span class="search-icon">🔍</span>
+          </div>
+          <button class="btn btn-outline btn-sm" id="btnOpenImport">+ Nạp JSON</button>
+        </div>
+      </div>
+
+      <nav class="nav-bar">
+        <div class="nav-tabs" id="categoryTabs"></div>
+        <button class="btn btn-soft btn-sm" id="btnQuickMixed">⚡ Thi thử tổng hợp</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="offlineNotice" class="notice-bar hidden">
+      Đang chạy chế độ xem trước ngoại tuyến (dữ liệu tích hợp sẵn). Khi tải thư mục lên <strong>GitHub + Vercel</strong>, web sẽ tự động đọc trực tiếp các file trong thư mục <code>data/</code>.
+    </div>
+
+    <!-- VIEW 1: PORTAL HOME -->
+    <section id="portalView">
+      <div class="portal-grid">
+        <!-- Left Column: Featured Subject + Mixed Exam -->
+        <div>
+          <div class="featured-card" id="featuredCard"></div>
+
+          <div class="mixed-card">
+            <div>
+              <h3>Thi thử tổng hợp nhiều học phần</h3>
+              <p id="mixedSummary">Trộn ngẫu nhiên câu hỏi từ tất cả các môn theo ma trận độ khó và giới hạn thời gian.</p>
+            </div>
+            <button class="btn btn-primary" id="btnStartMixedBuilder">Tạo đề tổng hợp →</button>
+          </div>
+        </div>
+
+        <!-- Right Column: Subject List -->
+        <aside>
+          <div class="sidebar-head">
+            <div>
+              <div class="sidebar-kicker">MỚI NHẤT</div>
+              <h2 class="sidebar-title" id="sidebarTitle">Học phần gần đây</h2>
+            </div>
+            <span id="subjectCountLabel" style="font-size:12.5px; color:var(--muted); font-weight:600;"></span>
+          </div>
+          <div class="subject-list" id="subjectList"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 2: EXAM MATRIX BUILDER -->
+    <section id="builderView" class="hidden">
+      <div class="workspace-top">
+        <div>
+          <button class="btn btn-outline btn-sm" id="btnBackFromBuilder">← Quay về Trang chủ</button>
+        </div>
+        <div style="font-size:13px; color:var(--muted);" id="builderSource"></div>
+      </div>
+
+      <div class="card">
+        <span class="tag-pill" id="builderCategory"></span>
+        <h2 style="font-family:'Lora',serif; font-size:26px; margin:8px 0 6px;" id="builderTitle"></h2>
+        <p style="color:var(--muted); margin:0 0 22px; font-size:14.5px;" id="builderDesc"></p>
+
+        <div class="builder-grid">
+          <div>
+            <p class="section-label">1. Phân bổ số câu theo từng chuyên đề</p>
+            <div id="topicAllocList"></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:13.5px;">
+              <span>Tổng số câu đã chọn: <strong id="selectedTotalCount">0</strong></span>
+              <button class="btn btn-outline btn-sm" id="btnSelectAllTopics">Chọn tất cả</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="section-label">2. Lọc theo mức độ khó</p>
+            <div class="chip-group" id="diffChips">
+              <button class="filter-chip active" data-diff="Dễ">Dễ</button>
+              <button class="filter-chip active" data-diff="Trung bình">Trung bình</button>
+              <button class="filter-chip active" data-diff="Khó">Khó</button>
+            </div>
+
+            <p class="section-label">3. Chế độ làm bài</p>
+            <div class="chip-group" id="modeChips">
+              <button class="filter-chip active" data-mode="practice">Luyện tập (xem giải thích ngay)</button>
+              <button class="filter-chip" data-mode="exam">Thi thử (tính giờ, nộp bài)</button>
+            </div>
+
+            <div id="timerConfigRow" class="hidden" style="margin-bottom:16px;">
+              <label style="font-size:13.5px; font-weight:600;">Thời gian làm bài (phút):
+                <input type="number" id="examMinutes" value="15" min="1" max="120" style="width:72px; padding:6px 8px; border:1px solid #CBD5E1; border-radius:6px; margin-left:8px;" />
+              </label>
+            </div>
+
+            <p class="section-label">4. Tùy chọn đảo đề</p>
+            <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; margin-bottom:20px;">
+              <label><input type="checkbox" id="chkShuffleQ" checked /> Đảo thứ tự câu hỏi</label>
+              <label><input type="checkbox" id="chkShuffleOpt" checked /> Đảo thứ tự đáp án A–D</label>
+            </div>
+
+            <button class="btn btn-primary" style="width:100%; padding:12px;" id="btnLaunchQuiz">Bắt đầu làm bài →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: QUIZ RUNNER -->
+    <section id="quizView" class="hidden">
+      <div class="workspace-top">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" id="btnExitQuiz">← Thoát</button>
+          <strong id="quizHeaderTitle" style="font-size:15px;"></strong>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span id="quizTimer" class="timer-pill hidden">15:00</span>
+          <button class="btn btn-primary btn-sm" id="btnSubmitQuiz">Nộp bài</button>
+        </div>
+      </div>
+
+      <div class="progress-track"><div class="progress-fill" id="quizProgressFill" style="width:0%"></div></div>
+
+      <div class="quiz-layout">
+        <div class="card">
+          <div class="q-header">
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+              <span class="tag-pill" id="qTopicTag"></span>
+              <span class="diff-badge" id="qDiffBadge"></span>
+              <span style="font-size:13px; color:var(--muted); font-weight:600;" id="qCounter"></span>
+            </div>
+            <button class="btn btn-outline btn-sm" id="btnBookmark">☆ Đánh dấu</button>
+          </div>
+
+          <p class="q-text" id="qText"></p>
+          <div id="optionsContainer"></div>
+
+          <div id="explainBox" class="explain-box hidden">
+            <strong>Giải thích lâm sàng:</strong>
+            <div id="explainText" style="margin-top:4px;"></div>
+            <span class="explain-page" id="explainPage"></span>
+          </div>
+
+          <div class="note-box">
+            <label style="font-size:12px; font-weight:700; color:var(--muted); display:block; margin-bottom:5px;">GHI CHÚ CÁ NHÂN (tự động lưu)</label>
+            <textarea id="noteInput" placeholder="Ghi nhanh mẹo nhớ, điểm bẫy hoặc lưu ý liều dùng cho câu này..."></textarea>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; margin-top:18px; gap:10px;">
+            <button class="btn btn-outline" id="btnPrevQ">← Câu trước</button>
+            <button class="btn btn-primary" id="btnNextQ">Câu tiếp →</button>
+          </div>
+        </div>
+
+        <aside class="card" style="padding:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong style="font-size:14px;">Bảng câu hỏi</strong>
+            <span id="answeredCounter" style="font-size:12.5px; color:var(--muted);">0/0</span>
+          </div>
+          <div class="palette-grid" id="paletteGrid"></div>
+          <p style="font-size:12px; color:var(--muted); margin:14px 0 0;">
+            Phím tắt: <code>A–D</code> hoặc <code>1–4</code> chọn đáp án · <code>←</code> / <code>→</code> chuyển câu.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 4: RESULTS -->
+    <section id="resultView" class="hidden">
+      <div class="card" style="max-width:780px; margin:0 auto;">
+        <span class="tag-pill">KẾT QUẢ BÀI LÀM</span>
+        <h2 style="font-family:'Lora',serif; font-size:28px; margin:10px 0 6px;" id="resTitle"></h2>
+        <p style="color:var(--muted); margin:0 0 20px;" id="resSub"></p>
+
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:22px;">
+          <div style="background:#F8FAFC; border:1px solid var(--line); border-radius:10px; padding:14px; text-align:center;">
+            <div style="font-size:12px; color:var(--muted);">ĐIỂM SỐ</div>
+            <div style="font-size:26px; font-weight:700; color:var(--navy);" id="resScore"></div>
+          </div>
+          <div style="background:#F0FDF4; border:1px solid #BBF7D0; border-radius:10px; padding:14px; text-align:center;">
+            <div style="font-size:12px; color:#15803D;">TRẢ LỜI ĐÚNG</div>
+            <div style="font-size:26px; font-weight:700; color:#15803D;" id="resCorrect"></div>
+          </div>
+          <div style="background:#FEF2F2; border:1px solid #FECACA; border-radius:10px; padding:14px; text-align:center;">
+            <div style="font-size:12px; color:#B91C1C;">CẦN ÔN LẠI</div>
+            <div style="font-size:26px; font-weight:700; color:#B91C1C;" id="resWrong"></div>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px;">
+          <button class="btn btn-primary" id="btnRetryWrong">Ôn lại các câu sai</button>
+          <button class="btn btn-outline" id="btnBackHomeFromRes">Quay về Trang chủ</button>
+        </div>
+
+        <div id="reviewList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Import Custom JSON Modal -->
+  <div id="importModal" class="modal-backdrop hidden">
+    <div class="modal">
+      <h3 style="margin:0 0 6px; font-family:'Lora',serif;">Nạp nhanh bộ đề JSON</h3>
+      <p style="font-size:13.5px; color:var(--muted); margin:0 0 12px;">
+        Chọn file <code>.json</code> trên máy hoặc dán nội dung JSON câu hỏi để luyện thử ngay trong phiên này.
+      </p>
+      <input type="file" id="importFileInput" accept=".json" style="margin-bottom:10px; font-size:13px;" />
+      <textarea id="importJsonText" placeholder='{"title":"Tên bài học","category":"Nội tiết","questions":[...]}'></textarea>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+        <button class="btn btn-outline" id="btnCloseImport">Đóng</button>
+        <button class="btn btn-primary" id="btnConfirmImport">Nạp và cấu hình đề</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fallback data for offline file:// preview -->
+  <script id="fallbackData" type="application/json">{"catalog": {"siteTitle": "Pharma Exam Hub", "siteSubtitle": "CLINICAL PHARMACY · YDS 2026", "topBarLeft": "Tri thức dược lâm sàng, luyện đề mỗi ngày", "topBarRight": "Hệ thống ôn thi trắc nghiệm đa học phần", "categories": ["Trang chủ", "Tim mạch", "Cơ xương khớp", "Truyền nhiễm"], "subjects": [{"id": "bai-27-nkdt", "code": "Bài 27", "title": "Nhiễm khuẩn đường tiết niệu", "category": "Truyền nhiễm", "dateDay": "31", "dateMonth": "TH12", "dateFull": "31 tháng 12, 2026", "featured": true, "badge": "HỌC PHẦN TIÊU ĐIỂM", "guideline": "IDSA 2025 · UpToDate 2026 · FDA 2026", "summary": "Ôn tập phân loại NKĐTN không phức tạp/phức tạp, chẩn đoán cận lâm sàng, yếu tố nguy cơ vi khuẩn Gram âm đa kháng và phác đồ kháng sinh ngoại trú – nội trú.", "file": "data/bai-27-nkdt.json", "accent": "#0F4C81"}, {"id": "bai-06-lipid", "code": "Bài 6", "title": "Rối loạn lipid máu", "category": "Tim mạch", "dateDay": "29", "dateMonth": "TH12", "dateFull": "29 tháng 12, 2026", "featured": false, "badge": "CẬP NHẬT 2026", "guideline": "VNHA 2024 · ESC/EAS 2025 · ACC/AHA 2026", "summary": "Tổng hợp cơ chế chuyển hóa lipoprotein, phân tầng nguy cơ BTMXV (SCORE2, ASCVD-PREVENT), mục tiêu LDL-C và lựa chọn statin, ezetimib, PCSK9, acid bempedoic, fibrat.", "file": "data/bai-06-lipid.json", "accent": "#1B5E20"}, {"id": "bai-25-gout", "code": "Bài 25", "title": "Bệnh Gout và Tăng acid uric máu", "category": "Cơ xương khớp", "dateDay": "25", "dateMonth": "TH12", "dateFull": "25 tháng 12, 2026", "featured": false, "badge": "DƯỢC LÂM SÀNG", "guideline": "ACR 2020 · EULAR 2016 · UpToDate 2026", "summary": "Nắm vững cơ chế chuyển hóa purin, điều trị cơn gout cấp (NSAID, colchicin, corticoid), chỉ định thuốc hạ urat (allopurinol, febuxostat), dự phòng viêm và sỏi thận urat.", "file": "data/bai-25-gout.json", "accent": "#8D3B24"}]}, "subjects": {"data/bai-06-lipid.json": {"id": "bai-06-lipid", "title": "Bài 6. Rối loạn lipid máu", "category": "Tim mạch", "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026)", "questions": [{"id": "lip-01", "topic": "Phân tầng nguy cơ & Mục tiêu", "difficulty": "Dễ", "question": "Theo phân tầng nguy cơ của VNHA năm 2024, người bệnh nào sau đây được xếp vào nhóm nguy cơ rất cao và có mục tiêu LDL-C nghiêm ngặt nhất?", "options": ["Người không có BTMXV có 1 yếu tố nguy cơ tim mạch", "Người ĐTĐ typ 2 mới chẩn đoán, chưa có tổn thương cơ quan đích", "Người có LDL-C 155 mg/dL (4,0 mmol/L) và SCORE2 < 2,5%", "Người đã có biến cố nhồi máu cơ tim trước đó"], "answer": 3, "explanation": "Người đã có BTMXV lâm sàng (như tiền sử nhồi máu cơ tim) thuộc nhóm nguy cơ rất cao, mục tiêu LDL-C < 55 mg/dL (< 1,4 mmol/L) và giảm ≥ 50% so với ban đầu.", "page": "Trang 188–189, 195"}, {"id": "lip-02", "topic": "Điều trị bằng Statin", "difficulty": "Trung bình", "question": "Một người bệnh nam 62 tuổi có tiền sử tăng huyết áp, nhập viện vì nhồi máu cơ tim cấp. Lựa chọn điều trị RLLM nào là tối ưu nhất cho người bệnh này ngay trong đợt cấp?", "options": ["Rosuvastatin 40 mg/ngày", "Pitavastatin 1 mg/ngày", "Atorvastatin 80 mg/ngày", "Lovastatin 20 mg/ngày"], "answer": 2, "explanation": "Bệnh nhân hội chứng mạch vành cấp cần khởi trị statin cường độ cao. Atorvastatin 80 mg/ngày là lựa chọn tối ưu; lưu ý rosuvastatin 40 mg chống chỉ định ở người châu Á và không lưu hành tại Việt Nam.", "page": "Trang 175, 176–177, 195"}, {"id": "lip-03", "topic": "Theo dõi hiệu quả & An toàn", "difficulty": "Dễ", "question": "Sau khi khởi trị statin, thời điểm cần kiểm tra lại lipid máu nhằm đánh giá hiệu quả điều trị là khi nào?", "options": ["Sau 1 tuần", "Sau 4–12 tuần", "Sau 6 tháng", "Sau 1 năm"], "answer": 1, "explanation": "Statin đạt hiệu quả tối đa sau 4–6 tuần; khuyến cáo xét nghiệm lại bộ lipid máu sau 4–12 tuần từ lúc khởi trị hoặc điều chỉnh liều, sau khi đạt mục tiêu theo dõi mỗi 6–12 tháng.", "page": "Trang 174, 191, 195"}, {"id": "lip-04", "topic": "Điều trị không dùng thuốc", "difficulty": "Dễ", "question": "Theo khuyến cáo của VNHA năm 2024 và ESC/EAS năm 2025, biện pháp thay đổi lối sống nào có hiệu quả giảm LDL-C rõ rệt nhất khi áp dụng đơn độc?", "options": ["Thay chất béo bão hòa bằng chất béo không bão hòa trong chế độ ăn", "Bổ sung viên dầu cá không kê đơn", "Tăng cường ngủ đủ giấc", "Uống rượu vang đỏ điều độ"], "answer": 0, "explanation": "Thay chất béo bão hòa bằng chất béo không bão hòa giúp giảm TC và LDL-C từ 5–10%, hiệu quả hơn việc chỉ hạn chế cholesterol khẩu phần (< 5%). Dầu cá bổ sung không có bằng chứng giảm biến cố tim mạch.", "page": "Trang 172–173, 195"}, {"id": "lip-05", "topic": "Điều trị bằng Statin", "difficulty": "Trung bình", "question": "Một người bệnh đang điều trị với thuốc kháng nấm itraconazol đường uống. Lựa chọn nào trong nhóm statin ít gây nguy cơ tương tác làm tăng độc tính nhất?", "options": ["Atorvastatin", "Lovastatin", "Pravastatin", "Simvastatin"], "answer": 2, "explanation": "Itraconazol ức chế mạnh CYP3A4, làm tăng mạnh nồng độ simvastatin, lovastatin và atorvastatin (chuyển hóa qua CYP3A4). Pravastatin chuyển hóa qua con đường sulfat hóa nên ít tương tác nhất.", "page": "Trang 177, 196"}, {"id": "lip-06", "topic": "Thuốc không phải Statin", "difficulty": "Dễ", "question": "Nhóm thuốc hạ lipid máu nào nên được ưu tiên bổ sung khi statin liều tối đa dung nạp được không giúp người bệnh đạt mục tiêu LDL-C?", "options": ["Fibrat", "Niacin liều cao", "Ezetimib", "Cholestyramin"], "answer": 2, "explanation": "Phối hợp ezetimib với statin là lựa chọn ưu tiên hàng đầu khi LDL-C chưa đạt mục tiêu dù đã dùng statin liều tối đa dung nạp, giúp giảm thêm ~20% LDL-C và đã chứng minh giảm biến cố tim mạch (IMPROVE-IT).", "page": "Trang 178, 190, 196"}, {"id": "lip-07", "topic": "Thuốc không phải Statin", "difficulty": "Trung bình", "question": "Acid bempedoic nên được sử dụng thận trọng ở đối tượng nào để hạn chế nguy cơ tác dụng không mong muốn của thuốc?", "options": ["Người bị ĐTĐ typ 2", "Người có tiền sử bệnh gout", "Người bị suy giáp", "Trẻ em mắc HoFH"], "answer": 1, "explanation": "Acid bempedoic có thể làm tăng nồng độ acid uric huyết thanh và làm tăng nguy cơ xuất hiện cơn gout, đặc biệt ở người có tiền sử tăng acid uric máu hoặc gout; ngoài ra cần lưu ý nguy cơ viêm/đứt gân.", "page": "Trang 180, 196"}, {"id": "lip-08", "topic": "Theo dõi hiệu quả & An toàn", "difficulty": "Dễ", "question": "Sau khi bắt đầu dùng statin, cần theo dõi nồng độ creatin kinase (CK) như thế nào?", "options": ["Thường quy mỗi 3 tháng", "Thường quy mỗi 6 tháng", "Chỉ cần đo 1 tháng sau khi dùng thuốc", "Chỉ cần đo khi có triệu chứng về cơ"], "answer": 3, "explanation": "Không khuyến cáo đo CK thường quy trong quá trình dùng statin; chỉ đo CK khi người bệnh có triệu chứng nghi ngờ như đau cơ, yếu cơ hoặc nước tiểu sậm màu.", "page": "Trang 176, 192, 196"}, {"id": "lip-09", "topic": "Sinh lý bệnh & Chẩn đoán", "difficulty": "Trung bình", "question": "Một người bệnh nam 45 tuổi vào viện với tình trạng tăng TG cấp, nồng độ TG là 1.060 mg/dL (12 mmol/L). Yếu tố nào là nguyên nhân thứ phát cần được ưu tiên rà soát và kiểm soát tích cực?", "options": ["Sử dụng thuốc ức chế men chuyển", "Đái tháo đường kiểm soát kém", "Chế độ ăn quá nhiều chất xơ hòa tan", "Tình trạng cường giáp"], "answer": 1, "explanation": "Đái tháo đường, béo phì, suy giáp và uống rượu quá mức là các nguyên nhân thứ phát thường gặp gây tăng TG. Cần đánh giá và kiểm soát tích cực nguyên nhân thứ phát bên cạnh điều trị hạ TG.", "page": "Trang 166–167, 196"}, {"id": "lip-10", "topic": "Thuốc không phải Statin", "difficulty": "Trung bình", "question": "Người bệnh nam 45 tuổi có nồng độ TG là 1.060 mg/dL (12 mmol/L). Lựa chọn dùng thuốc thích hợp cho người bệnh này là gì?", "options": ["Dùng statin cường độ cao để giảm nguy cơ tim mạch", "Dùng fibrat để phòng viêm tụy cấp", "Phối hợp ngay statin và icosapent ethyl", "Chỉ cần tập thể dục cường độ cao để hạ TG"], "answer": 1, "explanation": "Khi TG ≥ 500 mg/dL (đặc biệt ≥ 1.000 mg/dL), mục tiêu ưu tiên hàng đầu là hạ TG xuống < 500 mg/dL để phòng ngừa viêm tụy cấp bằng thay đổi lối sống kết hợp fibrat (ưu tiên fenofibrat) hoặc omega-3 kê đơn.", "page": "Trang 181, 192, 196"}, {"id": "lip-11", "topic": "Sinh lý bệnh & Chẩn đoán", "difficulty": "Trung bình", "question": "Trong hướng dẫn ACC/AHA năm 2026, công thức nào được khuyến cáo thay thế cho công thức Friedewald để ước tính LDL-C chính xác hơn trên nhiều mức TG và LDL-C thấp?", "options": ["Công thức Cockcroft-Gault hoặc MDRD", "Công thức Martin/Hopkins hoặc Sampson/NIH", "Công thức Dutch Lipid Clinic Network", "Công thức SCORE2-OP"], "answer": 1, "explanation": "Công thức Friedewald chỉ chấp nhận được khi TG < 400 mg/dL. Hướng dẫn ACC 2026 khuyến cáo dùng công thức Martin/Hopkins hoặc Sampson/NIH do độ chính xác cao hơn kể cả khi TG tăng hoặc LDL-C thấp.", "page": "Trang 168–169"}, {"id": "lip-12", "topic": "Phân tầng nguy cơ & Mục tiêu", "difficulty": "Khó", "question": "Một người bệnh nam 58 tuổi có tiền sử nhồi máu cơ tim cách đây 2 năm, đang dùng atorvastatin 40 mg/ngày (liều tối đa dung nạp), nay tái phát cơn đau thắt ngực không ổn định. Theo ESC/EAS 2025 và VNHA 2024, mục tiêu LDL-C cần cân nhắc cho phân nhóm nguy cơ 'Cực cao' này là bao nhiêu?", "options": ["< 100 mg/dL (2,6 mmol/L)", "< 70 mg/dL (1,8 mmol/L)", "< 55 mg/dL (1,4 mmol/L)", "< 40 mg/dL (1,0 mmol/L)"], "answer": 3, "explanation": "Người có BTMXV tái phát biến cố khi đang dùng statin liều tối đa dung nạp (hoặc có nhiều loại BTMXV như bệnh mạch vành kèm PAD) thuộc nhóm nguy cơ Cực cao với mục tiêu LDL-C < 40 mg/dL (1 mmol/L).", "page": "Trang 188"}, {"id": "lip-13", "topic": "Thuốc không phải Statin", "difficulty": "Khó", "question": "Một bệnh nhân BTMXV đã đạt mục tiêu LDL-C với atorvastatin 40 mg/ngày, nhưng nồng độ TG vẫn duy trì ở mức 260 mg/dL. Theo nghiên cứu REDUCE-IT và khuyến cáo hiện hành, thuốc nào có bằng chứng giảm thêm biến cố tim mạch chính?", "options": ["Fenofibrat 145 mg/ngày", "Icosapent ethyl 2 g × 2 lần/ngày", "Hỗn hợp EPA + DHA liều 1 g/ngày", "Niacin dạng phóng thích kéo dài 1 g/ngày"], "answer": 1, "explanation": "Nghiên cứu REDUCE-IT chứng minh icosapent ethyl liều cao (2 g × 2 lần/ngày) bổ sung vào statin ở người BTMXV hoặc ĐTĐ nguy cơ cao có TG 150–499 mg/dL giúp giảm ~25% biến cố tim mạch chính. Fibrat (ACCORD, PROMINENT) và hỗn hợp EPA/DHA (STRENGTH) không chứng minh được lợi ích này.", "page": "Trang 181–182, 192"}, {"id": "lip-14", "topic": "Thuốc không phải Statin", "difficulty": "Khó", "question": "Bệnh nhân tăng cholesterol máu gia đình đồng hợp tử (HoFH) mang đột biến mất hoàn toàn hoạt tính thụ thể LDLR (gen 'null') chưa đạt mục tiêu LDL-C dù đã tối ưu statin và ezetimib. Thuốc nào có cơ chế hạ LDL-C KHÔNG phụ thuộc vào LDLR?", "options": ["Evolocumab (ức chế PCSK9)", "Inclisiran (siRNA ức chế tổng hợp PCSK9)", "Evinacumab (kháng thể đơn dòng ức chế ANGPTL3)", "Acid bempedoic (ức chế ATP-citrat lyase)"], "answer": 2, "explanation": "Evinacumab ức chế ANGPTL3, giúp hạ LDL-C thêm ~50% và TG ~55% theo cơ chế hầu như không phụ thuộc LDLR, nên hiệu quả ngay cả ở bệnh nhân HoFH mang biến thể gen 'null'.", "page": "Trang 162, 183"}, {"id": "lip-15", "topic": "Theo dõi hiệu quả & An toàn", "difficulty": "Khó", "question": "Bệnh nhân đang dùng simvastatin 40 mg/ngày được bác sĩ dự kiến phối hợp thêm acid bempedoic 180 mg/ngày để tăng hiệu quả hạ LDL-C. Dược sĩ lâm sàng cần lưu ý điều gì về tương tác thuốc?", "options": ["Phối hợp an toàn, không cần chỉnh liều simvastatin", "Tránh phối hợp acid bempedoic với simvastatin liều > 20 mg/ngày do tăng nguy cơ bệnh cơ", "Chỉ cần uống cách nhau 4 giờ để tránh giảm hấp thu", "Phải tăng liều simvastatin lên 80 mg/ngày vì acid bempedoic cảm ứng chuyển hóa"], "answer": 1, "explanation": "Acid bempedoic làm tăng nồng độ simvastatin và pravastatin trong máu; do đó cần tránh phối hợp với simvastatin > 20 mg/ngày hoặc pravastatin > 40 mg/ngày để giảm nguy cơ bệnh cơ.", "page": "Trang 180, 185"}]}, "data/bai-25-gout.json": {"id": "bai-25-gout", "title": "Bài 25. Bệnh Gout và Tăng acid uric máu", "category": "Cơ xương khớp", "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026)", "questions": [{"id": "gout-01", "topic": "Sinh lý bệnh & Yếu tố nguy cơ", "difficulty": "Dễ", "question": "Thức uống nào sau đây có thể làm giảm đào thải acid uric qua thận?", "options": ["Nước trà", "Cà phê", "Nước ngọt", "Rượu bia"], "answer": 3, "explanation": "Ethanol trong rượu bia chuyển hóa tạo thành acid lactic, cạnh tranh và làm giảm đào thải acid uric tại ống thận; đồng thời bia chứa nhiều purin làm tăng tổng hợp acid uric.", "page": "Trang 197, 220"}, {"id": "gout-02", "topic": "Sinh lý bệnh & Yếu tố nguy cơ", "difficulty": "Trung bình", "question": "Người bệnh nam 60 tuổi (cao 170 cm, nặng 60 kg, BMI 20,8) có tăng huyết áp, thoái hóa khớp, bị cơn gout cấp. Tối qua ăn buffet thịt bò nướng, uống nước ngọt, không uống rượu bia; thường ăn mặn và uống bia cuối tuần. Người bệnh có các yếu tố nguy cơ nào liên quan đến bệnh gout?", "options": ["Nam giới, béo phì, tăng huyết áp, thoái hóa khớp, thức ăn giàu purin, rượu bia", "Nam giới, tuổi cao, thức ăn giàu purin, tăng huyết áp, ăn mặn, nước ngọt", "Nam giới, tăng huyết áp, thức ăn giàu purin, nước ngọt, rượu bia", "Nam giới, tuổi cao, tăng huyết áp, thoái hóa khớp, thức ăn giàu purin, rượu bia"], "answer": 2, "explanation": "Bệnh nhân không béo phì (BMI 20,8); thoái hóa khớp là yếu tố nguy cơ của giả gout chứ không phải gout. Các yếu tố nguy cơ gout gồm: nam giới, tăng huyết áp, thức ăn giàu purin (thịt bò), nước ngọt (fructose) và rượu bia.", "page": "Trang 196–197, 200, 220"}, {"id": "gout-03", "topic": "Sinh lý bệnh & Yếu tố nguy cơ", "difficulty": "Dễ", "question": "Enzym nào sau đây có mặt trong quá trình chuyển hóa purin ở các loài động vật có vú nhưng không có ở người?", "options": ["PRPP synthetase", "HGPRTase", "Xanthin oxidase", "Uricase"], "answer": 3, "explanation": "Người không có enzym uricase (chuyển acid uric thành allantoin dễ tan trong nước) nên có nồng độ acid uric máu cao hơn các loài động vật có vú khác.", "page": "Trang 193, 220"}, {"id": "gout-04", "topic": "Sinh lý bệnh & Yếu tố nguy cơ", "difficulty": "Dễ", "question": "Thuốc nào sau đây có thể làm tăng nồng độ acid uric máu?", "options": ["Aspirin liều > 600 mg/ngày", "Benzbromazon", "Hydrochlorothiazid", "Rifampicin"], "answer": 2, "explanation": "Thuốc lợi tiểu thiazid (hydrochlorothiazid) và lợi tiểu quai làm giảm đào thải acid uric tại ống thận. Lưu ý aspirin chỉ gây tăng acid uric ở liều thấp (< 600 mg/ngày), còn liều cao (> 600 mg/ngày) lại tăng thải acid uric.", "page": "Trang 198, 221"}, {"id": "gout-05", "topic": "Điều trị cơn Gout cấp", "difficulty": "Dễ", "question": "Thuốc nào sau đây là lựa chọn đầu tay trong điều trị cơn gout cấp ở người bệnh đang bị loét dạ dày?", "options": ["Naproxen", "Prednison", "Colchicin", "Anakinra"], "answer": 2, "explanation": "NSAID (naproxen) cần tránh ở người loét dạ dày; glucocorticoid (prednison) cũng cần thận trọng vì nguy cơ loét tiêu hóa; anakinra không phải lựa chọn đầu tay. Colchicin là lựa chọn đầu tay phù hợp nhất.", "page": "Trang 203, 206–207, 221"}, {"id": "gout-06", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Dễ", "question": "Trường hợp nào sau đây được khuyến cáo bắt đầu dùng thuốc giảm acid uric máu?", "options": ["Có xuất hiện hạt tophi dưới da", "Tăng acid uric máu đơn thuần > 7 mg/dL", "Cơn gout cấp xuất hiện lần đầu", "Cơn gout cấp ảnh hưởng 2 khớp"], "answer": 0, "explanation": "Theo ACR 2020 và EULAR 2016, chỉ định mạnh khởi trị thuốc hạ acid uric máu gồm: có hạt tophi dưới da, có tổn thương khớp do gout trên hình ảnh học, hoặc ≥ 2 cơn gout cấp/năm.", "page": "Trang 208–209, 221"}, {"id": "gout-07", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Trung bình", "question": "Người bệnh nam 65 tuổi vừa được chỉ định allopurinol liều 100 mg/ngày để kiểm soát acid uric máu, hiện không dùng thuốc nào khác. Dược sĩ đề xuất điều chỉnh chế độ dùng thuốc như thế nào?", "options": ["Chế độ dùng thuốc hợp lý, không điều chỉnh", "Bổ sung colchicin 0,5 mg × 2 lần/ngày", "Bổ sung etoricoxib 30 mg × 1 lần/ngày", "Bổ sung prednison 5 mg × 2 lần/ngày"], "answer": 1, "explanation": "Khi bắt đầu thuốc hạ acid uric máu, cần phối hợp điều trị dự phòng viêm trong 3–6 tháng để tránh khởi phát cơn gout cấp; ưu tiên hàng đầu là colchicin liều thấp (0,5–0,6 mg × 1–2 lần/ngày).", "page": "Trang 210, 216, 221"}, {"id": "gout-08", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Trung bình", "question": "Thuốc nào sau đây KHÔNG thể dùng đơn trị (một mình) trong điều trị tăng acid uric máu?", "options": ["Probenecid", "Lesinurad", "Benzbromazon", "Pegloticase"], "answer": 1, "explanation": "Lesinurad (chất ức chế URAT1) chỉ được cấp phép phối hợp với XOI (allopurinol hoặc febuxostat), không dùng đơn trị vì có thể gây suy thận cấp.", "page": "Trang 213, 221"}, {"id": "gout-09", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Dễ", "question": "Phối hợp colchicin và allopurinol nên được áp dụng trong trường hợp nào sau đây?", "options": ["Cơn viêm khớp gout cấp", "Khoảng cách giữa các cơn viêm khớp gout cấp", "Bệnh gout ảnh hưởng nhiều khớp", "Khi mới bắt đầu dùng allopurinol"], "answer": 3, "explanation": "Colchicin liều thấp được phối hợp ngay khi mới bắt đầu (và trong quá trình chỉnh liều) allopurinol để dự phòng cơn gout cấp bùng phát do giảm đột ngột acid uric máu.", "page": "Trang 210, 221"}, {"id": "gout-10", "topic": "Ca lâm sàng & Tương tác", "difficulty": "Khó", "question": "Người bệnh nam 62 tuổi nhập viện vì cơn gout cấp lần đầu ở ngón chân cái sáng sớm nay. Tiền sử ĐTĐ, THA đang dùng metformin, atorvastatin, perindopril, amlodipin. Xét nghiệm: acid uric 7,9 mg/dL; CrCl 48 mL/phút; HbA1C 7,7%; HA 138/80 mmHg. Những thuốc nào nên được bổ sung?", "options": ["Colchicin, dapagliflozin", "Prednison, allopurinol", "Naproxen, febuxostat, losartan", "Triamcinolon tiêm khớp, fenofibrat"], "answer": 0, "explanation": "Cơn gout cấp ở bệnh nhân có CrCl 48 mL/phút (tránh NSAID) và ĐTĐ kiểm soát chưa đạt (HbA1C 7,7%, tránh prednison toàn thân): chọn colchicin là tối ưu. Bổ sung dapagliflozin (SGLT-2i) giúp kiểm soát đường huyết, bảo vệ thận và đồng thời hạ acid uric/giảm nguy cơ cơn gout. Chưa có chỉ định bắt buộc dùng allopurinol/febuxostat ở cơn đầu với acid uric 7,9 mg/dL.", "page": "Trang 207, 209, 214, 222"}, {"id": "gout-11", "topic": "Điều trị cơn Gout cấp", "difficulty": "Trung bình", "question": "Theo khuyến cáo EULAR (sử dụng viên 0,5 mg phổ biến tại Việt Nam), phác đồ colchicin đường uống trong cơn gout cấp ở người có chức năng thận bình thường là gì?", "options": ["Khởi đầu 2 mg, sau 1 giờ uống 1 mg, rồi 0,5 mg × 3 lần/ngày", "Khởi đầu 1 mg trong vòng 12 giờ, sau 1 giờ uống 0,5 mg; sau 12 giờ tiếp theo dùng 0,5 mg × 1–3 lần/ngày đến khi hết triệu chứng", "Uống 0,5 mg mỗi giờ cho đến khi tiêu chảy hoặc hết đau", "Uống liều duy nhất 1,5 mg rồi ngưng 2 tuần"], "answer": 1, "explanation": "EULAR khuyến cáo dùng 1 mg sớm trong vòng 12 giờ từ khi khởi phát, sau 1 giờ uống thêm 0,5 mg; sau 12 giờ tiếp theo (giờ thứ 13) duy trì 0,5 mg × 1–3 lần/ngày cho đến khi hết triệu chứng.", "page": "Trang 204"}, {"id": "gout-12", "topic": "Ca lâm sàng & Tương tác", "difficulty": "Khó", "question": "Một bệnh nhân người Kinh (Việt Nam) bị gout mạn tính kèm bệnh thận mạn giai đoạn 3, dự kiến khởi trị allopurinol. Xét nghiệm sàng lọc di truyền nào cần thực hiện trước khi dùng thuốc và ý nghĩa của nó là gì?", "options": ["HLA-B*15:02 — phòng ngừa dị ứng carbamazepin", "HLA-B*58:01 — nếu dương tính không được dùng allopurinol do nguy cơ cao hội chứng mẫn cảm (AHS)/SJS", "G6PD — phòng ngừa thiếu máu tán huyết do allopurinol", "CYP2C19 — dự đoán tốc độ chuyển hóa oxypurinol"], "answer": 1, "explanation": "Tại Việt Nam, tần suất allen HLA-B*58:01 ở người Kinh khoảng 6,5%. Cần sàng lọc HLA-B*58:01 trước khi dùng allopurinol ở người gốc Đông Á/Đông Nam Á hoặc có bệnh thận mạn giai đoạn ≥ 3; nếu dương tính phải đổi thuốc khác.", "page": "Trang 211"}, {"id": "gout-13", "topic": "Ca lâm sàng & Tương tác", "difficulty": "Khó", "question": "Bệnh nhân ghép thận đang dùng azathioprin, nay cần khởi trị allopurinol để điều trị gout mạn. Dược sĩ cần khuyến cáo điều chỉnh liều azathioprin như thế nào?", "options": ["Tăng liều azathioprin thêm 50%", "Giữ nguyên liều azathioprin, chỉ theo dõi men gan", "Giảm 75% liều azathioprin do allopurinol ức chế chuyển hóa chất có bản chất purin", "Uống cách nhau 2 giờ là đủ"], "answer": 2, "explanation": "Allopurinol ức chế xanthin oxidase, làm giảm chuyển hóa các thuốc bản chất purin như azathioprin và 6-mercaptopurin, gây độc tính tủy xương nặng nếu không giảm 75% liều các thuốc này.", "page": "Trang 212"}, {"id": "gout-14", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Khó", "question": "Bệnh nhân gout có tiền sử nhồi máu cơ tim và suy tim ổn định, mang allen HLA-B*58:01 dương tính (chống chỉ định allopurinol), chức năng thận bình thường (CrCl 75 mL/phút), không tiền sử sỏi thận. Theo lưu đồ ACR 2020/EULAR 2016, thuốc hạ acid uric nào cần TRÁNH và nhóm nào nên được ưu tiên cân nhắc?", "options": ["Tránh probenecid; ưu tiên febuxostat 80 mg/ngày", "Tránh febuxostat (do tăng nguy cơ tử vong tim mạch); cân nhắc thuốc tăng đào thải acid uric (probenecid hoặc benzbromazon)", "Tránh tất cả thuốc hạ urat; dùng pegloticase đầu tay", "Dùng giải mẫn cảm allopurinol ngay từ 10 µg"], "answer": 1, "explanation": "Febuxostat làm tăng nguy cơ tử vong tim mạch và tử vong do mọi nguyên nhân so với allopurinol nên tránh dùng ở người có bệnh/tiền sử bệnh tim mạch. Khi chống chỉ định allopurinol và có bệnh tim mạch (nhưng thận còn tốt, không sỏi thận), cân nhắc thuốc tăng đào thải acid uric (probenecid, benzbromazon).", "page": "Trang 212, 217"}, {"id": "gout-15", "topic": "Điều trị tăng Acid uric máu", "difficulty": "Trung bình", "question": "Trong điều trị sỏi thận urat, mục tiêu kiềm hóa nước tiểu và thuốc thường được ưu tiên sử dụng là gì?", "options": ["Duy trì pH nước tiểu 6,0–6,5 bằng kali bicarbonat hoặc kali citrat", "Duy trì pH nước tiểu > 8,0 bằng natri bicarbonat", "Duy trì pH nước tiểu < 5,5 bằng vitamin C liều cao", "Duy trì pH nước tiểu 7,5–8,5 bằng acetazolamid"], "answer": 0, "explanation": "Ở pH nước tiểu 6,0–6,5 có đến 85% acid uric ở dạng ion urat tan trong nước. Ưu tiên dùng kali bicarbonat hoặc kali citrat (30–80 mmol/ngày); hạn chế muối natri (ảnh hưởng tim mạch, tăng calci niệu) và không khuyến cáo acetazolamid.", "page": "Trang 215"}]}, "data/bai-27-nkdt.json": {"id": "bai-27-nkdt", "title": "Bài 27. Nhiễm khuẩn đường tiết niệu", "category": "Truyền nhiễm", "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026)", "questions": [{"id": "uti-01", "topic": "Đại cương & Cơ chế bệnh sinh", "difficulty": "Dễ", "question": "Đối tượng nào sau đây có ít nguy cơ bị nhiễm khuẩn đường tiết niệu nhất?", "options": ["Nữ giới, trẻ tuổi", "Nữ giới, trung niên", "Nam giới, trẻ tuổi", "Nam giới, trung niên"], "answer": 2, "explanation": "Nam giới trẻ tuổi có niệu đạo dài, dịch tuyến tiền liệt có tính kháng khuẩn và chưa có phì đại tuyến tiền liệt nên rất hiếm bị NKĐTN đơn giản.", "page": "Trang 265, 280, 288"}, {"id": "uti-02", "topic": "Đại cương & Cơ chế bệnh sinh", "difficulty": "Dễ", "question": "Vi khuẩn gây bệnh thường gặp nhất trong viêm bàng quang đơn giản là gì?", "options": ["E. coli", "Klebsiella spp.", "MRSA", "MSSA"], "answer": 0, "explanation": "Escherichia coli là tác nhân gây bệnh phổ biến nhất trong viêm bàng quang đơn giản, chiếm khoảng 75–95% các trường hợp.", "page": "Trang 266, 288"}, {"id": "uti-03", "topic": "Đại cương & Cơ chế bệnh sinh", "difficulty": "Dễ", "question": "Điều nào sau đây là yếu tố nguy cơ của nhiễm khuẩn đường tiết niệu?", "options": ["Nam giới", "Mãn kinh", "Đi tiểu nhiều lần", "Dùng kháng sinh phổ rộng"], "answer": 1, "explanation": "Ở phụ nữ mãn kinh, giảm estrogen làm giảm độ dày lớp biểu mô và giảm Lactobacillus, giảm tính acid âm đạo, tạo điều kiện cho vi khuẩn gây NKĐTN tái diễn.", "page": "Trang 270, 288"}, {"id": "uti-04", "topic": "Triệu chứng & Chẩn đoán", "difficulty": "Dễ", "question": "Phát biểu nào sau đây về xét nghiệm nitrit trong nước tiểu là ĐÚNG?", "options": ["Kết quả dương tính khi nhiễm E. coli", "Kết quả dương tính giả khi pH nước tiểu thấp", "Kết quả dương tính giả khi nhiễm vi khuẩn Gram dương", "Kết quả dương tính khi nhiễm Pseudomonas"], "answer": 0, "explanation": "Nitrit phản ánh sự hiện diện của vi khuẩn họ Enterobacteriaceae (như E. coli) có khả năng chuyển nitrat thành nitrit. Pseudomonas và vi khuẩn Gram dương không có khả năng này nên cho nitrit âm tính giả.", "page": "Trang 274, 288"}, {"id": "uti-05", "topic": "Triệu chứng & Chẩn đoán", "difficulty": "Dễ", "question": "Xét nghiệm leukocyte esterase bằng que nhúng nước tiểu được dùng để xác định điều gì?", "options": ["Mủ niệu", "Tiểu máu", "Khuẩn niệu", "Tác nhân gây bệnh là E. coli"], "answer": 0, "explanation": "Leukocyte esterase là enzym do bạch cầu phóng thích, phản ánh sự hiện diện của mủ niệu (≥ 10 tế bào bạch cầu/µL nước tiểu giữa dòng không ly tâm).", "page": "Trang 273–274, 288"}, {"id": "uti-06", "topic": "Điều trị Viêm bàng quang", "difficulty": "Dễ", "question": "Thuốc nào sau đây là lựa chọn đầu tay trong điều trị viêm bàng quang đơn giản ở người bệnh nữ không có yếu tố nguy cơ nhiễm vi khuẩn đa kháng?", "options": ["Cefixim", "TMP/SMX", "Ciprofloxacin", "Ceftriaxon"], "answer": 1, "explanation": "Ba kháng sinh lựa chọn đầu tay trong viêm bàng quang đơn giản ở nữ là nitrofurantoin (5 ngày), TMP/SMX (3 ngày, nếu tỷ lệ đề kháng E. coli ≤ 20%) và fosfomycin trometamol 3 g liều duy nhất.", "page": "Trang 278–279, 288"}, {"id": "uti-07", "topic": "Điều trị Viêm bàng quang", "difficulty": "Trung bình", "question": "Trường hợp điều trị viêm bàng quang bằng kháng sinh kinh nghiệm mà bệnh không thuyên giảm sau 48–72 giờ, cần xử trí như thế nào?", "options": ["Phối hợp thêm kháng sinh", "Tăng tần suất sử dụng kháng sinh", "Đổi sang một kháng sinh phổ rộng ngay mà không cần xét nghiệm", "Cấy nước tiểu, làm kháng sinh đồ để điều chỉnh kháng sinh"], "answer": 3, "explanation": "Triệu chứng viêm bàng quang thường cải thiện sau 24–36 giờ. Nếu không thuyên giảm sau 48–72 giờ (hoặc tái diễn sớm), cần cấy nước tiểu và đổi kháng sinh theo kháng sinh đồ.", "page": "Trang 279, 288–289"}, {"id": "uti-08", "topic": "Triệu chứng & Chẩn đoán", "difficulty": "Trung bình", "question": "Trường hợp nào sau đây được xem là có yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng?", "options": ["Người bệnh nữ, 64 tuổi, đang ở viện dưỡng lão, năm ngoái đã bị viêm bàng quang", "Người bệnh nữ, 58 tuổi, kết quả cấy nước tiểu 6 tháng trước có vi khuẩn Gram âm đa kháng", "Người bệnh nam, 57 tuổi, đã dùng levofloxacin 5 tháng trước để điều trị viêm tuyến tiền liệt", "Không có trường hợp nào kể trên"], "answer": 0, "explanation": "Nguy cơ nhiễm Gram âm đa kháng được xác định khi có yếu tố trong vòng 3 tháng gần đây (cấy có VK đa kháng, điều trị nội trú/ở viện dưỡng lão, dùng FQ/TMP-SMX/β-lactam phổ rộng). Bệnh nhân A hiện đang ở viện dưỡng lão nên thỏa mãn tiêu chí.", "page": "Trang 273, 280–281, 289"}, {"id": "uti-09", "topic": "Điều trị NKĐTN phức tạp", "difficulty": "Trung bình", "question": "Người bệnh nhiễm khuẩn đường tiết niệu phức tạp, nghi ngờ nhiễm khuẩn huyết nên được ưu tiên sử dụng phác đồ kháng sinh kinh nghiệm nào sau đây?", "options": ["Piperacillin/tazobactam kết hợp linezolid", "Meropenem kết hợp vancomycin", "Ertapenem khởi đầu sau đó ciprofloxacin", "Cefepim kết hợp ciprofloxacin"], "answer": 1, "explanation": "NKĐTN phức tạp nặng/nhiễm khuẩn huyết/nhập ICU cần phối hợp kháng sinh phổ rộng bao phủ cả Enterobacterales tiết ESBL, P. aeruginosa (imipenem hoặc meropenem) và MRSA (vancomycin).", "page": "Trang 283–284, 289"}, {"id": "uti-10", "topic": "Điều trị NKĐTN phức tạp", "difficulty": "Trung bình", "question": "Trong điều trị NKĐTN phức tạp ngoại trú cho người bệnh không có yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng và tỷ lệ đề kháng của E. coli với quinolon trong cộng đồng là 15%, lựa chọn kháng sinh kinh nghiệm nào được ưu tiên?", "options": ["Ceftriaxon (IV) một liều, sau đó ciprofloxacin (PO)", "Ertapenem (IV) một liều, sau đó levofloxacin (PO)", "Gentamicin (IV) một liều, sau đó ciprofloxacin (PO)", "Ertapenem (IV) một liều, sau đó amoxicillin/clavulanat (PO)"], "answer": 0, "explanation": "Khi tỷ lệ E. coli kháng FQ trong cộng đồng > 10% (ở đây là 15%), khuyến cáo dùng trước 1 liều kháng sinh tiêm tác dụng dài — ưu tiên Ceftriaxon 1–2 g IV/IM — sau đó chuyển sang FQ đường uống (ciprofloxacin/levofloxacin) 5–7 ngày.", "page": "Trang 282, 289"}, {"id": "uti-11", "topic": "Điều trị Viêm bàng quang", "difficulty": "Khó", "question": "Một phụ nữ mang thai tuần thứ 39 bị viêm bàng quang đơn giản. Kháng sinh nào sau đây bị CHỐNG CHỈ ĐỊNH tuyệt đối ở thời điểm thai kỳ này?", "options": ["Amoxicillin/clavulanat", "Cefpodoxim", "Nitrofurantoin", "Cefuroxim"], "answer": 2, "explanation": "Nitrofurantoin chống chỉ định cho phụ nữ mang thai ở những tuần cuối thai kỳ hoặc thời kỳ chu sinh (tuần 38–42) do nguy cơ gây thiếu máu tán huyết ở trẻ sơ sinh; ngoài ra còn chống chỉ định khi CrCl < 30 mL/phút.", "page": "Trang 277, 279"}, {"id": "uti-12", "topic": "Điều trị Viêm bàng quang", "difficulty": "Khó", "question": "Bệnh nhân nam 68 tuổi có tiểu buốt, tiểu gấp kèm đau vùng đáy chậu và nghi ngờ viêm tuyến tiền liệt. Vì sao KHÔNG nên lựa chọn nitrofurantoin hoặc fosfomycin trong trường hợp này?", "options": ["Không có hoạt tính trên E. coli", "Không đạt được nồng độ điều trị mong muốn trong mô tuyến tiền liệt", "Chống chỉ định tuyệt đối ở nam giới trên 60 tuổi", "Chỉ dùng được đường tĩnh mạch"], "answer": 1, "explanation": "Nitrofurantoin, fosfomycin và các β-lactam không đạt được nồng độ mong muốn trong tuyến tiền liệt. Khi nam giới có triệu chứng nặng hoặc nghi ngờ viêm tuyến tiền liệt, ưu tiên fluoroquinolon đường uống (ciprofloxacin hoặc levofloxacin).", "page": "Trang 280"}, {"id": "uti-13", "topic": "Điều trị NKĐTN phức tạp", "difficulty": "Khó", "question": "Theo cập nhật FDA năm 2026 được đề cập trong giáo trình, hai kháng sinh mới nào được phê duyệt cho điều trị NKĐTN phức tạp (trong đó có carbapenem đường uống đầu tiên)?", "options": ["Ceftazidim/avibactam (IV) và Ertapenem (PO)", "Cefepim/zidebactam (IV) và Tebipenem (PO)", "Meropenem/vaborbactam (IV) và Faropenem (PO)", "Cefiderocol (IV) và Fosfomycin (IV)"], "answer": 1, "explanation": "Năm 2026, FDA chấp thuận cefepim/zidebactam đường tĩnh mạch và tebipenem (carbapenem đường uống đầu tiên, liều tebipenem pivoxil 600 mg × 4 lần/ngày) trong điều trị NKĐTN phức tạp.", "page": "Trang 278, 281, 283"}, {"id": "uti-14", "topic": "Triệu chứng & Chẩn đoán", "difficulty": "Trung bình", "question": "Trường hợp nào sau đây có chỉ định tầm soát và điều trị khuẩn niệu không triệu chứng (asymptomatic bacteriuria)?", "options": ["Phụ nữ lớn tuổi đái tháo đường ổn định", "Bệnh nhân đặt ống thông tiểu dài hạn không có triệu chứng", "Phụ nữ có thai hoặc người bệnh chuẩn bị làm thủ thuật đường tiết niệu có xâm lấn niệu mạc", "Tất cả phụ nữ sau mãn kinh có cấy nước tiểu ≥ 10^5 CFU/mL"], "answer": 2, "explanation": "Khuẩn niệu không triệu chứng thường không cần tầm soát và điều trị, ngoại trừ 2 nhóm đặc biệt: phụ nữ có thai và người bệnh trước khi thực hiện thủ thuật đường tiết niệu có xâm lấn niệu mạc.", "page": "Trang 266, 273"}, {"id": "uti-15", "topic": "Điều trị NKĐTN phức tạp", "difficulty": "Khó", "question": "Bệnh nhân nữ 52 tuổi bị NKĐTN phức tạp nhẹ–trung bình (điều trị ngoại trú), có tiền sử dùng ciprofloxacin cách đây 2 tháng (nguy cơ Gram âm đa kháng và đề kháng FQ), không dị ứng β-lactam. Theo lưu đồ UpToDate 2026, hướng xử trí khởi đầu phù hợp nhất là gì?", "options": ["Uống ngay ciprofloxacin 500 mg × 2 lần/ngày trong 5 ngày", "Tiêm 1 liều ceftriaxon 1 g IV rồi uống TMP/SMX 7 ngày", "Tiêm 1 liều ertapenem 1 g IV/IM, sau đó tiếp tục ertapenem 1 lần/ngày cho đến khi có kết quả kháng sinh đồ (tổng 5–7 ngày)", "Uống nitrofurantoin 100 mg × 2 lần/ngày trong 5 ngày"], "answer": 2, "explanation": "Bệnh nhân có nguy cơ cao nhiễm Gram âm đa kháng VÀ có tiền sử dùng FQ trong 3 tháng gần đây (nguy cơ cao kháng FQ): khởi đầu 1 liều ertapenem 1 g IV/IM và tiếp tục ertapenem 1 lần/ngày đến khi có kết quả vi sinh để điều chỉnh kháng sinh.", "page": "Trang 282"}]}}}</script>
+
+  <script>
+    const FALLBACK = JSON.parse(document.getElementById('fallbackData').textContent);
+    const STORAGE_KEY = 'pharma_exam_hub_v1';
+
+    let appState = {
+      catalog: null,
+      loadedSubjects: {},
+      activeCategory: 'Trang chủ',
+      searchQuery: '',
+      currentSubjectData: null,
+      builderMode: 'practice',
+      activeDiffs: new Set(['Dễ', 'Trung bình', 'Khó']),
+      quizQuestions: [],
+      quizIndex: 0,
+      userAnswers: {},
+      bookmarks: new Set(),
+      notes: {},
+      scores: {},
+      timerId: null,
+      secondsLeft: 0,
+      submitted: false
+    };
+
+    function loadSavedProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed.bookmarks) appState.bookmarks = new Set(parsed.bookmarks);
+        if (parsed.notes) appState.notes = parsed.notes;
+        if (parsed.scores) appState.scores = parsed.scores;
+      } catch (e) {}
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          bookmarks: Array.from(appState.bookmarks),
+          notes: appState.notes,
+          scores: appState.scores
+        }));
+      } catch (e) {}
+    }
+
+    async function fetchJsonSmart(path) {
+      if (window.location.protocol === 'file:') {
+        document.getElementById('offlineNotice').classList.remove('hidden');
+        if (path === 'data/catalog.json') return FALLBACK.catalog;
+        if (FALLBACK.subjects[path]) return FALLBACK.subjects[path];
+        throw new Error('Không tìm thấy dữ liệu ngoại tuyến: ' + path);
+      }
+      const res = await fetch(path, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.json();
+    }
+
+    async function init() {
+      loadSavedProgress();
+      try {
+        appState.catalog = await fetchJsonSmart('data/catalog.json');
+      } catch (err) {
+        document.getElementById('offlineNotice').classList.remove('hidden');
+        appState.catalog = FALLBACK.catalog;
+      }
+
+      // Preload subjects to show exact question counts & support mixed exams
+      for (const s of appState.catalog.subjects) {
+        try {
+          appState.loadedSubjects[s.id] = await fetchJsonSmart(s.file);
+        } catch (e) {
+          if (FALLBACK.subjects[s.file]) appState.loadedSubjects[s.id] = FALLBACK.subjects[s.file];
+        }
+      }
+
+      document.getElementById('topBarLeft').textContent = appState.catalog.topBarLeft || '';
+      document.getElementById('topBarRight').textContent = appState.catalog.topBarRight || '';
+      document.getElementById('siteTitle').textContent = appState.catalog.siteTitle || 'Pharma Exam Hub';
+      document.getElementById('siteSubtitle').textContent = appState.catalog.siteSubtitle || '';
+
+      renderCategories();
+      renderPortal();
+    }
+
+    function showView(viewId) {
+      ['portalView', 'builderView', 'quizView', 'resultView'].forEach(id => {
+        document.getElementById(id).classList.toggle('hidden', id !== viewId);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderCategories() {
+      const wrap = document.getElementById('categoryTabs');
+      wrap.innerHTML = '';
+      appState.catalog.categories.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.className = 'nav-tab' + (appState.activeCategory === cat ? ' active' : '');
+        btn.textContent = cat;
+        btn.onclick = () => {
+          appState.activeCategory = cat;
+          renderCategories();
+          renderPortal();
+          showView('portalView');
+        };
+        wrap.appendChild(btn);
+      });
+    }
+
+    function getFilteredSubjects() {
+      const q = appState.searchQuery.trim().toLowerCase();
+      return appState.catalog.subjects.filter(s => {
+        const matchCat = appState.activeCategory === 'Trang chủ' || s.category === appState.activeCategory;
+        if (!matchCat) return false;
+        if (!q) return true;
+        const data = appState.loadedSubjects[s.id];
+        const inMeta = (s.title + ' ' + s.summary + ' ' + s.category + ' ' + s.guideline).toLowerCase().includes(q);
+        const inQs = data ? data.questions.some(item => (item.question + ' ' + item.topic).toLowerCase().includes(q)) : false;
+        return inMeta || inQs;
+      });
+    }
+
+    function renderPortal() {
+      const list = getFilteredSubjects();
+      const totalAllQs = Object.values(appState.loadedSubjects).reduce((acc, s) => acc + (s?.questions?.length || 0), 0);
+      document.getElementById('mixedSummary').textContent =
+        `Đang có ${appState.catalog.subjects.length} học phần với tổng cộng ${totalAllQs} câu hỏi chuẩn giáo trình. Trộn đề linh hoạt theo chuyên đề & độ khó.`;
+
+      // Featured card (left)
+      const featured = list.find(s => s.featured) || list[0] || appState.catalog.subjects[0];
+      const fData = appState.loadedSubjects[featured.id];
+      const fCount = fData ? fData.questions.length : 0;
+      const fTopics = fData ? new Set(fData.questions.map(q => q.topic)).size : 0;
+      const fBest = appState.scores[featured.id] ? `${appState.scores[featured.id]}%` : 'Chưa thi';
+
+      document.getElementById('featuredCard').innerHTML = `
+        <div class="featured-banner" style="background: linear-gradient(135deg, #0B2C4A 0%, ${featured.accent || '#154B7A'} 100%);">
+          <div class="banner-top">
+            <span class="banner-journal">${featured.code} · ${featured.category}</span>
+            <span class="banner-guideline">${featured.guideline}</span>
+          </div>
+          <div style="font-size:12px; font-weight:700; letter-spacing:1px; opacity:0.85;">${featured.badge || 'HỌC PHẦN TIÊU ĐIỂM'}</div>
+          <div class="banner-stats">
+            <div class="stat-box"><div class="stat-label">Ngân hàng câu</div><div class="stat-val">${fCount} câu</div></div>
+            <div class="stat-box"><div class="stat-label">Chuyên đề</div><div class="stat-val">${fTopics} phần</div></div>
+            <div class="stat-box"><div class="stat-label">Điểm gần nhất</div><div class="stat-val">${fBest}</div></div>
+          </div>
+        </div>
+        <div class="featured-body">
+          <span class="tag-pill">${featured.category}</span>
+          <h1 class="featured-title">${featured.code}. ${featured.title}</h1>
+          <p class="featured-desc">${featured.summary}</p>
+          <div class="featured-actions">
+            <button class="btn btn-primary" onclick="openSubjectBuilder('${featured.id}')">Cấu hình đề & Luyện ngay →</button>
+            <button class="btn btn-outline" onclick="quickStartSubject('${featured.id}')">Làm nhanh toàn bộ (${fCount} câu)</button>
+          </div>
+        </div>
+      `;
+
+      // Right sidebar list
+      document.getElementById('sidebarTitle').textContent =
+        appState.activeCategory === 'Trang chủ' ? 'Học phần gần đây' : `Nhóm: ${appState.activeCategory}`;
+      document.getElementById('subjectCountLabel').textContent = `${list.length} học phần`;
+
+      const listEl = document.getElementById('subjectList');
+      listEl.innerHTML = '';
+      if (list.length === 0) {
+        listEl.innerHTML = `<div class="card" style="text-align:center; color:var(--muted);">Không tìm thấy học phần phù hợp với từ khóa.</div>`;
+        return;
+      }
+
+      list.forEach(s => {
+        const data = appState.loadedSubjects[s.id];
+        const qCount = data ? data.questions.length : 0;
+        const best = appState.scores[s.id];
+        const item = document.createElement('div');
+        item.className = 'subject-item';
+        item.onclick = () => openSubjectBuilder(s.id);
+        item.innerHTML = `
+          <div class="date-badge">
+            <div class="date-day">${s.dateDay}</div>
+            <div class="date-month">${s.dateMonth}</div>
+          </div>
+          <div>
+            <div class="subject-meta-row">
+              <span class="tag-pill">${s.category}</span>
+              <span style="color:var(--muted); font-size:14px;">↗</span>
+            </div>
+            <div class="subject-item-title">${s.code}: ${s.title}</div>
+            <div class="subject-item-foot">
+              <span>${qCount} câu · ${s.dateFull}</span>
+              ${best !== undefined ? `<span class="score-chip">Đạt ${best}%</span>` : ''}
+            </div>
+          </div>
+        `;
+        listEl.appendChild(item);
+      });
+    }
+
+    window.openSubjectBuilder = function(subjectId) {
+      const meta = appState.catalog.subjects.find(s => s.id === subjectId);
+      const data = appState.loadedSubjects[subjectId];
+      if (!data) return alert('Chưa tải được dữ liệu câu hỏi.');
+      openBuilderWithData({
+        id: subjectId,
+        title: data.title || meta.title,
+        category: data.category || meta.category,
+        source: data.source || meta.guideline,
+        desc: meta ? meta.summary : 'Tùy chỉnh số lượng câu hỏi theo từng chuyên đề và mức độ khó.',
+        questions: data.questions
+      });
+    };
+
+    window.quickStartSubject = function(subjectId) {
+      openSubjectBuilder(subjectId);
+      document.getElementById('btnLaunchQuiz').click();
+    };
+
+    function openMixedBuilder() {
+      const allQs = [];
+      appState.catalog.subjects.forEach(s => {
+        const d = appState.loadedSubjects[s.id];
+        if (!d) return;
+        d.questions.forEach(q => {
+          allQs.push({ ...q, topic: `${s.code}: ${s.title}` });
+        });
+      });
+      openBuilderWithData({
+        id: 'mixed-all',
+        title: 'Đề thi thử tổng hợp đa học phần',
+        category: 'Tổng hợp',
+        source: 'Gộp tất cả các học phần hiện có',
+        desc: 'Chọn số câu muốn bốc ngẫu nhiên từ mỗi môn học và lọc theo mức độ khó.',
+        questions: allQs
+      });
+    }
+
+    function openBuilderWithData(subjectData) {
+      appState.currentSubjectData = subjectData;
+      document.getElementById('builderCategory').textContent = subjectData.category;
+      document.getElementById('builderTitle').textContent = subjectData.title;
+      document.getElementById('builderDesc').textContent = subjectData.desc;
+      document.getElementById('builderSource').textContent = subjectData.source || '';
+
+      renderTopicAllocations();
+      showView('builderView');
+    }
+
+    function renderTopicAllocations() {
+      const qs = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty));
+      const counts = {};
+      qs.forEach(q => counts[q.topic] = (counts[q.topic] || 0) + 1);
+
+      const wrap = document.getElementById('topicAllocList');
+      wrap.innerHTML = '';
+      const topics = Object.keys(counts);
+      if (topics.length === 0) {
+        wrap.innerHTML = '<p style="color:var(--danger); font-size:13.5px;">Không có câu hỏi nào thuộc mức độ khó đã chọn.</p>';
+        document.getElementById('selectedTotalCount').textContent = '0';
+        return;
+      }
+
+      topics.forEach(t => {
+        const row = document.createElement('div');
+        row.className = 'topic-row';
+        row.innerHTML = `
+          <div>
+            <div style="font-weight:600; font-size:14px;">${t}</div>
+            <div style="font-size:12px; color:var(--muted);">Hiện có ${counts[t]} câu phù hợp</div>
+          </div>
+          <input type="number" class="topic-input" data-topic="${t.replace(/"/g, '&quot;')}" min="0" max="${counts[t]}" value="${counts[t]}" />
+        `;
+        wrap.appendChild(row);
+      });
+
+      wrap.querySelectorAll('.topic-input').forEach(inp => {
+        inp.addEventListener('input', updateSelectedTotal);
+      });
+      updateSelectedTotal();
+    }
+
+    function updateSelectedTotal() {
+      let total = 0;
+      document.querySelectorAll('.topic-input').forEach(inp => {
+        const max = parseInt(inp.max, 10);
+        let val = parseInt(inp.value || '0', 10);
+        if (val > max) { val = max; inp.value = max; }
+        if (val < 0) { val = 0; inp.value = 0; }
+        total += val;
+      });
+      document.getElementById('selectedTotalCount').textContent = total;
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function launchQuiz(customQuestions = null) {
+      clearInterval(appState.timerId);
+      let picked = [];
+
+      if (customQuestions) {
+        picked = customQuestions;
+      } else {
+        const eligible = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty));
+        const shuffleQ = document.getElementById('chkShuffleQ').checked;
+        const shuffleOpt = document.getElementById('chkShuffleOpt').checked;
+
+        document.querySelectorAll('.topic-input').forEach(inp => {
+          const topic = inp.dataset.topic;
+          const need = parseInt(inp.value || '0', 10);
+          if (need <= 0) return;
+          let pool = eligible.filter(q => q.topic === topic);
+          if (shuffleQ) pool = shuffle(pool);
+          picked.push(...pool.slice(0, need));
+        });
+
+        if (picked.length === 0) return alert('Vui lòng chọn ít nhất 1 câu hỏi.');
+        if (shuffleQ) picked = shuffle(picked);
+
+        picked = picked.map(q => {
+          const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+          const finalOpts = shuffleOpt ? shuffle(indexed) : indexed;
+          return {
+            ...q,
+            options: finalOpts.map(o => o.text),
+            answer: finalOpts.findIndex(o => o.isCorrect)
+          };
+        });
+      }
+
+      appState.quizQuestions = picked;
+      appState.quizIndex = 0;
+      appState.userAnswers = {};
+      appState.submitted = false;
+
+      document.getElementById('quizHeaderTitle').textContent = appState.currentSubjectData.title;
+      const timerEl = document.getElementById('quizTimer');
+
+      if (appState.builderMode === 'exam') {
+        const mins = Math.max(1, parseInt(document.getElementById('examMinutes').value || '15', 10));
+        appState.secondsLeft = mins * 60;
+        timerEl.classList.remove('hidden');
+        updateTimerDisplay();
+        appState.timerId = setInterval(() => {
+          appState.secondsLeft--;
+          updateTimerDisplay();
+          if (appState.secondsLeft <= 0) {
+            clearInterval(appState.timerId);
+            submitQuiz();
+          }
+        }, 1000);
+      } else {
+        timerEl.classList.add('hidden');
+      }
+
+      renderQuizQuestion();
+      showView('quizView');
+    }
+
+    function updateTimerDisplay() {
+      const m = String(Math.floor(appState.secondsLeft / 60)).padStart(2, '0');
+      const s = String(appState.secondsLeft % 60).padStart(2, '0');
+      document.getElementById('quizTimer').textContent = `⏱ ${m}:${s}`;
+    }
+
+    function renderQuizQuestion() {
+      const q = appState.quizQuestions[appState.quizIndex];
+      const total = appState.quizQuestions.length;
+      const chosen = appState.userAnswers[q.id];
+      const showFeedback = (appState.builderMode === 'practice' && chosen !== undefined) || appState.submitted;
+
+      document.getElementById('qTopicTag').textContent = q.topic;
+      const dBadge = document.getElementById('qDiffBadge');
+      dBadge.textContent = q.difficulty;
+      dBadge.className = 'diff-badge ' + (q.difficulty === 'Dễ' ? 'diff-De' : q.difficulty === 'Khó' ? 'diff-Kho' : 'diff-TB');
+      document.getElementById('qCounter').textContent = `Câu ${appState.quizIndex + 1} / ${total}`;
+      document.getElementById('qText').textContent = q.question;
+
+      const bmBtn = document.getElementById('btnBookmark');
+      const isBm = appState.bookmarks.has(q.id);
+      bmBtn.textContent = isBm ? '★ Đã đánh dấu' : '☆ Đánh dấu';
+
+      const optWrap = document.getElementById('optionsContainer');
+      optWrap.innerHTML = '';
+      const keys = ['A', 'B', 'C', 'D'];
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        if (showFeedback) {
+          if (idx === q.answer) btn.classList.add('correct');
+          else if (idx === chosen) btn.classList.add('wrong');
+          btn.disabled = true;
+        } else if (idx === chosen) {
+          btn.classList.add('selected');
+        }
+        btn.innerHTML = `<span class="option-key">${keys[idx]}</span><span>${opt}</span>`;
+        btn.onclick = () => selectOption(idx);
+        optWrap.appendChild(btn);
+      });
+
+      const expBox = document.getElementById('explainBox');
+      if (showFeedback) {
+        expBox.classList.remove('hidden');
+        document.getElementById('explainText').textContent = q.explanation || 'Chưa có giải thích chi tiết.';
+        document.getElementById('explainPage').textContent = q.page ? `Nguồn tham khảo: ${q.page}` : '';
+      } else {
+        expBox.classList.add('hidden');
+      }
+
+      const noteEl = document.getElementById('noteInput');
+      noteEl.value = appState.notes[q.id] || '';
+      noteEl.oninput = () => {
+        appState.notes[q.id] = noteEl.value;
+        saveProgress();
+      };
+
+      document.getElementById('btnPrevQ').disabled = appState.quizIndex === 0;
+      document.getElementById('btnNextQ').textContent = appState.quizIndex === total - 1 ? 'Hoàn thành ✓' : 'Câu tiếp →';
+
+      const answeredCount = Object.keys(appState.userAnswers).length;
+      document.getElementById('answeredCounter').textContent = `${answeredCount}/${total} câu`;
+      document.getElementById('quizProgressFill').style.width = `${(answeredCount / total) * 100}%`;
+
+      renderPalette();
+    }
+
+    function selectOption(idx) {
+      const q = appState.quizQuestions[appState.quizIndex];
+      if (appState.submitted) return;
+      if (appState.builderMode === 'practice' && appState.userAnswers[q.id] !== undefined) return;
+      appState.userAnswers[q.id] = idx;
+      renderQuizQuestion();
+    }
+
+    function renderPalette() {
+      const grid = document.getElementById('paletteGrid');
+      grid.innerHTML = '';
+      appState.quizQuestions.forEach((q, i) => {
+        const b = document.createElement('button');
+        b.className = 'pal-btn';
+        if (i === appState.quizIndex) b.classList.add('current');
+        if (appState.bookmarks.has(q.id)) b.classList.add('marked');
+        const ans = appState.userAnswers[q.id];
+        if (ans !== undefined) {
+          if (appState.builderMode === 'practice' || appState.submitted) {
+            b.classList.add(ans === q.answer ? 'ok' : 'bad');
+          } else {
+            b.classList.add('answered');
+          }
+        }
+        b.textContent = i + 1;
+        b.onclick = () => {
+          appState.quizIndex = i;
+          renderQuizQuestion();
+        };
+        grid.appendChild(b);
+      });
+    }
+
+    function submitQuiz() {
+      clearInterval(appState.timerId);
+      appState.submitted = true;
+      const total = appState.quizQuestions.length;
+      let correct = 0;
+      const wrongQs = [];
+
+      appState.quizQuestions.forEach(q => {
+        if (appState.userAnswers[q.id] === q.answer) correct++;
+        else wrongQs.push(q);
+      });
+
+      const pct = Math.round((correct / total) * 100);
+      if (appState.currentSubjectData && appState.currentSubjectData.id) {
+        appState.scores[appState.currentSubjectData.id] = pct;
+        saveProgress();
+      }
+
+      document.getElementById('resTitle').textContent = appState.currentSubjectData.title;
+      document.getElementById('resSub').textContent = `Hoàn thành ${total} câu hỏi (${appState.builderMode === 'exam' ? 'Chế độ Thi thử' : 'Chế độ Luyện tập'})`;
+      document.getElementById('resScore').textContent = `${pct}%`;
+      document.getElementById('resCorrect').textContent = `${correct}/${total}`;
+      document.getElementById('resWrong').textContent = wrongQs.length;
+
+      const retryBtn = document.getElementById('btnRetryWrong');
+      retryBtn.classList.toggle('hidden', wrongQs.length === 0);
+      retryBtn.onclick = () => {
+        appState.builderMode = 'practice';
+        launchQuiz(wrongQs);
+      };
+
+      const rev = document.getElementById('reviewList');
+      rev.innerHTML = '<p class="section-label">Xem lại chi tiết từng câu</p>';
+      const keys = ['A', 'B', 'C', 'D'];
+      appState.quizQuestions.forEach((q, idx) => {
+        const ua = appState.userAnswers[q.id];
+        const ok = ua === q.answer;
+        const box = document.createElement('div');
+        box.style.cssText = `border:1px solid ${ok ? '#BBF7D0' : '#FECACA'}; background:${ok ? '#F0FDF4' : '#FEF2F2'}; border-radius:10px; padding:14px 16px; margin-bottom:12px; font-size:14px;`;
+        box.innerHTML = `
+          <div style="font-weight:700; margin-bottom:6px;">Câu ${idx + 1} (${q.topic} · ${q.difficulty}): ${q.question}</div>
+          <div>Bạn chọn: <strong>${ua !== undefined ? keys[ua] + '. ' + q.options[ua] : 'Chưa trả lời'}</strong></div>
+          <div>Đáp án đúng: <strong style="color:#15803D;">${keys[q.answer]}. ${q.options[q.answer]}</strong></div>
+          <div style="margin-top:6px; color:#374151;"><em>Giải thích:</em> ${q.explanation || ''} ${q.page ? `(${q.page})` : ''}</div>
+        `;
+        rev.appendChild(box);
+      });
+
+      showView('resultView');
+    }
+
+    // Event bindings
+    document.getElementById('searchInput').addEventListener('input', e => {
+      appState.searchQuery = e.target.value;
+      renderPortal();
+    });
+    document.getElementById('brandHome').onclick = e => {
+      e.preventDefault();
+      clearInterval(appState.timerId);
+      appState.activeCategory = 'Trang chủ';
+      renderCategories();
+      renderPortal();
+      showView('portalView');
+    };
+    document.getElementById('btnQuickMixed').onclick = openMixedBuilder;
+    document.getElementById('btnStartMixedBuilder').onclick = openMixedBuilder;
+    document.getElementById('btnBackFromBuilder').onclick = () => { renderPortal(); showView('portalView'); };
+    document.getElementById('btnBackHomeFromRes').onclick = () => { renderPortal(); showView('portalView'); };
+    document.getElementById('btnExitQuiz').onclick = () => {
+      clearInterval(appState.timerId);
+      showView('builderView');
+    };
+
+    document.querySelectorAll('#diffChips .filter-chip').forEach(btn => {
+      btn.onclick = () => {
+        const d = btn.dataset.diff;
+        if (appState.activeDiffs.has(d)) {
+          if (appState.activeDiffs.size === 1) return;
+          appState.activeDiffs.delete(d);
+          btn.classList.remove('active');
+        } else {
+          appState.activeDiffs.add(d);
+          btn.classList.add('active');
+        }
+        renderTopicAllocations();
+      };
+    });
+
+    document.querySelectorAll('#modeChips .filter-chip').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('#modeChips .filter-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        appState.builderMode = btn.dataset.mode;
+        document.getElementById('timerConfigRow').classList.toggle('hidden', appState.builderMode !== 'exam');
+      };
+    });
+
+    document.getElementById('btnSelectAllTopics').onclick = () => {
+      document.querySelectorAll('.topic-input').forEach(inp => inp.value = inp.max);
+      updateSelectedTotal();
+    };
+    document.getElementById('btnLaunchQuiz').onclick = () => launchQuiz();
+    document.getElementById('btnSubmitQuiz').onclick = submitQuiz;
+
+    document.getElementById('btnPrevQ').onclick = () => {
+      if (appState.quizIndex > 0) { appState.quizIndex--; renderQuizQuestion(); }
+    };
+    document.getElementById('btnNextQ').onclick = () => {
+      if (appState.quizIndex < appState.quizQuestions.length - 1) {
+        appState.quizIndex++;
+        renderQuizQuestion();
+      } else {
+        submitQuiz();
+      }
+    };
+    document.getElementById('btnBookmark').onclick = () => {
+      const q = appState.quizQuestions[appState.quizIndex];
+      if (appState.bookmarks.has(q.id)) appState.bookmarks.delete(q.id);
+      else appState.bookmarks.add(q.id);
+      saveProgress();
+      renderQuizQuestion();
+    };
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', e => {
+      if (document.getElementById('quizView').classList.contains('hidden')) return;
+      if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+      const k = e.key.toLowerCase();
+      if (k === 'a' || k === '1') selectOption(0);
+      else if (k === 'b' || k === '2') selectOption(1);
+      else if (k === 'c' || k === '3') selectOption(2);
+      else if (k === 'd' || k === '4') selectOption(3);
+      else if (e.key === 'ArrowRight') document.getElementById('btnNextQ').click();
+      else if (e.key === 'ArrowLeft') document.getElementById('btnPrevQ').click();
+    });
+
+    // Import modal
+    const modal = document.getElementById('importModal');
+    document.getElementById('btnOpenImport').onclick = () => modal.classList.remove('hidden');
+    document.getElementById('btnCloseImport').onclick = () => modal.classList.add('hidden');
+    document.getElementById('importFileInput').onchange = e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => document.getElementById('importJsonText').value = ev.target.result;
+      reader.readAsText(file, 'utf-8');
+    };
+    document.getElementById('btnConfirmImport').onclick = () => {
+      try {
+        const parsed = JSON.parse(document.getElementById('importJsonText').value);
+        const qs = Array.isArray(parsed) ? parsed : parsed.questions;
+        if (!Array.isArray(qs) || qs.length === 0) throw new Error('Thiếu mảng questions');
+        modal.classList.add('hidden');
+        openBuilderWithData({
+          id: parsed.id || 'custom-' + Date.now(),
+          title: parsed.title || 'Bộ đề nhập từ JSON',
+          category: parsed.category || 'Tự nhập',
+          source: parsed.source || 'Tệp JSON cá nhân',
+          desc: 'Bộ đề được nạp tạm thời để ôn luyện ngay.',
+          questions: qs.map((q, i) => ({
+            id: q.id || 'c-' + i,
+            topic: q.topic || 'Tổng hợp',
+            difficulty: q.difficulty || 'Trung bình',
+            question: q.question,
+            options: q.options,
+            answer: q.answer,
+            explanation: q.explanation || '',
+            page: q.page || ''
+          }))
+        });
+      } catch (err) {
+        alert('JSON chưa đúng định dạng: ' + err.message);
+      }
+    };
+
+    init();
+  </script>
+
+  <!-- Firebase Authentication & Single-Session Lock -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyB9c1kN6dyyeoG1HcZpXyCjad7t5cl6xAw",
+      authDomain: "dls-va-dieu-tri-yds-2026.firebaseapp.com",
+      projectId: "dls-va-dieu-tri-yds-2026",
+      storageBucket: "dls-va-dieu-tri-yds-2026.firebasestorage.app",
+      messagingSenderId: "227414619169",
+      appId: "1:227414619169:web:2791d05794ac2078a0df60"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    const authOverlay = document.getElementById('authOverlay');
+    const loginForm = document.getElementById('loginForm');
+    const authErrorBox = document.getElementById('authErrorBox');
+    const authNoticeBox = document.getElementById('authNoticeBox');
+    const btnLoginSubmit = document.getElementById('btnLoginSubmit');
+    const userSessionPill = document.getElementById('userSessionPill');
+    const userEmailLabel = document.getElementById('userEmailLabel');
+    const btnLogout = document.getElementById('btnLogout');
+
+    const SESSION_STORAGE_KEY = 'pharma_active_session_id';
+    let unsubSession = null;
+
+    function getOrCreateLocalSessionId() {
+      let sid = sessionStorage.getItem(SESSION_STORAGE_KEY);
+      if (!sid) {
+        sid = 'sess_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+        sessionStorage.setItem(SESSION_STORAGE_KEY, sid);
+      }
+      return sid;
+    }
+
+    function showAuthError(msg) {
+      authErrorBox.textContent = msg;
+      authErrorBox.classList.remove('hidden');
+    }
+
+    function clearAuthMessages() {
+      authErrorBox.classList.add('hidden');
+      authNoticeBox.classList.add('hidden');
+    }
+
+    async function registerAndWatchSession(user) {
+      if (unsubSession) { unsubSession(); unsubSession = null; }
+      const localSid = getOrCreateLocalSessionId();
+      const sessionRef = doc(db, 'sessions', user.uid);
+
+      try {
+        await setDoc(sessionRef, {
+          sessionId: localSid,
+          email: user.email || '',
+          updatedAt: serverTimestamp()
+        }, { merge: true });
+
+        unsubSession = onSnapshot(sessionRef, (snap) => {
+          if (!snap.exists()) return;
+          const data = snap.data();
+          if (data.sessionId && data.sessionId !== localSid) {
+            if (unsubSession) { unsubSession(); unsubSession = null; }
+            sessionStorage.removeItem(SESSION_STORAGE_KEY);
+            authNoticeBox.textContent = 'Tài khoản này vừa được đăng nhập trên thiết bị khác. Phiên hiện tại đã tự động đăng xuất.';
+            authNoticeBox.classList.remove('hidden');
+            signOut(auth);
+          }
+        }, (err) => {
+          console.warn('Firestore session watch skipped:', err.message);
+        });
+      } catch (err) {
+        console.warn('Firestore session lock skipped (check Firestore Rules):', err.message);
+      }
+    }
+
+    loginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      clearAuthMessages();
+      const email = document.getElementById('loginEmail').value.trim();
+      const password = document.getElementById('loginPassword').value;
+
+      btnLoginSubmit.disabled = true;
+      btnLoginSubmit.textContent = 'Đang xác thực...';
+
+      // Create fresh sessionId on explicit login
+      const freshSid = 'sess_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+      sessionStorage.setItem(SESSION_STORAGE_KEY, freshSid);
+
+      try {
+        await signInWithEmailAndPassword(auth, email, password);
+      } catch (err) {
+        let msg = 'Đăng nhập thất bại. Vui lòng kiểm tra lại thông tin.';
+        if (err.code === 'auth/invalid-credential' || err.code === 'auth/wrong-password' || err.code === 'auth/user-not-found') {
+          msg = 'Sai email hoặc mật khẩu. Vui lòng thử lại.';
+        } else if (err.code === 'auth/user-disabled') {
+          msg = 'Tài khoản này đã bị quản trị viên khóa.';
+        } else if (err.code === 'auth/too-many-requests') {
+          msg = 'Thử đăng nhập quá nhiều lần. Vui lòng đợi ít phút.';
+        } else if (err.code === 'auth/unauthorized-domain') {
+          msg = 'Tên miền chưa được cấp quyền trong Firebase Authorized domains.';
+        }
+        showAuthError(msg);
+      } finally {
+        btnLoginSubmit.disabled = false;
+        btnLoginSubmit.textContent = 'Đăng nhập vào hệ thống →';
+      }
+    });
+
+    btnLogout.addEventListener('click', async () => {
+      if (unsubSession) { unsubSession(); unsubSession = null; }
+      sessionStorage.removeItem(SESSION_STORAGE_KEY);
+      await signOut(auth);
+    });
+
+    onAuthStateChanged(auth, async (user) => {
+      if (user) {
+        authOverlay.classList.add('hidden');
+        userEmailLabel.textContent = user.email || 'Học viên';
+        userSessionPill.classList.remove('hidden');
+        await registerAndWatchSession(user);
+      } else {
+        if (unsubSession) { unsubSession(); unsubSession = null; }
+        userSessionPill.classList.add('hidden');
+        authOverlay.classList.remove('hidden');
+      }
+    });
+  </script>
+
+</body>
+</html>

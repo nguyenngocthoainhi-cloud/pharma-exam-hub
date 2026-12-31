@@ -1,0 +1,1508 @@
+{
+  "id": "bn-03-tre-em",
+  "title": "Bài 3. Sử dụng thuốc trong điều trị bệnh lây nhiễm ở trẻ em",
+  "category": "Bệnh lây nhiễm trẻ em",
+  "source": "TS. Nguyễn Quốc Hòa – Sử dụng thuốc trong điều trị bệnh lây nhiễm ở trẻ em (11/2024)",
+  "questions": [
+    {
+      "id": "te-001",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Theo bài giảng Bệnh lây nhiễm ở trẻ em, bệnh nhiễm là nguyên nhân tử vong hàng đầu ở nhóm tuổi nào trên thế giới?",
+      "options": [
+        "Đa số ở trẻ dưới 5 tuổi",
+        "Chủ yếu ở thanh thiếu niên 15–24 tuổi",
+        "Chỉ gặp ở người cao tuổi trên 65 tuổi",
+        "Chủ yếu ở nhóm tuổi 5–14 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 5 nêu rõ: bệnh nhiễm là nguyên nhân tử vong ở đa số trẻ dưới 5 tuổi và là gánh nặng bệnh tật lớn cho các nước thu nhập thấp.",
+      "page": "Slide 5"
+    },
+    {
+      "id": "te-002",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Theo Luật số 03/2007/QH12 được trích dẫn trong bài giảng, bệnh Sốt xuất huyết và Bệnh tay–chân–miệng được xếp vào nhóm bệnh truyền nhiễm nào?",
+      "options": [
+        "Nhóm A (rất nguy hiểm, phát tán rộng, tử vong cao)",
+        "Nhóm B (nguy hiểm, có khả năng lây nhanh và gây tử vong)",
+        "Nhóm C (ít nguy hiểm, khả năng lây truyền không nhanh)",
+        "Không thuộc danh mục phân loại"
+      ],
+      "answer": 1,
+      "explanation": "Slide 6: Nhóm A (bại liệt, tả...); Nhóm B (SXH, TCM...); Nhóm C (lậu, giun sán...).",
+      "page": "Slide 6"
+    },
+    {
+      "id": "te-003",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Virus Dengue gây bệnh sốt xuất huyết thuộc họ và chi nào?",
+      "options": [
+        "Họ Picornaviridae, chi Enterovirus",
+        "Họ Flaviviridae, chi Flavivirus (Orthoflavivirus)",
+        "Họ Pneumoviridae, chi Orthopneumovirus",
+        "Họ Coronaviridae, chi Betacoronavirus"
+      ],
+      "answer": 1,
+      "explanation": "Slide 14: DENV là virus RNA sợi đơn (+), thuộc họ Flaviviridae, chi Flavivirus (Orthoflavivirus).",
+      "page": "Slide 14"
+    },
+    {
+      "id": "te-004",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Trong 4 type huyết thanh của virus Dengue (DENV-1, DENV-2, DENV-3, DENV-4), type nào có liên quan mật thiết nhất đến tình trạng nghiêm trọng (xuất huyết) của bệnh?",
+      "options": [
+        "DENV-1",
+        "DENV-2",
+        "DENV-3",
+        "DENV-4"
+      ],
+      "answer": 1,
+      "explanation": "Slide 10 và 20: DENV gồm 4 loại chính (một người có thể mắc 4 lần), trong đó DENV-2 (và kiểu gen Châu Á) liên quan đến tình trạng bệnh nghiêm trọng/xuất huyết.",
+      "page": "Slide 10, 20"
+    },
+    {
+      "id": "te-005",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Đợt cao điểm dịch Sốt xuất huyết tại Việt Nam thường rơi vào khoảng thời gian nào trong năm?",
+      "options": [
+        "Tháng 1 – Tháng 3",
+        "Tháng 6 – Tháng 10",
+        "Tháng 11 – Tháng 12",
+        "Tháng 2 – Tháng 4"
+      ],
+      "answer": 1,
+      "explanation": "Slide 12: Đợt cao điểm SXH tại Việt Nam từ tháng 6 đến tháng 10, ảnh hưởng cả trẻ em và người lớn.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "te-006",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Diễn tiến lâm sàng của bệnh Sốt xuất huyết Dengue gồm 3 pha theo đúng thứ tự là:",
+      "options": [
+        "Pha ủ bệnh → Pha sốt → Pha hồi phục",
+        "Pha sốt → Pha nguy hiểm (thường ngày 3–7) → Pha hồi phục",
+        "Pha khởi phát → Pha toàn phát → Pha tái phát",
+        "Pha thoát dịch → Pha sốt → Pha hồi phục"
+      ],
+      "answer": 1,
+      "explanation": "Slide 15: Diễn tiến SXH gồm 3 pha: Pha sốt (sốt cao đột ngột), Pha nguy hiểm (ngày 3–7, khi hết sốt, nguy cơ thoát dịch/xuất huyết/sốc), Pha hồi phục (tái hấp thu dịch, có thể có ban).",
+      "page": "Slide 15"
+    },
+    {
+      "id": "te-007",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Hướng dẫn chẩn đoán, điều trị Sốt xuất huyết Dengue của Bộ Y tế Việt Nam được ban hành kèm theo Quyết định nào?",
+      "options": [
+        "Quyết định 2760/QĐ-BYT ngày 4/7/2023",
+        "Quyết định 2554/QĐ-BYT ngày 19/7/2011",
+        "Quyết định 2671/QĐ-BYT ngày 26/6/2023",
+        "Quyết định 1327/QĐ-BYT ngày 18/4/2014"
+      ],
+      "answer": 0,
+      "explanation": "Slide 25: Quyết định 2760/QĐ-BYT ngày 4/7/2023 về Hướng dẫn chẩn đoán, điều trị Sốt xuất huyết Dengue.",
+      "page": "Slide 25"
+    },
+    {
+      "id": "te-008",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Thuốc hạ sốt được lựa chọn trong điều trị ngoại trú Sốt xuất huyết Dengue là gì?",
+      "options": [
+        "Ibuprofen",
+        "Paracetamol (không dùng NSAID)",
+        "Aspirin",
+        "Diclofenac"
+      ],
+      "answer": 1,
+      "explanation": "Slide 26: Điều trị ngoại trú SXH dùng paracetamol để hạ sốt, không dùng NSAID (như ibuprofen, aspirin) do nguy cơ xuất huyết.",
+      "page": "Slide 26"
+    },
+    {
+      "id": "te-009",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Vaccine phòng Sốt xuất huyết Dengue đã được cấp phép tại Việt Nam (TAK-003, tên thương mại Qdenga®) có chỉ định độ tuổi và lịch tiêm như thế nào?",
+      "options": [
+        "Cho trẻ từ 4 tuổi trở lên; tiêm dưới da (SC) 2 liều cách nhau 3 tháng (0 và 3 tháng)",
+        "Cho trẻ sơ sinh từ 0 tháng tuổi; uống 3 liều",
+        "Chỉ cho người lớn trên 18 tuổi; tiêm bắp 1 liều duy nhất",
+        "Cho trẻ từ 9 tháng tuổi; tiêm 3 liều (0, 6, 12 tháng)"
+      ],
+      "answer": 0,
+      "explanation": "Slide 34: TAK-003 (Qdenga®) được Việt Nam cấp phép cho trẻ từ 4 tuổi trở lên, tiêm dưới da (SC) 2 liều (tháng 0 và tháng 3).",
+      "page": "Slide 34"
+    },
+    {
+      "id": "te-010",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Dễ",
+      "question": "Trong chẩn đoán Sốt xuất huyết Dengue, ngưỡng tiểu cầu giảm đặc trưng được nêu trong bài giảng là bao nhiêu?",
+      "options": [
+        "< 250.000/mm³",
+        "< 150.000/mm³",
+        "< 100.000/mm³",
+        "< 50.000/mm³"
+      ],
+      "answer": 2,
+      "explanation": "Slide 22: Sốt xuất huyết Dengue có đặc điểm thoát huyết tương (cô đặc máu), tràn dịch màng phổi/cổ trướng, giảm tiểu cầu < 100.000/mm³.",
+      "page": "Slide 22"
+    },
+    {
+      "id": "te-011",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Trong sinh lý bệnh Sốt xuất huyết Dengue, hiện tượng 'tăng cường nhiễm virus phụ thuộc kháng thể' (ADE) xảy ra với kháng thể kháng protein E trong điều kiện nào?",
+      "options": [
+        "Khi số lượng kháng thể kháng protein E rất nhiều giúp trung hòa hoàn toàn virus",
+        "Khi số lượng kháng thể kháng protein E ít (không đủ trung hòa), làm tăng sự xâm nhập của virion vào tế bào qua thụ thể Fc, khiến bệnh nặng hơn",
+        "Chỉ xảy ra ở lần nhiễm virus Dengue đầu tiên",
+        "Do kháng thể kháng NS1 ngăn virus gắn vào tế bào gan"
+      ],
+      "answer": 1,
+      "explanation": "Slide 18: Kháng thể của protein E khi số lượng nhiều sẽ trung hòa và loại bỏ virus; nhưng khi số lượng ít sẽ giúp virus xâm nhập tế bào nhanh hơn qua thụ thể Fc, làm bệnh nặng hơn.",
+      "page": "Slide 18"
+    },
+    {
+      "id": "te-012",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế chính gây hiện tượng 'thoát huyết tương' và 'giảm tiểu cầu' trong Sốt xuất huyết Dengue là gì?",
+      "options": [
+        "Thoát huyết tương do NS1 gắn lên tế bào nội mạc + chất gây viêm (TNF-alpha, IL) làm tăng tính thấm thành mạch; Giảm tiểu cầu do DENV ức chế tủy xương + phức hợp KN–KT phá hủy tiểu cầu",
+        "Thoát huyết tương do suy tim trái; Giảm tiểu cầu do thiếu vitamin K",
+        "Thoát huyết tương do uống quá nhiều nước; Giảm tiểu cầu do dùng paracetamol",
+        "Cả hai đều chỉ do virus trực tiếp làm vỡ hồng cầu"
+      ],
+      "answer": 0,
+      "explanation": "Slide 21 giải thích rõ 4 cơ chế: Thoát huyết tương (NS1 + TNF-alpha, IL tăng tính thấm thành mạch) → cô đặc máu; Giảm tiểu cầu (ức chế tủy xương + phá hủy qua phức hợp KN–KT); Tổn thương gan (tấn công TB gan và Kupffer).",
+      "page": "Slide 21"
+    },
+    {
+      "id": "te-013",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng chẩn đoán phân biệt Dengue, Chikungunya và Zika (CDC), dấu hiệu nào đặc trưng nổi bật giúp phân biệt Dengue với Chikungunya và Zika?",
+      "options": [
+        "Viêm kết mạc (Conjunctivitis) rất rõ và viêm khớp sáng sớm kéo dài",
+        "Xuất huyết (Hemorrhage ++) và Sốc (Shock +) chỉ đặc trưng cho Dengue, trong khi không có viêm kết mạc hay viêm khớp mạn",
+        "Phát ban (Rash +++) là triệu chứng duy nhất của Dengue",
+        "Dengue không bao giờ gây sốt cao hay đau cơ"
+      ],
+      "answer": 1,
+      "explanation": "Slide 23 (bảng CDC): Dengue nổi bật với Sốt (+++), Đau cơ (++), Đau đầu (++), Xuất huyết (++) và Sốc (+); trong khi Chikungunya nổi bật với Đau khớp/Viêm khớp (+++) và Zika nổi bật với Phát ban (+++) và Viêm kết mạc (++).",
+      "page": "Slide 23"
+    },
+    {
+      "id": "te-014",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Theo phân độ nặng Sốt xuất huyết của WHO (Slide 24), sự khác biệt giữa SXH độ 1, độ 2, độ 3 và độ 4 là gì?",
+      "options": [
+        "Độ 1: dấu dây thắt (+) + thoát huyết tương; Độ 2: thêm chảy máu tự phát; Độ 3: thêm HA kẹp/hạ HA; Độ 4: sốc nặng không đo được mạch và HA",
+        "Độ 1: sốt nhẹ; Độ 2: sốt cao; Độ 3: tiểu cầu < 100.000; Độ 4: có phát ban",
+        "Độ 1 và 2 là ngoại trú; Độ 3 là có chảy máu cam; Độ 4 là có đau bụng",
+        "Độ 1: không triệu chứng; Độ 2: có sốt; Độ 3: có tràn dịch màng phổi; Độ 4: có tăng men gan"
+      ],
+      "answer": 0,
+      "explanation": "Slide 24: Độ 1 (sốt, dấu dây thắt +, bằng chứng thoát huyết tương); Độ 2 (Độ 1 + chảy máu tự phát); Độ 3 (Độ 1/2 + HA kẹp hoặc hạ HA); Độ 4 (Độ 3 + sốc nặng không đo được mạch, HA).",
+      "page": "Slide 24"
+    },
+    {
+      "id": "te-015",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị nội trú SXH độ 1 hoặc độ 2 (khi không thể uống/uống không đủ), mục tiêu lượng nước tiểu và loại dịch truyền khởi đầu là gì?",
+      "options": [
+        "Mục tiêu nước tiểu 0,5–1 mL/kg/giờ; truyền dung dịch tinh thể đẳng trương (Ringer lactat, Ringer acetat hoặc NaCl 0,9%)",
+        "Mục tiêu nước tiểu > 5 mL/kg/giờ; truyền ngay dung dịch cao phân tử Dextran-40 10%",
+        "Mục tiêu nước tiểu 0,1 mL/kg/giờ; truyền Glucose 10%",
+        "Truyền máu toàn phần ngay từ đầu cho mọi ca độ 1–2"
+      ],
+      "answer": 0,
+      "explanation": "Slide 30: SXH độ 1–2 có mục tiêu nước tiểu 0,5–1 mL/kg/giờ; nếu không uống đủ thì truyền dung dịch tinh thể đẳng trương (RL, RA, NaCl 0,9%) 1–7 mL/kg/giờ ở trẻ (25–250 mL/giờ ở người lớn).",
+      "page": "Slide 30"
+    },
+    {
+      "id": "te-016",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Trong xử trí SXH độ 3 hoặc độ 4, ý nghĩa của việc kiểm tra Hematocrit (Hct) sau truyền dịch tinh thể để quyết định bước tiếp theo là gì?",
+      "options": [
+        "Nếu Hct tăng: truyền dung dịch cao phân tử (Dextran-40 10%); Nếu Hct không đổi hoặc giảm (nhưng lâm sàng vẫn sốc): nghi xuất huyết nặng → truyền máu toàn phần",
+        "Nếu Hct tăng: truyền máu toàn phần; Nếu Hct giảm: truyền Dextran-40 10%",
+        "Nếu Hct tăng: ngừng truyền dịch ngay lập tức",
+        "Hct không có giá trị trong việc chọn loại dịch truyền"
+      ],
+      "answer": 0,
+      "explanation": "Slide 31–33: Hct tăng cho thấy tiếp tục thoát huyết tương/cô đặc máu → truyền cao phân tử (Dextran-40 10%: 10 mL/kg/giờ ở trẻ hoặc 500 mL/giờ ở người lớn); Hct không đổi/giảm kèm giảm thể tích nội mạch gợi ý xuất huyết nặng → truyền máu toàn phần/hồng cầu lắng.",
+      "page": "Slide 31–33"
+    },
+    {
+      "id": "te-017",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Trong xử trí xuất huyết ở bệnh nhân SXH nội trú, khi nào cân nhắc truyền tiểu cầu và khi nào cân nhắc tiêm Vitamin K?",
+      "options": [
+        "Truyền tiểu cầu khi PLT < 10.000/mm³ và đang chảy máu; Tiêm Vitamin K khi suy gan nặng hoặc PT kéo dài",
+        "Truyền tiểu cầu thường quy cho mọi bệnh nhân có PLT < 100.000/mm³ dù không chảy máu",
+        "Tiêm Vitamin K cho tất cả bệnh nhân SXH ngay từ ngày đầu tiên",
+        "Chỉ truyền tiểu cầu khi Hct > 50%"
+      ],
+      "answer": 0,
+      "explanation": "Slide 33: Cân nhắc truyền tiểu cầu khi PLT < 10.000/mm³ và đang chảy máu; cân nhắc tiêm vitamin K khi suy gan nặng hoặc PT kéo dài.",
+      "page": "Slide 33"
+    },
+    {
+      "id": "te-018",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Theo bảng đánh giá nguy cơ sốc trong SXH (Slide 29), đặc điểm huyết áp và tưới máu da của bệnh nhân SỐC (SXH độ 3) là gì?",
+      "options": [
+        "HATT bình thường nhưng HATTr tăng (HA kẹp) hoặc hạ HA tư thế; tưới máu da kéo dài (> 2 giây); chi mát; mạch ngoại vi yếu, mỏng",
+        "Huyết áp hoàn toàn bình thường và tưới máu da ≤ 2 giây",
+        "Không đo được huyết áp và chi ấm hồng",
+        "Nhịp tim chậm nặng và thở Kussmaul"
+      ],
+      "answer": 0,
+      "explanation": "Slide 29: SXH độ 3 (sốc) có tim nhanh, HATT bình thường nhưng HATTr tăng (HA kẹp)/hạ HA tư thế, thở nhanh, nước tiểu giảm, tưới máu da > 2 giây, chi mát, mạch ngoại vi yếu mỏng.",
+      "page": "Slide 29"
+    },
+    {
+      "id": "te-019",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Yếu tố nào sau đây được bài giảng liệt kê là yếu tố làm GIẢM nguy cơ trở nặng (xuất huyết) của bệnh Sốt xuất huyết Dengue?",
+      "options": [
+        "Nhiễm DENV-2 và từng bị sốt dengue trước đây",
+        "Người lớn, suy dinh dưỡng, chủng tộc da đen",
+        "Trẻ em béo phì và đái tháo đường",
+        "Virus có kiểu gen Châu Á"
+      ],
+      "answer": 1,
+      "explanation": "Slide 20 (Thomas et al. UpToDate 2023): Yếu tố tăng nguy cơ gồm DENV-2, kiểu gen Châu Á, từng mắc sốt dengue trước đây; yếu tố làm giảm nguy cơ gồm người lớn, suy dinh dưỡng, chủng tộc da đen.",
+      "page": "Slide 20"
+    },
+    {
+      "id": "te-020",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Theo bài giảng, đối tượng nào sau đây KHÔNG nên điều trị ngoại trú mà cần chỉ định nhập viện nội trú khi mắc Sốt xuất huyết Dengue?",
+      "options": [
+        "Người có dấu hiệu cảnh báo, hoặc đối tượng đặc biệt (PNCT, trẻ em, người già, đái tháo đường, suy thận, bệnh về máu, béo phì...)",
+        "Thanh niên khỏe mạnh ngày thứ 2 sốt cao, không dấu hiệu cảnh báo, uống nước tốt",
+        "Chỉ nhập viện khi đã có sốc độ 4 không đo được huyết áp",
+        "Tất cả bệnh nhân có sốt trên 38°C đều bắt buộc nằm ICU"
+      ],
+      "answer": 0,
+      "explanation": "Slide 26 và 28: Điều trị nội trú áp dụng khi có dấu hiệu cảnh báo hoặc thuộc đối tượng đặc biệt (PNCT, trẻ em, người già, ĐTĐ, suy thận, bệnh về máu, béo phì...).",
+      "page": "Slide 26, 28"
+    },
+    {
+      "id": "te-021",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Trung bình",
+      "question": "Dấu hiệu nào sau đây thuộc nhóm 'Dấu hiệu cảnh báo' của Sốt xuất huyết (cần nhập viện ngay) chứ KHÔNG chỉ là dấu hiệu mất nước đơn thuần?",
+      "options": [
+        "Đau bụng dữ dội, nôn kéo dài, chảy máu mũi/lợi, nôn ra máu, phân đen, mệt lả/bồn chồn, khó thở",
+        "Chỉ có khô môi và khát nước nhẹ",
+        "Sốt 38,5°C ngày đầu tiên kèm đau đầu nhẹ",
+        "Đau mỏi cơ khớp ngày thứ 2"
+      ],
+      "answer": 0,
+      "explanation": "Slide 27 phân biệt rõ Dấu hiệu mất nước (tiểu ít, khô mắt/môi/miệng, thâm mắt, thóp trũng...) và Dấu hiệu cảnh báo (đau bụng dữ dội, nôn kéo dài, ban da, chảy máu mũi/lợi, nôn ra máu, phân đen, mệt lả/bồn chồn, da nhạt lạnh, khó thở).",
+      "page": "Slide 27"
+    },
+    {
+      "id": "te-022",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một bé trai 7 tuổi (nặng 25 kg) mắc SXH Dengue ngày thứ 5, vào cấp cứu trong tình trạng lừ đừ, bứt rứt, chi lạnh ẩm, da biến sắc, thở Kussmaul, mạch ngoại vi không bắt được, huyết áp không đo được. Phân độ nặng và xử trí dịch truyền đầu tiên đúng nhất là gì?",
+      "options": [
+        "SXH độ 3 — truyền Ringer lactat 10 mL/kg/giờ trong 1–2 giờ",
+        "SXH độ 4 (sốc nặng) — truyền bolus dung dịch tinh thể đẳng trương hoặc cao phân tử 20 mL/kg (500 mL) trong 15 phút",
+        "SXH độ 2 — cho uống Oresol và theo dõi Hct mỗi 6 giờ",
+        "SXH độ 4 — truyền tiểu cầu ngay lập tức trước khi truyền dịch"
+      ],
+      "answer": 1,
+      "explanation": "Không đo được mạch và HA, lừ đừ, chi lạnh ẩm, thở Kussmaul là SXH độ 4 (sốc nặng). Xử trí ban đầu: truyền bolus dung dịch tinh thể đẳng trương hoặc cao phân tử 20 mL/kg trong 15 phút, theo dõi sinh hiệu mỗi 15 phút và Hct mỗi 1–2 giờ.",
+      "page": "Slide 24, 29, 32"
+    },
+    {
+      "id": "te-023",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Tiếp theo ca bé trai 7 tuổi (25 kg) SXH độ 4 ở trên: sau khi truyền bolus 20 mL/kg trong 15 phút, kiểm tra lại thấy Hct vẫn tiếp tục TĂNG cao và huyết động chưa ổn định. Bước xử trí tiếp theo đúng theo Slide 32 là gì?",
+      "options": [
+        "Truyền dung dịch cao phân tử Dextran-40 10% liều 10 mL/kg/giờ (250 mL/giờ) trong 1 giờ",
+        "Truyền máu toàn phần ngay lập tức",
+        "Ngừng truyền dịch và tiêm Furosemid",
+        "Cho uống Paracetamol và theo dõi thêm 6 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Slide 32: Ở SXH độ 4, nếu kiểm tra Hct tiếp tục tăng → truyền Dextran-40 10% liều 10 mL/kg/giờ ở trẻ (500 mL/giờ ở người lớn) trong 1 giờ. (Chỉ truyền máu toàn phần nếu Hct không đổi hoặc giảm).",
+      "page": "Slide 32"
+    },
+    {
+      "id": "te-024",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một bé gái 9 tuổi mắc SXH độ 3 đang được truyền Ringer lactat 10 mL/kg/giờ trong 1 giờ. Sau 1 giờ, bé vẫn còn mạch nhanh yếu, huyết áp kẹp, da xanh niêm nhợt, nhưng xét nghiệm Hct lại GIẢM mạnh từ 46% xuống 34%. Tình huống này gợi ý biến chứng gì và xử trí ưu tiên là gì?",
+      "options": [
+        "Bé đã bước vào giai đoạn hồi phục — giảm dần dịch truyền",
+        "Nghi ngờ xuất huyết nặng (giảm thể tích nội mạch nhưng Hct giảm/không tăng) — cần truyền máu toàn phần hoặc hồng cầu lắng",
+        "Tiếp tục tăng tốc độ truyền Dextran-40 10% lên 20 mL/kg/giờ",
+        "Tiêm ngay Vitamin K đơn độc không cần truyền máu"
+      ],
+      "answer": 1,
+      "explanation": "Slide 31 và 33: Khi bệnh nhân vẫn còn sốc/giảm thể tích nội mạch mà Hct không đổi hoặc giảm → nghi ngờ xuất huyết nặng, chỉ định truyền máu toàn phần hoặc hồng cầu lắng.",
+      "page": "Slide 31, 33"
+    },
+    {
+      "id": "te-025",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một bé trai 6 tuổi (nặng 20 kg) mắc SXH ngày thứ 4, có chảy máu chân răng tự phát, nôn nhiều không uống được, mạch 110 l/p, huyết áp bình thường, tưới máu da < 2 giây, Hct tăng 44%. Phân độ và phác đồ truyền dịch phù hợp là gì?",
+      "options": [
+        "SXH độ 2 — truyền dung dịch tinh thể đẳng trương (RL/RA/NaCl 0,9%) tốc độ 1–7 mL/kg/giờ trong 1–2 giờ rồi đánh giá lại, mục tiêu nước tiểu 0,5–1 mL/kg/giờ",
+        "SXH độ 4 — bolus 20 mL/kg trong 15 phút",
+        "SXH độ 1 — cho về nhà uống Oresol",
+        "SXH độ 3 — truyền ngay Dextran-40 10% 10 mL/kg/giờ"
+      ],
+      "answer": 0,
+      "explanation": "Có chảy máu tự phát (chảy máu chân răng), huyết áp bình thường chưa sốc → SXH độ 2. Do nôn nhiều không uống được → truyền tinh thể đẳng trương 1–7 mL/kg/giờ trong 1–2 giờ và đánh giá lại.",
+      "page": "Slide 24, 30"
+    },
+    {
+      "id": "te-026",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một trẻ 8 tuổi mắc SXH nội trú ngày thứ 5 có tình trạng chảy máu cam nhiều khó cầm, xét nghiệm công thức máu cho thấy tiểu cầu PLT = 8.000/mm³, men gan AST/ALT tăng cao và thời gian prothrombin (PT) kéo dài. Hai biện pháp hỗ trợ cầm máu nào cần cân nhắc bổ sung theo Slide 33?",
+      "options": [
+        "Truyền tiểu cầu (vì PLT < 10.000/mm³ và đang chảy máu) VÀ cân nhắc tiêm Vitamin K (vì PT kéo dài/suy gan)",
+        "Chỉ truyền nước muối sinh lý, không truyền tiểu cầu và không tiêm Vitamin K",
+        "Cho uống Ibuprofen để giảm viêm mạch máu",
+        "Tiêm Heparin dự phòng huyết khối"
+      ],
+      "answer": 0,
+      "explanation": "Slide 33: Cân nhắc truyền tiểu cầu khi PLT < 10.000/mm³ và đang chảy máu; suy gan nặng hoặc PT kéo dài thì cân nhắc tiêm vitamin K.",
+      "page": "Slide 33"
+    },
+    {
+      "id": "te-027",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một trẻ 5 tuổi từng bị Sốt xuất huyết do DENV-1 cách đây 2 năm, nay lại bị muỗi Aedes aegypti đốt và nhiễm DENV-2. Vì sao lần nhiễm thứ 2 này trẻ có nguy cơ rất cao diễn tiến thành Sốt xuất huyết Dengue nặng?",
+      "options": [
+        "Vì lần 1 đã tạo ra lượng kháng thể trung hòa tuyệt đối bảo vệ suốt đời chống cả 4 type",
+        "Vì kháng thể chéo từ lần nhiễm trước (số lượng không đủ trung hòa DENV-2) thúc đẩy virus xâm nhập tế bào nhanh hơn qua thụ thể Fc (ADE), cộng thêm độc lực cao của DENV-2",
+        "Vì trẻ 5 tuổi không có khả năng tạo đáp ứng miễn dịch đặc hiệu",
+        "Vì DENV-2 chỉ gây bệnh nhẹ hơn DENV-1"
+      ],
+      "answer": 1,
+      "explanation": "Slide 18 và 20: Tiền sử từng bị sốt dengue trước đây (tạo kháng thể không đủ trung hòa type mới → tăng cường xâm nhập tế bào qua thụ thể Fc) và nhiễm DENV-2 đều là 2 yếu tố nguy cơ hàng đầu gây SXH nặng.",
+      "page": "Slide 18, 20"
+    },
+    {
+      "id": "te-028",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân SXH độ 3 sau truyền dịch tinh thể và cao phân tử đã ổn định huyết động, lâm sàng cải thiện rõ rệt. Cách điều chỉnh dịch truyền tiếp theo đúng theo Slide 31 là gì?",
+      "options": [
+        "Duy trì tốc độ truyền 10 mL/kg/giờ liên tục trong 5 ngày",
+        "Giảm dần tốc độ dịch truyền trong 24–48 giờ kèm theo dõi đánh giá liên tục để tránh quá tải dịch ở pha hồi phục",
+        "Ngưng đột ngột dịch truyền ngay lập tức dù trẻ chưa uống được",
+        "Chuyển sang truyền bolus 20 mL/kg mỗi 6 giờ"
+      ],
+      "answer": 1,
+      "explanation": "Slide 30–32 đều nhấn mạnh: khi lâm sàng cải thiện, giảm dần dịch truyền trong 24–48 giờ kèm đánh giá sát để tránh quá tải dịch khi bước sang pha hồi phục.",
+      "page": "Slide 30–32"
+    },
+    {
+      "id": "te-029",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Phụ huynh đưa bé 3 tuổi đến hỏi tiêm vaccine Qdenga® (TAK-003) phòng sốt xuất huyết. Tư vấn đúng nhất của dược sĩ dựa trên bài giảng là gì?",
+      "options": [
+        "Tiêm ngay 2 liều cách nhau 3 tháng vì Qdenga® dùng cho mọi lứa tuổi",
+        "Chưa đủ tuổi tiêm — Qdenga® được cấp phép tại Việt Nam cho trẻ từ 4 tuổi trở lên (tiêm SC 2 liều ở tháng 0 và tháng 3)",
+        "Chuyển sang tiêm Dengvaxia® vì đã phổ biến rộng rãi tại Việt Nam cho trẻ 3 tuổi",
+        "Tiêm 1 liều duy nhất đường tiêm bắp"
+      ],
+      "answer": 1,
+      "explanation": "Slide 34: Qdenga® (TAK-003) cấp phép tại Việt Nam cho trẻ từ 4 tuổi trở lên, tiêm dưới da (SC) 2 liều (0 và 3 tháng); Dengvaxia® chưa có ở Việt Nam.",
+      "page": "Slide 34"
+    },
+    {
+      "id": "te-030",
+      "topic": "Tổng quan & Sốt xuất huyết",
+      "difficulty": "Khó",
+      "question": "Một bé 10 tuổi mắc SXH ngày thứ 3 đang theo dõi ngoại trú, sáng nay bé hết sốt nhưng phụ huynh thấy bé đột ngột đau bụng nhiều, nôn 4 lần liên tiếp và mệt lả. Phụ huynh nghĩ 'hết sốt là sắp khỏi' nên định để ở nhà theo dõi thêm. Tư vấn khẩn cấp của dược sĩ là gì?",
+      "options": [
+        "Đồng ý theo dõi tại nhà vì hết sốt chứng tỏ bệnh đã lui",
+        "Đưa trẻ đến bệnh viện nhập viện NGAY LẬP TỨC — ngày 3–7 khi hết sốt chính là pha nguy hiểm, và đau bụng dữ dội, nôn kéo dài, mệt lả là các dấu hiệu cảnh báo sốc SXH",
+        "Cho trẻ uống thêm 1 liều Ibuprofen giảm đau bụng",
+        "Cho trẻ uống thuốc chống nôn và đợi đến ngày thứ 7 tái khám"
+      ],
+      "answer": 1,
+      "explanation": "Slide 15 và 27: Pha nguy hiểm thường rơi vào ngày 3–7 đúng lúc trẻ hạ/hết sốt; đau bụng dữ dội, nôn kéo dài, mệt lả là các dấu hiệu cảnh báo bắt buộc nhập viện ngay.",
+      "page": "Slide 15, 27–28"
+    },
+    {
+      "id": "te-031",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Hai tác nhân virus đường ruột thường gặp nhất gây bệnh Tay – Chân – Miệng (TCM) là gì?",
+      "options": [
+        "Coxsackie virus A16 và Enterovirus 71 (EV71)",
+        "Virus Dengue và Virus Zika",
+        "Virus hợp bào hô hấp (RSV) và Adenovirus",
+        "Rotavirus và Norovirus"
+      ],
+      "answer": 0,
+      "explanation": "Slide 36: TCM do virus đường ruột thuộc họ Picornaviridae, chi Enterovirus (RNA sợi đơn +), thường gặp nhất là Coxsackie virus A16 và Enterovirus 71 (EV71).",
+      "page": "Slide 36"
+    },
+    {
+      "id": "te-032",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Tại các tỉnh phía Nam Việt Nam, bệnh Tay – Chân – Miệng thường tăng cao vào hai thời điểm nào trong năm?",
+      "options": [
+        "Tháng 1–2 và Tháng 6–8",
+        "Tháng 3–5 và Tháng 9–12",
+        "Chỉ xuất hiện duy nhất vào tháng 7",
+        "Chỉ xuất hiện vào mùa đông tháng 12–1"
+      ],
+      "answer": 1,
+      "explanation": "Slide 37: Tại các tỉnh phía Nam, TCM có xu hướng tăng cao từ tháng 3–5 và từ tháng 9–12; thường gặp ở trẻ < 5 tuổi, đặc biệt nhóm < 3 tuổi.",
+      "page": "Slide 37"
+    },
+    {
+      "id": "te-033",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Hướng dẫn chẩn đoán, điều trị bệnh Tay – Chân – Miệng của Bộ Y tế được ban hành kèm theo Quyết định nào?",
+      "options": [
+        "Quyết định 2554/QĐ-BYT ngày 19/7/2011",
+        "Quyết định 2760/QĐ-BYT ngày 4/7/2023",
+        "Quyết định 2671/QĐ-BYT ngày 26/6/2023",
+        "Quyết định 162/QĐ-BYT ngày 19/1/2024"
+      ],
+      "answer": 0,
+      "explanation": "Slide 44: Quyết định 2554/QĐ-BYT ngày 19/7/2011 về Hướng dẫn chẩn đoán, điều trị bệnh tay – chân – miệng.",
+      "page": "Slide 44"
+    },
+    {
+      "id": "te-034",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Bệnh Tay – Chân – Miệng diễn tiến qua 4 giai đoạn theo thứ tự nào?",
+      "options": [
+        "Ủ bệnh (3–5 ngày) → Khởi phát (1–2 ngày) → Toàn phát (3–10 ngày) → Lui bệnh (3–5 ngày)",
+        "Khởi phát → Ủ bệnh → Nguy hiểm → Hồi phục",
+        "Ủ bệnh (14 ngày) → Toàn phát (1 ngày) → Lui bệnh (30 ngày)",
+        "Chỉ gồm 2 giai đoạn: Sốt và Hết sốt"
+      ],
+      "answer": 0,
+      "explanation": "Slide 39: TCM gồm 4 giai đoạn: ủ bệnh (3–5 ngày), khởi phát (1–2 ngày), toàn phát (3–10 ngày với loét miệng, phỏng nước, có thể biến chứng), lui bệnh (3–5 ngày).",
+      "page": "Slide 39"
+    },
+    {
+      "id": "te-035",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào được dùng để chẩn đoán xác định tác nhân gây bệnh Tay – Chân – Miệng?",
+      "options": [
+        "Công thức máu đơn thuần",
+        "RT-PCR",
+        "Test nhanh kháng nguyên NS1",
+        "Nhuộm soi AFB"
+      ],
+      "answer": 1,
+      "explanation": "Slide 41: Chẩn đoán xác định TCM bằng RT-PCR; trong khi công thức máu thường có bạch cầu và CRP bình thường (WBC > 16.000/mm³ thường liên quan đến biến chứng).",
+      "page": "Slide 41"
+    },
+    {
+      "id": "te-036",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Theo phân độ nặng của bệnh Tay – Chân – Miệng (Slide 43), bệnh nhân Độ 1 có biểu hiện gì?",
+      "options": [
+        "Chỉ có loét miệng và/hoặc tổn thương da (phỏng nước)",
+        "Sốt > 39°C kèm giật mình < 2 lần/30 phút",
+        "Mạch > 170 lần/phút và tăng huyết áp",
+        "Sốc, phù phổi cấp, SpO2 < 92%"
+      ],
+      "answer": 0,
+      "explanation": "Slide 43: Độ 1 chỉ có loét miệng và/hoặc tổn thương da, được điều trị ngoại trú và theo dõi dấu hiệu cảnh báo.",
+      "page": "Slide 43, 45"
+    },
+    {
+      "id": "te-037",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Thuốc hạ sốt, giảm đau nào được sử dụng trong điều trị ngoại trú bệnh Tay – Chân – Miệng Độ 1?",
+      "options": [
+        "Paracetamol (10–15 mg/kg/lần) hoặc Ibuprofen (10–15 mg/kg/lần)",
+        "Aspirin 100 mg/kg/lần",
+        "Thuốc bôi lidocain và diphenhydramin",
+        "Dexamethasone uống hàng ngày"
+      ],
+      "answer": 0,
+      "explanation": "Slide 45: Độ 1 dùng paracetamol (10–15 mg/kg/lần) hoặc ibuprofen (10–15 mg/kg/lần) để hạ sốt/giảm đau; không khuyến cáo thuốc bôi lidocain, diphenhydramin, kaolin pectin.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "te-038",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Trong điều trị bệnh Tay – Chân – Miệng Độ 2a nội trú, thuốc chống co giật/an thần nào được sử dụng đường uống với liều 5–7 mg/kg/ngày?",
+      "options": [
+        "Phenobarbital",
+        "Dobutamin",
+        "Milrinone",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Slide 46: Độ 2a dùng Phenobarbital 5–7 mg/kg/ngày đường uống (còn Độ 2b và Độ 3 dùng Phenobarbital 10–20 mg/kg truyền tĩnh mạch).",
+      "page": "Slide 46"
+    },
+    {
+      "id": "te-039",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Dễ",
+      "question": "Tình hình vaccine phòng bệnh Tay – Chân – Miệng tại Việt Nam hiện nay theo bài giảng là gì?",
+      "options": [
+        "Đã có trong Chương trình Tiêm chủng mở rộng quốc gia",
+        "Chưa có vaccine phòng bệnh lưu hành tại Việt Nam (Trung Quốc đã chấp thuận 3 vaccine EV71)",
+        "Dùng chung vaccine sởi – quai bị – rubella để phòng TCM",
+        "Dùng vaccine Qdenga® để phòng TCM"
+      ],
+      "answer": 1,
+      "explanation": "Slide 48: Phòng ngừa TCM chủ yếu bằng vệ sinh tay, lau sạch bề mặt tiếp xúc; hiện chưa có vaccine phòng bệnh tại Việt Nam (Trung Quốc chấp thuận 3 vaccine EV71).",
+      "page": "Slide 48"
+    },
+    {
+      "id": "te-040",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Trong bệnh Tay – Chân – Miệng, chỉ số cận lâm sàng nào gợi ý nguy cơ có biến chứng nặng?",
+      "options": [
+        "Bạch cầu > 16.000/mm³ (thường liên quan đến biến chứng); ngoài ra cần làm Troponin I, siêu âm tim khi HR ≥ 150 l/p và dịch não tủy khi có biến chứng thần kinh",
+        "Bạch cầu và CRP bình thường chứng tỏ chắc chắn có phù phổi cấp",
+        "Hematocrit tăng > 50% là tiêu chuẩn vàng của TCM",
+        "Tiểu cầu giảm < 10.000/mm³ luôn xuất hiện ở Độ 1"
+      ],
+      "answer": 0,
+      "explanation": "Slide 41: Trong TCM, bạch cầu và CRP thường bình thường; khi WBC > 16.000/mm³ thường liên quan đến biến chứng. Khi HR ≥ 150 l/p cần làm Troponin I, siêu âm tim.",
+      "page": "Slide 41"
+    },
+    {
+      "id": "te-041",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Đặc điểm của triệu chứng 'giật mình chới với' (rung giật cơ) — dấu hiệu sớm của biến chứng thần kinh trong bệnh Tay – Chân – Miệng là gì?",
+      "options": [
+        "Xảy ra theo cơn 1–2 giây, thường xuất hiện khi trẻ bắt đầu ngủ hoặc khi nằm ngửa",
+        "Kéo dài liên tục 30 phút khi trẻ đang chạy chơi",
+        "Chỉ xuất hiện sau khi trẻ đã khỏi bệnh 2 tuần",
+        "Là phản xạ bình thường ở mọi trẻ dưới 5 tuổi khi sốt nhẹ"
+      ],
+      "answer": 0,
+      "explanation": "Slide 42: Rung giật cơ (giật mình chới với) xảy ra theo cơn 1–2 giây, khi bắt đầu ngủ hoặc nằm ngửa — là dấu hiệu cảnh báo sớm biến chứng thần kinh (viêm não, màng não).",
+      "page": "Slide 42"
+    },
+    {
+      "id": "te-042",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa Độ 2a, Độ 2b Nhóm 1 và Độ 2b Nhóm 2 trong phân độ Tay – Chân – Miệng (Slide 43) là gì?",
+      "options": [
+        "Độ 2a: tiền sử giật mình < 2 lần/30ph (khám không có) hoặc sốt > 39°C; Độ 2b Nhóm 1: giật mình lúc khám + tiền sử ≥ 2 lần/30ph ± ngủ gà/mạch nhanh; Độ 2b Nhóm 2: thất điều, rung giật nhãn cầu, yếu/liệt chi, nuốt sặc/thay đổi giọng nói",
+        "Độ 2a: chỉ loét miệng; Độ 2b Nhóm 1: sốt nhẹ; Độ 2b Nhóm 2: phù phổi cấp",
+        "Độ 2a: mạch > 170 l/p; Độ 2b: sốc không đo được huyết áp",
+        "Không có sự khác biệt về chỉ định Immunoglobulin giữa Nhóm 1 và Nhóm 2 của Độ 2b"
+      ],
+      "answer": 0,
+      "explanation": "Slide 43 phân biệt rõ Độ 2a, Độ 2b Nhóm 1 (giật mình lúc khám + ≥ 2 lần/30ph) và Độ 2b Nhóm 2 (thất điều, rung giật nhãn cầu, yếu/liệt chi, nuốt sặc/thay đổi giọng nói).",
+      "page": "Slide 43"
+    },
+    {
+      "id": "te-043",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Chỉ định sử dụng Immunoglobulin truyền tĩnh mạch (IVIG) khác nhau như thế nào giữa Độ 2b Nhóm 1 và Độ 2b Nhóm 2?",
+      "options": [
+        "Nhóm 1: chỉ dùng khi không giảm triệu chứng sau 6 giờ dùng phenobarbital; Nhóm 2: dùng ngay 1 g/kg/ngày TTM chậm trong 6–8 giờ (sau 24h nếu còn dấu hiệu độ 2b thì dùng liều thứ 2)",
+        "Cả hai nhóm đều không được dùng Immunoglobulin",
+        "Nhóm 1 dùng ngay 2 g/kg; Nhóm 2 chỉ theo dõi không dùng",
+        "Cả hai nhóm đều tiêm bắp Immunoglobulin 1 lần duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "Slide 46: Độ 2b Nhóm 1 chỉ dùng IVIG khi không giảm triệu chứng sau 6 giờ phenobarbital; Độ 2b Nhóm 2 dùng ngay 1 g/kg/ngày TTM chậm 6–8h, lặp lại liều 2 sau 24h nếu còn dấu hiệu độ 2b.",
+      "page": "Slide 46"
+    },
+    {
+      "id": "te-044",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị bệnh Tay – Chân – Miệng Độ 3 tại ICU, thuốc nào được chỉ định khi có 'Suy tim + mạch > 170 lần/phút' và thuốc nào được chỉ định khi có 'Huyết áp cao'?",
+      "options": [
+        "Suy tim + mạch > 170 l/p: Dobutamin; Huyết áp cao: Milrinone",
+        "Suy tim + mạch > 170 l/p: Furosemid đơn độc; Huyết áp cao: Adrenalin",
+        "Suy tim + mạch > 170 l/p: Milrinone; Huyết áp cao: Dobutamin",
+        "Cả hai tình huống đều chỉ dùng Midazolam"
+      ],
+      "answer": 0,
+      "explanation": "Slide 47 (Độ 3): Suy tim + mạch > 170 l/p dùng Dobutamin; Huyết áp cao dùng Milrinone; Co giật dùng Midazolam hoặc Diazepam.",
+      "page": "Slide 47"
+    },
+    {
+      "id": "te-045",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị bệnh Tay – Chân – Miệng Độ 4 (sốc, phù phổi cấp), điều kiện để truyền dịch chống sốc (NaCl 0,9% hoặc Ringer lactat 5 mL/kg/15 phút) và điều kiện dùng Immunoglobulin là gì?",
+      "options": [
+        "Truyền dịch 5 mL/kg/15ph nếu KHÔNG có phù phổi, suy tim; dùng Immunoglobulin khi HATB ≥ 50 mmHg",
+        "Truyền dịch 20 mL/kg/15ph ngay cả khi đang phù phổi cấp sùi bọt hồng",
+        "Dùng Immunoglobulin khi HATB < 30 mmHg",
+        "Không bao giờ dùng Dobutamin hay Furosemid ở Độ 4"
+      ],
+      "answer": 0,
+      "explanation": "Slide 47 (Độ 4): Chống sốc truyền NaCl 0,9% hoặc RL 5 mL/kg/15ph (nếu không có phù phổi, suy tim) + Dobutamin; Immunoglobulin khi HATB ≥ 50 mmHg; Phù phổi cấp dùng Dobutamin + Furosemid (nếu quá tải dịch).",
+      "page": "Slide 47"
+    },
+    {
+      "id": "te-046",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Thuốc bôi tại chỗ nào KHÔNG được khuyến cáo sử dụng cho vết loét miệng trong điều trị ngoại trú bệnh Tay – Chân – Miệng Độ 1?",
+      "options": [
+        "Thuốc bôi chứa lidocain, diphenhydramin, kaolin pectin",
+        "Nước muối sinh lý súc miệng",
+        "Paracetamol đường uống",
+        "Ibuprofen đường uống"
+      ],
+      "answer": 0,
+      "explanation": "Slide 45 ghi rõ: Không khuyến cáo thuốc bôi lidocain, diphenhydramin, kaolin pectin trong điều trị loét miệng ở TCM Độ 1.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "te-047",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Trong sinh lý bệnh EV71 gây biến chứng nặng (Cox et al., 2017 - Slide 38), cơ chế nào dẫn đến suy tim phổi toàn bộ và tử vong?",
+      "options": [
+        "Viêm thân não (tổn thương hành não) làm tăng hoạt giao cảm và phóng thích lượng lớn catecholamine kết hợp cơn bão cytokine gây tổn thương cơ tim và tăng tính thấm mạch phổi (phù phổi cấp)",
+        "EV71 trực tiếp gây vỡ gan và xuất huyết tiêu hóa ồ ạt",
+        "EV71 chỉ gây tắc nghẽn đường thở trên do giả mạc họng",
+        "Do phản ứng dị ứng với Paracetamol"
+      ],
+      "answer": 0,
+      "explanation": "Slide 38 (Figure 1, Cox et al., 2017): EV71 xâm nhập TKTW → viêm thân não/tổn thương hành não → tăng hoạt giao cảm + phóng thích lượng lớn catecholamine + cơn bão cytokine → tổn thương cơ tim + tăng tính thấm mạch phổi → suy tim phổi toàn bộ và tử vong.",
+      "page": "Slide 38"
+    },
+    {
+      "id": "te-048",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Trung bình",
+      "question": "Trong xử trí sốt cao ở bệnh Tay – Chân – Miệng Độ 2a, nếu trẻ không hạ sốt với Paracetamol (10–15 mg/kg mỗi 6 giờ), có thể phối hợp thuốc nào?",
+      "options": [
+        "Ibuprofen 10–15 mg/kg mỗi 6–8 giờ xen kẽ paracetamol",
+        "Aspirin 15 mg/kg mỗi 4 giờ",
+        "Dexamethasone 6 mg tiêm tĩnh mạch",
+        "Metronidazol uống"
+      ],
+      "answer": 0,
+      "explanation": "Slide 46 (Độ 2a): Paracetamol 10–15 mg/kg mỗi 6 giờ; nếu không hạ sốt, dùng ibuprofen 10–15 mg/kg mỗi 6–8 giờ xen kẽ paracetamol (khác với SXH là chống chỉ định Ibuprofen).",
+      "page": "Slide 46"
+    },
+    {
+      "id": "te-049",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một bé trai 2 tuổi bị TCM nhập viện vì đi loạng choạng (thất điều), rung giật nhãn cầu và nuốt sặc, kèm loét miệng và phỏng nước lòng bàn tay chân. Phân độ TCM và phác đồ thuốc đặc hiệu cần khởi trị ngay là gì?",
+      "options": [
+        "Độ 2a — chỉ uống Phenobarbital 5–7 mg/kg/ngày",
+        "Độ 2b Nhóm 2 — Phenobarbital 10–20 mg/kg TTM + Immunoglobulin (IVIG) 1 g/kg/ngày TTM chậm trong 6–8 giờ (đánh giá lại sau 24h để cân nhắc liều thứ 2)",
+        "Độ 1 — cho về nhà uống Paracetamol",
+        "Độ 4 — đặt nội khí quản và tiêm Furosemid ngay"
+      ],
+      "answer": 1,
+      "explanation": "Thất điều, rung giật nhãn cầu, nuốt sặc là dấu hiệu điển hình của TCM Độ 2b Nhóm 2 → chỉ định Phenobarbital 10–20 mg/kg TTM và IVIG ngay 1 g/kg/ngày TTM chậm 6–8h.",
+      "page": "Slide 43, 46"
+    },
+    {
+      "id": "te-050",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một bé gái 18 tháng tuổi bị TCM có giật mình chới với ngay lúc bác sĩ khám, mẹ khai trước đó bé giật mình 3 lần trong 30 phút, kèm sốt 39,2°C và ngủ gà. Phân độ và nguyên tắc dùng Immunoglobulin (IVIG) cho bé này là gì?",
+      "options": [
+        "Độ 2b Nhóm 1 — dùng Phenobarbital 10–20 mg/kg TTM trước; chỉ dùng IVIG khi không giảm triệu chứng sau 6 giờ dùng Phenobarbital",
+        "Độ 2a — chỉ uống Phenobarbital 5 mg/kg/ngày, không bao giờ dùng IVIG",
+        "Độ 3 — dùng Dobutamin và Milrinone ngay",
+        "Độ 1 — điều trị ngoại trú"
+      ],
+      "answer": 0,
+      "explanation": "Giật mình lúc khám + tiền sử ≥ 2 lần/30ph ± ngủ gà, sốt ≥ 39°C thuộc Độ 2b Nhóm 1. Theo Slide 46, Độ 2b Nhóm 1 dùng Phenobarbital 10–20 mg/kg TTM và chỉ dùng IVIG khi không giảm triệu chứng sau 6 giờ phenobarbital.",
+      "page": "Slide 43, 46"
+    },
+    {
+      "id": "te-051",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một trẻ 3 tuổi bị TCM đang nằm ICU trong tình trạng mạch 180 lần/phút, vã mồ hôi lạnh, huyết áp tăng cao, thở bất thường, rối loạn tri giác, chưa sốc tụt áp. Phân độ và các thuốc cần phối hợp theo Slide 47 là gì?",
+      "options": [
+        "Độ 3 — Thở oxy, chống phù não, Phenobarbital 10–20 mg/kg TTM, IVIG 1 g/kg/ngày × 2 ngày, Milrinone (do HA cao) / Dobutamin (nếu suy tim + mạch > 170 l/p)",
+        "Độ 2a — uống Paracetamol và Phenobarbital uống",
+        "Độ 1 — bôi gel lidocain giảm đau miệng",
+        "Độ 4 — truyền dịch nhanh 20 mL/kg/15 phút"
+      ],
+      "answer": 0,
+      "explanation": "Mạch > 170 l/p, vã mồ hôi, HA tăng, thở bất thường, rối loạn tri giác là TCM Độ 3 → điều trị ICU: thở oxy, chống phù não, Phenobarbital TTM, IVIG 1 g/kg/ngày × 2 ngày, Milrinone khi HA cao, Dobutamin khi suy tim + mạch > 170 l/p.",
+      "page": "Slide 43, 47"
+    },
+    {
+      "id": "te-052",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một trẻ 2 tuổi bị TCM Độ 3 đột ngột xuất hiện cơn co giật toàn thân tại khoa ICU. Thuốc cắt cơn co giật được nêu trong bảng điều trị Độ 3 (Slide 47) là gì?",
+      "options": [
+        "Midazolam hoặc Diazepam",
+        "Salbutamol khí dung",
+        "Ibuprofen đường uống",
+        "Vitamin K tiêm bắp"
+      ],
+      "answer": 0,
+      "explanation": "Slide 47 (Độ 3): Co giật xử trí bằng Midazolam hoặc Diazepam (bên cạnh Phenobarbital TTM duy trì).",
+      "page": "Slide 47"
+    },
+    {
+      "id": "te-053",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một trẻ 20 tháng tuổi bị TCM Độ 4 vào viện trong tình trạng sốc, phù phổi cấp (khó thở nặng, sùi bọt hồng, SpO2 85%), quá tải dịch. Phác đồ xử trí phù phổi cấp đúng theo Slide 47 là gì?",
+      "options": [
+        "Đặt nội khí quản, chống sốc; dùng Dobutamin và Furosemid (do quá tải dịch); KHÔNG truyền dịch nhanh NaCl 0,9% vì đã có phù phổi cấp",
+        "Truyền nhanh NaCl 0,9% 20 mL/kg trong 15 phút để nâng huyết áp",
+        "Chỉ cho thở oxy kính và uống Phenobarbital",
+        "Bôi diphenhydramin và theo dõi mỗi 6 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Slide 47 (Độ 4): Phù phổi cấp xử trí bằng đặt NKQ, Dobutamin và Furosemid (nếu quá tải dịch); lưu ý truyền dịch chống sốc 5 mL/kg/15ph chỉ áp dụng khi KHÔNG có phù phổi, suy tim.",
+      "page": "Slide 47"
+    },
+    {
+      "id": "te-054",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một bé 3 tuổi bị TCM Độ 1 điều trị tại nhà, mẹ bé lo bé đau miệng bỏ ăn nên mua gel bôi miệng chứa Lidocain tại nhà thuốc để bôi cho bé. Dược sĩ lâm sàng cần tư vấn gì?",
+      "options": [
+        "Đồng ý bôi Lidocain trước mỗi bữa ăn 15 phút",
+        "Không khuyến cáo dùng thuốc bôi chứa lidocain (cũng như diphenhydramin, kaolin pectin); nên giảm đau bằng Paracetamol hoặc Ibuprofen đường uống đúng liều và cho trẻ ăn thức ăn mềm, nguội, tránh kích ứng",
+        "Thay bằng thuốc bôi chứa Aspirin",
+        "Cho trẻ uống kháng sinh Amoxicillin 5 ngày để lành vết loét"
+      ],
+      "answer": 1,
+      "explanation": "Slide 45: Ngoại trú Độ 1 không khuyến cáo thuốc bôi lidocain, diphenhydramin, kaolin pectin; giảm đau/hạ sốt bằng paracetamol hoặc ibuprofen và dinh dưỡng tránh thức ăn kích ứng.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "te-055",
+      "topic": "Bệnh Tay – Chân – Miệng",
+      "difficulty": "Khó",
+      "question": "Một trẻ 4 tuổi bị TCM có mạch 155 lần/phút (HR ≥ 150 l/p) và xét nghiệm công thức máu có WBC = 18.500/mm³. Theo Slide 41, cận lâm sàng nào cần làm thêm ngay để tầm soát biến chứng tim mạch?",
+      "options": [
+        "Troponin I và siêu âm tim",
+        "Chỉ cần làm lại công thức máu sau 7 ngày",
+        "Test nhanh kháng nguyên NS1",
+        "Soi phân tìm trứng giun"
+      ],
+      "answer": 0,
+      "explanation": "Slide 41: WBC > 16.000/mm³ liên quan biến chứng; khi HR ≥ 150 lần/phút cần làm Troponin I và siêu âm tim để phát hiện sớm biến chứng viêm cơ tim/suy tim.",
+      "page": "Slide 41"
+    },
+    {
+      "id": "te-056",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Virus hợp bào hô hấp (RSV) là loại virus thuộc họ và chi nào, có vật chất di truyền là gì?",
+      "options": [
+        "Virus RNA sợi đơn (-), họ Pneumoviridae, chi Orthopneumovirus",
+        "Virus RNA sợi đơn (+), họ Flaviviridae, chi Flavivirus",
+        "Virus DNA sợi đôi, họ Herpesviridae",
+        "Virus RNA sợi đơn (+), họ Picornaviridae"
+      ],
+      "answer": 0,
+      "explanation": "Slide 50: RSV là virus RNA sợi đơn (-), họ Pneumoviridae, chi Orthopneumovirus, gồm 2 loại A và B (loại A thường gây bệnh nặng hơn).",
+      "page": "Slide 50"
+    },
+    {
+      "id": "te-057",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Bệnh cảnh hô hấp dưới điển hình nhất do RSV gây ra ở trẻ nhỏ là gì?",
+      "options": [
+        "Viêm tiểu phế quản",
+        "Hen phế quản dị ứng mạn tính",
+        "Lao phổi hang",
+        "Áp xe phổi do vi khuẩn kỵ khí"
+      ],
+      "answer": 0,
+      "explanation": "Slide 50 và 52: RSV xâm nhập mũi họng rồi xuống tiểu phế quản (mục tiêu chính), gây viêm tiểu phế quản với biểu hiện chảy mũi trước sau đó khò khè.",
+      "page": "Slide 50, 52, 54"
+    },
+    {
+      "id": "te-058",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Tại Việt Nam, dịch nhiễm RSV thường xuất hiện theo mùa vào khoảng thời gian nào và nhóm tuổi nào có tỷ lệ nhập viện và tử vong cao nhất?",
+      "options": [
+        "Tháng 3–8; tỷ lệ nhập viện và tử vong cao nhất ở trẻ < 1 tuổi",
+        "Tháng 11–1; cao nhất ở trẻ 10–15 tuổi",
+        "Quanh năm không theo mùa; chỉ gặp ở người lớn",
+        "Tháng 9–12; cao nhất ở trẻ 5–10 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 51: RSV xuất hiện theo mùa (tháng 3–8 ở VN), hầu hết trẻ nhiễm trước 2 tuổi, tỷ lệ nhập viện và tử vong cao nhất ở trẻ < 1 tuổi (ngoài ra người lớn ≥ 50 tuổi có bệnh nền cũng có nguy cơ trở nặng).",
+      "page": "Slide 51"
+    },
+    {
+      "id": "te-059",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng hô hấp nguy hiểm 'ngưng thở' do RSV thường gặp nhất ở nhóm tuổi nào?",
+      "options": [
+        "Trẻ < 2 tháng tuổi",
+        "Trẻ 5–10 tuổi",
+        "Thanh thiếu niên",
+        "Người lớn 30–40 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 54: Ngưng thở (apnea) do RSV thường gặp ở trẻ < 2 tháng tuổi.",
+      "page": "Slide 54"
+    },
+    {
+      "id": "te-060",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Nguyên tắc điều trị chủ yếu đối với nhiễm trùng hô hấp dưới do RSV ở đa số trẻ em là gì?",
+      "options": [
+        "Chủ yếu điều trị triệu chứng và hỗ trợ (hạ sốt paracetamol/ibuprofen, bù nước điện giải, dinh dưỡng, hút mũi, hỗ trợ hô hấp khi nhập viện)",
+        "Dùng kháng sinh phổ rộng thường quy ngay từ ngày đầu",
+        "Dùng Ribavirin cho mọi trẻ bị cảm lạnh do RSV",
+        "Dùng Corticoid liều cao kéo dài cho tất cả bệnh nhi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 56 và 58: Điều trị RSV chủ yếu là điều trị triệu chứng và hỗ trợ (hạ sốt, bù dịch, dinh dưỡng, hút mũi, hỗ trợ hô hấp).",
+      "page": "Slide 56, 58"
+    },
+    {
+      "id": "te-061",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Hai kháng thể đơn dòng dự phòng RSV cho đối tượng trẻ em có nguy cơ cao trở nặng được nêu trong bài giảng là gì?",
+      "options": [
+        "Palivizumab và Nirsevimab",
+        "Tocilizumab và Casirivimab",
+        "Ibalizumab và Infliximab",
+        "Bevacizumab và Rituximab"
+      ],
+      "answer": 0,
+      "explanation": "Slide 58 và 59: Palivizumab và Nirsevimab là thuốc dự phòng RSV cho đối tượng nguy cơ cao trở nặng.",
+      "page": "Slide 58–59"
+    },
+    {
+      "id": "te-062",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm đặc hiệu để chẩn đoán xác định nhiễm RSV là gì?",
+      "options": [
+        "PCR",
+        "Công thức máu",
+        "X-quang ngực thẳng",
+        "Đo nồng độ CRP"
+      ],
+      "answer": 0,
+      "explanation": "Slide 55: Chẩn đoán đặc hiệu RSV bằng xét nghiệm PCR (còn xét nghiệm máu và X-quang là xét nghiệm không đặc hiệu).",
+      "page": "Slide 55"
+    },
+    {
+      "id": "te-063",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Trong sinh lý bệnh viêm tiểu phế quản do RSV (Slide 52–53), nút đàm (mucus plug) gây tắc nghẽn đường dẫn khí nhỏ dẫn đến hai hậu quả cơ học trái ngược nhau nào tại phế nang?",
+      "options": [
+        "Tắc hoàn toàn → không khí khuếch tán vào máu gây xẹp phổi (atelectasis); Tắc bán phần kiểu van một chiều → ứ khí/giãn phế nang quá mức (air-trapping/overinflation)",
+        "Chỉ gây tràn dịch màng phổi do tăng áp lực tĩnh mạch cửa",
+        "Gây vôi hóa phế nang và tạo hang lao",
+        "Làm giãn rộng phế quản gốc vĩnh viễn"
+      ],
+      "answer": 0,
+      "explanation": "Slide 53 minh họa rõ 2 cơ chế của nút đàm: tắc hoàn toàn gây xẹp đường thở/xẹp phổi (atelectasis); tác động như van một chiều gây bẫy khí/căng phồng quá mức (air-trapping/overinflation).",
+      "page": "Slide 53"
+    },
+    {
+      "id": "te-064",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Trong thang điểm đánh giá mức độ nặng triệu chứng hô hấp của viêm tiểu phế quản (Slide 57), khoảng điểm cho mức độ Nhẹ, Trung bình và Nặng lần lượt là bao nhiêu?",
+      "options": [
+        "Nhẹ: 1–4 điểm; Trung bình: 5–8 điểm; Nặng: 9–12 điểm",
+        "Nhẹ: 0–2 điểm; Trung bình: 3–5 điểm; Nặng: 6–8 điểm",
+        "Nhẹ: 1–5 điểm; Trung bình: 6–10 điểm; Nặng: > 15 điểm",
+        "Chỉ chia 2 mức độ: < 6 điểm và ≥ 6 điểm"
+      ],
+      "answer": 0,
+      "explanation": "Slide 57: Đánh giá dựa trên 4 tiêu chí (nhịp thở, gắng sức hô hấp, nghe phổi, hoạt động/ăn uống): Nhẹ 1–4 điểm, Trung bình 5–8 điểm, Nặng 9–12 điểm.",
+      "page": "Slide 57"
+    },
+    {
+      "id": "te-065",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Theo Slide 58, thuốc kháng virus Ribavirin và Immunoglobulin tĩnh mạch (IV IgG) chỉ được chỉ định cho đối tượng nào khi nhiễm RSV?",
+      "options": [
+        "Chỉ dùng cho đối tượng suy giảm miễn dịch (lưu ý thận trọng Ribavirin ở bệnh nhân hen, COPD)",
+        "Dùng thường quy cho mọi trẻ em dưới 2 tuổi bị khò khè",
+        "Dùng cho trẻ bị sốt nhẹ ngoại trú để rút ngắn thời gian cảm lạnh",
+        "Dùng thay thế cho Palivizumab để dự phòng hàng tháng"
+      ],
+      "answer": 0,
+      "explanation": "Slide 58: Ribavirin và IV IgG chỉ dùng cho đối tượng suy giảm miễn dịch (Ribavirin thận trọng ở người hen, COPD).",
+      "page": "Slide 58"
+    },
+    {
+      "id": "te-066",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Khi nào kháng sinh và Corticoid được cân nhắc chỉ định trong điều trị nhiễm RSV ở trẻ em theo Slide 58?",
+      "options": [
+        "Kháng sinh: khi có bội nhiễm hoặc sốt ở trẻ sơ sinh; Corticoid: chỉ dùng khi tăng hoạt đường dẫn khí hoặc hen phế quản",
+        "Kháng sinh: dùng cho mọi trẻ có chảy nước mũi trong; Corticoid: dùng cho mọi trẻ có khò khè",
+        "Tuyệt đối không bao giờ dùng kháng sinh hay corticoid trong bất kỳ trường hợp nào",
+        "Cả hai đều là thuốc điều trị nguyên nhân tiêu diệt trực tiếp RSV"
+      ],
+      "answer": 0,
+      "explanation": "Slide 58 nêu rõ: Kháng sinh chỉ dùng khi có bội nhiễm hoặc sốt ở trẻ sơ sinh; Corticoid chỉ dùng khi có tăng hoạt đường dẫn khí hoặc hen phế quản.",
+      "page": "Slide 58"
+    },
+    {
+      "id": "te-067",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Theo biểu đồ diễn tiến lây nhiễm RSV (Slide 51), thời gian lây nhiễm mạnh nhất là khi nào và trẻ nhũ nhi (infants) có thể còn khả năng lây truyền tối đa bao lâu?",
+      "options": [
+        "Lây mạnh nhất trong ngày 1–8 từ khi khởi phát triệu chứng; trẻ nhũ nhi có thể còn lây lên đến 4 tuần",
+        "Chỉ lây trong vòng 24 giờ đầu tiên",
+        "Chỉ lây sau ngày thứ 14",
+        "Không có khả năng lây truyền từ người sang người"
+      ],
+      "answer": 0,
+      "explanation": "Slide 51 (GermWatch timeline): Thời kỳ lây nhiễm mạnh nhất (Most contagious) khoảng ngày 1–8; trẻ nhũ nhi có thể tiếp tục lây lan lên đến 4 tuần.",
+      "page": "Slide 51"
+    },
+    {
+      "id": "te-068",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Về vaccine phòng ngừa RSV được nhắc đến trong Slide 59, nhận định nào sau đây là ĐÚNG?",
+      "options": [
+        "Chưa có vaccine cho trẻ em (hiện có vaccine Arexvy® cho người cao tuổi); trẻ em nguy cơ cao dự phòng bằng kháng thể đơn dòng Nirsevimab hoặc Palivizumab",
+        "Vaccine Arexvy® đã được tiêm bắt buộc cho trẻ sơ sinh trong TCMR",
+        "Chưa có bất kỳ thuốc dự phòng hay vaccine nào cho cả trẻ em lẫn người lớn",
+        "Vaccine BCG có thể phòng ngừa hoàn toàn nhiễm RSV"
+      ],
+      "answer": 0,
+      "explanation": "Slide 59: Chưa có vaccine RSV cho trẻ em (người cao tuổi có Arexvy®); dự phòng cho trẻ nguy cơ cao bằng nirsevimab hoặc palivizumab.",
+      "page": "Slide 59"
+    },
+    {
+      "id": "te-069",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Trung bình",
+      "question": "Trong số các triệu chứng ngoài hô hấp (hiếm gặp) của nhiễm RSV (Slide 54), biểu hiện nội tiết đặc biệt nào được đề cập?",
+      "options": [
+        "Rối loạn tiết ADH (bên cạnh suy tim/viêm cơ tim, co giật, tăng transaminase/suy gan)",
+        "Cường giáp cấp tính",
+        "Đái tháo đường type 1 khởi phát tức thì",
+        "Suy thượng thận mạn"
+      ],
+      "answer": 0,
+      "explanation": "Slide 54 liệt kê các triệu chứng ngoài hô hấp hiếm gặp của RSV: tim mạch (suy tim, viêm cơ tim), thần kinh (co giật), gan mật (tăng transaminase, suy gan) và rối loạn tiết ADH.",
+      "page": "Slide 54"
+    },
+    {
+      "id": "te-070",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một bé trai 6 tháng tuổi nhập viện vì viêm tiểu phế quản do RSV (PCR dương tính). Khám lâm sàng: nhịp thở 62 lần/phút (≥ 60 bpm → 3 điểm), rút lõm lồng ngực nặng kèm thở rên và phập phồng cánh mũi (3 điểm), nghe phổi thông khí kém (3 điểm), lừ đừ không bú được (3 điểm). Tổng điểm và hướng xử trí phù hợp nhất là gì?",
+      "options": [
+        "4 điểm (mức độ nhẹ) — cho về nhà uống paracetamol",
+        "12 điểm (mức độ nặng: 9–12 điểm) — nhập viện hỗ trợ hô hấp tích cực, bù dịch, hút mũi và cân nhắc thuốc hỗ trợ phù hợp",
+        "6 điểm (mức độ trung bình) — chỉ cần rửa mũi nước muối sinh lý tại nhà",
+        "12 điểm — dùng ngay Ribavirin và Corticoid liều cao dù trẻ miễn dịch bình thường"
+      ],
+      "answer": 1,
+      "explanation": "Trẻ 3–<12 tháng thở ≥ 60 bpm (3đ) + rút lõm nặng/thở rên (3đ) + thông khí kém (3đ) + lừ đừ không bú (3đ) = 12 điểm (Nặng: 9–12đ) → bắt buộc nhập viện hỗ trợ hô hấp, bù dịch, hút mũi.",
+      "page": "Slide 57–58"
+    },
+    {
+      "id": "te-071",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một bé sơ sinh 18 ngày tuổi bị sốt 38,5°C, chảy mũi, ho và có cơn ngưng thở thoáng qua, xét nghiệm PCR dịch tỵ hầu dương tính RSV. Vì sao trong phác đồ điều trị nội trú của bé này cần cân nhắc phối hợp KHÁNG SINH dù tác nhân xác định là virus RSV?",
+      "options": [
+        "Vì kháng sinh có tác dụng tiêu diệt trực tiếp virus RSV",
+        "Vì theo Slide 58, kháng sinh được chỉ định trong nhiễm RSV khi có bội nhiễm HOẶC khi có sốt ở trẻ sơ sinh (nguy cơ nhiễm khuẩn nặng đi kèm rất cao)",
+        "Vì mọi trẻ dưới 5 tuổi nhiễm RSV đều bắt buộc dùng kháng sinh",
+        "Vì trẻ sơ sinh không dùng được thuốc hạ sốt"
+      ],
+      "answer": 1,
+      "explanation": "Slide 58 nêu rõ 2 chỉ định dùng kháng sinh trong nhiễm RSV: khi có bội nhiễm hoặc khi có sốt ở trẻ sơ sinh.",
+      "page": "Slide 58"
+    },
+    {
+      "id": "te-072",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một bé gái 10 tháng tuổi bị suy giảm miễn dịch bẩm sinh nặng (SCID) nhập viện vì viêm tiểu phế quản nặng do RSV. Thuốc đặc hiệu nào sau đây được cân nhắc chỉ định cho đối tượng suy giảm miễn dịch này theo Slide 58?",
+      "options": [
+        "Ribavirin và/hoặc Immunoglobulin tĩnh mạch (IV IgG)",
+        "Oseltamivir uống 5 ngày",
+        "Aciclovir truyền tĩnh mạch",
+        "Chỉ dùng Paracetamol đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Slide 58: Ribavirin và IV IgG chỉ dùng cho đối tượng suy giảm miễn dịch khi nhiễm RSV mức độ vừa đến nặng.",
+      "page": "Slide 58"
+    },
+    {
+      "id": "te-073",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một trẻ 15 tháng tuổi khỏe mạnh, không có tiền sử hen phế quản, nhập viện vì viêm tiểu phế quản do RSV mức độ trung bình (không bội nhiễm). Bác sĩ cân nhắc thêm Corticoid toàn thân thường quy. Nhận định của dược sĩ lâm sàng dựa trên Slide 58 là gì?",
+      "options": [
+        "Đồng ý dùng Corticoid toàn thân cho mọi ca viêm tiểu phế quản RSV",
+        "Không khuyến cáo dùng Corticoid thường quy; Corticoid chỉ dùng khi có tăng hoạt đường dẫn khí hoặc hen phế quản",
+        "Nên thay Corticoid bằng Ribavirin đường uống",
+        "Bắt buộc dùng Corticoid liều cao trong 10 ngày"
+      ],
+      "answer": 1,
+      "explanation": "Slide 58 khẳng định: Corticoid chỉ dùng khi có tăng hoạt đường dẫn khí hoặc hen phế quản, không dùng thường quy cho viêm tiểu phế quản RSV đơn thuần.",
+      "page": "Slide 58"
+    },
+    {
+      "id": "te-074",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một trẻ sinh non 28 tuần tuổi mắc bệnh phổi mạn sơ sinh (nguy cơ rất cao trở nặng khi nhiễm RSV) sắp bước vào mùa dịch RSV (tháng 3–8 tại Việt Nam). Biện pháp dự phòng đặc hiệu bằng thuốc phù hợp nhất cho trẻ này là gì?",
+      "options": [
+        "Tiêm vaccine Arexvy® (vaccine RSV cho người cao tuổi)",
+        "Sử dụng kháng thể đơn dòng dự phòng Nirsevimab hoặc Palivizumab, kết hợp vệ sinh tay và tránh khói thuốc lá",
+        "Uống kháng sinh dự phòng hàng ngày suốt 6 tháng",
+        "Uống Ribavirin dự phòng mỗi tuần"
+      ],
+      "answer": 1,
+      "explanation": "Slide 58–59: Đối tượng trẻ em nguy cơ cao trở nặng được dự phòng bằng Nirsevimab hoặc Palivizumab (vì chưa có vaccine RSV cho trẻ em; Arexvy® chỉ dành cho người cao tuổi).",
+      "page": "Slide 58–59"
+    },
+    {
+      "id": "te-075",
+      "topic": "Nhiễm trùng hô hấp dưới do RSV",
+      "difficulty": "Khó",
+      "question": "Một bé 8 tháng tuổi bị nhiễm RSV ngày thứ 2 ở nhà có chảy nước mũi trong, ho nhẹ, sốt 38,2°C, vẫn bú tốt. Dược sĩ cần dặn phụ huynh theo dõi 4 dấu hiệu trở nặng nào sau đây để đưa bé đi cấp cứu ngay?",
+      "options": [
+        "Co kéo cơ lồng ngực, ngưng thở, thở rên, tím tái",
+        "Chảy nước mũi trong, hắt hơi, ho nhẹ, ngủ ngoan",
+        "Chỉ cần đợi đến khi trẻ sốt trên 40°C liên tục 5 ngày",
+        "Trẻ đi tiểu nhiều và thèm ăn"
+      ],
+      "answer": 0,
+      "explanation": "Slide 56 nhấn mạnh 4 dấu hiệu trở nặng cần lưu ý trong nhiễm RSV: co kéo cơ lồng ngực, ngưng thở, thở rên, tím tái.",
+      "page": "Slide 56"
+    },
+    {
+      "id": "te-076",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Mục đích của vaccine phòng bệnh ở cấp độ cộng đồng là gì?",
+      "options": [
+        "Gián tiếp bảo vệ các cá nhân chưa tiêm chủng thông qua miễn dịch cộng đồng (herd immunity)",
+        "Chỉ bảo vệ duy nhất người đã tiêm mà không ảnh hưởng đến cộng đồng",
+        "Thay thế hoàn toàn kháng sinh điều trị nhiễm khuẩn",
+        "Điều trị khỏi các bệnh ung thư giai đoạn cuối"
+      ],
+      "answer": 0,
+      "explanation": "Slide 63: Vaccine phòng bệnh có 2 mục đích: Cá nhân (phòng bệnh/giảm nguy cơ nặng) và Cộng đồng (gián tiếp bảo vệ người chưa tiêm chủng qua miễn dịch cộng đồng).",
+      "page": "Slide 63"
+    },
+    {
+      "id": "te-077",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Ví dụ nào sau đây thuộc nhóm 'Vaccin sống giảm độc lực' (attenuated living organism)?",
+      "options": [
+        "Vaccin rotavirus và sởi – quai bị – rubella (MMR)",
+        "Vaccin viêm gan A (HAV) và viêm não Nhật Bản bất hoạt",
+        "Vaccin giải độc tố bạch hầu, uốn ván",
+        "Vaccin mRNA COVID-19 (BNT162b2)"
+      ],
+      "answer": 0,
+      "explanation": "Slide 66: Vaccin sống giảm độc lực gồm rotavirus, sởi–quai bị–rubella (và thủy đậu). HAV, VNNB là vaccin bất hoạt.",
+      "page": "Slide 66"
+    },
+    {
+      "id": "te-078",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Trong thành phần của vaccine, vai trò của 'Chất bổ trợ' (ví dụ muối nhôm) là gì?",
+      "options": [
+        "Tăng đáp ứng miễn dịch với vaccine",
+        "Ngăn sự phát triển của vi sinh vật (chất bảo quản)",
+        "Duy trì tính ổn định của vaccine sau sản xuất",
+        "Bất hoạt độc tố vi khuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Slide 69: Chất bổ trợ (muối nhôm) tăng đáp ứng miễn dịch; Chất ổn định (sorbitol-gelatin); Chất bảo quản (thiomersal); Kháng sinh tồn dư (neomycin); Chất tồn dư (formaldehyd); Vật liệu sinh học tồn dư (protein trong trứng).",
+      "page": "Slide 69"
+    },
+    {
+      "id": "te-079",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Theo Lịch tiêm chủng cơ bản cho trẻ em (Thông tư 38/2017/TT-BYT), hai mũi vaccine nào được tiêm cho trẻ ở giai đoạn SƠ SINH?",
+      "options": [
+        "BCG (phòng lao) và VGBss (viêm gan B liều sơ sinh)",
+        "Sởi và Viêm não Nhật Bản",
+        "DPT-VGB-Hib và OPV",
+        "IPV và Sởi – Rubella"
+      ],
+      "answer": 0,
+      "explanation": "Slide 73–74: Trẻ sơ sinh được tiêm VGB liều sơ sinh (trong vòng 24 giờ sau sinh) và BCG (trong vòng 1 tháng sau sinh).",
+      "page": "Slide 73–74"
+    },
+    {
+      "id": "te-080",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Theo Thông tư 38/2017/TT-BYT, vaccine Viêm gan B liều sơ sinh (đơn giá) cần được tiêm cho trẻ trong khoảng thời gian nào?",
+      "options": [
+        "Trong vòng 24 giờ sau khi sinh",
+        "Khi trẻ đủ 2 tháng tuổi",
+        "Khi trẻ đủ 6 tháng tuổi",
+        "Khi trẻ đủ 1 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 74: Vaccine viêm gan B đơn giá liều sơ sinh tiêm trong vòng 24 giờ sau khi sinh để phòng lây truyền mẹ–con.",
+      "page": "Slide 74–75"
+    },
+    {
+      "id": "te-081",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Theo Chương trình Tiêm chủng mở rộng (TT 38/2017/TT-BYT), vaccine Sởi đơn giá (Mũi 1) và vaccine Sởi – Rubella (Mũi 2) được tiêm khi trẻ đủ mấy tháng tuổi?",
+      "options": [
+        "Mũi 1 (Sởi): 9 tháng tuổi; Mũi 2 (Sởi – Rubella): 18 tháng tuổi",
+        "Mũi 1: 2 tháng tuổi; Mũi 2: 4 tháng tuổi",
+        "Mũi 1: 6 tháng tuổi; Mũi 2: 12 tháng tuổi",
+        "Mũi 1: 12 tháng tuổi; Mũi 2: 5 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 73–74: Sởi mũi 1 tiêm lúc 9 tháng tuổi; Sởi – Rubella (mũi 2) và DPT tiêm nhắc tiêm lúc 18 tháng tuổi.",
+      "page": "Slide 73–74"
+    },
+    {
+      "id": "te-082",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Theo Chương trình Tiêm chủng mở rộng, vaccine Bại liệt dạng tiêm (IPV) được tiêm cho trẻ khi trẻ đủ mấy tháng tuổi?",
+      "options": [
+        "2 tháng tuổi",
+        "5 tháng tuổi",
+        "9 tháng tuổi",
+        "18 tháng tuổi"
+      ],
+      "answer": 1,
+      "explanation": "Slide 73–74: OPV uống 3 lần lúc 2, 3, 4 tháng tuổi; IPV tiêm khi trẻ đủ 5 tháng tuổi.",
+      "page": "Slide 73–74"
+    },
+    {
+      "id": "te-083",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Thành tựu nổi bật của Chương trình Tiêm chủng mở rộng tại Việt Nam năm 2000 và năm 2005 lần lượt là gì?",
+      "options": [
+        "Năm 2000: Thanh toán bệnh bại liệt; Năm 2005: Loại trừ bệnh uốn ván sơ sinh",
+        "Năm 2000: Thanh toán sốt xuất huyết; Năm 2005: Loại trừ HIV",
+        "Năm 2000: Loại trừ bệnh lao; Năm 2005: Thanh toán cúm mùa",
+        "Năm 2000: Thanh toán thủy đậu; Năm 2005: Loại trừ tay chân miệng"
+      ],
+      "answer": 0,
+      "explanation": "Slide 72: Năm 2000 Việt Nam thanh toán bệnh bại liệt; năm 2005 loại trừ bệnh uốn ván sơ sinh.",
+      "page": "Slide 72"
+    },
+    {
+      "id": "te-084",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Dễ",
+      "question": "Vaccine nào sau đây thuộc nhóm 'Vaccin dịch vụ' (không bắt buộc trong TCMR cơ bản) tại Việt Nam?",
+      "options": [
+        "Rotavirus, Phế cầu, Não mô cầu, Cúm, Thủy đậu, HAV, HPV, Tả, Dại, Thương hàn",
+        "BCG (lao), Bạch hầu, Ho gà, Uốn ván",
+        "Viêm gan B, Sởi, Rubella, Bại liệt",
+        "Haemophilus influenzae type b (Hib) và Viêm não Nhật Bản"
+      ],
+      "answer": 0,
+      "explanation": "Slide 75 liệt kê các vaccine dịch vụ phổ biến tại Việt Nam: Rotavirus, Phế cầu, Não mô cầu, Cúm, Thủy đậu, HAV, HPV, tả, dại, thương hàn.",
+      "page": "Slide 75"
+    },
+    {
+      "id": "te-085",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa vaccine đơn giá (Monovalent) và vaccine đa giá (Polyvalent) theo Slide 65 là gì?",
+      "options": [
+        "Đơn giá chứa 1 chủng của 1 kháng nguyên (vd: vaccine sởi); Đa giá chứa từ 2 chủng trở lên của cùng một kháng nguyên (vd: OPV)",
+        "Đơn giá chỉ tiêm 1 mũi duy nhất; Đa giá phải tiêm 5 mũi",
+        "Đơn giá dùng đường uống; Đa giá dùng đường tiêm bắp",
+        "Đơn giá là vaccine sống; Đa giá là vaccine bất hoạt"
+      ],
+      "answer": 0,
+      "explanation": "Slide 65: Monovalent = Single strain of a single antigen (vd Measles vaccine); Polyvalent = Two or more strains of the same antigen (vd OPV).",
+      "page": "Slide 65"
+    },
+    {
+      "id": "te-086",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Nhược điểm chính cần đặc biệt lưu ý về mặt an toàn của 'Vaccin sống giảm độc lực' so với 'Vaccin tiểu đơn vị (Subunit)' là gì?",
+      "options": [
+        "Vaccin sống giảm độc lực có thể KHÔNG an toàn cho người suy giảm miễn dịch (còn vaccin tiểu đơn vị không thể gây nhiễm trùng nhưng đáp ứng yếu hơn, thường cần thêm chất bổ trợ)",
+        "Vaccin sống giảm độc lực hoàn toàn không tạo được đáp ứng miễn dịch mạnh",
+        "Vaccin tiểu đơn vị luôn gây nhiễm trùng nặng ở người suy giảm miễn dịch",
+        "Cả hai loại đều chống chỉ định cho trẻ dưới 5 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 67: Live attenuated kích thích miễn dịch mạnh nhưng có thể không an toàn cho người suy giảm miễn dịch; Subunit tập trung vào mảnh bề mặt, không thể gây nhiễm nhưng có thể cần thêm chất bổ trợ để duy trì miễn dịch lâu dài.",
+      "page": "Slide 67"
+    },
+    {
+      "id": "te-087",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Vaccine Hib (trong vaccine 6 trong 1) và vaccine phế cầu thuộc phân nhóm nào của 'Vaccin tiểu đơn vị (Subunit)'?",
+      "options": [
+        "Vaccin giải độc tố (toxoid)",
+        "Vaccin liên hợp (conjugated)",
+        "Vaccin túi màng ngoài (outer membrane vesicle)",
+        "Vaccin vector virus"
+      ],
+      "answer": 1,
+      "explanation": "Slide 66: Vaccin liên hợp (conjugated) gồm Hib, phế cầu; Toxoid gồm bạch hầu, uốn ván...; Protein tái tổ hợp/VLP gồm HBV, HPV; Túi màng ngoài gồm viêm màng não mô cầu.",
+      "page": "Slide 66"
+    },
+    {
+      "id": "te-088",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Theo Chương trình Tiêm chủng mở rộng (TT 38/2017/TT-BYT), lịch tiêm 3 mũi vaccine Viêm não Nhật Bản B (bất hoạt) cho trẻ từ 1 đến 5 tuổi như thế nào?",
+      "options": [
+        "Lần 1: khi trẻ đủ 1 tuổi; Lần 2: 1–2 tuần sau lần 1; Lần 3: 1 năm sau lần 2",
+        "Tiêm 3 mũi liên tiếp lúc 2, 3, 4 tháng tuổi",
+        "Tiêm 1 mũi duy nhất lúc 9 tháng tuổi",
+        "Lần 1 lúc 1 tuổi; Lần 2 sau 6 tháng; Lần 3 sau 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Slide 74: VNNB B trong TCMR tiêm cho trẻ 1–5 tuổi: Lần 1 khi đủ 1 tuổi, Lần 2 cách lần 1 từ 1–2 tuần, Lần 3 cách lần 2 là 1 năm.",
+      "page": "Slide 74"
+    },
+    {
+      "id": "te-089",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Đường dùng truyền thống phổ biến nhất của đa số các loại vaccine hiện nay là đường nào?",
+      "options": [
+        "Tiêm bắp (Intramuscular) và tiêm dưới da (Subcutaneous)",
+        "Tiêm tĩnh mạch trực tiếp",
+        "Xịt mũi (Nasal) cho tất cả các loại vaccine",
+        "Miếng dán vi kim (microneedles)"
+      ],
+      "answer": 0,
+      "explanation": "Slide 68: Đường dùng truyền thống (Conventional) là tiêm bắp (Intramuscular - được khoanh tròn nhấn mạnh) và tiêm dưới da (Subcutaneous); các đường mới gồm uống, xịt mũi, vi kim, điện xung...",
+      "page": "Slide 68"
+    },
+    {
+      "id": "te-090",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng lịch tiêm chủng dịch vụ tại Việt Nam (Slide 75), phụ nữ chuẩn bị mang thai nên hoàn tất tiêm vaccine Sởi – Quai bị – Rubella (MMR) và Thủy đậu trước khi mang thai ít nhất bao lâu?",
+      "options": [
+        "Ít nhất 3 tháng trước khi mang thai",
+        "Ít nhất 1 tuần trước khi mang thai",
+        "Có thể tiêm bình thường trong 3 tháng đầu thai kỳ",
+        "Ít nhất 2 năm trước khi mang thai"
+      ],
+      "answer": 0,
+      "explanation": "Slide 75 ghi chú rõ ở cả hai dòng Sởi – Quai bị – Rubella và Thủy đậu: 'Phụ nữ nên tiêm trước khi mang thai ít nhất 3 tháng' (vì là vaccine sống giảm độc lực).",
+      "page": "Slide 75"
+    },
+    {
+      "id": "te-091",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Trong Chương trình Tiêm chủng mở rộng, vaccine DPT-VGB-Hib (5 trong 1) và OPV (bại liệt uống) được sử dụng theo lịch nào?",
+      "options": [
+        "3 lần khi trẻ đủ 2 tháng, 3 tháng và 4 tháng tuổi (cách nhau ít nhất 1 tháng)",
+        "1 lần duy nhất lúc sơ sinh",
+        "2 lần lúc 9 tháng và 18 tháng tuổi",
+        "3 lần lúc 1 tuổi, 2 tuổi và 3 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 73–74: DPT-VGB-Hib (mũi 1, 2, 3) và OPV (lần 1, 2, 3) đều thực hiện lúc 2, 3 và 4 tháng tuổi (khoảng cách giữa các mũi ít nhất 1 tháng).",
+      "page": "Slide 73–74"
+    },
+    {
+      "id": "te-092",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Trung bình",
+      "question": "Trong quy trình hoạt động của vaccine (Bettini & Locci 2021 - Slide 61), sau khi tiêm bắp, tế bào nào bắt giữ kháng nguyên và di chuyển đến hạch bạch huyết để trình diện cho tế bào lympho T (CD4, CD8)?",
+      "options": [
+        "Tế bào trình diện kháng nguyên (APC), đặc biệt là tế bào tua (Dendritic Cell - DC)",
+        "Hồng cầu trưởng thành",
+        "Tiểu cầu",
+        "Tế bào biểu mô phế nang"
+      ],
+      "answer": 0,
+      "explanation": "Slide 61: Tiêm bắp → APC (Dendritic Cell) bắt giữ mRNA/kháng nguyên → di chuyển đến hạch bạch huyết → hoạt hóa lympho T (CD4, CD8) và phản ứng trung tâm mầm (GC) tạo tế bào B nhớ (MBC) và tương bào sống lâu (LLPC).",
+      "page": "Slide 61"
+    },
+    {
+      "id": "te-093",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ mang thai lần đầu, chưa từng tiêm vaccine uốn ván trước đây (hoặc không rõ tiền sử tiêm). Theo lịch tiêm chủng mở rộng (Slide 74), lịch tiêm vaccine uốn ván đơn giá cho phụ nữ này gồm mấy mũi và khoảng cách mũi 1–2–3 như thế nào?",
+      "options": [
+        "5 mũi: Lần 1 sớm khi có thai lần đầu; Lần 2 ít nhất 1 tháng sau lần 1; Lần 3 ít nhất 6 tháng sau lần 2 (hoặc kỳ có thai sau); Lần 4 & 5 cách nhau ít nhất 1 năm",
+        "Chỉ tiêm 1 mũi duy nhất vào tuần thứ 38 của thai kỳ",
+        "2 mũi cách nhau 1 năm",
+        "Chống chỉ định tiêm vaccine uốn ván cho phụ nữ mang thai"
+      ],
+      "answer": 0,
+      "explanation": "Slide 74 (mục 5 - Bệnh uốn ván ở PNCT chưa tiêm/không rõ tiền sử): Lần 1 sớm khi có thai lần đầu; Lần 2 ≥ 1 tháng sau lần 1; Lần 3 ≥ 6 tháng sau lần 2 (hoặc kỳ có thai sau); Lần 4 ≥ 1 năm sau lần 3; Lần 5 ≥ 1 năm sau lần 4.",
+      "page": "Slide 74"
+    },
+    {
+      "id": "te-094",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ mang thai lần đầu ĐÃ tiêm đủ 3 mũi vaccine chứa thành phần uốn ván liều cơ bản và 1 liều nhắc lại từ nhỏ. Theo bảng TCMR (Slide 74), lịch tiêm uốn ván cho chị này là gì?",
+      "options": [
+        "Tiêm lại đủ 5 mũi từ đầu",
+        "Tiêm 2 mũi: Lần 1 tiêm sớm khi có thai lần đầu; Lần 2 ít nhất 1 năm sau lần 1",
+        "Tiêm 3 mũi cách nhau mỗi 1 tháng",
+        "Không cần tiêm bất kỳ mũi nào"
+      ],
+      "answer": 1,
+      "explanation": "Slide 74 (mục 5.3): Người đã tiêm đủ 3 mũi cơ bản và 1 liều nhắc lại → Lần 1 tiêm sớm khi có thai lần đầu, Lần 2 ít nhất 1 năm sau lần 1.",
+      "page": "Slide 74"
+    },
+    {
+      "id": "te-095",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một bé trai 18 tháng tuổi đến trạm y tế theo lịch Tiêm chủng mở rộng quốc gia (TT 38/2017/TT-BYT), trước đó bé đã tiêm đầy đủ tất cả các mũi đúng hẹn đến lúc 12 tháng. Ở mốc 18 tháng tuổi này, bé sẽ được tiêm những mũi nào?",
+      "options": [
+        "Sởi – Rubella (Mũi 2) và DPT (Tiêm nhắc)",
+        "BCG và Viêm gan B liều sơ sinh",
+        "OPV lần 3 và IPV",
+        "Sởi đơn giá mũi 1"
+      ],
+      "answer": 0,
+      "explanation": "Slide 73–74: Tại mốc 18 tháng tuổi trong TCMR, trẻ được tiêm Sởi – Rubella (Mũi 2) và tiêm nhắc DPT (Bạch hầu – Ho gà – Uốn ván).",
+      "page": "Slide 73–74"
+    },
+    {
+      "id": "te-096",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một trẻ 10 tuổi bị chó hoang cắn chảy máu ở cẳng chân, trước đây trẻ CHƯA từng tiêm vaccine dự phòng dại. Theo bảng lịch tiêm dịch vụ (Slide 75), trẻ cần tiêm phác đồ vaccine dại sau phơi nhiễm mấy mũi (so với trường hợp đã từng tiêm dự phòng)?",
+      "options": [
+        "Bắt buộc tiêm 5 mũi (nếu đã từng tiêm dự phòng trước phơi nhiễm 3 mũi thì chỉ cần tiêm 2 mũi)",
+        "Chỉ cần tiêm 1 mũi duy nhất",
+        "Tiêm 3 mũi cách nhau 1 năm",
+        "Chỉ cần theo dõi con chó, không cần tiêm vaccine"
+      ],
+      "answer": 0,
+      "explanation": "Slide 75 (dòng Dại): Tiêm dự phòng trước phơi nhiễm 3 mũi; tiêm bắt buộc khi bị phơi nhiễm: 5 mũi nếu chưa từng tiêm dự phòng, 2 mũi nếu đã từng tiêm dự phòng.",
+      "page": "Slide 75"
+    },
+    {
+      "id": "te-097",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một trẻ 12 tháng tuổi đang bị suy giảm miễn dịch nặng do hóa trị bệnh bạch cầu cấp. Trong các loại vaccine sau đây, loại nào CẦN TRÁNH (không an toàn) cho trẻ này dựa trên phân loại vaccine?",
+      "options": [
+        "Vaccine sống giảm độc lực (như Sởi – Quai bị – Rubella, Thủy đậu, Rotavirus)",
+        "Vaccine tiểu đơn vị tái tổ hợp (HBV)",
+        "Vaccine bất hoạt (IPV, Cúm bất hoạt)",
+        "Vaccine giải độc tố (Uốn ván)"
+      ],
+      "answer": 0,
+      "explanation": "Slide 66–67: Vaccine sống giảm độc lực (MMR, thủy đậu, rotavirus) có thể không an toàn cho người suy giảm miễn dịch do nguy cơ virus vaccine nhân lên gây bệnh.",
+      "page": "Slide 66–67"
+    },
+    {
+      "id": "te-098",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một trẻ có tiền sử sốc phản vệ nặng với Neomycin hoặc protein trứng gà. Dược sĩ lâm sàng cần kiểm tra mục nào trong thành phần vaccine (Slide 69) trước khi chỉ định tiêm chủng cho trẻ?",
+      "options": [
+        "Kháng sinh tồn dư (Neomycin) và vật liệu sinh học tồn dư (protein trong trứng từ quá trình nuôi cấy virus/vi khuẩn)",
+        "Chỉ cần kiểm tra chất ổn định Sorbitol-gelatin",
+        "Không cần quan tâm vì vaccine chỉ chứa duy nhất kháng nguyên tinh khiết",
+        "Chỉ cần đổi từ tiêm bắp sang tiêm dưới da là hết nguy cơ dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Slide 69 liệt kê các thành phần tồn dư trong quá trình sản xuất vaccine có thể gây dị ứng: kháng sinh tồn dư (Neomycin) và vật liệu sinh học tồn dư (protein trong trứng).",
+      "page": "Slide 69"
+    },
+    {
+      "id": "te-099",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một phụ huynh hỏi về lịch tiêm vaccine Cúm dịch vụ cho bé 8 tháng tuổi (chưa từng tiêm cúm trước đây). Dựa theo bảng lịch tiêm chủng dịch vụ (Slide 75), tư vấn đúng là gì?",
+      "options": [
+        "Tiêm 2 mũi cơ bản (từ 6 tháng tuổi trở lên), sau đó tiêm nhắc 1 mũi mỗi năm",
+        "Chỉ tiêm 1 mũi duy nhất trọn đời",
+        "Đợi trẻ đủ 5 tuổi mới được tiêm cúm",
+        "Uống 2 liều cách nhau 2 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Slide 75 (dòng Cúm): Trẻ từ 6 tháng tuổi bắt đầu tiêm 2 mũi cơ bản, sau đó tiêm nhắc 01 mũi mỗi năm.",
+      "page": "Slide 75"
+    },
+    {
+      "id": "te-100",
+      "topic": "Vaccin & Tiêm chủng ở trẻ em",
+      "difficulty": "Khó",
+      "question": "Một trẻ 2 tháng tuổi đến tiêm chủng lần đầu tại trung tâm tiêm chủng (lúc mới sinh đã tiêm BCG và VGB sơ sinh). Nếu phụ huynh muốn cho trẻ tiêm đầy đủ cả lịch cơ bản TCMR lẫn vaccine dịch vụ phòng tiêu chảy cấp do Rotavirus ở mốc 2 tháng tuổi, bé sẽ được dùng những gì?",
+      "options": [
+        "Tiêm mũi 1 vaccine phối hợp (Bạch hầu–Ho gà–Uốn ván–VGB–Hib ± Bại liệt), uống OPV lần 1 (nếu dùng 5 trong 1 TCMR) và uống liều 1 vaccine Rotavirus",
+        "Tiêm vaccine Sởi mũi 1 và Viêm não Nhật Bản mũi 1",
+        "Tiêm vaccine Qdenga® phòng sốt xuất huyết và vaccine HPV",
+        "Tiêm nhắc DPT và Sởi – Rubella"
+      ],
+      "answer": 0,
+      "explanation": "Slide 73–75: Tại mốc 2 tháng tuổi, trẻ tiêm mũi 1 DPT-VGB-Hib (+ uống OPV lần 1 theo TCMR, hoặc 6 trong 1 dịch vụ) và có thể uống liều 1 vaccine Rotavirus phòng tiêu chảy cấp.",
+      "page": "Slide 73–75"
+    }
+  ]
+}

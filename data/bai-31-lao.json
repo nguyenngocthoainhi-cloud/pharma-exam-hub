@@ -1,0 +1,1967 @@
+{
+  "id": "bai-31-lao",
+  "title": "Bài 31. Lao",
+  "category": "Nhiễm trùng - KS",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · QĐ 162/QĐ-BYT 2024 · WHO 2025",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Lao đa kháng thuốc (MDR-TB) được định nghĩa là kháng đồng thời với hai thuốc kháng lao hàng một nào?",
+      "options": [
+        "Isoniazid và rifampicin",
+        "Ethambutol và streptomycin",
+        "Pyrazinamid và ethambutol",
+        "Isoniazid và pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "MDR-TB kháng đồng thời isoniazid và rifampicin.",
+      "page": "Tr. 415, 450",
+      "id": "lao-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Thể lao nào phổ biến nhất (chiếm khoảng 80–85% các trường hợp) và là nguồn lây chính trong cộng đồng?",
+      "options": [
+        "Lao phổi",
+        "Lao hạch ngoại biên",
+        "Lao màng bụng",
+        "Lao khớp"
+      ],
+      "answer": 0,
+      "explanation": "Lao phổi chiếm 80–85% tổng số ca lao.",
+      "page": "Tr. 413–414, 449",
+      "id": "lao-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Tại Việt Nam, khi phát hiện lao kháng rifampicin (RR-TB) thì hướng xử trí nào phù hợp?",
+      "options": [
+        "Coi như đa kháng và điều trị bằng phác đồ lao kháng phù hợp",
+        "Dùng phác đồ 2RHZE chuẩn",
+        "Ngừng mọi thuốc kháng lao",
+        "Chỉ dùng ethambutol đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "> 90% chủng RR-TB tại Việt Nam kèm kháng isoniazid.",
+      "page": "Tr. 415",
+      "id": "lao-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Lao tiền siêu kháng (pre-XDR-TB) là tình trạng nào?",
+      "options": [
+        "MDR/RR-TB có kháng thêm với bất cứ thuốc nào thuộc nhóm fluoroquinolon",
+        "Chỉ kháng isoniazid đơn thuần",
+        "Chỉ kháng pyrazinamid",
+        "Kháng mọi thuốc kể cả nước"
+      ],
+      "answer": 0,
+      "explanation": "Pre-XDR-TB kháng thêm fluoroquinolon (levofloxacin hoặc moxifloxacin).",
+      "page": "Tr. 415",
+      "id": "lao-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "Thành tế bào M. tuberculosis có đặc điểm nào giúp giải thích khả năng kháng cồn toan và tồn tại trong đại thực bào?",
+      "options": [
+        "Hàm lượng lipid cao (tới 60%) gồm acid mycolic, arabinogalactan, peptidoglycan",
+        "Không có thành tế bào",
+        "Chỉ có lớp vỏ polysaccharid mỏng",
+        "Tự phân hủy nhanh trong lysosom"
+      ],
+      "answer": 0,
+      "explanation": "Lớp lipid dày giúp kháng cồn toan (Ziehl–Neelsen) và nhân đôi chậm (~20 giờ).",
+      "page": "Tr. 416",
+      "id": "lao-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm vi sinh nào được xem là 'tiêu chuẩn vàng' để xác định lao nhạy cảm hay kháng thuốc?",
+      "options": [
+        "Nuôi cấy bệnh phẩm",
+        "Test Mantoux (TST)",
+        "Nhuộm soi đàm trực tiếp",
+        "Siêu âm phổi"
+      ],
+      "answer": 0,
+      "explanation": "Nuôi cấy (đặc biệt MGIT môi trường lỏng) là tiêu chuẩn vàng.",
+      "page": "Tr. 424, 450",
+      "id": "lao-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng cơ năng gợi ý lao phổi quan trọng nhất cần tầm soát là gì?",
+      "options": [
+        "Ho kéo dài trên 2 tuần (kèm sốt nhẹ chiều, sụt cân, đổ mồ hôi trộm)",
+        "Đau gót chân khi ngủ",
+        "Nôn ra máu tươi ngay sau ăn",
+        "Vàng da đậm đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Ho kéo dài > 2 tuần là triệu chứng nghi lao chủ yếu.",
+      "page": "Tr. 420",
+      "id": "lao-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "Thử nghiệm IGRA được ưu tiên hơn TST ở đối tượng nào?",
+      "options": [
+        "Người đã tiêm vaccin BCG (không có hiệu ứng tăng cường, kết quả sau 24 giờ)",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không áp dụng cho người lớn",
+        "Chỉ dùng cho bệnh giun sán"
+      ],
+      "answer": 0,
+      "explanation": "IGRA đặc hiệu hơn với M. tuberculosis và không bị hiệu ứng booster do BCG.",
+      "page": "Tr. 422–423",
+      "id": "lao-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "Vì sao xét nghiệm sinh học phân tử (NAAT / Xpert) KHÔNG dùng để theo dõi đáp ứng điều trị hàng tháng?",
+      "options": [
+        "Không phân biệt được ADN của vi khuẩn sống hay chết",
+        "Độ nhạy quá thấp",
+        "Chỉ làm được trên máu",
+        "Không phát hiện được rifampicin"
+      ],
+      "answer": 0,
+      "explanation": "NAAT phù hợp định hướng ban đầu; theo dõi điều trị dùng nhuộm soi/nuôi cấy.",
+      "page": "Tr. 424",
+      "id": "lao-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Khó",
+      "question": "Xét nghiệm LF-LAM trong nước tiểu có giá trị nhất ở nhóm người bệnh nào?",
+      "options": [
+        "Người nhiễm HIV có số lượng tế bào CD4 thấp",
+        "Người khỏe mạnh không nhiễm HIV",
+        "Bệnh nhân viêm khớp gout",
+        "Bệnh nhân sỏi thận"
+      ],
+      "answer": 0,
+      "explanation": "Độ nhạy LF-LAM giảm khi CD4 tăng nên kém nhạy ở người không nhiễm HIV.",
+      "page": "Tr. 425",
+      "id": "lao-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "Thuốc kháng lao hàng một nào gây đổi màu đỏ–cam dịch cơ thể (nước tiểu, mồ hôi, nước mắt)?",
+      "options": [
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin",
+        "Pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "Cần tư vấn trước để người bệnh không lo lắng bỏ trị.",
+      "page": "Tr. 430, 450",
+      "id": "lao-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "Viêm thần kinh thị giác (giảm thị lực, khó phân biệt đỏ–xanh) là ADR đặc trưng của thuốc nào?",
+      "options": [
+        "Ethambutol",
+        "Isoniazid",
+        "Rifampicin",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Cần đo thị lực Snellen và test Ishihara hàng tháng.",
+      "page": "Tr. 431, 450",
+      "id": "lao-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "Bổ sung pyridoxin (vitamin B6) giúp dự phòng ADR thần kinh của thuốc nào?",
+      "options": [
+        "Isoniazid (và cycloserin)",
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Phòng bệnh thần kinh ngoại biên do isoniazid/cycloserin.",
+      "page": "Tr. 430, 434",
+      "id": "lao-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "Vì sao rifabutin được ưu tiên hơn rifampicin ở người bệnh đang dùng thuốc ARV (như chất ức chế protease)?",
+      "options": [
+        "Ít cảm ứng CYP3A4 hơn nên ít nguy cơ tương tác giảm nồng độ ARV",
+        "Rẻ hơn 100 lần",
+        "Không có độc tính gan",
+        "Chỉ dùng đường bôi"
+      ],
+      "answer": 0,
+      "explanation": "Rifabutin ít tương tác với thuốc kháng HIV hơn rifampicin.",
+      "page": "Tr. 430, 451",
+      "id": "lao-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Khó",
+      "question": "ADR nào sau đây là đặc trưng của streptomycin (aminoglycosid)?",
+      "options": [
+        "Độc tính dây thần kinh sọ VIII (tiền đình – ốc tai) và độc thận",
+        "Mù màu đỏ–xanh",
+        "Đổi màu nước tiểu đỏ–cam",
+        "Hội chứng serotonin"
+      ],
+      "answer": 0,
+      "explanation": "Cần theo dõi chức năng thận và đo thính lực hàng tháng.",
+      "page": "Tr. 431–432",
+      "id": "lao-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Phác đồ A1 điều trị lao phổi nhạy cảm người lớn kéo dài bao lâu?",
+      "options": [
+        "6 tháng (2RHZE/4RHE)",
+        "1 tháng",
+        "18 tháng",
+        "36 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Giai đoạn tấn công 2 tháng RHZE, duy trì 4 tháng RHE.",
+      "page": "Tr. 437",
+      "id": "lao-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Thời điểm xét nghiệm đàm theo dõi phác đồ 6 tháng (A1) là khi nào?",
+      "options": [
+        "Cuối tháng thứ 2, 5 và 6",
+        "Tháng 1, 3 và 12",
+        "Chỉ 1 lần trước điều trị",
+        "Mỗi tuần 1 lần"
+      ],
+      "answer": 0,
+      "explanation": "Nếu cuối tháng 3 còn AFB(+) cần làm xét nghiệm kháng thuốc.",
+      "page": "Tr. 438–439, 451",
+      "id": "lao-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ B1 (2RHZE/10RHE, 12 tháng) được chỉ định cho nhóm bệnh lao nào?",
+      "options": [
+        "Lao thần kinh trung ương và lao xương khớp nhạy cảm thuốc ở người lớn",
+        "Lao phổi nhẹ đơn thuần",
+        "Lao tiềm ẩn",
+        "Lao đa kháng"
+      ],
+      "answer": 0,
+      "explanation": "Lao màng não cần thêm corticoid 6–8 tuần đầu.",
+      "page": "Tr. 438",
+      "id": "lao-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "Trong phác đồ BPaL(M) điều trị lao kháng thuốc, nguyên tắc về liều bedaquilin và pretomanid là gì?",
+      "options": [
+        "Không tự ý điều chỉnh liều Bdq và Pa; nếu phải ngừng một trong hai thì ngừng cả phác đồ",
+        "Giảm một nửa liều Bdq khi ho nhẹ",
+        "Tăng gấp đôi liều Pa mỗi tuần",
+        "Dùng thay thế bằng ethambutol"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tạo chủng kháng thuốc khi gián đoạn.",
+      "page": "Tr. 442–443",
+      "id": "lao-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "Khoảng QTcF chống chỉ định tuyệt đối bedaquilin là bao nhiêu?",
+      "options": [
+        "> 500 ms",
+        "< 350 ms",
+        "= 400 ms",
+        "Không có ngưỡng"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi ECG khi bắt đầu, tuần 2, 12 và 24.",
+      "page": "Tr. 442, 444",
+      "id": "lao-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Nguyên tắc kiểm soát dùng thuốc chuẩn cho tất cả người bệnh lao là gì?",
+      "options": [
+        "DOT (điều trị có kiểm soát trực tiếp) hàng ngày",
+        "Uống thuốc khi nào nhớ",
+        "Chỉ uống vào cuối tuần",
+        "Tự giảm liều khi hết ho"
+      ],
+      "answer": 0,
+      "explanation": "DOT giúp tăng tuân thủ và giảm kháng thuốc.",
+      "page": "Tr. 427, 445",
+      "id": "lao-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Biện pháp phòng hộ cá nhân nào bắt buộc cho nhân viên y tế tiếp xúc lao phổi lây nhiễm?",
+      "options": [
+        "Khẩu trang N95 trở lên, thông khí tốt, cách ly nguồn lây",
+        "Khẩu trang vải mỏng",
+        "Chỉ rửa tay",
+        "Không cần thiết bị"
+      ],
+      "answer": 0,
+      "explanation": "Kiểm soát lây truyền qua khí dung.",
+      "page": "Tr. 445–446",
+      "id": "lao-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Vaccine BCG chống chỉ định tuyệt đối ở đối tượng nào?",
+      "options": [
+        "Trẻ HIV có triệu chứng lâm sàng hoặc suy giảm miễn dịch bẩm sinh",
+        "Trẻ sơ sinh khỏe mạnh",
+        "Người 35 tuổi đi du lịch",
+        "Người có tiền sử viêm họng"
+      ],
+      "answer": 0,
+      "explanation": "BCG chống chỉ định ở suy giảm miễn dịch nặng/HIV có triệu chứng.",
+      "page": "Tr. 446",
+      "id": "lao-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ 3HP điều trị lao tiềm ẩn áp dụng cho đối tượng nào?",
+      "options": [
+        "Người lớn và trẻ em ≥ 2 tuổi",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không có chỉ định",
+        "Chỉ nam giới > 60 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ rút ngắn dự phòng lao tiềm ẩn.",
+      "page": "Tr. 446",
+      "id": "lao-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Phối hợp linezolid với thuốc chống trầm cảm SSRI/TCA dễ gây biến chứng gì?",
+      "options": [
+        "Hội chứng serotonin (do linezolid ức chế MAO)",
+        "Sỏi thận",
+        "Tăng calci máu",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngừng SSRI/TCA trước ≥ 2 tuần nếu có thể.",
+      "page": "Tr. 435",
+      "id": "lao-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[26] Lao đa kháng thuốc (MDR-TB) được định nghĩa là kháng đồng thời với hai thuốc kháng lao hàng một nào?",
+      "options": [
+        "Isoniazid và rifampicin",
+        "Ethambutol và streptomycin",
+        "Pyrazinamid và ethambutol",
+        "Isoniazid và pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "MDR-TB kháng đồng thời isoniazid và rifampicin.",
+      "page": "Tr. 415, 450",
+      "id": "lao-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[27] Thể lao nào phổ biến nhất (chiếm khoảng 80–85% các trường hợp) và là nguồn lây chính trong cộng đồng?",
+      "options": [
+        "Lao phổi",
+        "Lao hạch ngoại biên",
+        "Lao màng bụng",
+        "Lao khớp"
+      ],
+      "answer": 0,
+      "explanation": "Lao phổi chiếm 80–85% tổng số ca lao.",
+      "page": "Tr. 413–414, 449",
+      "id": "lao-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[28] Tại Việt Nam, khi phát hiện lao kháng rifampicin (RR-TB) thì hướng xử trí nào phù hợp?",
+      "options": [
+        "Coi như đa kháng và điều trị bằng phác đồ lao kháng phù hợp",
+        "Dùng phác đồ 2RHZE chuẩn",
+        "Ngừng mọi thuốc kháng lao",
+        "Chỉ dùng ethambutol đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "> 90% chủng RR-TB tại Việt Nam kèm kháng isoniazid.",
+      "page": "Tr. 415",
+      "id": "lao-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[29] Lao tiền siêu kháng (pre-XDR-TB) là tình trạng nào?",
+      "options": [
+        "MDR/RR-TB có kháng thêm với bất cứ thuốc nào thuộc nhóm fluoroquinolon",
+        "Chỉ kháng isoniazid đơn thuần",
+        "Chỉ kháng pyrazinamid",
+        "Kháng mọi thuốc kể cả nước"
+      ],
+      "answer": 0,
+      "explanation": "Pre-XDR-TB kháng thêm fluoroquinolon (levofloxacin hoặc moxifloxacin).",
+      "page": "Tr. 415",
+      "id": "lao-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[30] Thành tế bào M. tuberculosis có đặc điểm nào giúp giải thích khả năng kháng cồn toan và tồn tại trong đại thực bào?",
+      "options": [
+        "Hàm lượng lipid cao (tới 60%) gồm acid mycolic, arabinogalactan, peptidoglycan",
+        "Không có thành tế bào",
+        "Chỉ có lớp vỏ polysaccharid mỏng",
+        "Tự phân hủy nhanh trong lysosom"
+      ],
+      "answer": 0,
+      "explanation": "Lớp lipid dày giúp kháng cồn toan (Ziehl–Neelsen) và nhân đôi chậm (~20 giờ).",
+      "page": "Tr. 416",
+      "id": "lao-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[31] Xét nghiệm vi sinh nào được xem là 'tiêu chuẩn vàng' để xác định lao nhạy cảm hay kháng thuốc?",
+      "options": [
+        "Nuôi cấy bệnh phẩm",
+        "Test Mantoux (TST)",
+        "Nhuộm soi đàm trực tiếp",
+        "Siêu âm phổi"
+      ],
+      "answer": 0,
+      "explanation": "Nuôi cấy (đặc biệt MGIT môi trường lỏng) là tiêu chuẩn vàng.",
+      "page": "Tr. 424, 450",
+      "id": "lao-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[32] Triệu chứng cơ năng gợi ý lao phổi quan trọng nhất cần tầm soát là gì?",
+      "options": [
+        "Ho kéo dài trên 2 tuần (kèm sốt nhẹ chiều, sụt cân, đổ mồ hôi trộm)",
+        "Đau gót chân khi ngủ",
+        "Nôn ra máu tươi ngay sau ăn",
+        "Vàng da đậm đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Ho kéo dài > 2 tuần là triệu chứng nghi lao chủ yếu.",
+      "page": "Tr. 420",
+      "id": "lao-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[33] Thử nghiệm IGRA được ưu tiên hơn TST ở đối tượng nào?",
+      "options": [
+        "Người đã tiêm vaccin BCG (không có hiệu ứng tăng cường, kết quả sau 24 giờ)",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không áp dụng cho người lớn",
+        "Chỉ dùng cho bệnh giun sán"
+      ],
+      "answer": 0,
+      "explanation": "IGRA đặc hiệu hơn với M. tuberculosis và không bị hiệu ứng booster do BCG.",
+      "page": "Tr. 422–423",
+      "id": "lao-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[34] Vì sao xét nghiệm sinh học phân tử (NAAT / Xpert) KHÔNG dùng để theo dõi đáp ứng điều trị hàng tháng?",
+      "options": [
+        "Không phân biệt được ADN của vi khuẩn sống hay chết",
+        "Độ nhạy quá thấp",
+        "Chỉ làm được trên máu",
+        "Không phát hiện được rifampicin"
+      ],
+      "answer": 0,
+      "explanation": "NAAT phù hợp định hướng ban đầu; theo dõi điều trị dùng nhuộm soi/nuôi cấy.",
+      "page": "Tr. 424",
+      "id": "lao-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Khó",
+      "question": "[35] Xét nghiệm LF-LAM trong nước tiểu có giá trị nhất ở nhóm người bệnh nào?",
+      "options": [
+        "Người nhiễm HIV có số lượng tế bào CD4 thấp",
+        "Người khỏe mạnh không nhiễm HIV",
+        "Bệnh nhân viêm khớp gout",
+        "Bệnh nhân sỏi thận"
+      ],
+      "answer": 0,
+      "explanation": "Độ nhạy LF-LAM giảm khi CD4 tăng nên kém nhạy ở người không nhiễm HIV.",
+      "page": "Tr. 425",
+      "id": "lao-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[36] Thuốc kháng lao hàng một nào gây đổi màu đỏ–cam dịch cơ thể (nước tiểu, mồ hôi, nước mắt)?",
+      "options": [
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin",
+        "Pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "Cần tư vấn trước để người bệnh không lo lắng bỏ trị.",
+      "page": "Tr. 430, 450",
+      "id": "lao-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[37] Viêm thần kinh thị giác (giảm thị lực, khó phân biệt đỏ–xanh) là ADR đặc trưng của thuốc nào?",
+      "options": [
+        "Ethambutol",
+        "Isoniazid",
+        "Rifampicin",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Cần đo thị lực Snellen và test Ishihara hàng tháng.",
+      "page": "Tr. 431, 450",
+      "id": "lao-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[38] Bổ sung pyridoxin (vitamin B6) giúp dự phòng ADR thần kinh của thuốc nào?",
+      "options": [
+        "Isoniazid (và cycloserin)",
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Phòng bệnh thần kinh ngoại biên do isoniazid/cycloserin.",
+      "page": "Tr. 430, 434",
+      "id": "lao-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[39] Vì sao rifabutin được ưu tiên hơn rifampicin ở người bệnh đang dùng thuốc ARV (như chất ức chế protease)?",
+      "options": [
+        "Ít cảm ứng CYP3A4 hơn nên ít nguy cơ tương tác giảm nồng độ ARV",
+        "Rẻ hơn 100 lần",
+        "Không có độc tính gan",
+        "Chỉ dùng đường bôi"
+      ],
+      "answer": 0,
+      "explanation": "Rifabutin ít tương tác với thuốc kháng HIV hơn rifampicin.",
+      "page": "Tr. 430, 451",
+      "id": "lao-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Khó",
+      "question": "[40] ADR nào sau đây là đặc trưng của streptomycin (aminoglycosid)?",
+      "options": [
+        "Độc tính dây thần kinh sọ VIII (tiền đình – ốc tai) và độc thận",
+        "Mù màu đỏ–xanh",
+        "Đổi màu nước tiểu đỏ–cam",
+        "Hội chứng serotonin"
+      ],
+      "answer": 0,
+      "explanation": "Cần theo dõi chức năng thận và đo thính lực hàng tháng.",
+      "page": "Tr. 431–432",
+      "id": "lao-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[41] Phác đồ A1 điều trị lao phổi nhạy cảm người lớn kéo dài bao lâu?",
+      "options": [
+        "6 tháng (2RHZE/4RHE)",
+        "1 tháng",
+        "18 tháng",
+        "36 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Giai đoạn tấn công 2 tháng RHZE, duy trì 4 tháng RHE.",
+      "page": "Tr. 437",
+      "id": "lao-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[42] Thời điểm xét nghiệm đàm theo dõi phác đồ 6 tháng (A1) là khi nào?",
+      "options": [
+        "Cuối tháng thứ 2, 5 và 6",
+        "Tháng 1, 3 và 12",
+        "Chỉ 1 lần trước điều trị",
+        "Mỗi tuần 1 lần"
+      ],
+      "answer": 0,
+      "explanation": "Nếu cuối tháng 3 còn AFB(+) cần làm xét nghiệm kháng thuốc.",
+      "page": "Tr. 438–439, 451",
+      "id": "lao-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[43] Phác đồ B1 (2RHZE/10RHE, 12 tháng) được chỉ định cho nhóm bệnh lao nào?",
+      "options": [
+        "Lao thần kinh trung ương và lao xương khớp nhạy cảm thuốc ở người lớn",
+        "Lao phổi nhẹ đơn thuần",
+        "Lao tiềm ẩn",
+        "Lao đa kháng"
+      ],
+      "answer": 0,
+      "explanation": "Lao màng não cần thêm corticoid 6–8 tuần đầu.",
+      "page": "Tr. 438",
+      "id": "lao-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[44] Trong phác đồ BPaL(M) điều trị lao kháng thuốc, nguyên tắc về liều bedaquilin và pretomanid là gì?",
+      "options": [
+        "Không tự ý điều chỉnh liều Bdq và Pa; nếu phải ngừng một trong hai thì ngừng cả phác đồ",
+        "Giảm một nửa liều Bdq khi ho nhẹ",
+        "Tăng gấp đôi liều Pa mỗi tuần",
+        "Dùng thay thế bằng ethambutol"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tạo chủng kháng thuốc khi gián đoạn.",
+      "page": "Tr. 442–443",
+      "id": "lao-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[45] Khoảng QTcF chống chỉ định tuyệt đối bedaquilin là bao nhiêu?",
+      "options": [
+        "> 500 ms",
+        "< 350 ms",
+        "= 400 ms",
+        "Không có ngưỡng"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi ECG khi bắt đầu, tuần 2, 12 và 24.",
+      "page": "Tr. 442, 444",
+      "id": "lao-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[46] Nguyên tắc kiểm soát dùng thuốc chuẩn cho tất cả người bệnh lao là gì?",
+      "options": [
+        "DOT (điều trị có kiểm soát trực tiếp) hàng ngày",
+        "Uống thuốc khi nào nhớ",
+        "Chỉ uống vào cuối tuần",
+        "Tự giảm liều khi hết ho"
+      ],
+      "answer": 0,
+      "explanation": "DOT giúp tăng tuân thủ và giảm kháng thuốc.",
+      "page": "Tr. 427, 445",
+      "id": "lao-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[47] Biện pháp phòng hộ cá nhân nào bắt buộc cho nhân viên y tế tiếp xúc lao phổi lây nhiễm?",
+      "options": [
+        "Khẩu trang N95 trở lên, thông khí tốt, cách ly nguồn lây",
+        "Khẩu trang vải mỏng",
+        "Chỉ rửa tay",
+        "Không cần thiết bị"
+      ],
+      "answer": 0,
+      "explanation": "Kiểm soát lây truyền qua khí dung.",
+      "page": "Tr. 445–446",
+      "id": "lao-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[48] Vaccine BCG chống chỉ định tuyệt đối ở đối tượng nào?",
+      "options": [
+        "Trẻ HIV có triệu chứng lâm sàng hoặc suy giảm miễn dịch bẩm sinh",
+        "Trẻ sơ sinh khỏe mạnh",
+        "Người 35 tuổi đi du lịch",
+        "Người có tiền sử viêm họng"
+      ],
+      "answer": 0,
+      "explanation": "BCG chống chỉ định ở suy giảm miễn dịch nặng/HIV có triệu chứng.",
+      "page": "Tr. 446",
+      "id": "lao-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[49] Phác đồ 3HP điều trị lao tiềm ẩn áp dụng cho đối tượng nào?",
+      "options": [
+        "Người lớn và trẻ em ≥ 2 tuổi",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không có chỉ định",
+        "Chỉ nam giới > 60 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ rút ngắn dự phòng lao tiềm ẩn.",
+      "page": "Tr. 446",
+      "id": "lao-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "[50] Phối hợp linezolid với thuốc chống trầm cảm SSRI/TCA dễ gây biến chứng gì?",
+      "options": [
+        "Hội chứng serotonin (do linezolid ức chế MAO)",
+        "Sỏi thận",
+        "Tăng calci máu",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngừng SSRI/TCA trước ≥ 2 tuần nếu có thể.",
+      "page": "Tr. 435",
+      "id": "lao-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[51] Lao đa kháng thuốc (MDR-TB) được định nghĩa là kháng đồng thời với hai thuốc kháng lao hàng một nào?",
+      "options": [
+        "Isoniazid và rifampicin",
+        "Ethambutol và streptomycin",
+        "Pyrazinamid và ethambutol",
+        "Isoniazid và pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "MDR-TB kháng đồng thời isoniazid và rifampicin.",
+      "page": "Tr. 415, 450",
+      "id": "lao-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[52] Thể lao nào phổ biến nhất (chiếm khoảng 80–85% các trường hợp) và là nguồn lây chính trong cộng đồng?",
+      "options": [
+        "Lao phổi",
+        "Lao hạch ngoại biên",
+        "Lao màng bụng",
+        "Lao khớp"
+      ],
+      "answer": 0,
+      "explanation": "Lao phổi chiếm 80–85% tổng số ca lao.",
+      "page": "Tr. 413–414, 449",
+      "id": "lao-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[53] Tại Việt Nam, khi phát hiện lao kháng rifampicin (RR-TB) thì hướng xử trí nào phù hợp?",
+      "options": [
+        "Coi như đa kháng và điều trị bằng phác đồ lao kháng phù hợp",
+        "Dùng phác đồ 2RHZE chuẩn",
+        "Ngừng mọi thuốc kháng lao",
+        "Chỉ dùng ethambutol đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "> 90% chủng RR-TB tại Việt Nam kèm kháng isoniazid.",
+      "page": "Tr. 415",
+      "id": "lao-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[54] Lao tiền siêu kháng (pre-XDR-TB) là tình trạng nào?",
+      "options": [
+        "MDR/RR-TB có kháng thêm với bất cứ thuốc nào thuộc nhóm fluoroquinolon",
+        "Chỉ kháng isoniazid đơn thuần",
+        "Chỉ kháng pyrazinamid",
+        "Kháng mọi thuốc kể cả nước"
+      ],
+      "answer": 0,
+      "explanation": "Pre-XDR-TB kháng thêm fluoroquinolon (levofloxacin hoặc moxifloxacin).",
+      "page": "Tr. 415",
+      "id": "lao-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[55] Thành tế bào M. tuberculosis có đặc điểm nào giúp giải thích khả năng kháng cồn toan và tồn tại trong đại thực bào?",
+      "options": [
+        "Hàm lượng lipid cao (tới 60%) gồm acid mycolic, arabinogalactan, peptidoglycan",
+        "Không có thành tế bào",
+        "Chỉ có lớp vỏ polysaccharid mỏng",
+        "Tự phân hủy nhanh trong lysosom"
+      ],
+      "answer": 0,
+      "explanation": "Lớp lipid dày giúp kháng cồn toan (Ziehl–Neelsen) và nhân đôi chậm (~20 giờ).",
+      "page": "Tr. 416",
+      "id": "lao-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[56] Xét nghiệm vi sinh nào được xem là 'tiêu chuẩn vàng' để xác định lao nhạy cảm hay kháng thuốc?",
+      "options": [
+        "Nuôi cấy bệnh phẩm",
+        "Test Mantoux (TST)",
+        "Nhuộm soi đàm trực tiếp",
+        "Siêu âm phổi"
+      ],
+      "answer": 0,
+      "explanation": "Nuôi cấy (đặc biệt MGIT môi trường lỏng) là tiêu chuẩn vàng.",
+      "page": "Tr. 424, 450",
+      "id": "lao-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[57] Triệu chứng cơ năng gợi ý lao phổi quan trọng nhất cần tầm soát là gì?",
+      "options": [
+        "Ho kéo dài trên 2 tuần (kèm sốt nhẹ chiều, sụt cân, đổ mồ hôi trộm)",
+        "Đau gót chân khi ngủ",
+        "Nôn ra máu tươi ngay sau ăn",
+        "Vàng da đậm đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Ho kéo dài > 2 tuần là triệu chứng nghi lao chủ yếu.",
+      "page": "Tr. 420",
+      "id": "lao-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[58] Thử nghiệm IGRA được ưu tiên hơn TST ở đối tượng nào?",
+      "options": [
+        "Người đã tiêm vaccin BCG (không có hiệu ứng tăng cường, kết quả sau 24 giờ)",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không áp dụng cho người lớn",
+        "Chỉ dùng cho bệnh giun sán"
+      ],
+      "answer": 0,
+      "explanation": "IGRA đặc hiệu hơn với M. tuberculosis và không bị hiệu ứng booster do BCG.",
+      "page": "Tr. 422–423",
+      "id": "lao-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[59] Vì sao xét nghiệm sinh học phân tử (NAAT / Xpert) KHÔNG dùng để theo dõi đáp ứng điều trị hàng tháng?",
+      "options": [
+        "Không phân biệt được ADN của vi khuẩn sống hay chết",
+        "Độ nhạy quá thấp",
+        "Chỉ làm được trên máu",
+        "Không phát hiện được rifampicin"
+      ],
+      "answer": 0,
+      "explanation": "NAAT phù hợp định hướng ban đầu; theo dõi điều trị dùng nhuộm soi/nuôi cấy.",
+      "page": "Tr. 424",
+      "id": "lao-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Khó",
+      "question": "[60] Xét nghiệm LF-LAM trong nước tiểu có giá trị nhất ở nhóm người bệnh nào?",
+      "options": [
+        "Người nhiễm HIV có số lượng tế bào CD4 thấp",
+        "Người khỏe mạnh không nhiễm HIV",
+        "Bệnh nhân viêm khớp gout",
+        "Bệnh nhân sỏi thận"
+      ],
+      "answer": 0,
+      "explanation": "Độ nhạy LF-LAM giảm khi CD4 tăng nên kém nhạy ở người không nhiễm HIV.",
+      "page": "Tr. 425",
+      "id": "lao-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[61] Thuốc kháng lao hàng một nào gây đổi màu đỏ–cam dịch cơ thể (nước tiểu, mồ hôi, nước mắt)?",
+      "options": [
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin",
+        "Pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "Cần tư vấn trước để người bệnh không lo lắng bỏ trị.",
+      "page": "Tr. 430, 450",
+      "id": "lao-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[62] Viêm thần kinh thị giác (giảm thị lực, khó phân biệt đỏ–xanh) là ADR đặc trưng của thuốc nào?",
+      "options": [
+        "Ethambutol",
+        "Isoniazid",
+        "Rifampicin",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Cần đo thị lực Snellen và test Ishihara hàng tháng.",
+      "page": "Tr. 431, 450",
+      "id": "lao-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[63] Bổ sung pyridoxin (vitamin B6) giúp dự phòng ADR thần kinh của thuốc nào?",
+      "options": [
+        "Isoniazid (và cycloserin)",
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Phòng bệnh thần kinh ngoại biên do isoniazid/cycloserin.",
+      "page": "Tr. 430, 434",
+      "id": "lao-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[64] Vì sao rifabutin được ưu tiên hơn rifampicin ở người bệnh đang dùng thuốc ARV (như chất ức chế protease)?",
+      "options": [
+        "Ít cảm ứng CYP3A4 hơn nên ít nguy cơ tương tác giảm nồng độ ARV",
+        "Rẻ hơn 100 lần",
+        "Không có độc tính gan",
+        "Chỉ dùng đường bôi"
+      ],
+      "answer": 0,
+      "explanation": "Rifabutin ít tương tác với thuốc kháng HIV hơn rifampicin.",
+      "page": "Tr. 430, 451",
+      "id": "lao-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Khó",
+      "question": "[65] ADR nào sau đây là đặc trưng của streptomycin (aminoglycosid)?",
+      "options": [
+        "Độc tính dây thần kinh sọ VIII (tiền đình – ốc tai) và độc thận",
+        "Mù màu đỏ–xanh",
+        "Đổi màu nước tiểu đỏ–cam",
+        "Hội chứng serotonin"
+      ],
+      "answer": 0,
+      "explanation": "Cần theo dõi chức năng thận và đo thính lực hàng tháng.",
+      "page": "Tr. 431–432",
+      "id": "lao-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[66] Phác đồ A1 điều trị lao phổi nhạy cảm người lớn kéo dài bao lâu?",
+      "options": [
+        "6 tháng (2RHZE/4RHE)",
+        "1 tháng",
+        "18 tháng",
+        "36 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Giai đoạn tấn công 2 tháng RHZE, duy trì 4 tháng RHE.",
+      "page": "Tr. 437",
+      "id": "lao-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[67] Thời điểm xét nghiệm đàm theo dõi phác đồ 6 tháng (A1) là khi nào?",
+      "options": [
+        "Cuối tháng thứ 2, 5 và 6",
+        "Tháng 1, 3 và 12",
+        "Chỉ 1 lần trước điều trị",
+        "Mỗi tuần 1 lần"
+      ],
+      "answer": 0,
+      "explanation": "Nếu cuối tháng 3 còn AFB(+) cần làm xét nghiệm kháng thuốc.",
+      "page": "Tr. 438–439, 451",
+      "id": "lao-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[68] Phác đồ B1 (2RHZE/10RHE, 12 tháng) được chỉ định cho nhóm bệnh lao nào?",
+      "options": [
+        "Lao thần kinh trung ương và lao xương khớp nhạy cảm thuốc ở người lớn",
+        "Lao phổi nhẹ đơn thuần",
+        "Lao tiềm ẩn",
+        "Lao đa kháng"
+      ],
+      "answer": 0,
+      "explanation": "Lao màng não cần thêm corticoid 6–8 tuần đầu.",
+      "page": "Tr. 438",
+      "id": "lao-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[69] Trong phác đồ BPaL(M) điều trị lao kháng thuốc, nguyên tắc về liều bedaquilin và pretomanid là gì?",
+      "options": [
+        "Không tự ý điều chỉnh liều Bdq và Pa; nếu phải ngừng một trong hai thì ngừng cả phác đồ",
+        "Giảm một nửa liều Bdq khi ho nhẹ",
+        "Tăng gấp đôi liều Pa mỗi tuần",
+        "Dùng thay thế bằng ethambutol"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tạo chủng kháng thuốc khi gián đoạn.",
+      "page": "Tr. 442–443",
+      "id": "lao-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[70] Khoảng QTcF chống chỉ định tuyệt đối bedaquilin là bao nhiêu?",
+      "options": [
+        "> 500 ms",
+        "< 350 ms",
+        "= 400 ms",
+        "Không có ngưỡng"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi ECG khi bắt đầu, tuần 2, 12 và 24.",
+      "page": "Tr. 442, 444",
+      "id": "lao-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[71] Nguyên tắc kiểm soát dùng thuốc chuẩn cho tất cả người bệnh lao là gì?",
+      "options": [
+        "DOT (điều trị có kiểm soát trực tiếp) hàng ngày",
+        "Uống thuốc khi nào nhớ",
+        "Chỉ uống vào cuối tuần",
+        "Tự giảm liều khi hết ho"
+      ],
+      "answer": 0,
+      "explanation": "DOT giúp tăng tuân thủ và giảm kháng thuốc.",
+      "page": "Tr. 427, 445",
+      "id": "lao-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[72] Biện pháp phòng hộ cá nhân nào bắt buộc cho nhân viên y tế tiếp xúc lao phổi lây nhiễm?",
+      "options": [
+        "Khẩu trang N95 trở lên, thông khí tốt, cách ly nguồn lây",
+        "Khẩu trang vải mỏng",
+        "Chỉ rửa tay",
+        "Không cần thiết bị"
+      ],
+      "answer": 0,
+      "explanation": "Kiểm soát lây truyền qua khí dung.",
+      "page": "Tr. 445–446",
+      "id": "lao-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[73] Vaccine BCG chống chỉ định tuyệt đối ở đối tượng nào?",
+      "options": [
+        "Trẻ HIV có triệu chứng lâm sàng hoặc suy giảm miễn dịch bẩm sinh",
+        "Trẻ sơ sinh khỏe mạnh",
+        "Người 35 tuổi đi du lịch",
+        "Người có tiền sử viêm họng"
+      ],
+      "answer": 0,
+      "explanation": "BCG chống chỉ định ở suy giảm miễn dịch nặng/HIV có triệu chứng.",
+      "page": "Tr. 446",
+      "id": "lao-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[74] Phác đồ 3HP điều trị lao tiềm ẩn áp dụng cho đối tượng nào?",
+      "options": [
+        "Người lớn và trẻ em ≥ 2 tuổi",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không có chỉ định",
+        "Chỉ nam giới > 60 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ rút ngắn dự phòng lao tiềm ẩn.",
+      "page": "Tr. 446",
+      "id": "lao-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "[75] Phối hợp linezolid với thuốc chống trầm cảm SSRI/TCA dễ gây biến chứng gì?",
+      "options": [
+        "Hội chứng serotonin (do linezolid ức chế MAO)",
+        "Sỏi thận",
+        "Tăng calci máu",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngừng SSRI/TCA trước ≥ 2 tuần nếu có thể.",
+      "page": "Tr. 435",
+      "id": "lao-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[76] Lao đa kháng thuốc (MDR-TB) được định nghĩa là kháng đồng thời với hai thuốc kháng lao hàng một nào?",
+      "options": [
+        "Isoniazid và rifampicin",
+        "Ethambutol và streptomycin",
+        "Pyrazinamid và ethambutol",
+        "Isoniazid và pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "MDR-TB kháng đồng thời isoniazid và rifampicin.",
+      "page": "Tr. 415, 450",
+      "id": "lao-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[77] Thể lao nào phổ biến nhất (chiếm khoảng 80–85% các trường hợp) và là nguồn lây chính trong cộng đồng?",
+      "options": [
+        "Lao phổi",
+        "Lao hạch ngoại biên",
+        "Lao màng bụng",
+        "Lao khớp"
+      ],
+      "answer": 0,
+      "explanation": "Lao phổi chiếm 80–85% tổng số ca lao.",
+      "page": "Tr. 413–414, 449",
+      "id": "lao-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[78] Tại Việt Nam, khi phát hiện lao kháng rifampicin (RR-TB) thì hướng xử trí nào phù hợp?",
+      "options": [
+        "Coi như đa kháng và điều trị bằng phác đồ lao kháng phù hợp",
+        "Dùng phác đồ 2RHZE chuẩn",
+        "Ngừng mọi thuốc kháng lao",
+        "Chỉ dùng ethambutol đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "> 90% chủng RR-TB tại Việt Nam kèm kháng isoniazid.",
+      "page": "Tr. 415",
+      "id": "lao-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[79] Lao tiền siêu kháng (pre-XDR-TB) là tình trạng nào?",
+      "options": [
+        "MDR/RR-TB có kháng thêm với bất cứ thuốc nào thuộc nhóm fluoroquinolon",
+        "Chỉ kháng isoniazid đơn thuần",
+        "Chỉ kháng pyrazinamid",
+        "Kháng mọi thuốc kể cả nước"
+      ],
+      "answer": 0,
+      "explanation": "Pre-XDR-TB kháng thêm fluoroquinolon (levofloxacin hoặc moxifloxacin).",
+      "page": "Tr. 415",
+      "id": "lao-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[80] Thành tế bào M. tuberculosis có đặc điểm nào giúp giải thích khả năng kháng cồn toan và tồn tại trong đại thực bào?",
+      "options": [
+        "Hàm lượng lipid cao (tới 60%) gồm acid mycolic, arabinogalactan, peptidoglycan",
+        "Không có thành tế bào",
+        "Chỉ có lớp vỏ polysaccharid mỏng",
+        "Tự phân hủy nhanh trong lysosom"
+      ],
+      "answer": 0,
+      "explanation": "Lớp lipid dày giúp kháng cồn toan (Ziehl–Neelsen) và nhân đôi chậm (~20 giờ).",
+      "page": "Tr. 416",
+      "id": "lao-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[81] Xét nghiệm vi sinh nào được xem là 'tiêu chuẩn vàng' để xác định lao nhạy cảm hay kháng thuốc?",
+      "options": [
+        "Nuôi cấy bệnh phẩm",
+        "Test Mantoux (TST)",
+        "Nhuộm soi đàm trực tiếp",
+        "Siêu âm phổi"
+      ],
+      "answer": 0,
+      "explanation": "Nuôi cấy (đặc biệt MGIT môi trường lỏng) là tiêu chuẩn vàng.",
+      "page": "Tr. 424, 450",
+      "id": "lao-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "[82] Triệu chứng cơ năng gợi ý lao phổi quan trọng nhất cần tầm soát là gì?",
+      "options": [
+        "Ho kéo dài trên 2 tuần (kèm sốt nhẹ chiều, sụt cân, đổ mồ hôi trộm)",
+        "Đau gót chân khi ngủ",
+        "Nôn ra máu tươi ngay sau ăn",
+        "Vàng da đậm đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Ho kéo dài > 2 tuần là triệu chứng nghi lao chủ yếu.",
+      "page": "Tr. 420",
+      "id": "lao-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[83] Thử nghiệm IGRA được ưu tiên hơn TST ở đối tượng nào?",
+      "options": [
+        "Người đã tiêm vaccin BCG (không có hiệu ứng tăng cường, kết quả sau 24 giờ)",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không áp dụng cho người lớn",
+        "Chỉ dùng cho bệnh giun sán"
+      ],
+      "answer": 0,
+      "explanation": "IGRA đặc hiệu hơn với M. tuberculosis và không bị hiệu ứng booster do BCG.",
+      "page": "Tr. 422–423",
+      "id": "lao-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "[84] Vì sao xét nghiệm sinh học phân tử (NAAT / Xpert) KHÔNG dùng để theo dõi đáp ứng điều trị hàng tháng?",
+      "options": [
+        "Không phân biệt được ADN của vi khuẩn sống hay chết",
+        "Độ nhạy quá thấp",
+        "Chỉ làm được trên máu",
+        "Không phát hiện được rifampicin"
+      ],
+      "answer": 0,
+      "explanation": "NAAT phù hợp định hướng ban đầu; theo dõi điều trị dùng nhuộm soi/nuôi cấy.",
+      "page": "Tr. 424",
+      "id": "lao-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Khó",
+      "question": "[85] Xét nghiệm LF-LAM trong nước tiểu có giá trị nhất ở nhóm người bệnh nào?",
+      "options": [
+        "Người nhiễm HIV có số lượng tế bào CD4 thấp",
+        "Người khỏe mạnh không nhiễm HIV",
+        "Bệnh nhân viêm khớp gout",
+        "Bệnh nhân sỏi thận"
+      ],
+      "answer": 0,
+      "explanation": "Độ nhạy LF-LAM giảm khi CD4 tăng nên kém nhạy ở người không nhiễm HIV.",
+      "page": "Tr. 425",
+      "id": "lao-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[86] Thuốc kháng lao hàng một nào gây đổi màu đỏ–cam dịch cơ thể (nước tiểu, mồ hôi, nước mắt)?",
+      "options": [
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin",
+        "Pyrazinamid"
+      ],
+      "answer": 0,
+      "explanation": "Cần tư vấn trước để người bệnh không lo lắng bỏ trị.",
+      "page": "Tr. 430, 450",
+      "id": "lao-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "[87] Viêm thần kinh thị giác (giảm thị lực, khó phân biệt đỏ–xanh) là ADR đặc trưng của thuốc nào?",
+      "options": [
+        "Ethambutol",
+        "Isoniazid",
+        "Rifampicin",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Cần đo thị lực Snellen và test Ishihara hàng tháng.",
+      "page": "Tr. 431, 450",
+      "id": "lao-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[88] Bổ sung pyridoxin (vitamin B6) giúp dự phòng ADR thần kinh của thuốc nào?",
+      "options": [
+        "Isoniazid (và cycloserin)",
+        "Rifampicin",
+        "Ethambutol",
+        "Streptomycin"
+      ],
+      "answer": 0,
+      "explanation": "Phòng bệnh thần kinh ngoại biên do isoniazid/cycloserin.",
+      "page": "Tr. 430, 434",
+      "id": "lao-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "[89] Vì sao rifabutin được ưu tiên hơn rifampicin ở người bệnh đang dùng thuốc ARV (như chất ức chế protease)?",
+      "options": [
+        "Ít cảm ứng CYP3A4 hơn nên ít nguy cơ tương tác giảm nồng độ ARV",
+        "Rẻ hơn 100 lần",
+        "Không có độc tính gan",
+        "Chỉ dùng đường bôi"
+      ],
+      "answer": 0,
+      "explanation": "Rifabutin ít tương tác với thuốc kháng HIV hơn rifampicin.",
+      "page": "Tr. 430, 451",
+      "id": "lao-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Khó",
+      "question": "[90] ADR nào sau đây là đặc trưng của streptomycin (aminoglycosid)?",
+      "options": [
+        "Độc tính dây thần kinh sọ VIII (tiền đình – ốc tai) và độc thận",
+        "Mù màu đỏ–xanh",
+        "Đổi màu nước tiểu đỏ–cam",
+        "Hội chứng serotonin"
+      ],
+      "answer": 0,
+      "explanation": "Cần theo dõi chức năng thận và đo thính lực hàng tháng.",
+      "page": "Tr. 431–432",
+      "id": "lao-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "[91] Phác đồ A1 điều trị lao phổi nhạy cảm người lớn kéo dài bao lâu?",
+      "options": [
+        "6 tháng (2RHZE/4RHE)",
+        "1 tháng",
+        "18 tháng",
+        "36 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Giai đoạn tấn công 2 tháng RHZE, duy trì 4 tháng RHE.",
+      "page": "Tr. 437",
+      "id": "lao-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[92] Thời điểm xét nghiệm đàm theo dõi phác đồ 6 tháng (A1) là khi nào?",
+      "options": [
+        "Cuối tháng thứ 2, 5 và 6",
+        "Tháng 1, 3 và 12",
+        "Chỉ 1 lần trước điều trị",
+        "Mỗi tuần 1 lần"
+      ],
+      "answer": 0,
+      "explanation": "Nếu cuối tháng 3 còn AFB(+) cần làm xét nghiệm kháng thuốc.",
+      "page": "Tr. 438–439, 451",
+      "id": "lao-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "[93] Phác đồ B1 (2RHZE/10RHE, 12 tháng) được chỉ định cho nhóm bệnh lao nào?",
+      "options": [
+        "Lao thần kinh trung ương và lao xương khớp nhạy cảm thuốc ở người lớn",
+        "Lao phổi nhẹ đơn thuần",
+        "Lao tiềm ẩn",
+        "Lao đa kháng"
+      ],
+      "answer": 0,
+      "explanation": "Lao màng não cần thêm corticoid 6–8 tuần đầu.",
+      "page": "Tr. 438",
+      "id": "lao-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[94] Trong phác đồ BPaL(M) điều trị lao kháng thuốc, nguyên tắc về liều bedaquilin và pretomanid là gì?",
+      "options": [
+        "Không tự ý điều chỉnh liều Bdq và Pa; nếu phải ngừng một trong hai thì ngừng cả phác đồ",
+        "Giảm một nửa liều Bdq khi ho nhẹ",
+        "Tăng gấp đôi liều Pa mỗi tuần",
+        "Dùng thay thế bằng ethambutol"
+      ],
+      "answer": 0,
+      "explanation": "Tránh tạo chủng kháng thuốc khi gián đoạn.",
+      "page": "Tr. 442–443",
+      "id": "lao-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "[95] Khoảng QTcF chống chỉ định tuyệt đối bedaquilin là bao nhiêu?",
+      "options": [
+        "> 500 ms",
+        "< 350 ms",
+        "= 400 ms",
+        "Không có ngưỡng"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi ECG khi bắt đầu, tuần 2, 12 và 24.",
+      "page": "Tr. 442, 444",
+      "id": "lao-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[96] Nguyên tắc kiểm soát dùng thuốc chuẩn cho tất cả người bệnh lao là gì?",
+      "options": [
+        "DOT (điều trị có kiểm soát trực tiếp) hàng ngày",
+        "Uống thuốc khi nào nhớ",
+        "Chỉ uống vào cuối tuần",
+        "Tự giảm liều khi hết ho"
+      ],
+      "answer": 0,
+      "explanation": "DOT giúp tăng tuân thủ và giảm kháng thuốc.",
+      "page": "Tr. 427, 445",
+      "id": "lao-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "[97] Biện pháp phòng hộ cá nhân nào bắt buộc cho nhân viên y tế tiếp xúc lao phổi lây nhiễm?",
+      "options": [
+        "Khẩu trang N95 trở lên, thông khí tốt, cách ly nguồn lây",
+        "Khẩu trang vải mỏng",
+        "Chỉ rửa tay",
+        "Không cần thiết bị"
+      ],
+      "answer": 0,
+      "explanation": "Kiểm soát lây truyền qua khí dung.",
+      "page": "Tr. 445–446",
+      "id": "lao-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[98] Vaccine BCG chống chỉ định tuyệt đối ở đối tượng nào?",
+      "options": [
+        "Trẻ HIV có triệu chứng lâm sàng hoặc suy giảm miễn dịch bẩm sinh",
+        "Trẻ sơ sinh khỏe mạnh",
+        "Người 35 tuổi đi du lịch",
+        "Người có tiền sử viêm họng"
+      ],
+      "answer": 0,
+      "explanation": "BCG chống chỉ định ở suy giảm miễn dịch nặng/HIV có triệu chứng.",
+      "page": "Tr. 446",
+      "id": "lao-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "[99] Phác đồ 3HP điều trị lao tiềm ẩn áp dụng cho đối tượng nào?",
+      "options": [
+        "Người lớn và trẻ em ≥ 2 tuổi",
+        "Trẻ sơ sinh 1 ngày tuổi",
+        "Không có chỉ định",
+        "Chỉ nam giới > 60 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ rút ngắn dự phòng lao tiềm ẩn.",
+      "page": "Tr. 446",
+      "id": "lao-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "[100] Phối hợp linezolid với thuốc chống trầm cảm SSRI/TCA dễ gây biến chứng gì?",
+      "options": [
+        "Hội chứng serotonin (do linezolid ức chế MAO)",
+        "Sỏi thận",
+        "Tăng calci máu",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngừng SSRI/TCA trước ≥ 2 tuần nếu có thể.",
+      "page": "Tr. 435",
+      "id": "lao-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Vi khuẩn gây bệnh lao là Mycobacterium _____ .",
+      "answerText": "tuberculosis",
+      "acceptedAnswers": [
+        "tuberculosis",
+        "m. tuberculosis"
+      ],
+      "placeholder": "Nhập tên loài...",
+      "explanation": "Trực khuẩn Koch.",
+      "page": "Tr. 413, 415",
+      "id": "lao-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Lao phổi chiếm khoảng _____ –85% các trường hợp lao.",
+      "answerText": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "80–85%.",
+      "page": "Tr. 414, 449",
+      "id": "lao-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "Ho kéo dài trên _____ tuần là triệu chứng nghi lao quan trọng.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 tuần"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Ho > 2 tuần.",
+      "page": "Tr. 420",
+      "id": "lao-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "Đọc kết quả test Mantoux (TST) sau _____ –72 giờ.",
+      "answerText": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "48–72 giờ.",
+      "page": "Tr. 421",
+      "id": "lao-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "Thuốc kháng lao hàng một gây đổi màu đỏ–cam dịch cơ thể là _____ .",
+      "answerText": "Rifampicin",
+      "acceptedAnswers": [
+        "rifampicin",
+        "rifampin"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Rifampicin.",
+      "page": "Tr. 430, 450",
+      "id": "lao-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "Liều hàng ngày chuẩn của isoniazid là _____ mg/kg.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 mg/kg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "5 mg/kg/ngày.",
+      "page": "Bảng 31.2, Tr. 432",
+      "id": "lao-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "Liều hàng ngày chuẩn của rifampicin là _____ mg/kg.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 mg/kg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "10 mg/kg/ngày.",
+      "page": "Bảng 31.2, Tr. 432",
+      "id": "lao-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Phác đồ A1 điều trị lao phổi nhạy cảm người lớn kéo dài _____ tháng.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6",
+        "6 tháng"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "2RHZE/4RHE.",
+      "page": "Tr. 437",
+      "id": "lao-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ B1 điều trị lao thần kinh trung ương/xương khớp người lớn kéo dài _____ tháng.",
+      "answerText": "12",
+      "acceptedAnswers": [
+        "12",
+        "12 tháng"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "2RHZE/10RHE.",
+      "page": "Tr. 438",
+      "id": "lao-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ lao kháng thuốc dài hạn (D) kéo dài 18– _____ tháng.",
+      "answerText": "20",
+      "acceptedAnswers": [
+        "20",
+        "20 tháng"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "18–20 tháng.",
+      "page": "Tr. 443, 449",
+      "id": "lao-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "Bỏ trị được định nghĩa khi ngừng điều trị liên tục từ _____ tháng trở lên.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 tháng"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 2 tháng.",
+      "page": "Tr. 439",
+      "id": "lao-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Tất cả người bệnh lao cần điều trị có kiểm soát trực tiếp _____ hàng ngày.",
+      "answerText": "DOT",
+      "acceptedAnswers": [
+        "dot"
+      ],
+      "placeholder": "Nhập viết tắt...",
+      "explanation": "Directly observed therapy.",
+      "page": "Tr. 427, 445",
+      "id": "lao-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Bổ sung pyridoxin cho cycloserin thường dùng _____ –50 mg/ngày.",
+      "answerText": "25",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "25–50 mg/ngày.",
+      "page": "Tr. 434",
+      "id": "lao-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhân viên y tế cần đeo khẩu trang đạt chuẩn _____ trở lên.",
+      "answerText": "N95",
+      "acceptedAnswers": [
+        "n95"
+      ],
+      "placeholder": "Nhập mã...",
+      "explanation": "Khẩu trang N95.",
+      "page": "Tr. 446",
+      "id": "lao-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Người bệnh lao màng não dùng thêm corticoid trong _____ –8 tuần đầu.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "6–8 tuần.",
+      "page": "Tr. 438",
+      "id": "lao-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Dễ",
+      "question": "Nhận định: MDR-TB kháng đồng thời isoniazid và rifampicin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 415, 450",
+      "id": "lao-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Sinh lý bệnh, Phân loại & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Người đã khỏi lao không bao giờ có thể mắc lao trở lại.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Có thể tái phát hoặc tái nhiễm.",
+      "page": "Tr. 414, 449",
+      "id": "lao-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Nuôi cấy bệnh phẩm là tiêu chuẩn vàng xác định lao nhạy cảm hay kháng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 424, 450",
+      "id": "lao-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán, Xpert & Xét nghiệm lao",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Xpert MTB/RIF phù hợp để theo dõi đáp ứng điều trị hàng tháng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không phân biệt vi khuẩn sống hay chết; chủ yếu định hướng ban đầu.",
+      "page": "Tr. 424",
+      "id": "lao-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Ethambutol gây viêm thần kinh thị giác (rối loạn phân biệt đỏ–xanh).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 431, 450",
+      "id": "lao-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc kháng lao hàng 1 & ADR",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Streptomycin là thuốc kháng lao uống có sinh khả dụng 95%.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Aminoglycosid dùng đường tiêm; độc thận và tai.",
+      "page": "Tr. 431",
+      "id": "lao-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Phác đồ A1 xét nghiệm đàm theo dõi vào cuối tháng 2, 5 và 6.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 438, 451",
+      "id": "lao-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Phác đồ lao nhạy cảm & Kháng thuốc",
+      "difficulty": "Khó",
+      "question": "Nhận định: Trong BPaL(M), có thể tự ý giảm liều bedaquilin nếu thấy nhẹ.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không chỉnh liều Bdq và Pa.",
+      "page": "Tr. 442",
+      "id": "lao-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Nhận định: BCG chống chỉ định tuyệt đối ở trẻ HIV có triệu chứng lâm sàng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 446",
+      "id": "lao-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Dự phòng, Lao tiềm ẩn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Phác đồ 6H điều trị lao tiềm ẩn dùng cho đối tượng có chỉ định.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 446",
+      "id": "lao-125"
+    }
+  ]
+}

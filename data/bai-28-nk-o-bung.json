@@ -1,0 +1,1967 @@
+{
+  "id": "bai-28-nk-o-bung",
+  "title": "Bài 28. Nhiễm khuẩn ổ bụng",
+  "category": "Nhiễm trùng - KS",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · WSES 2021 · IDSA 2024 · UpToDate 2026",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhiễm khuẩn ổ bụng mắc phải bệnh viện thường tính từ mốc nào?",
+      "options": [
+        "Sau ít nhất 48 giờ nằm viện",
+        "Ngay khi nhập viện",
+        "Sau 10 ngày",
+        "Sau 3 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Mốc 48 giờ phân biệt cộng đồng/liên quan y tế với bệnh viện.",
+      "page": "Tr. 294",
+      "id": "nkb-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Viêm phúc mạc tam phát thường liên quan nhóm tác nhân nào?",
+      "options": [
+        "Enterococcus, P. aeruginosa, A. baumannii, CONS, Candida spp.",
+        "Chỉ E. coli nhạy cảm",
+        "S. pneumoniae",
+        "N. gonorrhoeae"
+      ],
+      "answer": 0,
+      "explanation": "Thường gặp sau phẫu thuật/dùng kháng sinh phổ rộng kéo dài.",
+      "page": "Tr. 301",
+      "id": "nkb-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Viêm tụy cấp chỉ được xem là nhiễm khuẩn ổ bụng khi nào?",
+      "options": [
+        "Có hoại tử tụy nhiễm khuẩn hoặc biến chứng nhiễm khuẩn",
+        "Mọi trường hợp viêm tụy phù nề",
+        "Tăng amylase đơn thuần",
+        "Đau thượng vị sau ăn"
+      ],
+      "answer": 0,
+      "explanation": "Đa số viêm tụy cấp ban đầu là vô khuẩn.",
+      "page": "Tr. 295, 315",
+      "id": "nkb-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Khó",
+      "question": "Vì sao viêm phúc mạc thứ phát thường đa vi khuẩn hơn viêm phúc mạc nguyên phát?",
+      "options": [
+        "Do tổn thương/thủng tạng rỗng giải phóng hệ vi sinh vật phức tạp của đường tiêu hóa",
+        "Do chỉ lây qua đường máu",
+        "Do không có dịch báng",
+        "Do vi khuẩn không nhân lên"
+      ],
+      "answer": 0,
+      "explanation": "Mật độ vi khuẩn tăng dần từ dạ dày đến đại tràng.",
+      "page": "Tr. 299–301",
+      "id": "nkb-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Cơ quan nào nằm ở khoang sau phúc mạc theo giải phẫu học?",
+      "options": [
+        "Tá tràng, tụy, thận, tuyến thượng thận và động mạch chủ bụng",
+        "Dạ dày, túi mật, lách và đại tràng ngang",
+        "Ruột non và mạc nối lớn",
+        "Tử cung và buồng trứng"
+      ],
+      "answer": 0,
+      "explanation": "Khoang phúc mạc chứa dạ dày, gan, túi mật, lách, ruột non, đại tràng; sau phúc mạc có tá tràng, tụy, thận, thượng thận.",
+      "page": "Hình 28.1, Tr. 293",
+      "id": "nkb-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhiễm khuẩn ổ bụng liên quan chăm sóc y tế thường được phát hiện khi nào?",
+      "options": [
+        "Khi nhập viện hoặc trong 48 giờ đầu ở người có tiền sử can thiệp y tế/MRSA/viện dưỡng lão/thẩm phân phúc mạc",
+        "Sau 30 ngày xuất viện không có can thiệp",
+        "Chỉ ở trẻ sơ sinh",
+        "Không liên quan tiền sử y tế"
+      ],
+      "answer": 0,
+      "explanation": "Phân biệt theo môi trường khởi phát nguồn nhiễm.",
+      "page": "Tr. 294",
+      "id": "nkb-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Viêm túi mật cấp do sỏi chiếm tỷ lệ khoảng bao nhiêu?",
+      "options": [
+        "90–95% trường hợp",
+        "5–10% trường hợp",
+        "1–2% trường hợp",
+        "100% không do sỏi"
+      ],
+      "answer": 0,
+      "explanation": "Viêm túi mật cấp không do sỏi chiếm ~5–10%, thường ở bệnh nhân nặng.",
+      "page": "Tr. 295",
+      "id": "nkb-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Dịch phúc mạc sinh lý bình thường có đặc điểm nào?",
+      "options": [
+        "Vô trùng, < 100 mL, protein < 3 g/dL, có đại thực bào và lympho",
+        "Đục, > 2.000 mL, bạch cầu trung tính > 1.000/µL",
+        "Luôn chứa E. coli",
+        "Protein > 10 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Lớp dịch giúp bôi trơn và bảo vệ miễn dịch khoang phúc mạc.",
+      "page": "Tr. 296",
+      "id": "nkb-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Khó",
+      "question": "Vì sao ổ áp xe trong ổ bụng làm giảm hiệu quả điều trị nếu chỉ dùng kháng sinh đơn thuần?",
+      "options": [
+        "Tạo môi trường biệt lập, giảm thâm nhập miễn dịch và khó đạt nồng độ kháng sinh tối ưu nên cần kiểm soát nguồn nhiễm",
+        "Vì vi khuẩn trong áp xe không nhạy cảm mọi kháng sinh",
+        "Vì áp xe làm tăng thải trừ thuốc qua phổi",
+        "Vì áp xe làm giảm thể tích phân bố"
+      ],
+      "answer": 0,
+      "explanation": "Dẫn lưu/cắt lọc là bắt buộc để loại bỏ mủ, mô hoại tử và giảm tải lượng vi khuẩn.",
+      "page": "Tr. 297, 305–306",
+      "id": "nkb-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Nhiễm khuẩn ổ bụng có biến chứng khác không biến chứng ở điểm nào?",
+      "options": [
+        "Phá vỡ cấu trúc/thủng lan vào khoang phúc mạc hoặc tạo áp xe",
+        "Chỉ gặp ở trẻ em",
+        "Luôn do virus",
+        "Không cần kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bảng/mục phân loại mức độ lan rộng.",
+      "page": "Tr. 294",
+      "id": "nkb-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Phương pháp hình ảnh học ưu tiên ở người bệnh ổ bụng huyết động ổn định là gì?",
+      "options": [
+        "CT ổ bụng – vùng chậu có cản quang",
+        "X-quang bụng đứng đơn thuần",
+        "Nội soi đại tràng",
+        "Đo điện tâm đồ"
+      ],
+      "answer": 0,
+      "explanation": "Độ nhạy và độ đặc hiệu cao.",
+      "page": "Tr. 304, 323",
+      "id": "nkb-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Tiêu chuẩn bạch cầu trung tính dịch phúc mạc gợi ý viêm phúc mạc nguyên phát là gì?",
+      "options": [
+        "≥ 250 tế bào/µL (mm³)",
+        "≥ 10 tế bào/µL",
+        "≥ 5.000 tế bào/µL",
+        "0 tế bào"
+      ],
+      "answer": 0,
+      "explanation": "Chọc hút dịch phúc mạc sớm.",
+      "page": "Tr. 304, 316",
+      "id": "nkb-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm nào thường tăng cao trong viêm tụy cấp?",
+      "options": [
+        "Lipase hoặc amylase huyết thanh ≥ 3 lần giới hạn trên",
+        "Bilirubin trực tiếp",
+        "GGT",
+        "INR"
+      ],
+      "answer": 0,
+      "explanation": "Lipase đặc hiệu hơn amylase.",
+      "page": "Tr. 303, 324",
+      "id": "nkb-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Siêu âm bụng được ưu tiên ban đầu ở nhóm đối tượng nào?",
+      "options": [
+        "Trẻ em, phụ nữ mang thai hoặc bệnh nhân nặng không ổn định tại giường",
+        "Mọi bệnh nhân béo phì chướng hơi",
+        "Thay thế CT khi nghi thủng tạng rỗng",
+        "Không có giá trị ở đường mật"
+      ],
+      "answer": 0,
+      "explanation": "Tránh phơi nhiễm bức xạ và thực hiện nhanh tại giường.",
+      "page": "Tr. 304",
+      "id": "nkb-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Trong viêm ruột thừa cấp, vị trí đau thường khởi phát và khu trú ra sao?",
+      "options": [
+        "Khởi phát quanh rốn/thượng vị rồi khu trú hố chậu phải",
+        "Đau hạ sườn phải lan lên vai phải",
+        "Đau thắt lưng hai bên",
+        "Đau vùng chậu trước khi ăn"
+      ],
+      "answer": 0,
+      "explanation": "Di chuyển đặc trưng theo diễn tiến viêm phúc mạc khu trú.",
+      "page": "Tr. 302",
+      "id": "nkb-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Trong viêm phúc mạc nguyên phát do thẩm phân phúc mạc, dấu hiệu sớm thường gặp là gì?",
+      "options": [
+        "Dịch lọc trở nên đục và đau bụng",
+        "Vàng da đậm ngay giờ đầu",
+        "Ho ra máu sét đánh",
+        "Tăng huyết áp ác tính"
+      ],
+      "answer": 0,
+      "explanation": "Cần đếm tế bào và nuôi cấy dịch thẩm phân sớm.",
+      "page": "Tr. 303–304",
+      "id": "nkb-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Hematocrit tăng trong nhiễm khuẩn ổ bụng nặng phản ánh tình trạng gì?",
+      "options": [
+        "Cô đặc máu do mất dịch và thoát dịch vào ổ bụng/khoang thứ ba",
+        "Đa hồng cầu nguyên phát",
+        "Thiếu sắt nặng",
+        "Tan máu cấp"
+      ],
+      "answer": 0,
+      "explanation": "Hỗ trợ đánh giá mức độ giảm thể tích tuần hoàn.",
+      "page": "Tr. 303",
+      "id": "nkb-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm phúc mạc nguyên phát, tỷ lệ âm tính của nhuộm Gram dịch phúc mạc thường ở mức nào?",
+      "options": [
+        "60–80% do mật độ vi khuẩn thấp hoặc đã dùng kháng sinh trước đó",
+        "0%",
+        "1–2%",
+        "100% dương tính"
+      ],
+      "answer": 0,
+      "explanation": "Cần nuôi cấy cả hiếu khí và kỵ khí, kết hợp bạch cầu trung tính ≥ 250/µL.",
+      "page": "Tr. 304–305",
+      "id": "nkb-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "ERCP (nội soi mật tụy ngược dòng) có vai trò chính nào trong viêm đường mật cấp?",
+      "options": [
+        "Chẩn đoán nguyên nhân tắc nghẽn, lấy dịch mật vi sinh và can thiệp dẫn lưu/lấy sỏi",
+        "Chỉ định chẩn đoán thường quy cho mọi đau bụng nhẹ",
+        "Thay thế hoàn toàn kháng sinh",
+        "Chống chỉ định tuyệt đối khi có sỏi"
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên can thiệp sớm trong 48–72 giờ khi có tắc nghẽn.",
+      "page": "Tr. 304, 307",
+      "id": "nkb-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Tam chứng Charcot trong viêm đường mật cấp gồm gì?",
+      "options": [
+        "Sốt (kèm rét run), vàng da, đau hạ sườn phải",
+        "Tụt HA, lú lẫn, sốt cao",
+        "Đau hố chậu phải, nôn, tiêu chảy",
+        "Ho, đau ngực, khạc đàm"
+      ],
+      "answer": 0,
+      "explanation": "Đặc trưng của viêm đường mật ngược dòng.",
+      "page": "Tr. 302, 323",
+      "id": "nkb-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Mục tiêu MAP trong hồi sức dịch nhiễm khuẩn ổ bụng nặng/sốc là bao nhiêu?",
+      "options": [
+        "≥ 65 mmHg",
+        "≥ 45 mmHg",
+        "≥ 110 mmHg",
+        "≥ 35 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Kết hợp theo dõi nước tiểu và lactat.",
+      "page": "Tr. 307",
+      "id": "nkb-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Hồi sức dịch ban đầu ở người bệnh giảm tưới máu cần lưu ý gì?",
+      "options": [
+        "Bắt đầu sớm, lý tưởng hoàn tất trong 3 giờ, tránh bù dịch quá mức",
+        "Truyền 10 L/giờ cho mọi ca",
+        "Không dùng tinh thể",
+        "Chờ 48 giờ mới truyền"
+      ],
+      "answer": 0,
+      "explanation": "Cân bằng tưới máu và phù nề tạng.",
+      "page": "Tr. 307",
+      "id": "nkb-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Khó",
+      "question": "Trong viêm phúc mạc do thẩm phân phúc mạc, dịch có kháng sinh ngắt quãng cần lưu tối thiểu bao lâu?",
+      "options": [
+        "Ít nhất 6 giờ",
+        "5 phút",
+        "30 phút",
+        "1 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Đảm bảo thời gian tiếp xúc diệt khuẩn.",
+      "page": "Tr. 316",
+      "id": "nkb-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Khó",
+      "question": "Khi nào cần dẫn lưu qua phẫu thuật thay vì dẫn lưu qua da?",
+      "options": [
+        "Viêm phúc mạc lan tỏa, nghi ngờ hoại tử tạng hoặc dẫn lưu qua da thất bại",
+        "Áp xe nhỏ đơn độc ở bệnh nhân không mổ được",
+        "Không có triệu chứng",
+        "Chỉ cần uống kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Làm sạch khoang bụng và xử trí nguyên nhân.",
+      "page": "Tr. 307",
+      "id": "nkb-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Dẫn lưu qua da dưới hướng dẫn siêu âm/CT phù hợp nhất với trường hợp nào?",
+      "options": [
+        "Ổ áp xe khu trú, đặc biệt ở người bệnh nguy cơ phẫu thuật cao",
+        "Viêm phúc mạc lan tỏa có hoại tử tạng",
+        "Thủng tạng rỗng đang tiến triển",
+        "Áp xe nhiều vách phức tạp không dẫn lưu được"
+      ],
+      "answer": 0,
+      "explanation": "Ít xâm lấn, tỷ lệ thành công cao với ổ mủ khu trú.",
+      "page": "Tr. 306–307",
+      "id": "nkb-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Dung dịch bù dịch ban đầu ưu tiên trong nhiễm khuẩn ổ bụng nặng là gì?",
+      "options": [
+        "Dịch tinh thể đẳng trương (NaCl 0,9% hoặc Lactat Ringer)",
+        "Dịch keo tổng hợp liều cao",
+        "Glucose 30%",
+        "Nước cất"
+      ],
+      "answer": 0,
+      "explanation": "Phục hồi thể tích tuần hoàn và tưới máu cơ quan.",
+      "page": "Tr. 307",
+      "id": "nkb-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Mục tiêu nồng độ lactat huyết thanh sau hồi sức ở nhiễm khuẩn ổ bụng nặng là gì?",
+      "options": [
+        "Hướng về bình thường (< 2 mmol/L) kết hợp đánh giá lâm sàng",
+        "Luôn > 10 mmol/L",
+        "Không cần theo dõi",
+        "Giữ ở mức 5 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "Không dựa vào lactat đơn lẻ để quyết định tiếp tục bù dịch quá mức.",
+      "page": "Tr. 307",
+      "id": "nkb-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Bù dịch quá mức trong nhiễm khuẩn ổ bụng có thể gây hậu quả gì?",
+      "options": [
+        "Tăng phù nề tạng trong ổ bụng và ảnh hưởng chức năng cơ quan",
+        "Tăng tưới máu thận vô hạn",
+        "Giảm nhu cầu oxy",
+        "Chữa lành ổ loét"
+      ],
+      "answer": 0,
+      "explanation": "Cần cá thể hóa và giảm dịch khi đã đạt mục tiêu huyết động.",
+      "page": "Tr. 307",
+      "id": "nkb-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Khó",
+      "question": "Phẫu thuật nội soi cắt ruột thừa so với mổ hở mang lại ưu điểm nào?",
+      "options": [
+        "Tỷ lệ nhiễm khuẩn vết mổ thấp hơn, ít đau hơn và hồi phục nhanh hơn",
+        "Không cần gây mê",
+        "Không cần kiểm soát nguồn nhiễm",
+        "Bắt buộc dùng kháng sinh 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Là điều trị tiêu chuẩn ưu tiên ở đa số ca.",
+      "page": "Tr. 307, 313",
+      "id": "nkb-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Đường dùng kháng sinh ưu tiên trong viêm phúc mạc do thẩm phân phúc mạc là gì?",
+      "options": [
+        "Đường trong phúc mạc",
+        "Đường hít",
+        "Đường nhỏ mắt",
+        "Đặt trực tràng"
+      ],
+      "answer": 0,
+      "explanation": "Đạt nồng độ cao tại ổ nhiễm phúc mạc.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Nhiễm khuẩn ổ bụng bệnh viện có nguy cơ ESBL ưu tiên nhóm nào?",
+      "options": [
+        "Carbapenem (imipenem/cilastatin, meropenem)",
+        "Cefazolin + metronidazol",
+        "Ceftriaxon đơn độc",
+        "Azithromycin"
+      ],
+      "answer": 0,
+      "explanation": "Carbapenem ưu tiên cho ESBL nặng.",
+      "page": "Bảng 28.4–28.5, Tr. 310–311",
+      "id": "nkb-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Kháng sinh nào có hoạt tính mạnh trên vi khuẩn kỵ khí bắt buộc B. fragilis?",
+      "options": [
+        "Metronidazol",
+        "Gentamicin",
+        "Amikacin",
+        "Ceftriaxon đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Metronidazol là lựa chọn ưu tiên trên B. fragilis.",
+      "page": "Tr. 312, 320",
+      "id": "nkb-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Sau khi kiểm soát nguồn nhiễm đầy đủ, thời gian kháng sinh thường có thể rút ngắn còn bao lâu?",
+      "options": [
+        "Khoảng 4 ngày",
+        "28 ngày",
+        "6 tháng",
+        "Không dùng kháng sinh trước mổ"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng ở đa số ca không suy giảm miễn dịch.",
+      "page": "Tr. 308, 313",
+      "id": "nkb-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Phối hợp kháng sinh nào phù hợp khi dị ứng nặng β-lactam ở ổ bụng nguy cơ cao?",
+      "options": [
+        "Vancomycin + aztreonam + metronidazol",
+        "Cefazolin đơn độc",
+        "Amoxicillin đơn độc",
+        "Azithromycin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram dương, Gram âm và kỵ khí.",
+      "page": "Tr. 310–311",
+      "id": "nkb-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Kháng sinh nào sau đây thuộc nhóm cephalosporin cần phối hợp metronidazol để bao phủ kỵ khí?",
+      "options": [
+        "Ceftriaxon hoặc cefotaxim",
+        "Cefoxitin đơn độc",
+        "Cefotetan đơn độc",
+        "Ertapenem đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Đa số cephalosporin thế hệ 3–4 không phủ tốt B. fragilis.",
+      "page": "Tr. 309–312",
+      "id": "nkb-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Phác đồ kháng sinh kinh nghiệm cho viêm ruột thừa cấp có nguy cơ cao ESBL cộng đồng gồm gì?",
+      "options": [
+        "Ertapenem 1 g mỗi 24 giờ hoặc tigecyclin",
+        "Cefazolin đơn độc",
+        "Amoxicillin đơn độc",
+        "Vancomycin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 28.6.",
+      "page": "Bảng 28.6, Tr. 313",
+      "id": "nkb-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Khi có nguy cơ cao nhiễm Enterococcus trong viêm túi mật cấp, có thể cân nhắc bổ sung gì?",
+      "options": [
+        "Ampicillin (nếu phác đồ hiện tại chưa bao phủ Enterococcus nhạy ampicillin)",
+        "Metronidazol đơn độc",
+        "Fluconazol",
+        "Amikacin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Piperacillin/tazobactam, imipenem/cilastatin, tigecyclin có hoạt tính trên Enterococcus nhạy cảm.",
+      "page": "Bảng 28.7, Tr. 314",
+      "id": "nkb-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Viêm phúc mạc nguyên phát có triệu chứng hoặc không triệu chứng (PMN ≥ 250/µL): lựa chọn ưu tiên là gì?",
+      "options": [
+        "Ceftriaxon hoặc cefotaxim (carbapenem nếu nguy cơ Gram âm đa kháng/sốc)",
+        "Clindamycin đơn độc",
+        "Gentamicin uống",
+        "Amoxicillin 500 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 28.8.",
+      "page": "Bảng 28.8, Tr. 316",
+      "id": "nkb-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Trong viêm phúc mạc thứ phát sau phẫu thuật có nguy cơ cao VRE, phối hợp nào được nêu ở Bảng 28.9?",
+      "options": [
+        "Tigecyclin + linezolid",
+        "Ceftriaxon + metronidazol",
+        "Cefazolin + gentamicin",
+        "Ertapenem đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi độc tính huyết học/thần kinh khi dùng linezolid.",
+      "page": "Bảng 28.9, Tr. 318",
+      "id": "nkb-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Kháng sinh nào có thể dùng đơn trị cho nhiễm khuẩn ổ bụng cộng đồng nguy cơ thấp?",
+      "options": [
+        "Piperacillin/tazobactam",
+        "Cefazolin đơn độc",
+        "Vancomycin đơn độc",
+        "Gentamicin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram âm đường ruột và kỵ khí.",
+      "page": "Bảng 28.3, Tr. 309",
+      "id": "nkb-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Nam 68t viêm túi mật cấp sốc nhiễm khuẩn, tiền sử ESBL trong 3 tháng, thận bình thường. Chọn gì?",
+      "options": [
+        "Meropenem 1 g mỗi 8 giờ",
+        "Ceftriaxon + metronidazol",
+        "Ertapenem 1 g/ngày",
+        "Cefuroxim"
+      ],
+      "answer": 0,
+      "explanation": "Sốc nhiễm khuẩn + ESBL ưu tiên carbapenem phổ rộng.",
+      "page": "Tr. 314, 324",
+      "id": "nkb-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Nam 60t thẩm phân phúc mạc, dịch đục 1.200 TB/µL (85% NEU), không sốc. Phác đồ phù hợp?",
+      "options": [
+        "Vancomycin + ceftazidim",
+        "Đơn trị cefazolin",
+        "Metronidazol đơn độc",
+        "Amphotericin B"
+      ],
+      "answer": 0,
+      "explanation": "Bao phủ Gram dương (kể cả MRSA) và Gram âm.",
+      "page": "Tr. 317, 324",
+      "id": "nkb-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Khi cấy dịch dẫn lưu lâu ngày mọc vi khuẩn đa kháng nhưng bệnh nhân đã hết sốt, ổn định, cần làm gì?",
+      "options": [
+        "Đối chiếu lâm sàng trước khi mở rộng kháng sinh (tránh điều trị vi khuẩn cư trú)",
+        "Đổi ngay sang colistin liều cao",
+        "Ngừng mọi theo dõi",
+        "Phẫu thuật lại ngay"
+      ],
+      "answer": 0,
+      "explanation": "Tránh lạm dụng kháng sinh phổ rộng.",
+      "page": "Tr. 311, 321",
+      "id": "nkb-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Thời điểm lý tưởng khởi trị kháng sinh ở người bệnh sốc nhiễm khuẩn ổ bụng là bao lâu?",
+      "options": [
+        "Trong vòng 1 giờ",
+        "Sau 24 giờ",
+        "Sau 5 ngày",
+        "Khi có kháng sinh đồ"
+      ],
+      "answer": 0,
+      "explanation": "Giảm tỷ lệ tử vong.",
+      "page": "Tr. 306, 308",
+      "id": "nkb-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Yếu tố nguy cơ tử vong nào được liệt kê trong Bảng 28.2?",
+      "options": [
+        "Tuổi > 70, bệnh lý đi kèm, suy giảm miễn dịch, trì hoãn kiểm soát nguồn nhiễm > 24h",
+        "Tuổi < 18 khỏe mạnh",
+        "Uống đủ nước",
+        "Ăn nhiều rau"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá cùng mức độ nặng (APACHE II, SOFA).",
+      "page": "Bảng 28.2, Tr. 308–309",
+      "id": "nkb-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Khi đánh giá thông tin, dược sĩ cần lưu ý điều gì về vi khuẩn kỵ khí?",
+      "options": [
+        "Khả năng hiện diện vi khuẩn kỵ khí ngay cả khi không phân lập được trên cấy",
+        "Kỵ khí không bao giờ gây áp xe",
+        "Chỉ cần dùng kháng sinh Gram dương",
+        "Không cần xem nguồn nhiễm"
+      ],
+      "answer": 0,
+      "explanation": "Nhiễm khuẩn từ đại tràng có mật độ kỵ khí rất cao.",
+      "page": "Tr. 299, 321",
+      "id": "nkb-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm tụy hoại tử không có bằng chứng nhiễm khuẩn, kháng sinh dự phòng được khuyến cáo ra sao?",
+      "options": [
+        "Không khuyến cáo sử dụng kháng sinh dự phòng",
+        "Bắt buộc dùng meropenem 30 ngày",
+        "Dùng vancomycin dự phòng",
+        "Thay thế phẫu thuật"
+      ],
+      "answer": 0,
+      "explanation": "Theo AGA 2020 và nội dung bài giảng.",
+      "page": "Tr. 315",
+      "id": "nkb-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Tác nhân nào trong Bảng 28.11 ưu tiên ampicillin nếu còn nhạy cảm?",
+      "options": [
+        "Enterococcus spp.",
+        "Bacteroides fragilis",
+        "Enterobacterales tiết ESBL",
+        "Acinetobacter baumannii"
+      ],
+      "answer": 0,
+      "explanation": "Vancomycin dùng khi kháng ampicillin hoặc dị ứng β-lactam.",
+      "page": "Bảng 28.11, Tr. 320",
+      "id": "nkb-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Sau khi chuyển từ kháng sinh tĩnh mạch sang đường uống, bước theo dõi nào vẫn bắt buộc?",
+      "options": [
+        "Theo dõi đáp ứng lâm sàng, dấu hiệu nhiễm khuẩn thứ phát, kết quả vi sinh và ADR",
+        "Ngừng mọi theo dõi vì đã xuất viện",
+        "Tăng liều gấp đôi tự động",
+        "Không cần hoàn tất đủ liệu trình"
+      ],
+      "answer": 0,
+      "explanation": "Cá thể hóa điều chỉnh kế hoạch chăm sóc dược.",
+      "page": "Tr. 321",
+      "id": "nkb-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Yếu tố nào là trọng tâm trong chăm sóc dược nhiễm khuẩn ổ bụng?",
+      "options": [
+        "Kiểm soát nguồn nhiễm, phổ kháng sinh, chỉnh liều thận, theo dõi 48–72h",
+        "Chỉ tính tiền thuốc",
+        "Không cần vi sinh",
+        "Bỏ qua dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp liên ngành tối ưu điều trị.",
+      "page": "Tr. 320–321",
+      "id": "nkb-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhiễm khuẩn ổ bụng mắc phải bệnh viện thường tính sau ít nhất _____ giờ nằm viện.",
+      "answerText": "48",
+      "acceptedAnswers": [
+        "48",
+        "48 giờ"
+      ],
+      "placeholder": "Nhập số giờ...",
+      "explanation": "Mốc 48 giờ.",
+      "page": "Tr. 294",
+      "id": "nkb-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tiêu chuẩn bạch cầu trung tính dịch phúc mạc trong viêm phúc mạc nguyên phát là ≥ _____ tế bào/µL.",
+      "answerText": "250",
+      "acceptedAnswers": [
+        "250"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 250 tế bào/µL.",
+      "page": "Tr. 304, 316",
+      "id": "nkb-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm tụy cấp, lipase hoặc amylase thường tăng ≥ _____ lần giới hạn trên.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 lần"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 3 lần ULN.",
+      "page": "Tr. 303",
+      "id": "nkb-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu huyết áp động mạch trung bình (MAP) khi hồi sức ổ bụng nặng là ≥ _____ mmHg.",
+      "answerText": "65",
+      "acceptedAnswers": [
+        "65"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "MAP ≥ 65 mmHg.",
+      "page": "Tr. 307",
+      "id": "nkb-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Nồng độ lactat máu gợi ý giảm tưới máu mô nặng thường > _____ mmol/L.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 mmol/l"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Lactat > 2 mmol/L.",
+      "page": "Tr. 303",
+      "id": "nkb-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Liều bolus dịch tinh thể ban đầu ở người lớn sốc/giảm tưới máu khoảng _____ mL/kg.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30",
+        "30 ml/kg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "30 mL/kg.",
+      "page": "Tr. 307",
+      "id": "nkb-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Kháng sinh kỵ khí ưu tiên cho Bacteroides fragilis là _____ .",
+      "answerText": "Metronidazol",
+      "acceptedAnswers": [
+        "metronidazol",
+        "metronidazole"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Metronidazol.",
+      "page": "Tr. 312, 320",
+      "id": "nkb-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Thời gian kháng sinh thường dùng cho viêm đường mật cấp là _____ –5 ngày.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "3–5 ngày.",
+      "page": "Tr. 315",
+      "id": "nkb-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Sau kiểm soát nguồn nhiễm đầy đủ, thời gian kháng sinh thường khoảng _____ ngày.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4",
+        "4 ngày"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Khoảng 4 ngày.",
+      "page": "Tr. 308, 313",
+      "id": "nkb-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Khi dị ứng nặng β-lactam (kể cả carbapenem), thay thế có thể dùng vancomycin + _____ + metronidazol.",
+      "answerText": "aztreonam",
+      "acceptedAnswers": [
+        "aztreonam"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Vancomycin + aztreonam + metronidazol.",
+      "page": "Tr. 310–311",
+      "id": "nkb-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Đánh giá đáp ứng điều trị kháng sinh và kiểm soát nguồn nhiễm sau _____ –72 giờ.",
+      "answerText": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "48–72 giờ.",
+      "page": "Tr. 321",
+      "id": "nkb-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Không dùng amoxicillin/clavulanat khi tỷ lệ kháng Enterobacterales > _____%.",
+      "answerText": "20",
+      "acceptedAnswers": [
+        "20",
+        "20%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "Bảng 28.6–28.7.",
+      "page": "Tr. 313–314",
+      "id": "nkb-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm đường mật cấp, ERCP dẫn lưu thường thực hiện sớm trong _____ –72 giờ.",
+      "answerText": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "48–72 giờ.",
+      "page": "Tr. 307",
+      "id": "nkb-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Ở người bệnh có sốc nhiễm khuẩn, khởi trị kháng sinh lý tưởng trong vòng _____ giờ.",
+      "answerText": "1",
+      "acceptedAnswers": [
+        "1",
+        "1 giờ"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≤ 1 giờ.",
+      "page": "Tr. 306, 308",
+      "id": "nkb-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Trong viêm phúc mạc do thẩm phân phúc mạc, dịch có kháng sinh ngắt quãng lưu tối thiểu _____ giờ.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6",
+        "6 giờ"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 6 giờ.",
+      "page": "Tr. 316",
+      "id": "nkb-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Đa số viêm tụy cấp ban đầu là vô khuẩn và không cần kháng sinh dự phòng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 295, 315",
+      "id": "nkb-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Viêm phúc mạc tam phát thường do vi khuẩn nhạy cảm cộng đồng đơn thuần.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Thường do vi khuẩn đa kháng và nấm.",
+      "page": "Tr. 301",
+      "id": "nkb-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Cấy máu được khuyến cáo làm thường quy cho mọi viêm ruột thừa nhẹ.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Chỉ định khi nhiễm khuẩn nặng/sepsis/đa kháng.",
+      "page": "Tr. 304",
+      "id": "nkb-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Kiểm soát nguồn nhiễm (dẫn lưu/phẫu thuật) là yếu tố sống còn song song kháng sinh.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 305–307",
+      "id": "nkb-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Aminoglycosid thường dùng đơn trị đầu tay cho nhiễm khuẩn ổ bụng cộng đồng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không dùng đơn lẻ; độc thận/tai.",
+      "page": "Tr. 312",
+      "id": "nkb-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Moxifloxacin có phổ kỵ khí tốt hơn ciprofloxacin/levofloxacin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 312",
+      "id": "nkb-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Nhận định: Piperacillin/tazobactam luôn thay thế được carbapenem trong nhiễm khuẩn nặng do ESBL.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Ưu tiên carbapenem khi có nguy cơ ESBL nặng.",
+      "page": "Tr. 310–311",
+      "id": "nkb-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Có thể cân nhắc chuyển kháng sinh sang đường uống khi người bệnh ổn định và ăn uống được.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 308, 321",
+      "id": "nkb-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Trong thẩm phân phúc mạc, ưu tiên kháng sinh đường trong phúc mạc.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 316, 324",
+      "id": "nkb-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Nhận định: Cấy dịch dẫn lưu lâu ngày luôn phản ánh vi khuẩn gây bệnh thực sự cần mở rộng phổ.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Dễ phản ánh vi khuẩn cư trú.",
+      "page": "Tr. 311",
+      "id": "nkb-125"
+    }
+  ]
+}

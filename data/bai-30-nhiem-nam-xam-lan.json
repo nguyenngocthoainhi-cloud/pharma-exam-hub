@@ -1,0 +1,1970 @@
+{
+  "id": "bai-30-nhiem-nam-xam-lan",
+  "title": "Bài 30. Nhiễm nấm xâm lấn",
+  "category": "Nhiễm trùng - KS",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · BYT 2021 · VNRS/VSEMCD 2025 · EORTC/MSG",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Chỉ số khuẩn lạc Candida gợi ý nguy cơ cao xâm lấn là bao nhiêu?",
+      "options": [
+        "≥ 0,5 (hoặc CCI > 0,4)",
+        "< 0,01",
+        "0",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi cùng thang điểm Candida.",
+      "page": "Tr. 377",
+      "id": "nnx-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Trong chẩn đoán Aspergillus, galactomannan có thể âm tính giả khi nào?",
+      "options": [
+        "Đã dùng voriconazol hoặc isavuconazol",
+        "Dùng piperacillin/tazobactam",
+        "Viêm tụy",
+        "Tăng huyết áp"
+      ],
+      "answer": 0,
+      "explanation": "Piperacillin/tazobactam có thể gây dương tính giả.",
+      "page": "Tr. 382, 410",
+      "id": "nnx-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Khó",
+      "question": "Tiêu chuẩn chẩn đoán nhiễm nấm xâm lấn 'Chắc chắn' (proven) đòi hỏi gì?",
+      "options": [
+        "Bằng chứng mô bệnh học/nuôi cấy từ vị trí vô trùng",
+        "Chỉ sốt kéo dài > 3 ngày",
+        "Chỉ X-quang có nốt mờ",
+        "Chỉ test da dương tính"
+      ],
+      "answer": 0,
+      "explanation": "EORTC/MSG 2020 & BYT 2021/2025.",
+      "page": "Tr. 373, 375, 380",
+      "id": "nnx-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Khó",
+      "question": "Dấu hiệu CT ngực gợi ý nguy cơ cao nhiễm Aspergillus phổi xâm lấn là gì?",
+      "options": [
+        "Dấu hiệu quầng sáng (halo sign) hoặc liềm khí",
+        "Tràn khí màng phổi đơn thuần",
+        "Xẹp thùy giữa do dị vật",
+        "Không có bất thường"
+      ],
+      "answer": 0,
+      "explanation": "Hỗ trợ chẩn đoán sớm ở người giảm bạch cầu hạt.",
+      "page": "Tr. 381–382",
+      "id": "nnx-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Cơ quan nào nằm ở khoang sau phúc mạc theo giải phẫu học?",
+      "options": [
+        "Tá tràng, tụy, thận, tuyến thượng thận và động mạch chủ bụng",
+        "Dạ dày, túi mật, lách và đại tràng ngang",
+        "Ruột non và mạc nối lớn",
+        "Tử cung và buồng trứng"
+      ],
+      "answer": 0,
+      "explanation": "Khoang phúc mạc chứa dạ dày, gan, túi mật, lách, ruột non, đại tràng; sau phúc mạc có tá tràng, tụy, thận, thượng thận.",
+      "page": "Hình 28.1, Tr. 293",
+      "id": "nnx-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Nhiễm khuẩn ổ bụng liên quan chăm sóc y tế thường được phát hiện khi nào?",
+      "options": [
+        "Khi nhập viện hoặc trong 48 giờ đầu ở người có tiền sử can thiệp y tế/MRSA/viện dưỡng lão/thẩm phân phúc mạc",
+        "Sau 30 ngày xuất viện không có can thiệp",
+        "Chỉ ở trẻ sơ sinh",
+        "Không liên quan tiền sử y tế"
+      ],
+      "answer": 0,
+      "explanation": "Phân biệt theo môi trường khởi phát nguồn nhiễm.",
+      "page": "Tr. 294",
+      "id": "nnx-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Viêm túi mật cấp do sỏi chiếm tỷ lệ khoảng bao nhiêu?",
+      "options": [
+        "90–95% trường hợp",
+        "5–10% trường hợp",
+        "1–2% trường hợp",
+        "100% không do sỏi"
+      ],
+      "answer": 0,
+      "explanation": "Viêm túi mật cấp không do sỏi chiếm ~5–10%, thường ở bệnh nhân nặng.",
+      "page": "Tr. 295",
+      "id": "nnx-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Trung bình",
+      "question": "Dịch phúc mạc sinh lý bình thường có đặc điểm nào?",
+      "options": [
+        "Vô trùng, < 100 mL, protein < 3 g/dL, có đại thực bào và lympho",
+        "Đục, > 2.000 mL, bạch cầu trung tính > 1.000/µL",
+        "Luôn chứa E. coli",
+        "Protein > 10 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Lớp dịch giúp bôi trơn và bảo vệ miễn dịch khoang phúc mạc.",
+      "page": "Tr. 296",
+      "id": "nnx-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Khó",
+      "question": "Vì sao ổ áp xe trong ổ bụng làm giảm hiệu quả điều trị nếu chỉ dùng kháng sinh đơn thuần?",
+      "options": [
+        "Tạo môi trường biệt lập, giảm thâm nhập miễn dịch và khó đạt nồng độ kháng sinh tối ưu nên cần kiểm soát nguồn nhiễm",
+        "Vì vi khuẩn trong áp xe không nhạy cảm mọi kháng sinh",
+        "Vì áp xe làm tăng thải trừ thuốc qua phổi",
+        "Vì áp xe làm giảm thể tích phân bố"
+      ],
+      "answer": 0,
+      "explanation": "Dẫn lưu/cắt lọc là bắt buộc để loại bỏ mủ, mô hoại tử và giảm tải lượng vi khuẩn.",
+      "page": "Tr. 297, 305–306",
+      "id": "nnx-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân loại & Sinh lý bệnh ổ bụng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Tác nhân nấm xâm lấn phổ biến nhất tại bệnh viện là gì?",
+      "options": [
+        "Candida spp.",
+        "Cryptococcus gattii",
+        "Histoplasma",
+        "Blastomyces"
+      ],
+      "answer": 0,
+      "explanation": "Chiếm 75–88% trường hợp nhiễm nấm xâm lấn.",
+      "page": "Tr. 374",
+      "id": "nnx-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Echinocandin nào không cần chỉnh liều khi suy gan hoặc suy thận?",
+      "options": [
+        "Anidulafungin",
+        "Caspofungin (cần chỉnh suy gan trung bình)",
+        "Micafungin (tránh suy gan nặng)",
+        "Flucytosin"
+      ],
+      "answer": 0,
+      "explanation": "Tự giáng hóa chậm trong huyết tương.",
+      "page": "Tr. 390, 410",
+      "id": "nnx-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Độc tính đặc trưng nhất của amphotericin B deoxycholat là gì?",
+      "options": [
+        "Độc thận và hạ kali/magnesi máu",
+        "Rụng tóc vĩnh viễn",
+        "Tăng acid uric",
+        "Đục thủy tinh thể"
+      ],
+      "answer": 0,
+      "explanation": "Dạng liposomal ít độc thận hơn.",
+      "page": "Tr. 384",
+      "id": "nnx-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Khi dùng amphotericin B hạ kali máu dai dẳng, cần lưu ý điều chỉnh gì?",
+      "options": [
+        "Đồng thời phát hiện và bù magnesi máu",
+        "Chỉ bù kali liều 200 mEq/ngày",
+        "Ngừng mọi dịch truyền",
+        "Tăng liều amphotericin B"
+      ],
+      "answer": 0,
+      "explanation": "Thiếu magnesi làm hạ kali khó hồi phục.",
+      "page": "Tr. 384",
+      "id": "nnx-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Cơ chế diệt nấm của amphotericin B (polyen) là gì?",
+      "options": [
+        "Gắn ergosterol tạo kênh ion làm rò rỉ nội bào",
+        "Ức chế tổng hợp glucan",
+        "Ức chế thymidylat",
+        "Ức chế lanosterol demethylase"
+      ],
+      "answer": 0,
+      "explanation": "Phổ rộng nhất trong các nhóm kháng nấm.",
+      "page": "Tr. 383",
+      "id": "nnx-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Trong viêm ruột thừa cấp, vị trí đau thường khởi phát và khu trú ra sao?",
+      "options": [
+        "Khởi phát quanh rốn/thượng vị rồi khu trú hố chậu phải",
+        "Đau hạ sườn phải lan lên vai phải",
+        "Đau thắt lưng hai bên",
+        "Đau vùng chậu trước khi ăn"
+      ],
+      "answer": 0,
+      "explanation": "Di chuyển đặc trưng theo diễn tiến viêm phúc mạc khu trú.",
+      "page": "Tr. 302",
+      "id": "nnx-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Trong viêm phúc mạc nguyên phát do thẩm phân phúc mạc, dấu hiệu sớm thường gặp là gì?",
+      "options": [
+        "Dịch lọc trở nên đục và đau bụng",
+        "Vàng da đậm ngay giờ đầu",
+        "Ho ra máu sét đánh",
+        "Tăng huyết áp ác tính"
+      ],
+      "answer": 0,
+      "explanation": "Cần đếm tế bào và nuôi cấy dịch thẩm phân sớm.",
+      "page": "Tr. 303–304",
+      "id": "nnx-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Hematocrit tăng trong nhiễm khuẩn ổ bụng nặng phản ánh tình trạng gì?",
+      "options": [
+        "Cô đặc máu do mất dịch và thoát dịch vào ổ bụng/khoang thứ ba",
+        "Đa hồng cầu nguyên phát",
+        "Thiếu sắt nặng",
+        "Tan máu cấp"
+      ],
+      "answer": 0,
+      "explanation": "Hỗ trợ đánh giá mức độ giảm thể tích tuần hoàn.",
+      "page": "Tr. 303",
+      "id": "nnx-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm phúc mạc nguyên phát, tỷ lệ âm tính của nhuộm Gram dịch phúc mạc thường ở mức nào?",
+      "options": [
+        "60–80% do mật độ vi khuẩn thấp hoặc đã dùng kháng sinh trước đó",
+        "0%",
+        "1–2%",
+        "100% dương tính"
+      ],
+      "answer": 0,
+      "explanation": "Cần nuôi cấy cả hiếu khí và kỵ khí, kết hợp bạch cầu trung tính ≥ 250/µL.",
+      "page": "Tr. 304–305",
+      "id": "nnx-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "ERCP (nội soi mật tụy ngược dòng) có vai trò chính nào trong viêm đường mật cấp?",
+      "options": [
+        "Chẩn đoán nguyên nhân tắc nghẽn, lấy dịch mật vi sinh và can thiệp dẫn lưu/lấy sỏi",
+        "Chỉ định chẩn đoán thường quy cho mọi đau bụng nhẹ",
+        "Thay thế hoàn toàn kháng sinh",
+        "Chống chỉ định tuyệt đối khi có sỏi"
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên can thiệp sớm trong 48–72 giờ khi có tắc nghẽn.",
+      "page": "Tr. 304, 307",
+      "id": "nnx-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Tác nhân gây bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Cơ chế của nhóm echinocandin là gì?",
+      "options": [
+        "Ức chế β-(1,3)-D-glucan synthase ở vách tế bào nấm",
+        "Gắn ergosterol màng tế bào",
+        "Ức chế tổng hợp ADN",
+        "Ức chế CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Tác động lên vách tế bào nấm.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Thuốc nào chống chỉ định phối hợp với itraconazol?",
+      "options": [
+        "Simvastatin, lovastatin",
+        "Paracetamol",
+        "Cephalexin",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Tăng nguy cơ bệnh cơ/tiêu cơ vân.",
+      "page": "Tr. 388, 409",
+      "id": "nnx-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Nhóm azol nào không chứa tá dược cyclodextrin ở dạng IV?",
+      "options": [
+        "Isavuconazol",
+        "Voriconazol IV",
+        "Itraconazol IV",
+        "Posaconazol IV"
+      ],
+      "answer": 0,
+      "explanation": "An toàn hơn ở suy thận.",
+      "page": "Tr. 387–388",
+      "id": "nnx-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Azol nào cần theo dõi nồng độ thuốc trong máu (TDM)?",
+      "options": [
+        "Voriconazol, posaconazol, itraconazol",
+        "Chỉ fluconazol liều thấp",
+        "Không cần TDM",
+        "Chỉ echinocandin"
+      ],
+      "answer": 0,
+      "explanation": "Biến thiên dược động học lớn.",
+      "page": "Tr. 385, 403",
+      "id": "nnx-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Khó",
+      "question": "Khi suy thận (CrCl < 50 mL/phút), cần lưu ý gì với voriconazol truyền tĩnh mạch?",
+      "options": [
+        "Tránh IV hoặc thận trọng do nguy cơ tích lũy tá dược cyclodextrin",
+        "Tăng gấp đôi liều IV",
+        "Không có lưu ý nào",
+        "Chuyển sang amphotericin B deoxycholat"
+      ],
+      "answer": 0,
+      "explanation": "Cân nhắc chuyển đường uống nếu phù hợp.",
+      "page": "Tr. 386–388",
+      "id": "nnx-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Dẫn lưu qua da dưới hướng dẫn siêu âm/CT phù hợp nhất với trường hợp nào?",
+      "options": [
+        "Ổ áp xe khu trú, đặc biệt ở người bệnh nguy cơ phẫu thuật cao",
+        "Viêm phúc mạc lan tỏa có hoại tử tạng",
+        "Thủng tạng rỗng đang tiến triển",
+        "Áp xe nhiều vách phức tạp không dẫn lưu được"
+      ],
+      "answer": 0,
+      "explanation": "Ít xâm lấn, tỷ lệ thành công cao với ổ mủ khu trú.",
+      "page": "Tr. 306–307",
+      "id": "nnx-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Dung dịch bù dịch ban đầu ưu tiên trong nhiễm khuẩn ổ bụng nặng là gì?",
+      "options": [
+        "Dịch tinh thể đẳng trương (NaCl 0,9% hoặc Lactat Ringer)",
+        "Dịch keo tổng hợp liều cao",
+        "Glucose 30%",
+        "Nước cất"
+      ],
+      "answer": 0,
+      "explanation": "Phục hồi thể tích tuần hoàn và tưới máu cơ quan.",
+      "page": "Tr. 307",
+      "id": "nnx-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Mục tiêu nồng độ lactat huyết thanh sau hồi sức ở nhiễm khuẩn ổ bụng nặng là gì?",
+      "options": [
+        "Hướng về bình thường (< 2 mmol/L) kết hợp đánh giá lâm sàng",
+        "Luôn > 10 mmol/L",
+        "Không cần theo dõi",
+        "Giữ ở mức 5 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "Không dựa vào lactat đơn lẻ để quyết định tiếp tục bù dịch quá mức.",
+      "page": "Tr. 307",
+      "id": "nnx-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Trung bình",
+      "question": "Bù dịch quá mức trong nhiễm khuẩn ổ bụng có thể gây hậu quả gì?",
+      "options": [
+        "Tăng phù nề tạng trong ổ bụng và ảnh hưởng chức năng cơ quan",
+        "Tăng tưới máu thận vô hạn",
+        "Giảm nhu cầu oxy",
+        "Chữa lành ổ loét"
+      ],
+      "answer": 0,
+      "explanation": "Cần cá thể hóa và giảm dịch khi đã đạt mục tiêu huyết động.",
+      "page": "Tr. 307",
+      "id": "nnx-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Khó",
+      "question": "Phẫu thuật nội soi cắt ruột thừa so với mổ hở mang lại ưu điểm nào?",
+      "options": [
+        "Tỷ lệ nhiễm khuẩn vết mổ thấp hơn, ít đau hơn và hồi phục nhanh hơn",
+        "Không cần gây mê",
+        "Không cần kiểm soát nguồn nhiễm",
+        "Bắt buộc dùng kháng sinh 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Là điều trị tiêu chuẩn ưu tiên ở đa số ca.",
+      "page": "Tr. 307, 313",
+      "id": "nnx-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát nguồn nhiễm & Hồi sức",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Thuốc nào gây giảm nồng độ voriconazol mạnh do cảm ứng CYP450?",
+      "options": [
+        "Rifampicin, carbamazepin, phenobarbital",
+        "Vitamin C",
+        "Natri clorid 0,9%",
+        "Furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Nguy cơ thất bại điều trị nấm.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Điều kiện bắt buộc để xuống thang từ echinocandin sang azol uống ở Candida máu là gì?",
+      "options": [
+        "Cấy máu âm tính, cải thiện lâm sàng, kiểm soát nguồn nhiễm",
+        "Chỉ cần hết sốt 1 giờ",
+        "Cấy máu vẫn dương tính",
+        "Chưa có kháng nấm đồ"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 398, 410",
+      "id": "nnx-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Nhiễm Candida xương khớp khuyến cáo điều trị duy trì fluconazol bao lâu?",
+      "options": [
+        "6–12 tháng",
+        "3 ngày",
+        "1 tuần",
+        "Không cần duy trì"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.10–30.11.",
+      "page": "Tr. 401–402",
+      "id": "nnx-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Nếu nghi ngờ nhiễm Candida máu liên quan catheter tĩnh mạch trung tâm, xử trí là gì?",
+      "options": [
+        "Rút catheter càng sớm càng tốt",
+        "Giữ nguyên catheter đến hết đời",
+        "Chỉ dùng kháng sinh uống",
+        "Không cần cấy máu"
+      ],
+      "answer": 0,
+      "explanation": "Kiểm soát nguồn lây nhiễm.",
+      "page": "Tr. 396, 398",
+      "id": "nnx-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Thuốc nào thấm tốt vào mắt trong viêm nội nhãn do Candida nhạy cảm?",
+      "options": [
+        "Fluconazol (hoặc amphotericin B liposomal/tiêm nội nhãn tùy mức độ)",
+        "Echinocandin đơn độc",
+        "Nystatin uống",
+        "Griseofulvin"
+      ],
+      "answer": 0,
+      "explanation": "Echinocandin ngấm dịch mắt kém.",
+      "page": "Tr. 396, 401",
+      "id": "nnx-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Kháng sinh nào sau đây thuộc nhóm cephalosporin cần phối hợp metronidazol để bao phủ kỵ khí?",
+      "options": [
+        "Ceftriaxon hoặc cefotaxim",
+        "Cefoxitin đơn độc",
+        "Cefotetan đơn độc",
+        "Ertapenem đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Đa số cephalosporin thế hệ 3–4 không phủ tốt B. fragilis.",
+      "page": "Tr. 309–312",
+      "id": "nnx-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Phác đồ kháng sinh kinh nghiệm cho viêm ruột thừa cấp có nguy cơ cao ESBL cộng đồng gồm gì?",
+      "options": [
+        "Ertapenem 1 g mỗi 24 giờ hoặc tigecyclin",
+        "Cefazolin đơn độc",
+        "Amoxicillin đơn độc",
+        "Vancomycin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 28.6.",
+      "page": "Bảng 28.6, Tr. 313",
+      "id": "nnx-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Khi có nguy cơ cao nhiễm Enterococcus trong viêm túi mật cấp, có thể cân nhắc bổ sung gì?",
+      "options": [
+        "Ampicillin (nếu phác đồ hiện tại chưa bao phủ Enterococcus nhạy ampicillin)",
+        "Metronidazol đơn độc",
+        "Fluconazol",
+        "Amikacin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Piperacillin/tazobactam, imipenem/cilastatin, tigecyclin có hoạt tính trên Enterococcus nhạy cảm.",
+      "page": "Bảng 28.7, Tr. 314",
+      "id": "nnx-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Trung bình",
+      "question": "Viêm phúc mạc nguyên phát có triệu chứng hoặc không triệu chứng (PMN ≥ 250/µL): lựa chọn ưu tiên là gì?",
+      "options": [
+        "Ceftriaxon hoặc cefotaxim (carbapenem nếu nguy cơ Gram âm đa kháng/sốc)",
+        "Clindamycin đơn độc",
+        "Gentamicin uống",
+        "Amoxicillin 500 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 28.8.",
+      "page": "Bảng 28.8, Tr. 316",
+      "id": "nnx-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Khó",
+      "question": "Trong viêm phúc mạc thứ phát sau phẫu thuật có nguy cơ cao VRE, phối hợp nào được nêu ở Bảng 28.9?",
+      "options": [
+        "Tigecyclin + linezolid",
+        "Ceftriaxon + metronidazol",
+        "Cefazolin + gentamicin",
+        "Ertapenem đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi độc tính huyết học/thần kinh khi dùng linezolid.",
+      "page": "Bảng 28.9, Tr. 318",
+      "id": "nnx-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kháng sinh kinh nghiệm & Theo tác nhân",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Lựa chọn đầu tay trong nhiễm Candida máu đơn độc không giảm bạch cầu là gì?",
+      "options": [
+        "Echinocandin (caspofungin, micafungin, anidulafungin)",
+        "Fluconazol cho mọi ca C. auris",
+        "Flucytosin đơn trị",
+        "Amphotericin B deoxycholat đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.9.",
+      "page": "Tr. 397, 410",
+      "id": "nnx-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Thời gian điều trị tối thiểu nhiễm Aspergillus xâm lấn phổi là bao lâu?",
+      "options": [
+        "6–12 tuần",
+        "3 ngày",
+        "1 tuần",
+        "2 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Có thể kéo dài hơn tùy miễn dịch và hình ảnh.",
+      "page": "Tr. 404",
+      "id": "nnx-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "C. auris có đặc điểm cảnh báo gì trong điều trị?",
+      "options": [
+        "Kháng đa thuốc, tỷ lệ kháng fluconazol rất cao (tới ~91%)",
+        "Luôn nhạy cảm mọi azol",
+        "Chỉ gây nấm móng nhẹ",
+        "Không lây lan bệnh viện"
+      ],
+      "answer": 0,
+      "explanation": "Tránh dùng fluconazol kinh nghiệm cho C. auris.",
+      "page": "Tr. 374, 398",
+      "id": "nnx-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Trong dự phòng nấm ở bệnh bạch cầu cấp dòng tủy (nguy cơ cao), thuốc ưu tiên là gì?",
+      "options": [
+        "Posaconazol",
+        "Nystatin bôi",
+        "Terbinafin uống",
+        "Ketoconazol"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.8.",
+      "page": "Tr. 394–395",
+      "id": "nnx-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Khi điều trị Aspergillus xâm lấn thất bại/kháng trị, chiến lược cứu cánh có thể gồm gì?",
+      "options": [
+        "Đổi nhóm hoặc phối hợp (vd azol + echinocandin) và giảm ức chế miễn dịch nếu có thể",
+        "Ngừng toàn bộ thuốc kháng nấm",
+        "Dùng fluconazol liều thấp",
+        "Không cần hội chẩn"
+      ],
+      "answer": 0,
+      "explanation": "Cá thể hóa theo vi sinh và độc tính.",
+      "page": "Tr. 403",
+      "id": "nnx-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Yếu tố nguy cơ tử vong nào được liệt kê trong Bảng 28.2?",
+      "options": [
+        "Tuổi > 70, bệnh lý đi kèm, suy giảm miễn dịch, trì hoãn kiểm soát nguồn nhiễm > 24h",
+        "Tuổi < 18 khỏe mạnh",
+        "Uống đủ nước",
+        "Ăn nhiều rau"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá cùng mức độ nặng (APACHE II, SOFA).",
+      "page": "Bảng 28.2, Tr. 308–309",
+      "id": "nnx-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Khi đánh giá thông tin, dược sĩ cần lưu ý điều gì về vi khuẩn kỵ khí?",
+      "options": [
+        "Khả năng hiện diện vi khuẩn kỵ khí ngay cả khi không phân lập được trên cấy",
+        "Kỵ khí không bao giờ gây áp xe",
+        "Chỉ cần dùng kháng sinh Gram dương",
+        "Không cần xem nguồn nhiễm"
+      ],
+      "answer": 0,
+      "explanation": "Nhiễm khuẩn từ đại tràng có mật độ kỵ khí rất cao.",
+      "page": "Tr. 299, 321",
+      "id": "nnx-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Trong viêm tụy hoại tử không có bằng chứng nhiễm khuẩn, kháng sinh dự phòng được khuyến cáo ra sao?",
+      "options": [
+        "Không khuyến cáo sử dụng kháng sinh dự phòng",
+        "Bắt buộc dùng meropenem 30 ngày",
+        "Dùng vancomycin dự phòng",
+        "Thay thế phẫu thuật"
+      ],
+      "answer": 0,
+      "explanation": "Theo AGA 2020 và nội dung bài giảng.",
+      "page": "Tr. 315",
+      "id": "nnx-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Trung bình",
+      "question": "Tác nhân nào trong Bảng 28.11 ưu tiên ampicillin nếu còn nhạy cảm?",
+      "options": [
+        "Enterococcus spp.",
+        "Bacteroides fragilis",
+        "Enterobacterales tiết ESBL",
+        "Acinetobacter baumannii"
+      ],
+      "answer": 0,
+      "explanation": "Vancomycin dùng khi kháng ampicillin hoặc dị ứng β-lactam.",
+      "page": "Bảng 28.11, Tr. 320",
+      "id": "nnx-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Khó",
+      "question": "Sau khi chuyển từ kháng sinh tĩnh mạch sang đường uống, bước theo dõi nào vẫn bắt buộc?",
+      "options": [
+        "Theo dõi đáp ứng lâm sàng, dấu hiệu nhiễm khuẩn thứ phát, kết quả vi sinh và ADR",
+        "Ngừng mọi theo dõi vì đã xuất viện",
+        "Tăng liều gấp đôi tự động",
+        "Không cần hoàn tất đủ liệu trình"
+      ],
+      "answer": 0,
+      "explanation": "Cá thể hóa điều chỉnh kế hoạch chăm sóc dược.",
+      "page": "Tr. 321",
+      "id": "nnx-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 11: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 12: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 13: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 14: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 15: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 16: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 17: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 18: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 19: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng",
+      "difficulty": "Dễ",
+      "question": "Tình huống 20: Ưu tiên hàng đầu trong điều trị ban đầu nhiễm Aspergillus xâm lấn là gì?",
+      "options": [
+        "Voriconazol hoặc isavuconazol",
+        "Fluconazol",
+        "Nystatin bôi",
+        "Flucytosin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 30.12.",
+      "page": "Tr. 403–404, 410",
+      "id": "nnx-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Dịch tễ, Phân loại & Chẩn đoán nấm",
+      "difficulty": "Dễ",
+      "question": "Chỉ số khuẩn lạc Candida gợi ý nguy cơ cao xâm lấn thường ≥ _____ .",
+      "answerText": "0,5",
+      "acceptedAnswers": [
+        "0,5",
+        "0.5"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 0,5.",
+      "page": "Tr. 377",
+      "id": "nnx-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Dịch tễ, Phân loại & Chẩn đoán nấm",
+      "difficulty": "Trung bình",
+      "question": "Thang điểm Candida gợi ý nguy cơ cao khi tổng điểm ≥ _____ .",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 3 điểm.",
+      "page": "Tr. 377",
+      "id": "nnx-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Dịch tễ, Phân loại & Chẩn đoán nấm",
+      "difficulty": "Trung bình",
+      "question": "Giảm bạch cầu trung tính kéo dài định nghĩa khi < _____ tế bào/µL trong > 10 ngày.",
+      "answerText": "500",
+      "acceptedAnswers": [
+        "500"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "< 500 tế bào/µL.",
+      "page": "Tr. 377, 381",
+      "id": "nnx-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Polyen & Echinocandin",
+      "difficulty": "Dễ",
+      "question": "Nhóm echinocandin ức chế enzym _____ synthase ở vách tế bào nấm.",
+      "answerText": "β-(1,3)-D-glucan",
+      "acceptedAnswers": [
+        "beta-(1,3)-d-glucan",
+        "1,3-beta-d-glucan",
+        "glucan"
+      ],
+      "placeholder": "Nhập tên enzym...",
+      "explanation": "β-(1,3)-D-glucan synthase.",
+      "page": "Tr. 383, 389",
+      "id": "nnx-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Polyen & Echinocandin",
+      "difficulty": "Trung bình",
+      "question": "Liều tải caspofungin ngày đầu thường là _____ mg IV.",
+      "answerText": "70",
+      "acceptedAnswers": [
+        "70",
+        "70 mg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "70 mg ngày đầu.",
+      "page": "Tr. 390, 397",
+      "id": "nnx-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Polyen & Echinocandin",
+      "difficulty": "Trung bình",
+      "question": "Caspofungin suy gan trung bình (Child-Pugh B) giảm duy trì còn _____ mg/ngày.",
+      "answerText": "35",
+      "acceptedAnswers": [
+        "35",
+        "35 mg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "35 mg/ngày.",
+      "page": "Tr. 390",
+      "id": "nnx-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Dễ",
+      "question": "Nhóm azol ức chế enzym lanosterol _____ -demethylase.",
+      "answerText": "14-α",
+      "acceptedAnswers": [
+        "14-alpha",
+        "14-a",
+        "14"
+      ],
+      "placeholder": "Nhập vị trí...",
+      "explanation": "14-α-demethylase.",
+      "page": "Tr. 385",
+      "id": "nnx-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Trung bình",
+      "question": "Liều tải fluconazol ngày đầu thường là _____ mg (12 mg/kg).",
+      "answerText": "800",
+      "acceptedAnswers": [
+        "800",
+        "800 mg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "800 mg.",
+      "page": "Tr. 387, 397",
+      "id": "nnx-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Trung bình",
+      "question": "Fluconazol giảm _____% liều duy trì nếu CrCl ≤ 50 mL/phút.",
+      "answerText": "50",
+      "acceptedAnswers": [
+        "50",
+        "50%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "Giảm 50% liều duy trì.",
+      "page": "Tr. 387",
+      "id": "nnx-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Khó",
+      "question": "Nồng độ đáy posaconazol trong điều trị Aspergillus cần đạt > _____ mg/L.",
+      "answerText": "1",
+      "acceptedAnswers": [
+        "1",
+        "1 mg/l"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "> 1 mg/L.",
+      "page": "Tr. 404",
+      "id": "nnx-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị Candida xâm lấn",
+      "difficulty": "Trung bình",
+      "question": "Candida máu điều trị tối thiểu _____ ngày kể từ ngày âm tính liên tục.",
+      "answerText": "14",
+      "acceptedAnswers": [
+        "14",
+        "14 ngày"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 14 ngày.",
+      "page": "Tr. 398–399",
+      "id": "nnx-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị Candida xâm lấn",
+      "difficulty": "Trung bình",
+      "question": "Nhiễm Candida nội tâm mạc điều trị ít nhất _____ tuần sau thay van.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6",
+        "6 tuần"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 6 tuần.",
+      "page": "Tr. 401–402",
+      "id": "nnx-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị tối thiểu nhiễm Aspergillus phổi xâm lấn là _____ –12 tuần.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "6–12 tuần.",
+      "page": "Tr. 404",
+      "id": "nnx-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Flucytosin có nồng độ đỉnh khuyến cáo khoảng 30– _____ mg/L.",
+      "answerText": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "30–80 mg/L.",
+      "page": "Tr. 392",
+      "id": "nnx-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Flucytosin vượt quá _____ mg/L tăng nguy cơ độc tính tủy xương.",
+      "answerText": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Nồng độ > 100 mg/L.",
+      "page": "Tr. 392",
+      "id": "nnx-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Dịch tễ, Phân loại & Chẩn đoán nấm",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Cấy máu được khuyến cáo thường quy để chẩn đoán Aspergillus xâm lấn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không khuyến cáo cấy máu thường quy cho Aspergillus.",
+      "page": "Tr. 382",
+      "id": "nnx-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Dịch tễ, Phân loại & Chẩn đoán nấm",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Chỉ cấy đàm dương tính Aspergillus đơn thuần đủ khẳng định nhiễm xâm lấn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Có thể chỉ là cư trú đường hô hấp.",
+      "page": "Tr. 382",
+      "id": "nnx-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Nhóm Polyen & Echinocandin",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Điều trị hạ kali cần lưu ý đồng thời hạ magnesi máu khi dùng amphotericin B.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 384",
+      "id": "nnx-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Rifampicin làm giảm đáng kể nồng độ voriconazol huyết tương.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 388, 410",
+      "id": "nnx-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Nhóm Azol, TDM & Tương tác thuốc",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Isavuconazol không cần chỉnh liều theo suy gan/thận và không chứa cyclodextrin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 388",
+      "id": "nnx-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị Candida xâm lấn",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Echinocandin thấm rất tốt vào dịch mắt nên không cần soi đáy mắt.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Thấm dịch mắt kém; cần đánh giá mắt khi có chỉ định.",
+      "page": "Tr. 396, 398",
+      "id": "nnx-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị Candida xâm lấn",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Flucytosin nên dùng đơn trị để tránh đề kháng nấm.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không dùng đơn trị do đề kháng xuất hiện nhanh.",
+      "page": "Tr. 391–392",
+      "id": "nnx-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Posaconazol là lựa chọn ưu tiên dự phòng nấm ở bệnh bạch cầu cấp dòng tủy.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 394–395",
+      "id": "nnx-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Không khuyến cáo dự phòng kháng nấm thường quy cho mọi bệnh nhân.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 395",
+      "id": "nnx-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị Aspergillus xâm lấn & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Điều trị định hướng (pre-emptive) hiện vẫn là khuyến cáo đầu tay trong ICU.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Hiện không còn được khuyến cáo trong hồi sức.",
+      "page": "Tr. 393",
+      "id": "nnx-125"
+    }
+  ]
+}

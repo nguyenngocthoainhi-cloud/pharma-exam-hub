@@ -3,22 +3,44 @@
   "siteSubtitle": "CLINICAL PHARMACY · YDS 2026",
   "topBarLeft": "Dược lý - Dược lâm sàng",
   "topBarRight": "Hệ thống ôn thi trắc nghiệm",
-  "categories": [
-    "Trang chủ",
-    "Tim mạch",
-    "Cơ xương khớp",
-    "Nhiễm trùng - KS",
-    "Nội tiết",
-    "Tiết niệu",
-    "Hô hấp",
-    "Tiêu hoá",
-    "Ung thư",
-    "Huyết học",
-    "Thần kinh - tâm thần"
+  "courses": [
+    {
+      "id": "all",
+      "name": "Trang chủ",
+      "subcategories": []
+    },
+    {
+      "id": "dls-yds-2026",
+      "name": "DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ YDS 2026",
+      "subcategories": [
+        "Tất cả",
+        "Tim mạch",
+        "Cơ xương khớp",
+        "Nhiễm trùng - KS",
+        "Nội tiết",
+        "Tiết niệu",
+        "Hô hấp",
+        "Tiêu hoá",
+        "Ung thư",
+        "Huyết học",
+        "Thần kinh - tâm thần"
+      ]
+    },
+    {
+      "id": "benh-nhiem",
+      "name": "SỬ DỤNG THUỐC TRONG ĐIỀU TRỊ BỆNH NHIỄM",
+      "subcategories": [
+        "Tất cả",
+        "Kháng sinh dự phòng",
+        "Nhiễm khuẩn bệnh viện",
+        "Nhiễm khuẩn cộng đồng"
+      ]
+    }
   ],
   "subjects": [
     {
       "id": "bai-27-nkdt",
+      "course": "dls-yds-2026",
       "code": "Bài 27",
       "title": "Nhiễm khuẩn đường tiết niệu",
       "category": "Nhiễm trùng - KS",
@@ -34,6 +56,7 @@
     },
     {
       "id": "bai-06-lipid",
+      "course": "dls-yds-2026",
       "code": "Bài 6",
       "title": "Rối loạn lipid máu",
       "category": "Tim mạch",
@@ -49,6 +72,7 @@
     },
     {
       "id": "bai-25-gout",
+      "course": "dls-yds-2026",
       "code": "Bài 25",
       "title": "Bệnh Gout và Tăng acid uric máu",
       "category": "Cơ xương khớp",

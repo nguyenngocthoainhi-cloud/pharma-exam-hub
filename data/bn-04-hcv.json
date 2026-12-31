@@ -1,0 +1,1508 @@
+{
+  "id": "bn-04-hcv",
+  "title": "Bài 4. Sử dụng thuốc trong điều trị Viêm gan C (HCV)",
+  "category": "Viêm gan C (HCV)",
+  "source": "Tài liệu giảng dạy Viêm gan C (HCV) – AASLD/IDSA & Phân độ xơ hóa/Child-Pugh",
+  "questions": [
+    {
+      "id": "hcv-001",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Virus viêm gan C (HCV) có đặc điểm cấu trúc di truyền cơ bản nào?",
+      "options": [
+        "Có vỏ bọc, chỉ chứa 1 chuỗi RNA (ss-RNA genome ~9,6 kb)",
+        "Không có vỏ bọc, chứa DNA sợi đôi vòng",
+        "Có vỏ bọc, chứa RNA sợi đôi phân đoạn",
+        "Không có vỏ bọc, chứa RNA sợi đơn âm"
+      ],
+      "answer": 0,
+      "explanation": "HCV là virus có vỏ bọc, chứa 1 chuỗi RNA sợi đơn (khoảng 9.600 nucleotid), được xác định và đặt tên năm 1989 (trước đó gọi là viêm gan non-A non-B từ năm 1975).",
+      "page": "Slide 1–2, 9"
+    },
+    {
+      "id": "hcv-002",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Thời gian ủ bệnh trung bình của viêm gan C là bao lâu?",
+      "options": [
+        "1–5 ngày",
+        "Trung bình 6–7 tuần (dao động 2–26 tuần)",
+        "1–2 tháng cố định",
+        "1–3 năm"
+      ],
+      "answer": 1,
+      "explanation": "Thời gian ủ bệnh của HCV trung bình 6–7 tuần (dao động từ 2 đến 26 tuần).",
+      "page": "Slide 2"
+    },
+    {
+      "id": "hcv-003",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Khoảng bao nhiêu phần trăm trường hợp nhiễm HCV có biểu hiện triệu chứng lâm sàng rõ rệt ở giai đoạn cấp (hoặc không triệu chứng)?",
+      "options": [
+        "Khoảng 80% không triệu chứng; vàng da nhẹ < 20%",
+        "Khoảng 90% có vàng da đậm và suy gan cấp",
+        "100% có triệu chứng sốt cao kéo dài",
+        "Khoảng 50% tử vong ngay trong giai đoạn cấp"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng 80% bệnh nhân nhiễm HCV không có triệu chứng; vàng da nhẹ < 20%, chán ăn, mệt mỏi; tỷ lệ tử vong cấp thấp (< 0,1%).",
+      "page": "Slide 2"
+    },
+    {
+      "id": "hcv-004",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Đường lây truyền HCV chiếm tỷ lệ cao nhất theo biểu đồ trong bài giảng là gì?",
+      "options": [
+        "Ma túy (tiêm chích) — khoảng 60%",
+        "Mẹ sang con — khoảng 60%",
+        "Truyền máu — khoảng 60%",
+        "Đường hô hấp — khoảng 60%"
+      ],
+      "answer": 0,
+      "explanation": "Đường lây nhiễm HCV gồm: ma túy (60%), tình dục (15%), truyền máu (10%), mẹ sang con (5%) và không rõ (10%).",
+      "page": "Slide 3"
+    },
+    {
+      "id": "hcv-005",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Tại Việt Nam, các kiểu gen (genotype) HCV nào được ghi nhận phổ biến trong bài giảng?",
+      "options": [
+        "Kiểu gen 1, 2, 3 và 6",
+        "Chỉ có kiểu gen 4 và 5",
+        "Chỉ có kiểu gen 7 và 8",
+        "Không có sự phân chia kiểu gen ở HCV"
+      ],
+      "answer": 0,
+      "explanation": "HCV có 6 kiểu gen chính (1–6), > 100 subtype; tại Việt Nam ghi nhận 3 nhóm kiểu gen chính gồm 1, 2, 3 và 6.",
+      "page": "Slide 3"
+    },
+    {
+      "id": "hcv-006",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Tình hình vaccine phòng ngừa virus viêm gan C (HCV) hiện nay là gì?",
+      "options": [
+        "Chưa có vaccine phòng ngừa",
+        "Đã đưa vào Chương trình Tiêm chủng mở rộng từ năm 2020",
+        "Đã có vaccine mRNA đơn liều bảo vệ trọn đời",
+        "Dùng chung vaccine viêm gan B để phòng HCV"
+      ],
+      "answer": 0,
+      "explanation": "Khác với HBV, hiện nay vẫn chưa có vaccine phòng ngừa HCV; tuy nhiên thuốc kháng virus (DAA) có thể điều trị khỏi ~90% trường hợp.",
+      "page": "Slide 2–3"
+    },
+    {
+      "id": "hcv-007",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Dễ",
+      "question": "Trong bộ gen của HCV, các protein cấu trúc (Structural proteins) gồm những thành phần nào?",
+      "options": [
+        "Core protein và glycoprotein vỏ E1, E2",
+        "NS2, NS3, NS4A, NS4B, NS5A, NS5B",
+        "Chỉ có protease NS3/4A",
+        "Chỉ có RNA polymerase NS5B"
+      ],
+      "answer": 0,
+      "explanation": "Bộ gen HCV mã hóa 1 polyprotein (3.000 acid amin) → 10 protein: Core (tạo nucleocapsid), E1 và E2 (receptor gắn TB gan), p7 (kênh ion) và 6 protein không cấu trúc (NS2–NS5B).",
+      "page": "Slide 9"
+    },
+    {
+      "id": "hcv-008",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Tỷ lệ nhiễm HCV chuyển sang nhiễm mạn tính và tỷ lệ xơ gan trong số người nhiễm mạn tính theo bài giảng là bao nhiêu?",
+      "options": [
+        "55–85% nhiễm mạn tính; trong đó 15–30% tiến triển xơ gan (~20 năm) và mỗi năm 1–3% ung thư gan",
+        "5–10% nhiễm mạn tính; 0% xơ gan",
+        "100% tự khỏi trong vòng 6 tháng",
+        "15–45% nhiễm mạn tính; 80% tử vong cấp"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng 15–45% hồi phục tự phát trong 6 tháng; 55–85% nhiễm mạn tính, trong đó 15–30% xơ gan sau ~20 năm và 1–3%/năm ung thư gan.",
+      "page": "Slide 2–3"
+    },
+    {
+      "id": "hcv-009",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Nhóm thuốc diệt virus trực tiếp (DAA) ức chế NS5A bao gồm những hoạt chất nào theo sơ đồ trong bài giảng?",
+      "options": [
+        "Ledipasvir, ombitasvir, daclatasvir, elbasvir, velpatasvir, pibrentasvir",
+        "Sofosbuvir, dasabuvir",
+        "Glecaprevir, voxilaprevir, grazoprevir, simeprevir",
+        "Peg-interferon alfa-2a và ribavirin"
+      ],
+      "answer": 0,
+      "explanation": "Thuốc ức chế NS5A gồm ledipasvir, ombitasvir, daclatasvir, elbasvir, velpatasvir, pibrentasvir; ức chế NS5B polymerase gồm sofosbuvir, dasabuvir; ức chế NS3/4A protease gồm glecaprevir, voxilaprevir, grazoprevir, paritaprevir, simeprevir.",
+      "page": "Slide 10"
+    },
+    {
+      "id": "hcv-010",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng độ cứng gan bằng FibroScan (kPa), ngưỡng đánh giá xơ gan (F4) ở bệnh nhân viêm gan C (HCV) là bao nhiêu?",
+      "options": [
+        "≥ 14 kPa (F0–F1: 2–7 kPa; F2: 8–9 kPa; F3: 9–14 kPa)",
+        "≥ 7 kPa",
+        "≥ 30 kPa",
+        "2–5 kPa"
+      ],
+      "answer": 0,
+      "explanation": "Theo bảng chuẩn độ cứng gan HCV: F0–F1 là 2–7 kPa; F2 là 8–9 kPa; F3 là 9–14 kPa; F4 (xơ gan) là ≥ 14 kPa.",
+      "page": "Slide 4"
+    },
+    {
+      "id": "hcv-011",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm nào dùng để sàng lọc phơi nhiễm HCV và xét nghiệm nào dùng để khẳng định nhiễm HCV đang hoạt động?",
+      "options": [
+        "Sàng lọc: Anti-HCV; Khẳng định: HCV RNA định lượng",
+        "Sàng lọc: ALT; Khẳng định: HBsAg",
+        "Sàng lọc: FibroScan; Khẳng định: Anti-HBs",
+        "Sàng lọc: INR; Khẳng định: Anti-HAV IgM"
+      ],
+      "answer": 0,
+      "explanation": "Sơ đồ huyết học–chẩn đoán HCV sử dụng Anti-HCV để phát hiện kháng thể kháng HCV và HCV RNA để khẳng định sự nhân lên của virus.",
+      "page": "Slide 4"
+    },
+    {
+      "id": "hcv-012",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Theo thang phân loại Child-Turcotte-Pugh (CTP) đánh giá mức độ xơ gan, tổng điểm nào tương ứng với lớp A, B và C?",
+      "options": [
+        "Class A: 5–6 điểm; Class B: 7–9 điểm; Class C: 10–15 điểm",
+        "Class A: 1–5 điểm; Class B: 6–10 điểm; Class C: 11–20 điểm",
+        "Class A: 7–9 điểm; Class B: 5–6 điểm; Class C: 10–15 điểm",
+        "Class A: 10–15 điểm; Class B: 7–9 điểm; Class C: 5–6 điểm"
+      ],
+      "answer": 0,
+      "explanation": "Thang điểm Child-Pugh dựa trên bệnh não gan, cổ trướng, bilirubin, albumin và PT/INR: Class A (5–6 điểm), Class B (7–9 điểm), Class C (10–15 điểm).",
+      "page": "Slide 5"
+    },
+    {
+      "id": "hcv-013",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Định nghĩa đáp ứng virus bền vững (SVR12) xác nhận khỏi bệnh viêm gan C là gì?",
+      "options": [
+        "HCV RNA âm tính (≤ 15 IU/mL) sau khi hoàn tất trị liệu ≥ 12 tuần",
+        "Anti-HCV chuyển sang âm tính ngay sau 4 tuần điều trị",
+        "ALT giảm xuống dưới 100 U/L sau 1 tuần",
+        "HBsAg âm tính sau 24 tuần"
+      ],
+      "answer": 0,
+      "explanation": "SVR (Sustained virological response) được xác định khi HCV RNA không phát hiện được/≤ 15 IU/mL sau ≥ 12 tuần (SVR12) hoặc 24 tuần (SVR24) sau khi kết thúc điều trị.",
+      "page": "Slide 6, 11"
+    },
+    {
+      "id": "hcv-014",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Trung bình",
+      "question": "Theo tiêu chí phác đồ DAA đơn giản hóa (Simplified HCV Treatment Algorithm), đối tượng nào ĐỦ điều kiện áp dụng?",
+      "options": [
+        "Người lớn nhiễm HCV mạn (kể cả HIV+), mọi kiểu gen, chưa từng điều trị HCV, không xơ gan hoặc xơ gan còn bù (Child-Pugh A)",
+        "Bệnh nhân xơ gan mất bù (Child-Pugh B/C) hoặc tiền sử ung thư gan (HCC)",
+        "Bệnh nhân đã thất bại với phác đồ DAA trước đó",
+        "Phụ nữ đang mang thai"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ DAA đơn giản hóa áp dụng cho người lớn nhiễm HCV mạn (kể cả HIV+), mọi kiểu gen, chưa điều trị HCV, không xơ gan hoặc xơ gan còn bù (Child-Pugh A); loại trừ nếu HBsAg+, eGFR < 30 ở xơ gan còn bù, xơ gan mất bù, mang thai, HCC, ghép gan.",
+      "page": "Slide 10"
+    },
+    {
+      "id": "hcv-015",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 46 tuổi nhiễm HCV mạn chưa điều trị, có FibroScan 11,5 kPa (F3), Bilirubin 1,4 mg/dL, Albumin 3,9 g/dL, INR 1,1, không cổ trướng, không bệnh não gan, eGFR 78 mL/phút, HBsAg (-), HIV (-). Điểm Child-Pugh và tư cách áp dụng phác đồ DAA đơn giản hóa là gì?",
+      "options": [
+        "Child-Pugh A (5 điểm) — ĐỦ điều kiện áp dụng phác đồ DAA đơn giản hóa",
+        "Child-Pugh B (8 điểm) — LOẠI khỏi phác đồ đơn giản hóa",
+        "Child-Pugh C (12 điểm) — chống chỉ định mọi DAA",
+        "Không thể đánh giá vì FibroScan F3 là xơ gan mất bù"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có Bilirubin < 2 (1đ), Albumin > 3,5 (1đ), INR < 1,7 (1đ), không cổ trướng (1đ), không bệnh não (1đ) = 5 điểm (Child-Pugh A, còn bù) và không thuộc nhóm loại trừ nên đủ điều kiện phác đồ đơn giản hóa.",
+      "page": "Slide 4–5, 10"
+    },
+    {
+      "id": "hcv-016",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 52 tuổi nhiễm HCV mạn chưa điều trị, có xơ gan còn bù (Child-Pugh A), HBsAg (+), eGFR 68 mL/phút. Vì sao bệnh nhân này bị LOẠI khỏi phác đồ DAA đơn giản hóa và cần lưu ý an toàn gì trước/trong khi điều trị HCV?",
+      "options": [
+        "Vì có đồng nhiễm HBV (HBsAg+); cần đánh giá/điều trị HBV đồng thời để tránh nguy cơ bùng phát viêm gan B khi dùng DAA",
+        "Vì HBsAg+ làm chống chỉ định tuyệt đối mọi thuốc kháng virus",
+        "Vì bệnh nhân có eGFR < 30 mL/phút",
+        "Vì cần dùng Peg-IFN + Ribavirin thay cho DAA"
+      ],
+      "answer": 0,
+      "explanation": "HBsAg dương tính là một trong các tiêu chí loại trừ khỏi phác đồ DAA đơn giản hóa; điều trị HCV bằng DAA có thể kích hoạt tái hoạt HBV nếu không quản lý phù hợp.",
+      "page": "Slide 10–11"
+    },
+    {
+      "id": "hcv-017",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Trong đánh giá trước điều trị DAA ở bệnh nhân xơ gan còn bù (Child-Pugh A), xét nghiệm nào sau đây BẮT BUỘC thực hiện để chọn phác đồ Sofosbuvir/velpatasvir so với phác đồ đơn giản hóa khác?",
+      "options": [
+        "Kiểm tra kiểu gen HCV (HCV genotype) nếu điều trị bằng sofosbuvir/velpatasvir (theo lưu đồ trong slide) cùng HBsAg, HIV, eGFR, INR, công thức máu",
+        "Chỉ cần đo nồng độ ferritin huyết thanh",
+        "Không cần kiểm tra bất kỳ xét nghiệm nào trước điều trị",
+        "Sinh thiết thận bắt buộc"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ đánh giá trước điều trị ở bệnh nhân xơ gan còn bù nêu kiểm tra kiểu gen HCV (nếu dùng sofosbuvir/velpatasvir), tính Child-Pugh, siêu âm gan, CBC, INR, chức năng gan, eGFR, tương tác thuốc, HCV RNA, HIV, HBsAg và test thai.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-018",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân HCV mạn đã đạt SVR12 (HCV RNA không phát hiện sau 12 tuần kết thúc DAA), nhưng có xơ gan (F4) trước điều trị. Theo dõi hậu điều trị nào vẫn CẦN duy trì định kỳ?",
+      "options": [
+        "Siêu âm gan ± alpha-fetoprotein (AFP) mỗi 6 tháng để tầm soát ung thư biểu mô tế bào gan (HCC) và đánh giá giãn tĩnh mạch thực quản",
+        "Ngừng hoàn toàn mọi theo dõi vì đã đạt SVR12",
+        "Dùng DAA duy trì liều thấp suốt đời",
+        "Tiêm vaccine HCV nhắc lại mỗi 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Dù đạt SVR12, bệnh nhân có xơ gan vẫn cần siêu âm gan ± AFP mỗi 6 tháng để tầm soát HCC, tư vấn kiêng rượu và đánh giá giãn tĩnh mạch thực quản.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-019",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Trong nghiên cứu IDEAL (NEJM 2009) được đề cập trong bài giảng, nhận định nào ĐÚNG về Peginterferon alfa-2a và Peginterferon alfa-2b?",
+      "options": [
+        "Dù hoạt tính in vitro khác nhau, tỷ lệ đạt SVR tương đương nhau giữa Peginterferon alfa-2a và alfa-2b",
+        "Peginterferon alfa-2a đạt SVR cao gấp 20 lần alfa-2b",
+        "Peginterferon alfa-2b không có tác dụng kháng HCV",
+        "Hai thuốc này không được dùng phối hợp với ribavirin"
+      ],
+      "answer": 0,
+      "explanation": "Theo nghiên cứu IDEAL (slide 6), tỷ lệ đạt SVR tương đương nhau cho Peginterferon alfa-2a và alfa-2b.",
+      "page": "Slide 6"
+    },
+    {
+      "id": "hcv-020",
+      "topic": "Đại cương, Dịch tễ & Cấu trúc HCV",
+      "difficulty": "Khó",
+      "question": "Cơ chế tác dụng của Ribavirin trong phác đồ cổ điển điều trị HCV gồm những cơ chế nào theo sơ đồ trong bài giảng?",
+      "options": [
+        "Điều hòa miễn dịch (chuyển Th2 sang Th1), ức chế IMPDH làm cạn GTP, ức chế trực tiếp sao chép RNA và gây đột biến RNA (mutagenesis)",
+        "Ức chế chọn lọc protease NS3/4A",
+        "Gắn vào thụ thể CD4 ngăn virus xâm nhập",
+        "Chỉ hoạt hóa tế bào B tạo kháng thể trung hòa"
+      ],
+      "answer": 0,
+      "explanation": "Ribavirin tác động đa cơ chế: chuyển dịch miễn dịch Th2→Th1, ức chế IMPDH (giảm GTP), ức chế sao chép RNA và gây đột biến RNA tạo hạt virus khiếm khuyết.",
+      "page": "Slide 8"
+    },
+    {
+      "id": "hcv-021",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Phác đồ DAA toàn kiểu gen (pan-genotypic) Glecaprevir/pibrentasvir cho bệnh nhân chưa điều trị không xơ gan hoặc xơ gan còn bù có thời gian chuẩn là bao lâu?",
+      "options": [
+        "8 tuần",
+        "24 tuần",
+        "48 tuần",
+        "2 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Glecaprevir/pibrentasvir (kiểu gen 1–6) được khuyến cáo 8 tuần cho bệnh nhân chưa điều trị không xơ gan hoặc xơ gan còn bù (Child-Pugh A).",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-022",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Phác đồ DAA toàn kiểu gen Sofosbuvir/velpatasvir cho bệnh nhân chưa điều trị không xơ gan hoặc xơ gan còn bù có thời gian chuẩn là bao lâu?",
+      "options": [
+        "12 tuần",
+        "4 tuần",
+        "36 tuần",
+        "60 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Sofosbuvir/velpatasvir (kiểu gen 1–6) được khuyến cáo 12 tuần cho bệnh nhân chưa điều trị không xơ gan hoặc xơ gan còn bù.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-023",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Phác đồ Ledipasvir/sofosbuvir áp dụng cho nhóm kiểu gen HCV nào theo bảng điều trị?",
+      "options": [
+        "Kiểu gen 1, 4, 5, 6 (12 tuần; hoặc 8 tuần ở kiểu gen 1 không xơ gan, không HIV, HCV RNA < 6 triệu IU/mL)",
+        "Chỉ kiểu gen 2 và 3",
+        "Chỉ kiểu gen 3 có xơ gan mất bù",
+        "Tất cả kiểu gen kể cả kiểu gen 2"
+      ],
+      "answer": 0,
+      "explanation": "Ledipasvir/sofosbuvir được khuyến cáo cho kiểu gen 1, 4, 5, 6 (không khuyến cáo cho kiểu gen 6e nếu biết subtype).",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-024",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Phác đồ Elbasvir/grazoprevir áp dụng cho nhóm kiểu gen HCV nào theo bảng điều trị?",
+      "options": [
+        "Kiểu gen 1 và 4 (12 tuần)",
+        "Kiểu gen 2 và 3",
+        "Kiểu gen 5 và 6",
+        "Toàn kiểu gen 1–6"
+      ],
+      "answer": 0,
+      "explanation": "Elbasvir/grazoprevir được khuyến cáo cho kiểu gen 1 và 4 (12 tuần; lưu ý xét nghiệm NS5A RAS cho kiểu gen 1a).",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-025",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Trong phác đồ cổ điển Peg-Interferon alfa-2a/b + Ribavirin, thời gian điều trị ghi nhận trong bài giảng là bao lâu?",
+      "options": [
+        "Type 1/6: 48 tuần; Type 2/3: 24 tuần",
+        "Type 1/6: 8 tuần; Type 2/3: 12 tuần",
+        "Tất cả các type: 4 tuần",
+        "Type 1/6: 6 tuần; Type 2/3: 8 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ cổ điển Peg-IFN + RBV kéo dài 48 tuần cho kiểu gen 1/6 và 24 tuần cho kiểu gen 2/3.",
+      "page": "Slide 6"
+    },
+    {
+      "id": "hcv-026",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Ở bệnh nhân nhi (≥ 3 tuổi) nhiễm HCV chưa điều trị, không xơ gan hoặc xơ gan còn bù, phác đồ nào được liệt kê trong bảng điều trị?",
+      "options": [
+        "Glecaprevir/pibrentasvir (8 tuần), Sofosbuvir/velpatasvir (12 tuần), Ledipasvir/sofosbuvir (12 tuần, genotype 1,4,5,6)",
+        "Chỉ dùng Ribavirin đơn trị",
+        "Chỉ dùng Peg-IFN tiêm bắp 48 tuần",
+        "Chống chỉ định mọi DAA ở trẻ em"
+      ],
+      "answer": 0,
+      "explanation": "Trẻ ≥ 3 tuổi không xơ gan hoặc xơ gan còn bù có thể dùng glecaprevir/pibrentasvir (8 tuần), sofosbuvir/velpatasvir (12 tuần) hoặc ledipasvir/sofosbuvir (12 tuần, genotype 1,4,5,6).",
+      "page": "Slide 13"
+    },
+    {
+      "id": "hcv-027",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Đối với phụ nữ có thai nhiễm HCV, khuyến cáo chung được nêu trong bài giảng là gì?",
+      "options": [
+        "Cân nhắc lợi ích – nguy cơ (và lưu ý ribavirin gây quái thai nên chống chỉ định trong thai kỳ)",
+        "Bắt buộc dùng Ribavirin liều cao ngay tam cá nguyệt 1",
+        "Luôn trì hoãn điều trị đến sau khi ngừng cho con bú 5 năm",
+        "Chỉ dùng interferon đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Phụ nữ có thai cần cân nhắc lợi ích – nguy cơ; các phác đồ có ribavirin chống chỉ định ở thai kỳ.",
+      "page": "Slide 13"
+    },
+    {
+      "id": "hcv-028",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu chính của điều trị HCV được nêu trong bài giảng là gì?",
+      "options": [
+        "Diệt HCV, ngăn ngừa xơ gan, xơ gan mất bù, ung thư gan và tử vong",
+        "Chỉ làm giảm tạm thời men gan ALT trong 1 tháng",
+        "Chuyển đổi Anti-HCV thành dương tính suốt đời",
+        "Chỉ điều trị cho bệnh nhân đã có biến chứng xuất huyết tiêu hóa"
+      ],
+      "answer": 0,
+      "explanation": "Mục tiêu điều trị HCV là tiệt trừ virus (đạt SVR), ngăn ngừa xơ gan, xơ gan mất bù, HCC và tử vong.",
+      "page": "Slide 6"
+    },
+    {
+      "id": "hcv-029",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Phác đồ tái trị liệu cứu vãn đặc trưng khi thất bại với phác đồ có Sofosbuvir (không xơ gan hoặc xơ gan còn bù) là gì?",
+      "options": [
+        "Sofosbuvir/velpatasvir/voxilaprevir (12 tuần)",
+        "Ribavirin đơn trị 4 tuần",
+        "Ledipasvir đơn trị 8 tuần",
+        "Peg-IFN đơn trị 12 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Sofosbuvir/velpatasvir/voxilaprevir (12 tuần) là phác đồ khuyến cáo cho thất bại điều trị dựa trên sofosbuvir ở bệnh nhân không xơ gan hoặc xơ gan còn bù.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-030",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Dễ",
+      "question": "Sau ghép gan có HCV tái phát (không xơ gan hoặc xơ gan còn bù), phác đồ nào được liệt kê trong bảng điều trị?",
+      "options": [
+        "Glecaprevir/pibrentasvir, Sofosbuvir/velpatasvir, Ledipasvir/sofosbuvir (12 tuần theo kiểu gen)",
+        "Ribavirin đơn trị",
+        "Không thể điều trị sau ghép gan",
+        "Chỉ dùng Daclatasvir đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Sau ghép gan, các phác đồ DAA như glecaprevir/pibrentasvir, sofosbuvir/velpatasvir hoặc ledipasvir/sofosbuvir (12 tuần) được sử dụng tùy kiểu gen và tình trạng xơ gan.",
+      "page": "Slide 13"
+    },
+    {
+      "id": "hcv-031",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân chưa điều trị có xơ gan MẤT BÙ (CTP Class B/C), phác đồ nào được khuyến cáo trong bảng điều trị HCV?",
+      "options": [
+        "Sofosbuvir/velpatasvir + ribavirin (12 tuần) HOẶC Sofosbuvir/velpatasvir (24 tuần, nếu không dùng được ribavirin)",
+        "Glecaprevir/pibrentasvir 8 tuần (chứa chất ức chế protease NS3/4A)",
+        "Elbasvir/grazoprevir 12 tuần",
+        "Sofosbuvir/velpatasvir/voxilaprevir 12 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Xơ gan mất bù dùng sofosbuvir/velpatasvir + ribavirin (12 tuần) hoặc sofosbuvir/velpatasvir (24 tuần nếu không đủ điều kiện ribavirin); tránh các phác đồ có chất ức chế protease NS3/4A ở xơ gan mất bù.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-032",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Khi dùng Sofosbuvir/velpatasvir + ribavirin ở bệnh nhân xơ gan mất bù (CTP Class C), liều khởi đầu ribavirin khuyến cáo trong bảng là gì?",
+      "options": [
+        "Liều khởi đầu thấp (600 mg), tăng dần theo dung nạp",
+        "2.000 mg/ngày cố định",
+        "100 mg/ngày không đổi",
+        "Không cần lưu ý liều khởi đầu"
+      ],
+      "answer": 0,
+      "explanation": "Với xơ gan CTP class C, khuyến cáo liều khởi đầu ribavirin thấp (600 mg) và chỉnh tăng theo khả năng dung nạp.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-033",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Đối với kiểu gen 3 có xơ gan còn bù và có biến thể kháng NS5A Y93H (RAS), lưu ý trong bảng điều trị là gì?",
+      "options": [
+        "Cân nhắc bổ sung ribavirin theo cân nặng hoặc phác đồ thay thế phù hợp (như sofosbuvir/velpatasvir/voxilaprevir 12 tuần)",
+        "Rút ngắn điều trị xuống còn 4 tuần",
+        "Dùng ledipasvir/sofosbuvir 8 tuần",
+        "Không cần điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Kiểu gen 3 có xơ gan còn bù và NS5A RAS Y93H cần xét nghiệm/điều chỉnh bằng ribavirin theo cân nặng hoặc cân nhắc phác đồ thay thế chứa voxilaprevir.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-034",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Vì sao Glecaprevir/pibrentasvir (16 tuần) KHÔNG được khuyến cáo cho bệnh nhân từng thất bại với phác đồ phối hợp ức chế NS5A + ức chế protease NS3/4A (như elbasvir/grazoprevir)?",
+      "options": [
+        "Do nguy cơ kháng chéo trên cả hai đích NS3/4A và NS5A làm giảm tỷ lệ khỏi bệnh",
+        "Do tương tác với paracetamol",
+        "Do gây tăng huyết áp cấp",
+        "Do chỉ có dạng tiêm"
+      ],
+      "answer": 0,
+      "explanation": "Phơi nhiễm trước đó với cả NS5A inhibitor và NS3/4A protease inhibitor làm tăng nguy cơ đột biến kháng chéo nên không ưu tiên dùng lại glecaprevir/pibrentasvir.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-035",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Ở người nhận ghép tạng đặc KHÔNG phải gan từ người hiến HCV dương tính (HCV-viremic), thời điểm khởi trị DAA dự phòng được nêu trong bảng là khi nào?",
+      "options": [
+        "Trước khi có kết quả HCV RNA (ngay trước ghép hoặc ngày 0 sau ghép, hoặc trong tuần đầu sau ghép khi ổn định)",
+        "Sau 2 năm kể từ khi ghép tạng",
+        "Chỉ khi bệnh nhân đã xơ gan F4",
+        "Không được dùng DAA sau ghép thận"
+      ],
+      "answer": 0,
+      "explanation": "Với người nhận tạng không phải gan từ người hiến HCV-viremic, khởi trị sớm (trước ghép/ngày 0 hoặc trong tuần đầu sau ghép khi ổn định) bằng glecaprevir/pibrentasvir hoặc sofosbuvir/velpatasvir (12 tuần).",
+      "page": "Slide 13"
+    },
+    {
+      "id": "hcv-036",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Khi dùng Ledipasvir/sofosbuvir cho kiểu gen 1 không xơ gan trong 8 tuần, điều kiện áp dụng theo bảng là gì?",
+      "options": [
+        "Không xơ gan, không nhiễm HIV và HCV RNA < 6 triệu IU/mL",
+        "Bắt buộc có xơ gan mất bù",
+        "Bắt buộc có đồng nhiễm HBV",
+        "HCV RNA > 50 triệu IU/mL"
+      ],
+      "answer": 0,
+      "explanation": "Phác đồ rút ngắn 8 tuần với ledipasvir/sofosbuvir cho kiểu gen 1 chỉ áp dụng khi không xơ gan, không HIV và tải lượng HCV RNA < 6 triệu IU/mL.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-037",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Trong phác đồ tái trị liệu sau thất bại với Sofosbuvir + Glecaprevir/pibrentasvir (hoặc Sofosbuvir/velpatasvir/voxilaprevir), thời gian kéo dài có thể cân nhắc ở ca rất khó là bao lâu?",
+      "options": [
+        "Có thể cân nhắc kéo dài tới 24 tuần (ví dụ sofosbuvir/velpatasvir/voxilaprevir + ribavirin theo cân nặng)",
+        "2 tuần",
+        "4 tuần",
+        "1 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Các trường hợp thất bại đa phác đồ rất khó có thể cân nhắc kéo dài tới 24 tuần (như SOF/VEL/VOX + RBV).",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-038",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Khi bệnh nhân đang điều trị DAA TRƯỚC ngày thứ 28 và quên thuốc ≤ 7 ngày, xử trí đúng theo bảng hướng dẫn là gì?",
+      "options": [
+        "Dùng lại DAA ngay lập tức và hoàn tất đủ thời gian kế hoạch ban đầu (8 hoặc 12 tuần)",
+        "Hủy toàn bộ liệu trình và bắt đầu lại từ đầu 24 tuần",
+        "Uống gấp đôi liều trong 5 ngày liên tiếp",
+        "Ngừng thuốc vĩnh viễn"
+      ],
+      "answer": 0,
+      "explanation": "Nếu gián đoạn ≤ 7 ngày trước ngày thứ 28, khởi động lại DAA ngay và hoàn tất đủ thời gian 8 hoặc 12 tuần theo kế hoạch.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-039",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Khi bệnh nhân đang điều trị DAA SAU ngày thứ 28 và quên thuốc ≥ 21 ngày liên tiếp, hướng xử trí theo bảng là gì?",
+      "options": [
+        "Ngừng điều trị DAA và đánh giá SVR12; nếu không đạt SVR12 thì tái trị liệu theo hướng dẫn",
+        "Tiếp tục uống thêm 3 ngày rồi ngừng",
+        "Tăng liều gấp 3 lần",
+        "Không cần xét nghiệm HCV RNA"
+      ],
+      "answer": 0,
+      "explanation": "Gián đoạn ≥ 21 ngày liên tiếp sau ngày 28: ngừng DAA và đánh giá SVR12, nếu không đạt thì tái trị liệu theo phác đồ cứu vãn.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-040",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Trung bình",
+      "question": "Khi bệnh nhân đang điều trị DAA SAU ngày thứ 28 và quên thuốc từ 8–20 ngày liên tiếp, ưu tiên đầu tiên là gì?",
+      "options": [
+        "Khởi động lại DAA ngay lập tức (ưu tiên hơn việc chờ kết quả HCV RNA) và làm xét nghiệm HCV RNA sớm nhất có thể",
+        "Chờ 6 tháng mới điều trị lại",
+        "Chuyển sang dùng Ribavirin đơn trị",
+        "Đổi sang tiêm Peg-IFN"
+      ],
+      "answer": 0,
+      "explanation": "Gián đoạn 8–20 ngày sau ngày 28: khởi động lại DAA ngay, lấy HCV RNA sớm; tùy kết quả HCV RNA, kiểu gen 3 hoặc xơ gan còn bù có thể cân nhắc kéo dài thêm 4 tuần hoặc đánh giá tái trị liệu.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-041",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 42 tuổi nhiễm HCV kiểu gen 2, chưa điều trị, không xơ gan, eGFR 85 mL/phút. Lựa chọn DAA phù hợp nhất trong các phác đồ sau là gì?",
+      "options": [
+        "Glecaprevir/pibrentasvir (8 tuần) hoặc Sofosbuvir/velpatasvir (12 tuần)",
+        "Ledipasvir/sofosbuvir (12 tuần)",
+        "Elbasvir/grazoprevir (12 tuần)",
+        "Peg-IFN + RBV (48 tuần)"
+      ],
+      "answer": 0,
+      "explanation": "Kiểu gen 2 cần phác đồ toàn kiểu gen (pan-genotypic): glecaprevir/pibrentasvir 8 tuần hoặc sofosbuvir/velpatasvir 12 tuần; ledipasvir/sofosbuvir và elbasvir/grazoprevir không phủ kiểu gen 2.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-042",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 61 tuổi nhiễm HCV kiểu gen 1b, xơ gan mất bù (Child-Pugh B, 8 điểm), cổ trướng đáp ứng lợi tiểu, Hb 11,2 g/dL, eGFR 62 mL/phút. Phác đồ nào phù hợp nhất?",
+      "options": [
+        "Sofosbuvir/velpatasvir + ribavirin (12 tuần) hoặc Sofosbuvir/velpatasvir (24 tuần)",
+        "Glecaprevir/pibrentasvir (8 tuần)",
+        "Elbasvir/grazoprevir (12 tuần)",
+        "Sofosbuvir/velpatasvir/voxilaprevir (12 tuần)"
+      ],
+      "answer": 0,
+      "explanation": "Xơ gan mất bù tránh chất ức chế protease NS3/4A (glecaprevir, grazoprevir, voxilaprevir); chọn sofosbuvir/velpatasvir + RBV 12 tuần hoặc SOF/VEL 24 tuần.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-043",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 50 tuổi từng điều trị thất bại với phác đồ có Sofosbuvir, không xơ gan, kiểu gen 1a, không có chống chỉ định thuốc. Phác đồ tái trị liệu ưu tiên là gì?",
+      "options": [
+        "Sofosbuvir/velpatasvir/voxilaprevir (12 tuần)",
+        "Ledipasvir/sofosbuvir (12 tuần)",
+        "Elbasvir/grazoprevir (12 tuần)",
+        "Ribavirin đơn trị (12 tuần)"
+      ],
+      "answer": 0,
+      "explanation": "Thất bại với phác đồ dựa trên sofosbuvir ở bệnh nhân không xơ gan/xơ gan còn bù ưu tiên sofosbuvir/velpatasvir/voxilaprevir trong 12 tuần.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-044",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân sau ghép thận có HCV tái phát kiểu gen 1b, xơ gan còn bù (Child-Pugh A), eGFR 52 mL/phút. Trong các lựa chọn sau, lựa chọn nào có thể cân nhắc theo bảng ghép tạng?",
+      "options": [
+        "Glecaprevir/pibrentasvir, Sofosbuvir/velpatasvir hoặc Ledipasvir/sofosbuvir (12 tuần); hoặc Elbasvir/grazoprevir (12 tuần nếu không có NS5A RAS)",
+        "Ribavirin đơn trị 4 tuần",
+        "Chống chỉ định điều trị HCV sau ghép thận",
+        "Peg-IFN đơn trị 48 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Sau ghép thận không xơ gan hoặc xơ gan còn bù, các phác đồ DAA 12 tuần (GLE/PIB, SOF/VEL, LDV/SOF, hoặc EBR/GZR nếu không có NS5A RAS) được sử dụng kèm kiểm soát tương tác thuốc ức chế miễn dịch.",
+      "page": "Slide 13, 16"
+    },
+    {
+      "id": "hcv-045",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 39 tuổi nhiễm HCV kiểu gen 1, không xơ gan, HIV (-), HCV RNA 2,1 × 10⁶ IU/mL. Nếu dùng Ledipasvir/sofosbuvir, thời gian ngắn nhất có thể áp dụng theo bảng là bao lâu?",
+      "options": [
+        "8 tuần",
+        "24 tuần",
+        "48 tuần",
+        "2 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân kiểu gen 1 không xơ gan, không HIV và HCV RNA < 6 triệu IU/mL đủ điều kiện phác đồ 8 tuần với ledipasvir/sofosbuvir.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-046",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 55 tuổi xơ gan còn bù (Child-Pugh A), kiểu gen 3, có NS5A RAS Y93H, chưa điều trị trước đó. Dược sĩ lâm sàng cần lưu ý điều gì khi lựa chọn phác đồ?",
+      "options": [
+        "Cân nhắc bổ sung ribavirin theo cân nặng hoặc chọn phác đồ thay thế phù hợp (SOF/VEL/VOX 12 tuần) thay vì chỉ dùng SOF/VEL đơn thuần 12 tuần",
+        "Dùng SOF/VEL 4 tuần là đủ",
+        "Dùng Elbasvir/grazoprevir 8 tuần",
+        "Không cần chỉnh gì vì Y93H không ảnh hưởng kiểu gen 3"
+      ],
+      "answer": 0,
+      "explanation": "Biến thể NS5A Y93H ở kiểu gen 3 có xơ gan còn bù làm giảm đáp ứng với SOF/VEL đơn thuần; bảng khuyến cáo cân nhắc thêm RBV hoặc phác đồ thay thế chứa voxilaprevir.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-047",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nhiễm HCV đang dùng Sofosbuvir/velpatasvir tuần thứ 6 (sau ngày 28) thì quên thuốc 10 ngày liên tiếp. Sau khi khởi động lại ngay, xét nghiệm HCV RNA cho kết quả dương tính (> 25 IU/L). Hướng xử trí đúng theo bảng là gì?",
+      "options": [
+        "Ngừng điều trị DAA và tái trị liệu theo hướng dẫn cứu vãn",
+        "Uống bù 10 viên cùng lúc",
+        "Giảm liều xuống 1/2 trong 12 tuần",
+        "Không cần làm gì thêm"
+      ],
+      "answer": 0,
+      "explanation": "Gián đoạn 8–20 ngày sau ngày 28 nếu HCV RNA dương tính (> 25 IU/L) hoặc không lấy được mẫu: ngừng điều trị và tái trị liệu theo mục Retreatment.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-048",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 60 tuổi nhiễm HCV kiểu gen 4, không xơ gan, chưa điều trị, có suy thận giai đoạn 4 (eGFR 22 mL/phút). Trong các phác đồ sau, lựa chọn nào phù hợp về mặt nguyên tắc?",
+      "options": [
+        "Glecaprevir/pibrentasvir (8 tuần, không phụ thuộc thải trừ thận của sofosbuvir)",
+        "Ledipasvir/sofosbuvir (24 tuần)",
+        "Peg-IFN + RBV liều đầy đủ không giảm",
+        "Ribavirin đơn trị 48 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Glecaprevir/pibrentasvir chuyển hóa chủ yếu qua gan/mật nên phù hợp ở bệnh nhân suy thận nặng (lưu ý phác đồ đơn giản hóa loại trừ eGFR < 30 ở xơ gan còn bù nên cần đánh giá chuyên khoa).",
+      "page": "Slide 10, 12"
+    },
+    {
+      "id": "hcv-049",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nhiễm HCV kiểu gen 1a, không xơ gan, xét nghiệm kháng thuốc phát hiện NS5A RAS tại vị trí 93. Khi cân nhắc phác đồ Elbasvir/grazoprevir, khuyến cáo đúng là gì?",
+      "options": [
+        "Chọn phác đồ khác được khuyến cáo thay vì Elbasvir/grazoprevir 12 tuần",
+        "Dùng Elbasvir/grazoprevir 6 tuần",
+        "Tăng gấp đôi liều Grazoprevir",
+        "Không cần đổi phác đồ"
+      ],
+      "answer": 0,
+      "explanation": "Với kiểu gen 1a có NS5A RAS (vị trí 28, 30, 31 hoặc 93), bảng lưu ý nên chuyển sang phác đồ khuyến cáo khác.",
+      "page": "Slide 12"
+    },
+    {
+      "id": "hcv-050",
+      "topic": "Phác đồ điều trị HCV & Tái trị liệu",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân đã hoàn tất 12 tuần Sofosbuvir/velpatasvir; xét nghiệm HCV RNA tại tuần 12 sau điều trị âm tính (≤ 15 IU/mL). Kết luận lâm sàng đúng là gì?",
+      "options": [
+        "Đạt SVR12 (đáp ứng virus bền vững — khỏi bệnh về mặt virus học)",
+        "Thất bại điều trị sớm",
+        "Tái phát virus",
+        "Cần chuyển sang phác đồ 3D 48 tuần"
+      ],
+      "answer": 0,
+      "explanation": "HCV RNA âm tính/≤ 15 IU/mL sau ≥ 12 tuần kết thúc điều trị là tiêu chuẩn SVR12, xác nhận khỏi bệnh virus học.",
+      "page": "Slide 6, 11"
+    },
+    {
+      "id": "hcv-051",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Trong các bảng tương tác thuốc DAA của bài giảng, ký hiệu viết tắt '3D' đại diện cho phối hợp nào?",
+      "options": [
+        "Ritonavir + Paritaprevir + Ombitasvir + Dasabuvir",
+        "Sofosbuvir + Velpatasvir + Voxilaprevir",
+        "Glecaprevir + Pibrentasvir + Ribavirin",
+        "Ledipasvir + Sofosbuvir + Daclatasvir"
+      ],
+      "answer": 0,
+      "explanation": "Trong bảng tương tác DAA, 3D là phác đồ Ritonavir + Paritaprevir + Ombitasvir + Dasabuvir.",
+      "page": "Slide 14–16"
+    },
+    {
+      "id": "hcv-052",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Trong bảng tương tác thuốc DAA, mã màu 'Đỏ' có ý nghĩa gì?",
+      "options": [
+        "Tránh sử dụng chung (chống chỉ định/không phối hợp)",
+        "Tương tác không có ý nghĩa lâm sàng",
+        "Chỉ cần uống cách nhau 10 phút",
+        "Bắt buộc tăng gấp đôi liều DAA"
+      ],
+      "answer": 0,
+      "explanation": "Chú giải bảng tương tác: Xanh = không ý nghĩa; Cam = chỉnh liều/thay đổi thời điểm dùng; Đỏ = tránh sử dụng chung.",
+      "page": "Slide 14–16"
+    },
+    {
+      "id": "hcv-053",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Trong bảng tương tác thuốc DAA, mã màu 'Cam' có ý nghĩa gì?",
+      "options": [
+        "Tương tác cần chỉnh liều hoặc thay đổi thời gian sử dụng",
+        "Hoàn toàn không tương tác",
+        "Bắt buộc ngưng DAA vĩnh viễn",
+        "Chỉ áp dụng cho phụ nữ mang thai"
+      ],
+      "answer": 0,
+      "explanation": "Màu cam biểu thị tương tác có ý nghĩa cần chỉnh liều hoặc thay đổi thời điểm dùng thuốc.",
+      "page": "Slide 14–16"
+    },
+    {
+      "id": "hcv-054",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Ký hiệu 'SOF/LDV' trong bảng tương tác thuốc chỉ sự phối hợp của hai hoạt chất nào?",
+      "options": [
+        "Sofosbuvir + Ledipasvir",
+        "Simeprevir + Daclatasvir",
+        "Sofosbuvir + Velpatasvir",
+        "Sofosbuvir + Ribavirin"
+      ],
+      "answer": 0,
+      "explanation": "SOF/LDV là Sofosbuvir + Ledipasvir; SIM là Simeprevir; DCV là Daclatasvir; SOF là Sofosbuvir.",
+      "page": "Slide 14–16"
+    },
+    {
+      "id": "hcv-055",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Lưu ý chung về tương tác khi phối hợp DAA với Tenofovir (trong nhóm kháng HIV NRTIs) theo bảng là gì?",
+      "options": [
+        "Có thể làm tăng nồng độ tenofovir, cần kiểm tra chức năng thận",
+        "Làm giảm tác dụng kháng HIV xuống 0% ngay lập tức",
+        "Gây hạ đường huyết nặng không hồi phục",
+        "Không có lưu ý nào"
+      ],
+      "answer": 0,
+      "explanation": "Chú thích bảng tương tác DAA–ARV nêu: có thể làm tăng nồng độ tenofovir, cần kiểm tra chức năng thận.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-056",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc tim mạch nào được liệt kê trong bảng tương tác với DAA (slide 15)?",
+      "options": [
+        "Thuốc chống loạn nhịp (Amiodarone, Digoxin...), kháng tiểu cầu/chống đông (Clopidogrel, Dabigatran, Warfarin), chẹn beta, chẹn kênh calci, thuốc hạ áp/suy tim",
+        "Chỉ có thuốc lợi tiểu thiazid",
+        "Chỉ có thuốc nitrat ngậm dưới lưỡi",
+        "Chỉ có thuốc statin"
+      ],
+      "answer": 0,
+      "explanation": "Bảng tương tác tim mạch gồm nhóm chống loạn nhịp, kháng tiểu cầu/chống đông, chẹn beta, chẹn kênh calci và thuốc tăng huyết áp/suy tim.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-057",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc ức chế miễn dịch nào có mặt trong bảng tương tác với DAA (slide 16)?",
+      "options": [
+        "Azathioprine, Cyclosporine, Etanercept, Everolimus, Mycophenolate, Sirolimus, Tacrolimus",
+        "Methotrexate và Leflunomide đơn thuần",
+        "Aspirin và Clopidogrel",
+        "Insulin và Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Bảng tương tác thuốc ức chế miễn dịch gồm azathioprine, cyclosporine, etanercept, everolimus, mycophenolate, sirolimus và tacrolimus.",
+      "page": "Slide 16"
+    },
+    {
+      "id": "hcv-058",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc rối loạn lipid máu nào được liệt kê trong bảng tương tác với DAA (slide 15)?",
+      "options": [
+        "Atorvastatin, Rosuvastatin, Simvastatin, Pravastatin, Lovastatin, Fluvastatin, Pitavastatin, Ezetimibe, Fibrat",
+        "Chỉ có Cholestyramin",
+        "Chỉ có Niacin",
+        "Chỉ có Omega-3"
+      ],
+      "answer": 0,
+      "explanation": "Bảng tương tác lipid gồm các statin (atorvastatin, rosuvastatin, simvastatin, pravastatin, lovastatin, fluvastatin, pitavastatin), ezetimibe và fibrat (bezafibrate, fenofibrate, gemfibrozil).",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-059",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc tâm thần kinh nào có mặt trong bảng tương tác với DAA (slide 16)?",
+      "options": [
+        "Thuốc chống trầm cảm (SSRI/SNRI/TCA) và thuốc chống loạn thần (Quetiapine, Risperidone, Haloperidol, Clozapine...)",
+        "Chỉ có thuốc mê bốc hơi",
+        "Chỉ có thuốc giãn cơ",
+        "Chỉ có vitamin nhóm B"
+      ],
+      "answer": 0,
+      "explanation": "Bảng tương tác tâm thần kinh bao gồm thuốc chống trầm cảm và thuốc chống loạn thần.",
+      "page": "Slide 16"
+    },
+    {
+      "id": "hcv-060",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Dễ",
+      "question": "Trong quản lý bệnh nhân HCV đang điều trị DAA có dùng thuốc chống đông Warfarin, chỉ số theo dõi nào cần được giám sát chặt chẽ?",
+      "options": [
+        "INR (để phát hiện biến động chống đông dưới mức điều trị hoặc quá mức)",
+        "HbA1c mỗi tuần",
+        "Anti-Xa mỗi 2 giờ",
+        "CD4 mỗi ngày"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ theo dõi trong điều trị DAA khuyến cáo theo dõi INR ở bệnh nhân dùng warfarin và theo dõi đường huyết ở bệnh nhân dùng thuốc đái tháo đường.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-061",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Vì sao phác đồ 3D (có ritonavir) và các thuốc ức chế protease HCV (như simeprevir) thường gây nhiều tương tác thuốc hơn so với sofosbuvir đơn thuần?",
+      "options": [
+        "Do ảnh hưởng lên enzym chuyển hóa CYP450 và/hoặc các bơm vận chuyển (như P-gp, OATP)",
+        "Do làm thay đổi nhóm máu của bệnh nhân",
+        "Do chỉ hấp thu khi tiêm tĩnh mạch",
+        "Do không gắn với protein huyết tương"
+      ],
+      "answer": 0,
+      "explanation": "Ritonavir (trong 3D) và các chất ức chế protease HCV có nguy cơ tương tác dược động học cao qua CYP450 và chất vận chuyển.",
+      "page": "Slide 14–16"
+    },
+    {
+      "id": "hcv-062",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Tại sao bệnh nhân đái tháo đường đang dùng thuốc hạ đường huyết cần được theo dõi hạ đường huyết trong quá trình điều trị HCV bằng DAA?",
+      "options": [
+        "Do cải thiện chức năng gan và chuyển hóa glucose khi ức chế HCV có thể làm thay đổi nhu cầu thuốc hạ đường huyết",
+        "Do DAA là insulin tác dụng kéo dài",
+        "Do DAA ức chế hấp thu tinh bột ở ruột non",
+        "Do DAA gây suy thận cấp bắt buộc"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ theo dõi trong khi điều trị DAA lưu ý theo dõi hạ đường huyết ở bệnh nhân dùng thuốc đái tháo đường.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-063",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng tương tác DAA và thuốc kháng HIV (slide 14), nhóm thuốc HIV nào đặc biệt cần rà soát kỹ vì có ritonavir/cobicistat (ức chế CYP3A4/chất vận chuyển)?",
+      "options": [
+        "Thuốc ức chế protease HIV (như atazanavir/r, darunavir/r, lopinavir/r) và một số NNRTI (như efavirenz, etravirine)",
+        "Tất cả thuốc NRTI đều không có tương tác",
+        "Chỉ có thuốc kháng nấm",
+        "Chỉ có kháng sinh macrolid"
+      ],
+      "answer": 0,
+      "explanation": "Khi đồng nhiễm HIV/HCV, các thuốc ức chế protease HIV có booster và NNRTI cần được đối chiếu bảng tương tác (như bảng trang 14) để chỉnh liều hoặc đổi phác đồ.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-064",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Khi phối hợp DAA với thuốc chống loạn nhịp Amiodarone trên lâm sàng (theo cảnh báo an toàn DAA nói chung và lưu ý tim mạch ở slide 15), nguy cơ cần cảnh giác cao nhất là gì?",
+      "options": [
+        "Nhịp chậm có triệu chứng nghiêm trọng/block tim (đặc biệt trên phác đồ có sofosbuvir)",
+        "Tăng huyết áp ác tính",
+        "Đỏ bừng mặt thoáng qua",
+        "Vàng da do tán huyết"
+      ],
+      "answer": 0,
+      "explanation": "Amiodarone nằm trong nhóm chống loạn nhịp cần rà soát tương tác kỹ với DAA; trên thực hành lâm sàng, phối hợp sofosbuvir với amiodarone có nguy cơ nhịp chậm nặng.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-065",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Trong các thuốc ức chế miễn dịch sau ghép tạng (slide 16), nhóm nào có cửa sổ điều trị hẹp và rất dễ biến động nồng độ khi phối hợp thuốc kháng virus?",
+      "options": [
+        "Tacrolimus, Cyclosporine, Sirolimus, Everolimus",
+        "Paracetamol và Vitamin C",
+        "Acid folic và Sắt",
+        "Omeprazol liều thấp"
+      ],
+      "answer": 0,
+      "explanation": "Các chất ức chế calcineurin/mTOR (tacrolimus, cyclosporine, sirolimus, everolimus) có cửa sổ điều trị hẹp nên cần rà soát tương tác và theo dõi nồng độ/chức năng thận khi dùng DAA.",
+      "page": "Slide 16"
+    },
+    {
+      "id": "hcv-066",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân HCV có rối loạn lipid máu đang dùng Statin (ví dụ Simvastatin hoặc Atorvastatin), nguyên tắc rà soát trước khi khởi trị DAA là gì?",
+      "options": [
+        "Đối chiếu từng statin với phác đồ DAA cụ thể để giảm liều, tạm ngưng hoặc đổi statin ít tương tác nhằm tránh độc cơ/tiêu cơ vân",
+        "Ngừng toàn bộ statin vĩnh viễn cho mọi bệnh nhân HCV",
+        "Tăng gấp đôi liều simvastatin",
+        "Không cần rà soát vì statin không tương tác với DAA"
+      ],
+      "answer": 0,
+      "explanation": "Tương tác giữa DAA (đặc biệt phác đồ có chất ức chế protease/3D) và statin khác nhau theo từng hoạt chất; cần chỉnh liều/đổi thuốc theo bảng tương tác.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-067",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng tương tác thuốc tâm thần kinh (slide 16), nhóm thuốc nào cần lưu ý cộng gộp độc tính thần kinh/kéo dài QT hoặc thay đổi chuyển hóa khi dùng kèm DAA?",
+      "options": [
+        "Thuốc chống loạn thần (như quetiapine, clozapine, risperidone) và một số thuốc chống trầm cảm",
+        "Chỉ có thuốc kháng histamine thế hệ 1",
+        "Chỉ có thuốc nhỏ mắt",
+        "Không có thuốc tâm thần kinh nào nằm trong bảng"
+      ],
+      "answer": 0,
+      "explanation": "Slide 16 liệt kê các thuốc chống trầm cảm và chống loạn thần trong ma trận tương tác với DAA.",
+      "page": "Slide 16"
+    },
+    {
+      "id": "hcv-068",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Mục đích của bước 'Medication reconciliation' (rà soát thuốc đang dùng) trước khi bắt đầu DAA ở bệnh nhân HCV là gì?",
+      "options": [
+        "Phát hiện sớm tương tác thuốc–thuốc (kể cả thuốc kê đơn, OTC, thảo dược) để hiệu chỉnh liều hoặc đổi thuốc an toàn",
+        "Chỉ để tính tổng chi phí bảo hiểm y tế",
+        "Thay thế xét nghiệm HCV RNA",
+        "Bỏ qua việc hỏi tiền sử dị ứng"
+      ],
+      "answer": 0,
+      "explanation": "Rà soát toàn bộ thuốc trước điều trị là bước bắt buộc trong lưu đồ đánh giá ban đầu của DAA.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-069",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân xơ gan có dùng DAA, biến cố hiếm gặp nhưng nghiêm trọng nào cần theo dõi trong suốt quá trình điều trị?",
+      "options": [
+        "Mất bù gan (hepatic decompensation) do tổn thương gan liên quan điều trị",
+        "Tăng calci máu nặng",
+        "Rụng tóc do thiếu kẽm",
+        "Hội chứng Raynaud"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ theo dõi trong điều trị DAA lưu ý theo dõi tổn thương gan vì mất bù gan có thể xảy ra hiếm gặp ở bệnh nhân xơ gan.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-070",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng tương tác tim mạch (slide 15), nhóm thuốc hạ áp/suy tim nào được liệt kê?",
+      "options": [
+        "Chẹn beta (atenolol, bisoprolol, propranolol), chẹn kênh calci (amlodipine, diltiazem, nifedipine), aliskiren, candesartan, doxazosin, enalapril",
+        "Chỉ có Hydralazine",
+        "Chỉ có Methyldopa",
+        "Chỉ có Spironolacton"
+      ],
+      "answer": 0,
+      "explanation": "Slide 15 liệt kê các thuốc điều trị tăng huyết áp/suy tim cùng nhóm chống loạn nhịp và kháng tiểu cầu/chống đông.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-071",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 54 tuổi đồng nhiễm HIV/HCV đang dùng phác đồ ARV có TDF (Tenofovir disoproxil), nay khởi trị DAA. Theo lưu ý trong bài giảng, dược sĩ lâm sàng cần bổ sung theo dõi gì?",
+      "options": [
+        "Kiểm tra chức năng thận (creatinin/eGFR) định kỳ vì có thể tăng nồng độ tenofovir",
+        "Tăng liều TDF lên gấp đôi",
+        "Ngừng hoàn toàn ARV trong 12 tuần",
+        "Không cần theo dõi thận nếu bệnh nhân không có đái tháo đường"
+      ],
+      "answer": 0,
+      "explanation": "Chú thích tương tác DAA–ARV nêu rõ cần kiểm tra chức năng thận khi có nguy cơ tăng nồng độ tenofovir.",
+      "page": "Slide 14"
+    },
+    {
+      "id": "hcv-072",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 63 tuổi đang dùng Warfarin điều trị rung nhĩ, nay bắt đầu DAA điều trị HCV. Sau 2 tuần, INR giảm từ 2,4 xuống 1,5. Nhận định và xử trí phù hợp nhất là gì?",
+      "options": [
+        "Theo dõi INR sát và phối hợp bác sĩ chỉnh liều Warfarin (vì tương tác/thay đổi chuyển hóa gan có thể làm INR biến động dưới mức điều trị)",
+        "Tự ý ngừng DAA ngay lập tức",
+        "Tiêm Vitamin K liều cao để hạ INR thêm",
+        "Chuyển sang dùng Ribavirin đơn trị"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ theo dõi DAA nhấn mạnh theo dõi INR ở bệnh nhân dùng warfarin để phát hiện chống đông dưới mức điều trị và chỉnh liều kịp thời.",
+      "page": "Slide 11, 15"
+    },
+    {
+      "id": "hcv-073",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 49 tuổi đái tháo đường type 2 đang dùng Gliclazide/Insulin, bắt đầu DAA 12 tuần. Tuần thứ 3, bệnh nhân vã mồ hôi, run tay, glucose mao mạch 54 mg/dL. Nguyên nhân và hướng xử trí đúng là gì?",
+      "options": [
+        "Hạ đường huyết trong quá trình điều trị DAA — theo dõi đường huyết chặt và phối hợp bác sĩ giảm liều thuốc hạ đường huyết nếu cần",
+        "Ngộ độc DAA — ngừng DAA vĩnh viễn",
+        "Tăng liều Insulin để ổn định đường huyết",
+        "Không liên quan đến DAA"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ theo dõi DAA cảnh báo theo dõi hạ đường huyết ở bệnh nhân dùng thuốc đái tháo đường.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-074",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân sau ghép thận đang dùng Tacrolimus, dự kiến điều trị HCV. Tại sao dược sĩ cần tham gia hội chẩn trước khi kê phác đồ 3D (có ritonavir)?",
+      "options": [
+        "Ritonavir ức chế mạnh chuyển hóa/vận chuyển làm tăng vọt nồng độ Tacrolimus (nguy cơ độc thận, nhiễm độc thần kinh), cần rà soát tương tác chặt chẽ",
+        "Tacrolimus làm mất tác dụng kháng HCV của ribavirin",
+        "3D làm giảm thải ghép cấp",
+        "Không có tương tác nào giữa ritonavir và tacrolimus"
+      ],
+      "answer": 0,
+      "explanation": "Tacrolimus nằm trong nhóm ức chế miễn dịch (slide 16) và rất nhạy cảm với chất ức chế CYP3A4/P-gp như ritonavir.",
+      "page": "Slide 14, 16"
+    },
+    {
+      "id": "hcv-075",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 58 tuổi có bệnh mạch vành đang dùng Simvastatin 40 mg/ngày, chuẩn bị điều trị HCV bằng phác đồ có chất ức chế protease/3D. Khuyến cáo dược lâm sàng phù hợp là gì?",
+      "options": [
+        "Rà soát bảng tương tác lipid (slide 15) để tạm ngưng hoặc đổi sang statin phù hợp hơn nhằm giảm nguy cơ bệnh cơ/tiêu cơ vân",
+        "Tăng liều Simvastatin lên 80 mg/ngày",
+        "Dùng chung không cần theo dõi men cơ",
+        "Thay Simvastatin bằng Ribavirin"
+      ],
+      "answer": 0,
+      "explanation": "Simvastatin có nguy cơ tương tác cao với nhiều phác đồ kháng virus; cần tra cứu bảng tương tác để đổi thuốc/chỉnh liều.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-076",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân HCV xơ gan còn bù (Child-Pugh A) có tiền sử trầm cảm đang dùng Escitalopram và Risperidone. Trước khi khởi trị DAA, hành động nào là bắt buộc?",
+      "options": [
+        "Tra cứu tương tác DAA–thuốc tâm thần kinh (slide 16) và theo dõi triệu chứng thần kinh/tâm thần trong quá trình điều trị",
+        "Ngừng đột ngột cả Escitalopram và Risperidone",
+        "Bỏ qua không cần khai thác vì DAA chỉ tác dụng ở gan",
+        "Tăng gấp đôi liều Risperidone"
+      ],
+      "answer": 0,
+      "explanation": "Cần đối chiếu tương tác thuốc tâm thần kinh trước điều trị và theo dõi đáp ứng/ADR trong suốt liệu trình.",
+      "page": "Slide 11, 16"
+    },
+    {
+      "id": "hcv-077",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân đang dùng Digoxin điều trị suy tim, được chỉ định DAA. Bước theo dõi nào cần lưu ý theo nội dung bài giảng?",
+      "options": [
+        "Đối chiếu tương tác thuốc tim mạch (slide 15) và theo dõi lâm sàng/nồng độ/điện giải để tránh ngộ độc Digoxin",
+        "Chỉ cần theo dõi công thức máu mỗi 6 tháng",
+        "Digoxin không bao giờ tương tác với bất kỳ DAA nào",
+        "Ngừng Digoxin vĩnh viễn"
+      ],
+      "answer": 0,
+      "explanation": "Digoxin thuộc nhóm chống loạn nhịp/tim mạch trong bảng tương tác (slide 15) nên cần rà soát kỹ trước và trong khi dùng DAA.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-078",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 34 tuổi đang dùng thuốc tránh thai đường uống và được chẩn đoán HCV mạn cần điều trị. Trong bài giảng, vấn đề nào cần tư vấn thêm?",
+      "options": [
+        "Tương tác thuốc và biện pháp tránh thai an toàn (đặc biệt nếu có dùng ribavirin gây quái thai hoặc thuốc ảnh hưởng chuyển hóa hormon)",
+        "Không cần tránh thai khi dùng ribavirin",
+        "Ngừng thuốc tránh thai và không dùng biện pháp nào khác",
+        "Chỉ cần uống thêm vitamin E"
+      ],
+      "answer": 0,
+      "explanation": "Tư vấn tương tác thuốc và tránh thai hiệu quả là phần thiết yếu khi điều trị HCV ở phụ nữ trong độ tuổi sinh sản.",
+      "page": "Slide 11, 13"
+    },
+    {
+      "id": "hcv-079",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 62 tuổi có tăng huyết áp đang dùng Amlodipine và Bisoprolol, khởi trị DAA. Trong tuần đầu, bệnh nhân chóng mặt khi đứng dậy, HA 88/56 mmHg. Hướng xử trí hợp lý là gì?",
+      "options": [
+        "Đánh giá tương tác thuốc hạ áp (slide 15), đo HA tư thế và phối hợp bác sĩ chỉnh liều thuốc hạ áp nếu cần",
+        "Tăng liều Amlodipine",
+        "Uống thêm Natri clorid 10% đường uống",
+        "Không cần xử trí vì HA thấp là dấu hiệu khỏi HCV"
+      ],
+      "answer": 0,
+      "explanation": "Amlodipine và bisoprolol nằm trong danh sách thuốc tim mạch cần rà soát tương tác (slide 15); hạ huyết áp có triệu chứng cần đánh giá tương tác và chỉnh liều.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "hcv-080",
+      "topic": "Tương tác thuốc DAA",
+      "difficulty": "Khó",
+      "question": "Khi bệnh nhân HCV đồng nhiễm HIV có tiền sử kháng thuốc và đang dùng phác đồ ARV phối hợp nhiều nhóm, công cụ nào được dùng để quyết định an toàn trước khi kê DAA?",
+      "options": [
+        "Bảng/cơ sở dữ liệu tương tác thuốc (như ma trận DAA–ARV ở slide 14) kết hợp rà soát toàn bộ đơn thuốc",
+        "Đo chỉ số BMI đơn thuần",
+        "Đo thị lực màu sắc",
+        "Xét nghiệm Anti-HAV"
+      ],
+      "answer": 0,
+      "explanation": "Cần tra cứu ma trận tương tác DAA–ARV (slide 14) và rà soát toàn bộ thuốc kèm theo trước khi khởi trị.",
+      "page": "Slide 11, 14"
+    },
+    {
+      "id": "hcv-081",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào được dùng để khẳng định khỏi bệnh virus học (SVR12) sau khi hoàn tất điều trị DAA?",
+      "options": [
+        "HCV RNA định lượng (≥ 12 tuần sau kết thúc điều trị)",
+        "Anti-HCV nhanh",
+        "FibroScan",
+        "AFP đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá SVR sau điều trị dựa vào HCV RNA định lượng (≤ 15 IU/mL hoặc không phát hiện) sau ≥ 12 tuần hoàn tất trị liệu.",
+      "page": "Slide 6, 11"
+    },
+    {
+      "id": "hcv-082",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Sau khi đạt SVR12 ở bệnh nhân HCV KHÔNG xơ gan (không có nguy cơ tái nhiễm), khuyến cáo theo dõi tiếp theo là gì?",
+      "options": [
+        "Không cần theo dõi định kỳ đặc hiệu cho HCV nữa (chỉ tư vấn tránh rượu quá mức)",
+        "Siêu âm gan mỗi tháng suốt đời",
+        "Dùng DAA nhắc lại mỗi năm",
+        "Sinh thiết gan mỗi 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Theo lưu đồ sau điều trị, bệnh nhân không xơ gan đã đạt SVR12 không cần theo dõi định kỳ riêng cho HCV nếu không có nguy cơ tái nhiễm.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-083",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Ở bệnh nhân có nguy cơ tái nhiễm HCV cao sau khi đạt SVR12, tần suất xét nghiệm HCV RNA khuyến cáo là gì?",
+      "options": [
+        "Hàng năm hoặc khi ALT/AST tăng",
+        "Mỗi 10 năm một lần",
+        "Không cần xét nghiệm lại",
+        "Chỉ làm Anti-HCV"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có nguy cơ tái nhiễm nên được tư vấn giảm nguy cơ và xét nghiệm HCV RNA hàng năm hoặc khi ALT/AST tăng.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-084",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Nếu bệnh nhân KHÔNG đạt SVR sau điều trị DAA, hướng xử trí tiếp theo là gì?",
+      "options": [
+        "Chuyển chuyên khoa để tái trị liệu; trong khi chờ tái trị liệu, đánh giá tiến triển bệnh mỗi 6–12 tháng (gan, CBC, creatinin, INR)",
+        "Không cần làm gì thêm",
+        "Tự ý dùng lại đúng phác đồ cũ với liều thấp hơn",
+        "Chuyển sang uống vitamin C"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân không đạt SVR cần chuyển chuyên khoa đánh giá tái trị liệu và theo dõi chức năng gan, công thức máu, creatinin, INR mỗi 6–12 tháng.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-085",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Khuyến cáo về rượu bia cho bệnh nhân nhiễm HCV (kể cả sau khi đạt SVR) là gì?",
+      "options": [
+        "Khuyên kiêng/hạn chế tối đa rượu bia để bảo vệ gan",
+        "Uống rượu vang đỏ mỗi ngày để tăng miễn dịch",
+        "Chỉ cần kiêng rượu trong 7 ngày dùng thuốc",
+        "Rượu không ảnh hưởng đến xơ gan"
+      ],
+      "answer": 0,
+      "explanation": "Lưu đồ hậu điều trị nhấn mạnh tư vấn kiêng/tránh rượu bia để hạn chế tổn thương gan thêm.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-086",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Khi bệnh nhân đã đạt SVR12 nhưng ALT/AST vẫn tăng, bước đánh giá tiếp theo là gì?",
+      "options": [
+        "Tìm các nguyên nhân gây bệnh gan khác (như gan nhiễm mỡ, rượu, thuốc, HBV...)",
+        "Kết luận chắc chắn HCV kháng thuốc vĩnh viễn",
+        "Tiêm phòng HCV",
+        "Ngừng mọi xét nghiệm"
+      ],
+      "answer": 0,
+      "explanation": "Nếu ALT/AST tăng sau đạt SVR, cần đánh giá các nguyên nhân bệnh gan khác.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-087",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Thời gian theo dõi được nêu trong bài giảng để xác định 'khỏi bệnh' lâu dài sau điều trị HCV là bao lâu?",
+      "options": [
+        "Theo dõi 6 tháng – 5 năm với HCV RNA âm tính (bên cạnh mốc SVR12/SVR24)",
+        "Chỉ 24 giờ",
+        "Chỉ 3 ngày",
+        "Không có mốc theo dõi"
+      ],
+      "answer": 0,
+      "explanation": "Slide 6 ghi nhận mốc SVR12/SVR24 và theo dõi 6 tháng – 5 năm với HCV RNA âm tính.",
+      "page": "Slide 6"
+    },
+    {
+      "id": "hcv-088",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Dễ",
+      "question": "Dạng bào chế bút tiêm/bơm tiêm nạp sẵn của Peginterferon alfa-2a (Pegasys) được minh họa trong bài giảng có các hàm lượng nào?",
+      "options": [
+        "180 mcg/0,5 mL và 135 mcg/0,5 mL",
+        "500 mg và 1.000 mg",
+        "10 mg và 20 mg",
+        "1 g và 2 g"
+      ],
+      "answer": 0,
+      "explanation": "Slide 7 minh họa Pegasys (peginterferon alfa-2a) hàm lượng 180 mcg/0,5 mL và 135 mcg/0,5 mL.",
+      "page": "Slide 7"
+    },
+    {
+      "id": "hcv-089",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng độ cứng gan bằng FibroScan (slide 4), ngưỡng F4 (xơ gan) khác nhau thế nào giữa HCV (≥ 14 kPa) và HBV (≥ 18 kPa)?",
+      "options": [
+        "Ngưỡng F4 của HCV (≥ 14 kPa) thấp hơn so với HBV (≥ 18 kPa)",
+        "Ngưỡng F4 của HCV cao gấp đôi HBV",
+        "Hai bệnh có cùng ngưỡng ≥ 30 kPa",
+        "FibroScan không phân biệt HCV và HBV"
+      ],
+      "answer": 0,
+      "explanation": "Bảng độ cứng gan cho thấy ngưỡng F4 là ≥ 14 kPa ở HCV (và NAFLD) nhưng ≥ 18 kPa ở HBV (và ≥ 19 kPa ở bệnh gan do rượu).",
+      "page": "Slide 4"
+    },
+    {
+      "id": "hcv-090",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân HCV xơ gan còn bù (Child-Pugh A), ngoài việc kiểm tra SVR12, cần thực hiện thêm xét nghiệm nào định kỳ mỗi 6 tháng sau điều trị?",
+      "options": [
+        "Siêu âm gan ± AFP (tầm soát HCC)",
+        "Xét nghiệm HIV định kỳ mỗi 6 tháng",
+        "Đo nồng độ DAA trong máu",
+        "Chọc dò dịch não tủy"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có xơ gan cần siêu âm gan ± AFP mỗi 6 tháng để tầm soát ung thư gan bất kể đã đạt SVR.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-091",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân HCV không xơ gan đã hoàn tất DAA, xét nghiệm theo dõi thường quy trong khi điều trị có bắt buộc làm men gan hàng tuần cho mọi trường hợp không?",
+      "options": [
+        "Không bắt buộc làm xét nghiệm thường quy cho mọi bệnh nhân (chỉ theo dõi đặc hiệu như đường huyết nếu dùng thuốc ĐTĐ, INR nếu dùng warfarin, hoặc khi có dấu hiệu tổn thương gan)",
+        "Bắt buộc xét nghiệm máu 3 lần/ngày",
+        "Bắt buộc sinh thiết gan hàng tháng",
+        "Bắt buộc chụp CT ngực mỗi tuần"
+      ],
+      "answer": 0,
+      "explanation": "Theo lưu đồ đơn giản hóa không xơ gan, ngoài theo dõi đường huyết (nếu dùng thuốc ĐTĐ) và INR (nếu dùng warfarin), không yêu cầu xét nghiệm thường quy cho các bệnh nhân khác.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-092",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Vì sao cần tư vấn phòng ngừa tái nhiễm cho bệnh nhân đang tiêm chích ma túy sau khi điều trị khỏi HCV bằng DAA?",
+      "options": [
+        "Vì đạt SVR không tạo miễn dịch bảo vệ lâu dài chống lại các lần phơi nhiễm HCV mới",
+        "Vì DAA làm tăng ái lực gắn của HCV với tế bào gan",
+        "Vì ma túy làm bất hoạt kháng thể Anti-HCV",
+        "Vì SVR chỉ có tác dụng trong 1 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Khỏi HCV nhờ DAA không ngăn được tái nhiễm nếu tiếp tục phơi nhiễm nguy cơ (như dùng chung bơm kim tiêm).",
+      "page": "Slide 3, 11"
+    },
+    {
+      "id": "hcv-093",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng đánh giá Child-Pugh (slide 5), thông số nào sau đây KHÔNG nằm trong 5 tiêu chí tính điểm?",
+      "options": [
+        "Nồng độ HCV RNA định lượng",
+        "Bệnh não gan (Encephalopathy)",
+        "Cổ trướng (Ascites)",
+        "Albumin huyết thanh và INR"
+      ],
+      "answer": 0,
+      "explanation": "Child-Pugh tính điểm từ 5 thông số lâm sàng/sinh hóa gan: bệnh não gan, cổ trướng, bilirubin, albumin và PT/INR; không bao gồm tải lượng HCV RNA.",
+      "page": "Slide 5"
+    },
+    {
+      "id": "hcv-094",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Trong bệnh cảnh xơ gan tiến triển do HCV, biến chứng nào được nêu trong bài giảng có tỷ lệ 1–3% mỗi năm?",
+      "options": [
+        "Ung thư biểu mô tế bào gan (HCC)",
+        "Sỏi thận urat",
+        "Viêm màng não do não mô cầu",
+        "Bệnh lý võng mạc đái tháo đường"
+      ],
+      "answer": 0,
+      "explanation": "Slide 3 ghi nhận ở nhóm nhiễm mạn tính, 15–30% xơ gan và mỗi năm có 1–3% ung thư gan.",
+      "page": "Slide 3"
+    },
+    {
+      "id": "hcv-095",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Trung bình",
+      "question": "Vai trò của đánh giá chỉ số FIB-4 hoặc FibroScan trước khi bắt đầu DAA là gì?",
+      "options": [
+        "Phân tầng mức độ xơ hóa gan/xơ gan để lựa chọn phác đồ, thời gian điều trị và chiến lược theo dõi hậu SVR",
+        "Chẩn đoán xác định kiểu gen HCV",
+        "Thay thế xét nghiệm Anti-HCV",
+        "Đo mức độ kháng insulin"
+      ],
+      "answer": 0,
+      "explanation": "FIB-4 (> 3,25) và FibroScan (> 12,5 kPa) giúp xác định xơ gan để phân nhóm điều trị và tầm soát biến chứng.",
+      "page": "Slide 4, 10–11"
+    },
+    {
+      "id": "hcv-096",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 38 tuổi tiêm chích ma túy đã hoàn tất điều trị DAA, HCV RNA tại tuần 12 sau điều trị không phát hiện (đạt SVR12), không xơ gan. 18 tháng sau, bệnh nhân xét nghiệm lại thấy HCV RNA dương tính 4,2 × 10⁵ IU/mL. Giải thích phù hợp nhất là gì?",
+      "options": [
+        "Tái nhiễm HCV do phơi nhiễm mới (cần tư vấn giảm hại, xét nghiệm định kỳ và đánh giá điều trị lại)",
+        "Dương tính giả của xét nghiệm PCR",
+        "Biến chứng của Peg-IFN",
+        "Chuyển sang viêm gan A"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi đạt SVR12 và xuất hiện lại HCV RNA ở đối tượng có nguy cơ phơi nhiễm, cần nghĩ đến tái nhiễm HCV và quản lý chuyên khoa.",
+      "page": "Slide 3, 11"
+    },
+    {
+      "id": "hcv-097",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nữ 59 tuổi có xơ gan còn bù (Child-Pugh A), đã đạt SVR12 sau 12 tuần Sofosbuvir/velpatasvir. Sau 6 tháng, ALT tăng 110 U/L (trước đó bình thường), HCV RNA âm tính. Hướng xử trí đúng nhất là gì?",
+      "options": [
+        "Đánh giá các nguyên nhân gây bệnh gan khác (gan nhiễm mỡ, rượu, thuốc, HBV...) vì HCV RNA đã âm tính",
+        "Dùng lại Sofosbuvir/velpatasvir 24 tuần ngay lập tức",
+        "Tiêm phòng HCV",
+        "Ngừng theo dõi"
+      ],
+      "answer": 0,
+      "explanation": "Khi ALT/AST tăng sau đạt SVR, cần tìm các căn nguyên bệnh gan khác thay vì mặc nhiên quy cho thất bại DAA.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-098",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 64 tuổi xơ gan F4 (Child-Pugh A) đã đạt SVR12. Dược sĩ tư vấn lịch tái khám nào là phù hợp nhất theo lưu đồ hậu điều trị?",
+      "options": [
+        "Siêu âm gan ± AFP mỗi 6 tháng, đánh giá giãn tĩnh mạch thực quản và kiêng rượu tuyệt đối",
+        "Chỉ tái khám khi có vàng da nặng",
+        "Uống DAA 1 viên/tuần dự phòng",
+        "Không cần siêu âm gan nữa"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân xơ gan cần tầm soát HCC bằng siêu âm gan ± AFP mỗi 6 tháng, đánh giá giãn tĩnh mạch thực quản và tránh rượu.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "hcv-099",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 47 tuổi nhiễm HCV mạn có FibroScan 13,2 kPa, tiểu cầu 128.000/mm³, INR 1,2, Bilirubin 1,1 mg/dL, Albumin 4,0 g/dL, không cổ trướng. Trước khi điều trị DAA, cần lưu ý gì về tình trạng xơ gan của bệnh nhân?",
+      "options": [
+        "FibroScan > 12,5 kPa gợi ý xơ gan (cần tính Child-Pugh, siêu âm gan, đánh giá giãn tĩnh mạch và kế hoạch tầm soát HCC sau điều trị)",
+        "Chắc chắn là xơ gan mất bù Child-Pugh C",
+        "Không cần đánh giá thêm gì",
+        "Bắt buộc chống chỉ định mọi DAA"
+      ],
+      "answer": 0,
+      "explanation": "Ngưỡng FibroScan > 12,5 kPa (cùng FIB-4 > 3,25 hoặc tiểu cầu < 150.000/mm³) là dấu hiệu gợi ý xơ gan cần đánh giá đầy đủ Child-Pugh và theo dõi biến chứng.",
+      "page": "Slide 4, 10–11"
+    },
+    {
+      "id": "hcv-100",
+      "topic": "Theo dõi, ADR & Dự phòng tái nhiễm",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nhiễm HCV mạn có xơ gan mất bù (Child-Pugh B) đã được điều trị DAA nhưng không đạt SVR. Theo lưu đồ hậu điều trị, lịch đánh giá tiến triển bệnh trong khi chờ tái trị liệu là gì?",
+      "options": [
+        "Đánh giá chức năng gan, công thức máu, creatinin và INR mỗi 6–12 tháng tại chuyên khoa",
+        "Không cần xét nghiệm lại cho đến khi ghép gan",
+        "Chỉ làm xét nghiệm nước tiểu hàng năm",
+        "Dùng Ribavirin đơn trị liên tục"
+      ],
+      "answer": 0,
+      "explanation": "Khi chưa tái trị liệu sau thất bại SVR, cần theo dõi tiến triển bệnh mỗi 6–12 tháng bằng chức năng gan, CBC, creatinin và INR.",
+      "page": "Slide 11"
+    }
+  ]
+}

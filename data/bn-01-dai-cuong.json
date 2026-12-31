@@ -1,0 +1,1508 @@
+{
+  "id": "bn-01-dai-cuong",
+  "title": "Bài 1. Đại cương về bệnh truyền nhiễm",
+  "category": "Đại cương BTN",
+  "source": "PGS. TS. Đặng Nguyễn Đoan Trang – Đại cương về bệnh truyền nhiễm (12/2026)",
+  "questions": [
+    {
+      "id": "dc-001",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Khái niệm 'Nhiễm trùng' trong bài giảng Đại cương về bệnh truyền nhiễm được định nghĩa là gì?",
+      "options": [
+        "Sự xâm nhập của vi sinh vật (vi khuẩn, virus, nấm, ký sinh trùng...) vào cơ thể ký chủ",
+        "Tình trạng bệnh nhân luôn có sốt cao và tổn thương đa cơ quan do vi khuẩn",
+        "Bệnh chỉ lây truyền trực tiếp từ người sang người qua đường hô hấp",
+        "Sự hình thành kháng thể bảo vệ sau khi tiêm chủng vaccine"
+      ],
+      "answer": 0,
+      "explanation": "Nhiễm trùng là sự xâm nhập của vi sinh vật (vi khuẩn, virus, nấm, ký sinh trùng...) vào cơ thể ký chủ; khi gây tổn hại và biểu hiện triệu chứng lâm sàng mới gọi là bệnh nhiễm trùng.",
+      "page": "Slide 6"
+    },
+    {
+      "id": "dc-002",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Điểm khác biệt cốt lõi giữa 'bệnh truyền nhiễm' (communicable diseases) và 'bệnh nhiễm trùng' (infectious diseases) là gì?",
+      "options": [
+        "Bệnh truyền nhiễm chỉ do virus gây ra, không do vi khuẩn",
+        "Bệnh truyền nhiễm có khả năng lây truyền sang người xung quanh trực tiếp hoặc gián tiếp qua môi giới trung gian",
+        "Bệnh truyền nhiễm không bao giờ có biểu hiện triệu chứng lâm sàng",
+        "Bệnh truyền nhiễm chỉ xảy ra ở trẻ em dưới 5 tuổi"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh truyền nhiễm là bệnh nhiễm trùng có khả năng lây truyền sang người chung quanh một cách trực tiếp hoặc gián tiếp qua môi giới trung gian (nước, thức ăn, côn trùng, đồ dùng chung...).",
+      "page": "Slide 6"
+    },
+    {
+      "id": "dc-003",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Luật Phòng bệnh số 114/2025/QH15 được nêu trong tài liệu tham khảo bắt đầu có hiệu lực áp dụng từ ngày nào?",
+      "options": [
+        "01/01/2026",
+        "01/07/2026",
+        "01/01/2025",
+        "09/06/2023"
+      ],
+      "answer": 1,
+      "explanation": "Theo tài liệu tham khảo bài giảng, Luật Phòng bệnh số 114/2025/QH15 của Quốc hội áp dụng từ ngày 01/07/2026.",
+      "page": "Slide 3"
+    },
+    {
+      "id": "dc-004",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Theo phân loại dựa trên cơ chế truyền bệnh và nguồn bệnh, nhóm bệnh nào sau đây lây truyền chủ yếu qua đường tiêu hóa?",
+      "options": [
+        "Thương hàn, lỵ, dịch tả, viêm gan virus A, bại liệt",
+        "Bạch hầu, ho gà, sởi, quai bị, thủy đậu",
+        "Sốt rét, sốt xuất huyết, viêm não Nhật Bản B",
+        "Uốn ván, dại, nhiễm Leptospira"
+      ],
+      "answer": 0,
+      "explanation": "Thương hàn, lỵ, dịch tả, viêm gan virus A và bại liệt thuộc nhóm bệnh lây truyền qua đường tiêu hóa.",
+      "page": "Slide 8"
+    },
+    {
+      "id": "dc-005",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Theo phân loại dựa trên cơ chế truyền bệnh, bệnh nào sau đây lây truyền qua đường da, niêm mạc?",
+      "options": [
+        "Sốt xuất huyết và sốt rét",
+        "Uốn ván, dại, nhiễm Leptospira",
+        "Ho gà, sởi, quai bị",
+        "Thương hàn, dịch tả, lỵ trực khuẩn"
+      ],
+      "answer": 1,
+      "explanation": "Uốn ván, bệnh dại và nhiễm Leptospira là các ví dụ điển hình của nhóm bệnh lây truyền qua đường da, niêm mạc.",
+      "page": "Slide 8"
+    },
+    {
+      "id": "dc-006",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Theo Luật Phòng chống bệnh truyền nhiễm 2007 (sửa đổi, bổ sung), bệnh truyền nhiễm được chia thành mấy nhóm chính theo mức độ nguy hiểm và khả năng lây truyền?",
+      "options": [
+        "2 nhóm (Nhóm A, Nhóm B)",
+        "3 nhóm (Nhóm A, Nhóm B, Nhóm C)",
+        "4 nhóm (Nhóm A, B, C, D)",
+        "5 nhóm theo đường lây truyền"
+      ],
+      "answer": 1,
+      "explanation": "Theo Luật Phòng chống bệnh truyền nhiễm 2007, bệnh truyền nhiễm phân thành 3 nhóm: A (đặc biệt nguy hiểm), B (nguy hiểm) và C (ít nguy hiểm). Luật 114/2025/QH15 bổ sung thêm nhóm khác theo phân loại WHO.",
+      "page": "Slide 10–13"
+    },
+    {
+      "id": "dc-007",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Bệnh nào sau đây thuộc bệnh truyền nhiễm Nhóm A theo quy định hiện hành tại Việt Nam?",
+      "options": [
+        "Bệnh COVID-19",
+        "Bệnh sốt xuất huyết Dengue",
+        "Bệnh cúm A-H5N1",
+        "Bệnh giang mai"
+      ],
+      "answer": 2,
+      "explanation": "Cúm A-H5N1 thuộc Nhóm A (cùng bại liệt, dịch hạch, tả, đậu mùa, Ebola, Lassa, Marburg, sốt Tây sông Nile, sốt vàng...). COVID-19 và SXH Dengue thuộc Nhóm B; giang mai thuộc Nhóm C.",
+      "page": "Slide 10–12"
+    },
+    {
+      "id": "dc-008",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Theo cập nhật trong bài giảng (Thông báo 231/TB-VPCP ngày 9/6/2023), bệnh COVID-19 hiện được xếp vào nhóm bệnh truyền nhiễm nào?",
+      "options": [
+        "Nhóm A",
+        "Nhóm B",
+        "Nhóm C",
+        "Không thuộc danh mục bệnh truyền nhiễm"
+      ],
+      "answer": 1,
+      "explanation": "COVID-19 đã được chuyển sang xếp vào Nhóm B trong nhóm các bệnh do virus (cùng HIV/AIDS, sốt xuất huyết Dengue, sởi, tay chân miệng, cúm, dại...).",
+      "page": "Slide 11"
+    },
+    {
+      "id": "dc-009",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Bệnh nào sau đây thuộc nhóm bệnh truyền nhiễm Nhóm C?",
+      "options": [
+        "Bệnh than và bệnh lao phổi",
+        "Bệnh giang mai, bệnh lậu, bệnh phong và bệnh do Chlamydia",
+        "Bệnh bạch hầu và bệnh ho gà",
+        "Bệnh tả và bệnh dịch hạch"
+      ],
+      "answer": 1,
+      "explanation": "Nhóm C gồm các bệnh ít nguy hiểm, lây truyền không nhanh như Chlamydia, giang mai, phong, giun, lậu, mắt hột, Candida albicans, CMV, Herpes, sán, sốt mò, Rickettsia, Trichomonas...",
+      "page": "Slide 12"
+    },
+    {
+      "id": "dc-010",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Dễ",
+      "question": "Theo phân loại theo tác nhân gây bệnh, bệnh nào sau đây do ký sinh trùng gây ra?",
+      "options": [
+        "Viêm màng não do não mô cầu",
+        "Sốt rét và lỵ amip",
+        "Bệnh thương hàn",
+        "Bệnh sởi và cúm"
+      ],
+      "answer": 1,
+      "explanation": "Sốt rét (Plasmodium) và lỵ amip (Entamoeba histolytica) là các bệnh do ký sinh trùng; não mô cầu và thương hàn do vi khuẩn; sởi và cúm do virus.",
+      "page": "Slide 7"
+    },
+    {
+      "id": "dc-011",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Ví dụ nào sau đây minh họa đúng cho nhận định 'một bệnh truyền nhiễm có thể lây truyền qua nhiều đường khác nhau'?",
+      "options": [
+        "Bệnh uốn ván chỉ lây qua đường hô hấp và tiêu hóa",
+        "Bệnh bạch hầu lây theo đường hô hấp, da và niêm mạc; sốt bại liệt lây theo đường hô hấp và tiêu hóa",
+        "Bệnh sốt rét lây qua cả đường tiêu hóa và đường không khí",
+        "Bệnh giun sán lây chủ yếu qua giọt bắn hô hấp và muỗi đốt"
+      ],
+      "answer": 1,
+      "explanation": "Bài giảng nêu rõ hai ví dụ điển hình: bạch hầu lây theo đường hô hấp, da và niêm mạc; sốt bại liệt lây theo cả đường hô hấp và đường tiêu hóa.",
+      "page": "Slide 8"
+    },
+    {
+      "id": "dc-012",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Trong số các bệnh truyền nhiễm Nhóm B sau đây, tập hợp nào gồm toàn bộ các bệnh có quy định CẦN CÁCH LY Y TẾ theo bài giảng?",
+      "options": [
+        "Bạch hầu, ho gà, sởi, Rubella, than, viêm màng não do não mô cầu",
+        "HIV/AIDS, viêm gan virus B, uốn ván, sốt rét",
+        "Sốt xuất huyết Dengue, bệnh dại, bệnh do liên cầu lợn",
+        "Lỵ amip, xoắn khuẩn vàng da, bệnh do virus Zika"
+      ],
+      "answer": 0,
+      "explanation": "Các bệnh Nhóm B cần cách ly y tế gồm: bạch hầu, ho gà, sởi, Rubella, than, viêm màng não do não mô cầu, tay chân miệng, thủy đậu và quai bị.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "dc-013",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Vì sao bệnh do virus Hanta (sốt xuất huyết do virus Hanta) được phân nhóm KHÁC với bệnh sốt xuất huyết do virus Ebola, Lassa, Marburg?",
+      "options": [
+        "Sốt xuất huyết Hanta thuộc Nhóm A, còn Ebola thuộc Nhóm B",
+        "Sốt xuất huyết Ebola, Lassa, Marburg thuộc Nhóm A (đặc biệt nguy hiểm), còn sốt xuất huyết do virus Hanta thuộc Nhóm C",
+        "Cả hai đều thuộc Nhóm B nhưng chỉ Ebola cần cách ly",
+        "Virus Hanta không phải là bệnh truyền nhiễm"
+      ],
+      "answer": 1,
+      "explanation": "Theo danh mục Luật 03/2007/QH12: SXH do Ebola, Lassa, Marburg thuộc Nhóm A; SXH Dengue thuộc Nhóm B; còn SXH do virus Hanta thuộc Nhóm C.",
+      "page": "Slide 10–12"
+    },
+    {
+      "id": "dc-014",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Bệnh nào sau đây thuộc Nhóm B do vi khuẩn gây ra (KHÔNG phải do virus hay ký sinh trùng)?",
+      "options": [
+        "Bệnh do liên cầu lợn ở người, bệnh xoắn khuẩn vàng da, bệnh than",
+        "Bệnh lỵ amip, bệnh sốt rét, bệnh giun chỉ",
+        "Bệnh đậu mùa khỉ, bệnh dại, bệnh tay chân miệng",
+        "Bệnh phong, bệnh giang mai, bệnh lậu"
+      ],
+      "answer": 0,
+      "explanation": "Trong Nhóm B, các bệnh do vi khuẩn gồm: bạch hầu, ho gà, lao phổi, liên cầu lợn ở người, lỵ trực khuẩn, thương hàn, uốn ván, viêm màng não do não mô cầu, xoắn khuẩn vàng da, bệnh than.",
+      "page": "Slide 11"
+    },
+    {
+      "id": "dc-015",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Bệnh tiêu chảy cấp do Vibrio cholerae và bệnh viêm ruột do Vibrio parahaemolyticus được xếp lần lượt vào nhóm bệnh truyền nhiễm nào?",
+      "options": [
+        "Cả hai đều thuộc Nhóm A",
+        "Vibrio cholerae (bệnh tả) thuộc Nhóm A; viêm ruột do Vibrio parahaemolyticus thuộc Nhóm C",
+        "Vibrio cholerae thuộc Nhóm B; Vibrio parahaemolyticus thuộc Nhóm C",
+        "Cả hai đều thuộc Nhóm B"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh tả (Vibrio cholerae) thuộc Nhóm A do khả năng lây lan rất nhanh và tử vong cao; trong khi viêm ruột do Vibrio parahaemolyticus thuộc Nhóm C.",
+      "page": "Slide 10, 12"
+    },
+    {
+      "id": "dc-016",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Theo Luật Phòng bệnh số 114/2025/QH15, điểm mới đáng chú ý trong phân loại nhóm bệnh truyền nhiễm được nhắc đến trong bài giảng là gì?",
+      "options": [
+        "Xóa bỏ hoàn toàn Nhóm A và Nhóm B",
+        "Bổ sung thêm 'Nhóm khác: theo phân loại của WHO'",
+        "Gộp toàn bộ bệnh ký sinh trùng vào Nhóm A",
+        "Chỉ phân loại dựa trên đường lây truyền hô hấp hay tiêu hóa"
+      ],
+      "answer": 1,
+      "explanation": "Slide 13 ghi nhận theo Luật Phòng bệnh số 114/2025/QH15 có bổ sung phân loại 'Nhóm khác: theo phân loại của WHO' bên cạnh 3 nhóm A, B, C truyền thống.",
+      "page": "Slide 13"
+    },
+    {
+      "id": "dc-017",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Trung bình",
+      "question": "Trong bảng phân loại bệnh truyền nhiễm theo đường lây truyền (Hartmann Science Center), sự khác biệt giữa 'Air-borne transmission' và 'Respiratory (droplet) transmission' là gì?",
+      "options": [
+        "Air-borne lây qua không khí (hạt khí dung nhỏ lơ lửng xa), còn droplet lây qua giọt bắn hô hấp cự ly gần",
+        "Air-borne chỉ xảy ra qua nước uống, còn droplet xảy ra qua thức ăn",
+        "Cả hai đều là lây truyền qua côn trùng trung gian",
+        "Droplet là lây qua đường tình dục, còn Air-borne là lây qua chăm sóc y tế"
+      ],
+      "answer": 0,
+      "explanation": "Slide 9 phân biệt rõ lây qua đường không khí (Air-borne) và lây qua đường hô hấp thông qua giọt bắn (Respiratory/droplet), bên cạnh đường tình dục, động vật/côn trùng, thức ăn/nước uống và chăm sóc y tế.",
+      "page": "Slide 9"
+    },
+    {
+      "id": "dc-018",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Khó",
+      "question": "Tại một phòng khám đa khoa, 4 bệnh nhân lần lượt được chẩn đoán: (1) Sốt vàng, (2) Viêm màng não do não mô cầu, (3) Tay chân miệng, (4) Sốt mò. Bệnh nhân nào thuộc nhóm đặc biệt nguy hiểm (Nhóm A) và bệnh nhân nào thuộc Nhóm B bắt buộc cách ly y tế?",
+      "options": [
+        "Nhóm A: (1) Sốt vàng; Nhóm B cần cách ly: (2) Não mô cầu và (3) Tay chân miệng",
+        "Nhóm A: (2) Não mô cầu; Nhóm B cần cách ly: (1) Sốt vàng và (4) Sốt mò",
+        "Nhóm A: (1) Sốt vàng và (2) Não mô cầu; Nhóm B cần cách ly: (4) Sốt mò",
+        "Nhóm A: (3) Tay chân miệng; Nhóm B cần cách ly: (1) Sốt vàng và (2) Não mô cầu"
+      ],
+      "answer": 0,
+      "explanation": "Sốt vàng thuộc Nhóm A; viêm màng não do não mô cầu và tay chân miệng thuộc danh sách các bệnh Nhóm B cần cách ly y tế; còn sốt mò thuộc Nhóm C.",
+      "page": "Slide 10–12"
+    },
+    {
+      "id": "dc-019",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nhập viện với chẩn đoán viêm đường hô hấp cấp nặng do một chủng virus mới phát sinh chưa rõ tác nhân, có nguy cơ tử vong cao và lây nhanh. Theo quy định pháp luật Việt Nam, ca bệnh này phải được xếp nhóm và xử lý báo cáo như thế nào?",
+      "options": [
+        "Xếp Nhóm C và chỉ cần báo cáo định kỳ hàng tháng",
+        "Xếp Nhóm B không cần cách ly y tế",
+        "Xếp Nhóm A (bệnh truyền nhiễm nguy hiểm mới phát sinh chưa rõ tác nhân), cách ly nghiêm ngặt và báo cáo khẩn cấp (gửi văn bản trong 24 giờ)",
+        "Chờ nuôi cấy xác định tên virus xong mới phân nhóm và báo cáo"
+      ],
+      "answer": 2,
+      "explanation": "Các bệnh truyền nhiễm nguy hiểm mới phát sinh chưa rõ tác nhân và viêm đường hô hấp cấp nặng do virus thuộc Nhóm A; trong trường hợp khẩn cấp phải báo cáo ngay (điện thoại/email/trực tiếp) và gửi văn bản trong vòng 24 giờ.",
+      "page": "Slide 10, 38"
+    },
+    {
+      "id": "dc-020",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân có kết quả cấy ngoáy họng dương tính với Neisseria meningitidis nhưng hoàn toàn khỏe mạnh, không sốt, không đau đầu, không có dấu hiệu màng não. Về mặt thuật ngữ y học, tình trạng này được gọi chính xác nhất là gì?",
+      "options": [
+        "Bệnh truyền nhiễm thời kỳ toàn phát",
+        "Nhiễm trùng (người lành mang mầm bệnh) — chưa phải bệnh nhiễm trùng nhưng vẫn có khả năng lây truyền",
+        "Bệnh nhiễm trùng không có khả năng lây truyền",
+        "Biến chứng do cơ chế dị ứng của bệnh truyền nhiễm"
+      ],
+      "answer": 1,
+      "explanation": "Vi sinh vật đã xâm nhập vào ký chủ (nhiễm trùng) nhưng chưa gây rối loạn sinh lý hay triệu chứng lâm sàng (chưa thành bệnh nhiễm trùng). Tuy nhiên vùng họng–mũi là nơi khu trú đầu tiên của N. meningitidis nên vẫn có thể lây truyền qua đường hô hấp.",
+      "page": "Slide 6, 16"
+    },
+    {
+      "id": "dc-021",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Khó",
+      "question": "Một điều dưỡng khoa cấp cứu tiếp nhận bệnh nhân nghi ngờ bệnh than (Anthrax) và một bệnh nhân khác bị uốn ván toàn thể. Nhận định nào sau đây ĐÚNG về phân nhóm và yêu cầu cách ly y tế của hai bệnh này?",
+      "options": [
+        "Cả hai đều thuộc Nhóm A và đều phải cách ly tuyệt đối",
+        "Cả hai đều thuộc Nhóm B; bệnh than thuộc diện cần cách ly y tế, còn uốn ván không thuộc danh mục Nhóm B cần cách ly y tế",
+        "Bệnh than thuộc Nhóm C không cần cách ly; uốn ván thuộc Nhóm B cần cách ly",
+        "Cả hai đều lây truyền chủ yếu qua đường tiêu hóa"
+      ],
+      "answer": 1,
+      "explanation": "Cả bệnh than và uốn ván đều là bệnh vi khuẩn Nhóm B, nhưng trong danh mục các bệnh Nhóm B cần cách ly y tế có bệnh than (cùng bạch hầu, ho gà, sởi, Rubella, não mô cầu, TCM, thủy đậu, quai bị), không có uốn ván (vì uốn ván không lây từ người sang người).",
+      "page": "Slide 11"
+    },
+    {
+      "id": "dc-022",
+      "topic": "Định nghĩa & Phân loại BTN",
+      "difficulty": "Khó",
+      "question": "Tại một trại nuôi heo, một công nhân bị sốt cao, xuất huyết da, viêm màng não được chẩn đoán nhiễm liên cầu lợn (Streptococcus suis); cùng lúc một đồng nghiệp bị nhiễm giun đũa và nấm Candida miệng. Xếp loại đúng theo Luật Phòng chống bệnh truyền nhiễm của 3 tình trạng này lần lượt là:",
+      "options": [
+        "Nhóm A – Nhóm B – Nhóm C",
+        "Nhóm B – Nhóm C – Nhóm C",
+        "Nhóm B – Nhóm B – Nhóm C",
+        "Nhóm C – Nhóm C – Nhóm B"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh do liên cầu lợn ở người thuộc Nhóm B (vi khuẩn); còn các bệnh do giun và bệnh do nấm Candida albicans đều thuộc Nhóm C.",
+      "page": "Slide 11–12"
+    },
+    {
+      "id": "dc-023",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Quá trình hình thành một vụ dịch bệnh truyền nhiễm cần đủ 3 yếu tố cơ bản nào sau đây?",
+      "options": [
+        "Nguồn lây (reservoir), đường lây (route of transmission) và cơ thể cảm thụ (susceptible host)",
+        "Thuốc kháng sinh, vaccine và bệnh viện cách ly",
+        "Thời tiết lạnh, mật độ dân số thấp và miễn dịch cộng đồng cao",
+        "Vi khuẩn, nấm và ký sinh trùng cùng xuất hiện đồng thời"
+      ],
+      "answer": 0,
+      "explanation": "Dịch bệnh hình thành khi hội đủ 3 mắt xích: nguồn lây, đường lây và cơ thể cảm thụ.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "dc-024",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Mầm bệnh nào sau đây được nêu là CHỈ gây bệnh cho người (không gây bệnh cho động vật)?",
+      "options": [
+        "Brucella và Yersinia pestis",
+        "Salmonella typhi và Vibrio cholerae",
+        "Virus dại và Leptospira",
+        "Clostridium tetani và Toxoplasma"
+      ],
+      "answer": 1,
+      "explanation": "Slide 15 nêu ví dụ mầm bệnh chỉ gây bệnh cho người là Salmonella typhi, Vibrio cholerae; còn mầm bệnh gây bệnh cho cả người và động vật là Brucella, Yersinia pestis.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "dc-025",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Chu kỳ tiến triển điển hình của một bệnh truyền nhiễm gồm 5 thời kỳ theo đúng thứ tự nào?",
+      "options": [
+        "Khởi phát → Ủ bệnh → Toàn phát → Phục hồi → Lui bệnh",
+        "Ủ bệnh → Khởi phát → Toàn phát → Lui bệnh → Phục hồi",
+        "Ủ bệnh → Toàn phát → Khởi phát → Lui bệnh → Phục hồi",
+        "Phơi nhiễm → Lui bệnh → Toàn phát → Ủ bệnh → Phục hồi"
+      ],
+      "answer": 1,
+      "explanation": "Tiến triển có chu kỳ của bệnh truyền nhiễm gồm 5 thời kỳ: ủ bệnh (incubation), khởi phát (prodromal), toàn phát (illness), lui bệnh (decline), phục hồi (convalescence).",
+      "page": "Slide 20"
+    },
+    {
+      "id": "dc-026",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Thời kỳ ủ bệnh (incubation period) được định nghĩa là khoảng thời gian nào?",
+      "options": [
+        "Từ khi xuất hiện triệu chứng đầu tiên đến khi bệnh nặng nhất",
+        "Từ lúc vi sinh vật xâm nhập vào cơ thể cho đến khi xuất hiện những triệu chứng lâm sàng đầu tiên",
+        "Từ lúc hết sốt cho đến khi xét nghiệm vi sinh âm tính",
+        "Từ lúc bắt đầu dùng kháng sinh đến khi ra viện"
+      ],
+      "answer": 1,
+      "explanation": "Thời kỳ ủ bệnh tính từ thời điểm vi sinh vật xâm nhập vào cơ thể đến khi xuất hiện triệu chứng lâm sàng đầu tiên.",
+      "page": "Slide 21"
+    },
+    {
+      "id": "dc-027",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Thời kỳ nào trong chu kỳ bệnh truyền nhiễm biểu hiện đầy đủ các triệu chứng lâm sàng đặc hiệu giúp chẩn đoán và tiên lượng (ví dụ vàng da trong viêm gan virus, liệt trong bại liệt)?",
+      "options": [
+        "Thời kỳ ủ bệnh",
+        "Thời kỳ khởi phát",
+        "Thời kỳ toàn phát",
+        "Thời kỳ phục hồi"
+      ],
+      "answer": 2,
+      "explanation": "Thời kỳ toàn phát (illness) có triệu chứng nhiễm trùng nhiễm độc nặng hơn phối hợp với tổn thương đặc hiệu của từng bệnh.",
+      "page": "Slide 22"
+    },
+    {
+      "id": "dc-028",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Biến chứng thường gặp nhất trong thời kỳ lui bệnh (decline) ở bệnh nhân suy kiệt hoặc dinh dưỡng kém là gì?",
+      "options": [
+        "Tăng huyết áp vô căn",
+        "Bội nhiễm các loại vi khuẩn khác nhau",
+        "Phản ứng quá mẫn tức thì với vaccine",
+        "Giảm đường huyết do thừa insulin"
+      ],
+      "answer": 1,
+      "explanation": "Trong thời kỳ lui bệnh, biến chứng thường thấy là bội nhiễm các loại vi khuẩn khác nhau do dinh dưỡng kém, suy kiệt, giảm sức đề kháng.",
+      "page": "Slide 23"
+    },
+    {
+      "id": "dc-029",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Trong chuỗi lây nhiễm (Chain of Infection), hai hình thức chính của phương thức lây truyền (Modes of Disease Transmission) là gì?",
+      "options": [
+        "Lây truyền trực tiếp (Direct) và lây truyền gián tiếp (Indirect)",
+        "Lây truyền chủ động và lây truyền thụ động",
+        "Lây truyền cấp tính và lây truyền mạn tính",
+        "Lây truyền nội bào và lây truyền ngoại bào"
+      ],
+      "answer": 0,
+      "explanation": "Slide 17 minh họa 2 nhóm chính: Direct (direct contact, droplet spread) và Indirect (airborne, vehicle-borne, vector-borne [mechanical/biological]).",
+      "page": "Slide 17"
+    },
+    {
+      "id": "dc-030",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Dễ",
+      "question": "Bệnh nào sau đây là ví dụ điển hình cho trường hợp ngoại lệ 'không có giai đoạn hồi phục' trong tiến triển bệnh truyền nhiễm?",
+      "options": [
+        "Bệnh cảm lạnh thông thường",
+        "Nhiễm khuẩn huyết do não mô cầu thể tối cấp",
+        "Bệnh lỵ trực khuẩn mức độ nhẹ",
+        "Bệnh thủy đậu ở trẻ em khỏe mạnh"
+      ],
+      "answer": 1,
+      "explanation": "Slide 20 nêu 2 ngoại lệ: không có giai đoạn toàn phát (dịch tả tiêu chảy nhẹ, bạch hầu chỉ viêm họng xuất tiết) và không có giai đoạn hồi phục (nhiễm khuẩn huyết do não mô cầu thể tối cấp, tử vong rất nhanh).",
+      "page": "Slide 20"
+    },
+    {
+      "id": "dc-031",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Vì sao vùng họng – mũi được xem là 'nơi khu trú đầu tiên', còn máu và màng não là 'nơi khu trú thứ hai' của vi khuẩn não mô cầu (Neisseria meningitidis)?",
+      "options": [
+        "Vì não mô cầu không thể nhân lên ở vùng họng – mũi",
+        "Vì vùng họng – mũi có đường bài tiết ra ngoài liên quan đến cơ chế truyền bệnh, còn máu và màng não không có đường bài tiết ra ngoài",
+        "Vì máu và màng não dễ điều trị hơn vùng họng – mũi",
+        "Vì não mô cầu chỉ lây qua đường máu và không lây qua hô hấp"
+      ],
+      "answer": 1,
+      "explanation": "Nơi khu trú đầu tiên bảo đảm mầm bệnh sinh sản và có đường bài tiết ra ngoài (liên quan cơ chế truyền bệnh); nơi khu trú thứ hai (máu, màng não) không có đường bài tiết ra ngoài nên thường không liên quan trực tiếp cơ chế truyền bệnh.",
+      "page": "Slide 16"
+    },
+    {
+      "id": "dc-032",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Vì sao thời kỳ khởi phát (prodromal) rất khó để chẩn đoán phân biệt giữa các bệnh truyền nhiễm khác nhau?",
+      "options": [
+        "Vì bệnh nhân hoàn toàn không có bất kỳ triệu chứng nào",
+        "Vì các triệu chứng nhiễm trùng nhiễm độc toàn thân ở giai đoạn này thường giống nhau giữa nhiều bệnh",
+        "Vì mọi xét nghiệm vi sinh đều không thể thực hiện được ở giai đoạn này",
+        "Vì bệnh nhân đã hình thành đầy đủ tổn thương đặc hiệu cơ quan"
+      ],
+      "answer": 1,
+      "explanation": "Ở thời kỳ khởi phát, người bệnh chủ yếu có triệu chứng nhiễm trùng nhiễm độc toàn thân không đặc hiệu (sốt, mệt mỏi, đau nhức...) giống nhau ở nhiều bệnh nên khó phân biệt.",
+      "page": "Slide 22"
+    },
+    {
+      "id": "dc-033",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Trong ngộ độc thực phẩm và tiêu chảy nhiễm khuẩn, thời gian ủ bệnh 1–6 giờ, 8–16 giờ và 16–72 giờ lần lượt gợi ý các tác nhân nào?",
+      "options": [
+        "1–6 giờ: Vibrio cholerae; 8–16 giờ: S. aureus; 16–72 giờ: Clostridium perfringens",
+        "1–6 giờ: Độc tố S. aureus; 8–16 giờ: Clostridium perfringens; 16–72 giờ: Vibrio cholerae, E. coli, Salmonella",
+        "1–6 giờ: Salmonella; 8–16 giờ: E. coli; 16–72 giờ: Độc tố S. aureus",
+        "1–6 giờ: Clostridium perfringens; 8–16 giờ: Salmonella; 16–72 giờ: Độc tố S. aureus"
+      ],
+      "answer": 1,
+      "explanation": "Thời gian ủ bệnh gợi ý chẩn đoán sớm: 1–6 giờ thường do độc tố S. aureus (đã có sẵn trong thức ăn), 8–16 giờ do Clostridium perfringens, 16–72 giờ do Vibrio cholerae, E. coli, Salmonella.",
+      "page": "Slide 21"
+    },
+    {
+      "id": "dc-034",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Bệnh nhân lỵ trực khuẩn sau điều trị đã hết sốt, hết đau bụng, xét nghiệm sạch vi khuẩn nhưng nội soi niêm mạc ruột già vẫn còn viêm loét. Tình trạng này thuộc mức độ phục hồi nào?",
+      "options": [
+        "Khỏi hoàn toàn về lâm sàng và xét nghiệm",
+        "Khỏi về lâm sàng đơn thuần (sạch vi khuẩn nhưng còn tổn thương thực thể)",
+        "Người lành mang mầm bệnh",
+        "Thời kỳ lui bệnh có biến chứng bội nhiễm"
+      ],
+      "answer": 1,
+      "explanation": "Slide 24 phân 3 mức độ phục hồi: (1) khỏi hoàn toàn LS & XN, không mang mầm bệnh; (2) khỏi LS đơn thuần (sạch VK nhưng còn tổn thương thực thể, vd lỵ trực khuẩn còn loét ruột già); (3) khỏi LS & XN nhưng còn mang và bài tiết mầm bệnh.",
+      "page": "Slide 24"
+    },
+    {
+      "id": "dc-035",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Một người sau khi điều trị khỏi bệnh thương hàn (hết triệu chứng lâm sàng, không còn rối loạn chức năng) nhưng vẫn tiếp tục mang và thải Salmonella typhi qua phân. Đây là biểu hiện của mức độ phục hồi nào?",
+      "options": [
+        "Khỏi hoàn toàn, không còn nguy cơ lây nhiễm",
+        "Khỏi về lâm sàng và xét nghiệm chức năng nhưng còn mang và bài tiết mầm bệnh (người lành mang trùng)",
+        "Tái phát bệnh do thể ngủ trong gan",
+        "Thời kỳ ủ bệnh kéo dài"
+      ],
+      "answer": 1,
+      "explanation": "Đây là mức độ phục hồi thứ 3: khỏi lâm sàng, không còn tổn thương thực thể nhưng vẫn mang và bài tiết mầm bệnh ra môi trường, có khả năng lây lan cho cộng đồng.",
+      "page": "Slide 24"
+    },
+    {
+      "id": "dc-036",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Vì sao thời kỳ ủ bệnh có ý nghĩa đặc biệt quan trọng về mặt dịch tễ học?",
+      "options": [
+        "Chỉ để tính chi phí nằm viện của bệnh nhân",
+        "Vi sinh vật có thể bài tiết ra ngoài vào cuối thời kỳ ủ bệnh gây lây lan; gợi ý chẩn đoán sớm và làm căn cứ xác định thời gian cách ly, theo dõi người tiếp xúc",
+        "Trong toàn bộ thời kỳ ủ bệnh, người bệnh tuyệt đối không thể lây cho ai",
+        "Chỉ dùng để xác định liều kháng sinh dự phòng"
+      ],
+      "answer": 1,
+      "explanation": "Slide 21 nêu 3 vai trò dịch tễ quan trọng của thời kỳ ủ bệnh: phát tán mầm bệnh vào cuối thời kỳ ủ bệnh, gợi ý chẩn đoán sớm khi biết nguồn lây, và làm căn cứ cách ly/theo dõi người tiếp xúc.",
+      "page": "Slide 21"
+    },
+    {
+      "id": "dc-037",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Theo sơ đồ tiến hóa mầm bệnh gây đại dịch (Priyadarsini et al., 2020), nhóm 3 yếu tố chính thúc đẩy sự xuất hiện đại dịch bao gồm:",
+      "options": [
+        "Yếu tố vi sinh vật (Microbial), yếu tố môi trường (Environmental) và yếu tố ký chủ (Host)",
+        "Yếu tố di truyền người, yếu tố kháng sinh và yếu tố bệnh viện",
+        "Yếu tố kinh tế, yếu tố khí hậu lạnh và yếu tố tiêm chủng",
+        "Chỉ duy nhất yếu tố đột biến ngẫu nhiên của virus"
+      ],
+      "answer": 0,
+      "explanation": "Slide 19 trình bày 3 con đường hội tụ gây đại dịch: Microbial factors (áp lực chọn lọc, đồng nhiễm, tái tổ hợp gen), Environmental factors (đô thị hóa, mất môi trường sống, biến đổi khí hậu) và Host factors (ổ chứa động vật hoang dã, chăn nuôi đa dạng gen thấp, di chuyển quốc tế).",
+      "page": "Slide 19"
+    },
+    {
+      "id": "dc-038",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Trung bình",
+      "question": "Ví dụ nào sau đây minh họa đúng về 'tái phát bệnh do mầm bệnh ở thể ngủ' trong các biến chứng bệnh truyền nhiễm?",
+      "options": [
+        "Streptococcus pneumoniae ở thể ngủ trong phế nang",
+        "Vibrio cholerae trong túi mật và Plasmodium vivax trong gan",
+        "Treponema pallidum trong móng tay",
+        "Virus cúm A tồn tại vĩnh viễn trong xương khớp"
+      ],
+      "answer": 1,
+      "explanation": "Slide 35 nêu rõ ví dụ tái phát do mầm bệnh ở thể ngủ: Vibrio cholerae trong túi mật và Plasmodium vivax trong gan.",
+      "page": "Slide 35"
+    },
+    {
+      "id": "dc-039",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Sau một bữa tiệc cưới lúc 12 giờ trưa, đến 15 giờ chiều cùng ngày (sau 3 giờ), 18 khách mời đột ngột nôn ói dữ dội, đau bụng và tiêu chảy. Dựa vào thời gian ủ bệnh trong bài giảng, tác nhân nào có khả năng cao nhất và vì sao triệu chứng khởi phát nhanh như vậy?",
+      "options": [
+        "Vibrio cholerae — vì vi khuẩn nhân lên rất nhanh trong đại tràng",
+        "Độc tố của Staphylococcus aureus — vì ngoại độc tố đã được tạo sẵn trong thực phẩm trước khi ăn (ủ bệnh 1–6 giờ)",
+        "Salmonella typhi — vì xâm nhập trực tiếp qua niêm mạc dạ dày",
+        "Shigella dysenteriae — vì thời gian ủ bệnh thường dưới 2 giờ"
+      ],
+      "answer": 1,
+      "explanation": "Thời gian ủ bệnh 1–6 giờ gợi ý ngộ độc thực phẩm do độc tố S. aureus (còn C. perfringens là 8–16 giờ; Vibrio cholerae, E. coli, Salmonella là 16–72 giờ).",
+      "page": "Slide 21"
+    },
+    {
+      "id": "dc-040",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Một đầu bếp nhà hàng vừa khỏi bệnh thương hàn về mặt lâm sàng 2 tuần trước nhưng không làm xét nghiệm phân kiểm tra sạch khuẩn trước khi đi làm lại. Nguy cơ dịch tễ lớn nhất trong tình huống này là gì?",
+      "options": [
+        "Không có nguy cơ nào vì bệnh nhân đã hết sốt và hết triệu chứng",
+        "Người này có thể đang ở mức độ phục hồi còn mang và bài tiết Salmonella typhi qua phân (người lành mang trùng), làm lây lan dịch qua thực phẩm",
+        "Bệnh nhân chắc chắn sẽ lây qua đường hô hấp khi nói chuyện với khách",
+        "Vi khuẩn chỉ còn khu trú ở máu nên không thể lây qua thức ăn"
+      ],
+      "answer": 1,
+      "explanation": "Người khỏi thương hàn về lâm sàng vẫn có thể mang và thải Salmonella typhi qua phân (người lành mang vi khuẩn thương hàn), và đây là bệnh chỉ gây bệnh cho người lây qua đường tiêu hóa/thực phẩm.",
+      "page": "Slide 8, 15, 24"
+    },
+    {
+      "id": "dc-041",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Trong một vụ dịch cúm tại trường học, số ca mắc tăng vọt trong 2 tuần đầu rồi giảm dần và tự tắt sau 6 tuần dù không đóng cửa trường. Cơ chế dịch tễ nào giải thích diễn tiến giảm dần của vụ dịch theo bài giảng?",
+      "options": [
+        "Virus đột ngột mất khả năng lây qua giọt bắn sau 2 tuần",
+        "Số lượng cơ thể cảm thụ giảm dần theo mức độ hình thành miễn dịch trong cộng đồng",
+        "Nguồn lây chuyển hoàn toàn từ người sang động vật",
+        "Mọi học sinh đều chuyển sang giai đoạn ủ bệnh kéo dài 1 năm"
+      ],
+      "answer": 1,
+      "explanation": "Slide 15 giải thích: khi số lượng cơ thể cảm thụ quá lớn, dịch bộc phát nhanh, sau đó dịch sẽ giảm dần theo mức độ hình thành miễn dịch trong cộng đồng.",
+      "page": "Slide 15"
+    },
+    {
+      "id": "dc-042",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhi 4 tuổi sau khi bị sởi và phát ban gần hết (giai đoạn lui bệnh), 10 ngày sau đột ngột sốt trở lại, co giật, rối loạn tri giác và được chẩn đoán viêm não sau sởi. Theo phân loại biến chứng bệnh truyền nhiễm, cơ chế nào gây ra biến chứng này?",
+      "options": [
+        "Do tai biến trong quá trình điều trị kháng sinh",
+        "Do cơ chế dị ứng (miễn dịch) sau sốt phát ban do virus",
+        "Do tái phát mầm bệnh ở thể ngủ trong gan",
+        "Do triệu chứng cơ học của bệnh chính gây ra"
+      ],
+      "answer": 1,
+      "explanation": "Slide 35 xếp viêm não xảy ra sau sốt phát ban do virus (như sởi, thủy đậu) vào nhóm biến chứng do cơ chế dị ứng.",
+      "page": "Slide 35"
+    },
+    {
+      "id": "dc-043",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân bị uốn ván nặng được tiêm huyết thanh kháng độc tố uốn ván (SAT); 7 ngày sau xuất hiện sốt, nổi mề đay, đau khớp (bệnh huyết thanh); đồng thời trong cơn co giật mạnh trước đó bệnh nhân bị xẹp gãy đốt sống ngực. Hai biến chứng này lần lượt thuộc nhóm nguyên nhân nào?",
+      "options": [
+        "Bệnh huyết thanh: do tai biến trong quá trình điều trị; Gãy đốt sống: do triệu chứng của bệnh chính gây ra",
+        "Cả hai đều do mầm bệnh trực tiếp phá hủy mô",
+        "Bệnh huyết thanh: do bội nhiễm; Gãy đốt sống: do cơ chế dị ứng",
+        "Cả hai đều do tái phát bệnh từ thể ngủ"
+      ],
+      "answer": 0,
+      "explanation": "Slide 35 chỉ rõ: cơn co giật mạnh của uốn ván gây gãy đốt sống là biến chứng do triệu chứng của bệnh chính; còn bệnh huyết thanh sau tiêm SAT là biến chứng do tai biến trong quá trình điều trị.",
+      "page": "Slide 35"
+    },
+    {
+      "id": "dc-044",
+      "topic": "Đặc điểm & Chu kỳ bệnh",
+      "difficulty": "Khó",
+      "question": "Một nhóm công nhân ăn trưa cùng nhau (thịt hầm để nguội ở nhiệt độ phòng nhiều giờ). Khoảng 12 giờ sau, nhiều người đau quặn bụng và tiêu chảy lỏng, ít sốt. Dựa vào thời gian ủ bệnh, tác nhân nào phù hợp nhất?",
+      "options": [
+        "Độc tố S. aureus (1–6 giờ)",
+        "Clostridium perfringens (8–16 giờ)",
+        "Salmonella typhi (16–72 giờ)",
+        "Treponema pallidum (3 tuần)"
+      ],
+      "answer": 1,
+      "explanation": "Thời gian ủ bệnh 12 giờ nằm trong khung 8–16 giờ, đặc trưng cho ngộ độc thực phẩm do Clostridium perfringens.",
+      "page": "Slide 21"
+    },
+    {
+      "id": "dc-045",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Để chẩn đoán một bệnh truyền nhiễm, bác sĩ cần dựa vào 3 nhóm yếu tố cốt lõi nào?",
+      "options": [
+        "Dịch tễ, lâm sàng và xét nghiệm",
+        "Tuổi tác, nghề nghiệp và chiều cao",
+        "Chẩn đoán hình ảnh, sinh thiết và giải phẫu tử thi",
+        "Đáp ứng kháng sinh, giá thuốc và tiền sử gia đình"
+      ],
+      "answer": 0,
+      "explanation": "Slide 26 khẳng định chẩn đoán bệnh truyền nhiễm dựa vào 3 yếu tố: Dịch tễ, Lâm sàng và Xét nghiệm.",
+      "page": "Slide 26"
+    },
+    {
+      "id": "dc-046",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Trong chẩn đoán cận lâm sàng bệnh truyền nhiễm, nhóm xét nghiệm nào được xếp là 'xét nghiệm đặc hiệu'?",
+      "options": [
+        "Công thức máu toàn phần",
+        "Chức năng gan (AST, ALT) và chức năng thận (creatinin)",
+        "Các xét nghiệm vi sinh (nuôi cấy, PCR, kháng nguyên/kháng thể...)",
+        "Điện giải đồ máu"
+      ],
+      "answer": 2,
+      "explanation": "Xét nghiệm đặc hiệu là các xét nghiệm vi sinh; còn công thức máu, chức năng gan, thận là xét nghiệm không đặc hiệu giúp định hướng và đánh giá mức độ nặng.",
+      "page": "Slide 29"
+    },
+    {
+      "id": "dc-047",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Theo Luật số 03/2007/QH12, biện pháp phòng lây nhiễm bệnh truyền nhiễm tại cơ sở khám bệnh, chữa bệnh KHÔNG bao gồm nội dung nào sau đây?",
+      "options": [
+        "Cách ly người mắc bệnh truyền nhiễm",
+        "Diệt khuẩn, khử trùng môi trường và xử lý chất thải",
+        "Phòng hộ cá nhân, vệ sinh cá nhân",
+        "Cấm tất cả bệnh nhân mắc bệnh mạn tính đến khám ngoại trú"
+      ],
+      "answer": 3,
+      "explanation": "4 biện pháp theo Luật 03/2007 gồm: (1) Cách ly người mắc BTN, (2) Diệt khuẩn/khử trùng môi trường và xử lý chất thải, (3) Phòng hộ cá nhân/vệ sinh cá nhân, (4) Các biện pháp chuyên môn khác.",
+      "page": "Slide 30"
+    },
+    {
+      "id": "dc-048",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Trong mô hình 'Phô mai Thụy Sĩ' (The Swiss Cheese Model for Infectious Disease - Cleveland Clinic), các lớp bảo vệ được minh họa bao gồm:",
+      "options": [
+        "Tiêm chủng, rửa tay, an toàn thực phẩm, làm sạch và khử khuẩn",
+        "Chỉ cần tiêm chủng là đủ bảo vệ tuyệt đối 100%",
+        "Dùng kháng sinh dự phòng, uống vitamin C, ăn kiêng tinh bột",
+        "Đóng cửa biên giới, ngừng giao thông và xét nghiệm PCR mỗi ngày"
+      ],
+      "answer": 0,
+      "explanation": "Mô hình Swiss Cheese nhấn mạnh phối hợp nhiều lớp phòng vệ: Vaccinations, Hand Washing, Safe Food Handling, Cleaning and Disinfecting để giảm tối đa nguy cơ mầm bệnh xuyên qua lỗ hổng.",
+      "page": "Slide 33"
+    },
+    {
+      "id": "dc-049",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Theo Luật Phòng chống bệnh truyền nhiễm 2007, chế độ báo cáo giám sát bệnh truyền nhiễm gồm 3 loại nào?",
+      "options": [
+        "Báo cáo định kỳ, báo cáo nhanh và báo cáo đột xuất",
+        "Báo cáo miệng, báo cáo ẩn danh và báo cáo cuối năm",
+        "Báo cáo nội bộ, báo cáo bảo hiểm và báo cáo tài chính",
+        "Báo cáo sơ bộ, báo cáo trung gian và báo cáo tổng kết"
+      ],
+      "answer": 0,
+      "explanation": "Slide 38 quy định 3 chế độ báo cáo giám sát: báo cáo định kỳ, báo cáo nhanh và báo cáo đột xuất.",
+      "page": "Slide 38"
+    },
+    {
+      "id": "dc-050",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Trong trường hợp khẩn cấp đã báo cáo giám sát bệnh truyền nhiễm qua điện thoại, email hoặc trực tiếp, cơ sở y tế phải gửi báo cáo bằng văn bản trong thời hạn tối đa bao lâu?",
+      "options": [
+        "Trong vòng 6 giờ",
+        "Trong vòng 24 giờ",
+        "Trong vòng 72 giờ",
+        "Trong vòng 7 ngày"
+      ],
+      "answer": 1,
+      "explanation": "Theo Luật 03/2007/QH12, trong trường hợp khẩn cấp có thể báo qua fax, email, điện tín, điện thoại hoặc trực tiếp và trong thời hạn 24 giờ phải gửi báo cáo bằng văn bản.",
+      "page": "Slide 38"
+    },
+    {
+      "id": "dc-051",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Dễ",
+      "question": "Tiêu chuẩn ra viện của bệnh nhân mắc bệnh truyền nhiễm bao gồm đầy đủ 4 yếu tố nào?",
+      "options": [
+        "Khỏi lâm sàng (đủ liều đặc trị), khỏi cận lâm sàng, không còn mang/bài tiết vi sinh vật gây bệnh, hết thời gian cách ly/tái phát/biến chứng",
+        "Chỉ cần hết sốt trong 24 giờ và bệnh nhân tự thấy khỏe",
+        "Chỉ cần dùng hết đơn thuốc 5 ngày bất kể kết quả xét nghiệm",
+        "Chỉ cần kết quả công thức máu bình thường"
+      ],
+      "answer": 0,
+      "explanation": "Slide 36 nêu đủ 4 tiêu chuẩn ra viện: khỏi về lâm sàng + đủ liều thuốc đặc trị; khỏi về cận lâm sàng; không còn mang và bài tiết VSV gây bệnh; hết thời gian cách ly, tái phát hoặc biến chứng.",
+      "page": "Slide 36"
+    },
+    {
+      "id": "dc-052",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Khi khai thác yếu tố dịch tễ trong chẩn đoán bệnh truyền nhiễm, tiền sử bệnh lý nào được bài giảng nhấn mạnh là có khả năng tái phát cao?",
+      "options": [
+        "Sởi, quai bị, Rubella",
+        "Lao, sốt rét và lỵ amip",
+        "Thủy đậu và đậu mùa",
+        "Ho gà và bạch hầu"
+      ],
+      "answer": 1,
+      "explanation": "Slide 27 nhấn mạnh khai thác tiền sử các bệnh truyền nhiễm có khả năng tái phát cao như lao, sốt rét, amip, cũng như tiền sử bệnh tai mũi họng và dùng kháng sinh/ức chế miễn dịch.",
+      "page": "Slide 27"
+    },
+    {
+      "id": "dc-053",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Vì sao khi biện giải kết quả xét nghiệm vi sinh đặc hiệu, nhân viên y tế KHÔNG nên chỉ nhìn đơn thuần vào tờ kết quả xét nghiệm?",
+      "options": [
+        "Vì xét nghiệm vi sinh không bao giờ tìm ra vi khuẩn",
+        "Vì có thể có ngoại nhiễm trong quá trình lấy mẫu/vận chuyển/bảo quản, do đó cần đối chiếu với diễn tiến lâm sàng và kết quả điều trị",
+        "Vì xét nghiệm vi sinh chỉ có giá trị ở bệnh nhân ngoại trú",
+        "Vì mọi kết quả dương tính đều là dương tính giả"
+      ],
+      "answer": 1,
+      "explanation": "Slide 29 lưu ý cần kiểm soát kỹ thuật nuôi cấy, vận chuyển, bảo quản mẫu tránh ngoại nhiễm và biện giải kết quả dựa trên phân tích, đối chiếu với diễn tiến lâm sàng và đáp ứng điều trị.",
+      "page": "Slide 29"
+    },
+    {
+      "id": "dc-054",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Biện pháp phòng ngừa nào sau đây thuộc nhóm 'Dùng thuốc dự phòng sau phơi nhiễm' đối với bệnh chưa có vaccine chủng ngừa?",
+      "options": [
+        "Tiêm vaccine QDENGA phòng sốt xuất huyết",
+        "Dùng thuốc kháng retrovirus (ARV) sau khi tiếp xúc với máu và dịch tiết có chứa virus HIV",
+        "Tiêm vaccine cúm mùa hàng năm cho nhân viên y tế",
+        "Diệt lăng quăng và ngủ màn phòng muỗi đốt"
+      ],
+      "answer": 1,
+      "explanation": "Slide 32 nêu rõ ví dụ phòng ngừa bằng thuốc sau phơi nhiễm: dùng ARV sau tiếp xúc máu/dịch tiết chứa HIV (bệnh chưa có vaccine).",
+      "page": "Slide 32"
+    },
+    {
+      "id": "dc-055",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Nội dung giám sát bệnh truyền nhiễm theo Luật 03/2007/QH12 bao phủ 3 đối tượng giám sát chính nào?",
+      "options": [
+        "Trường hợp mắc/nghi ngờ/mang mầm bệnh; tác nhân gây bệnh; và trung gian truyền bệnh",
+        "Giá thuốc kháng sinh; số giường bệnh; và nhân lực bác sĩ",
+        "Nước thải sinh hoạt; thực phẩm nhập khẩu; và động vật nuôi cảnh",
+        "Chỉ giám sát duy nhất các ca tử vong tại bệnh viện tuyến trung ương"
+      ],
+      "answer": 0,
+      "explanation": "Slide 37 quy định 3 trụ cột giám sát: (1) trường hợp mắc, nghi ngờ, mang mầm bệnh; (2) tác nhân gây bệnh (chủng loại, đặc tính sinh học, phương thức lây); (3) trung gian truyền bệnh (số lượng, mật độ, thành phần, mức độ nhiễm).",
+      "page": "Slide 37"
+    },
+    {
+      "id": "dc-056",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Trong nguyên tắc chung điều trị bệnh truyền nhiễm, trường hợp khẩn cấp nào được phép cân nhắc dùng thuốc kháng vi sinh vật TRƯỚC khi phân lập được tác nhân gây bệnh?",
+      "options": [
+        "Cảm lạnh nhẹ, viêm họng virus, tiêu chảy nhẹ",
+        "Viêm màng não, sốt rét ác tính, nhiễm khuẩn huyết",
+        "Nhiễm giun kim và nấm móng tay",
+        "Mọi trường hợp sốt nhẹ dưới 38°C mới khởi phát 1 ngày"
+      ],
+      "answer": 1,
+      "explanation": "Slide 34 nêu rõ trong trường hợp khẩn cấp đe dọa tính mạng như viêm màng não, sốt rét ác tính, nhiễm khuẩn huyết, cần cân nhắc dùng thuốc kháng vi sinh vật kinh nghiệm trước khi có kết quả phân lập tác nhân.",
+      "page": "Slide 34"
+    },
+    {
+      "id": "dc-057",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Theo bài giảng, nhược điểm lớn nhất của việc chỉ dựa vào triệu chứng lâm sàng đơn thuần để chẩn đoán bệnh truyền nhiễm là gì?",
+      "options": [
+        "Triệu chứng lâm sàng thường trùng lắp với nhiều bệnh khác nên ít có giá trị giúp xác định hoặc loại trừ chẩn đoán trong nhiều trường hợp",
+        "Bệnh nhân truyền nhiễm không bao giờ có triệu chứng lâm sàng",
+        "Triệu chứng lâm sàng chỉ xuất hiện sau khi bệnh đã khỏi",
+        "Khám lâm sàng tốn kém hơn xét nghiệm PCR"
+      ],
+      "answer": 0,
+      "explanation": "Slide 28 lưu ý: trong nhiều trường hợp, triệu chứng lâm sàng của bệnh truyền nhiễm trùng lắp với các bệnh khác, ít có giá trị độc lập để khẳng định hay loại trừ bệnh.",
+      "page": "Slide 28"
+    },
+    {
+      "id": "dc-058",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Trung bình",
+      "question": "Khi xác định có dịch bệnh truyền nhiễm xảy ra, cơ quan nhà nước có thẩm quyền về y tế sau khi nhận báo cáo giám sát phải thực hiện hành động nào ngay lập tức?",
+      "options": [
+        "Giữ bí mật thông tin trong vòng 30 ngày để tránh hoang mang",
+        "Báo cáo ngay với cơ quan nhà nước có thẩm quyền về y tế cấp trên và người có thẩm quyền công bố dịch",
+        "Chờ đến kỳ báo cáo định kỳ cuối quý mới tổng hợp gửi lên",
+        "Chỉ thông báo nội bộ cho các phòng khám tư nhân"
+      ],
+      "answer": 1,
+      "explanation": "Theo Luật 03/2007/QH12 (Slide 39), khi xác định có dịch, cơ quan y tế có thẩm quyền phải báo cáo ngay với cơ quan y tế cấp trên và người có thẩm quyền công bố dịch.",
+      "page": "Slide 39"
+    },
+    {
+      "id": "dc-059",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân vào viện vì sốt cao, đau đầu dữ dội, cứng gáy, lơ mơ, nghi ngờ viêm màng não vi khuẩn cấp. Bác sĩ đã lấy mẫu dịch não tủy và cấy máu nhưng kết quả vi sinh phải chờ 48 giờ. Hướng xử trí đúng theo nguyên tắc điều trị bệnh truyền nhiễm là gì?",
+      "options": [
+        "Chờ đủ 48 giờ có kết quả nuôi cấy và kháng sinh đồ mới bắt đầu dùng kháng sinh để tránh kháng thuốc",
+        "Khởi trị kháng sinh đặc hiệu theo kinh nghiệm ngay lập tức sau khi lấy mẫu bệnh phẩm, đồng thời lưu ý nguyên tắc sử dụng và độc tính của thuốc",
+        "Chỉ hạ sốt bằng paracetamol và truyền dịch trong 48 giờ đầu",
+        "Dùng thuốc kháng virus đường uống trước trong khi chờ kết quả"
+      ],
+      "answer": 1,
+      "explanation": "Viêm màng não (cùng sốt rét ác tính, nhiễm khuẩn huyết) là tình huống khẩn cấp cần dùng thuốc kháng vi sinh vật ngay trước khi phân lập được tác nhân để cứu sống bệnh nhân.",
+      "page": "Slide 34"
+    },
+    {
+      "id": "dc-060",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Một nhân viên y tế không may bị kim tiêm dính máu bệnh nhân HIV dương tính đâm xuyên da. Để phòng ngừa nhiễm HIV theo bài giảng, biện pháp ưu tiên hàng đầu là gì?",
+      "options": [
+        "Tiêm ngay vaccine phòng HIV liều tăng cường",
+        "Sử dụng thuốc kháng virus ARV dự phòng sau phơi nhiễm theo quy định",
+        "Chỉ cần rửa tay bằng xà phòng và theo dõi 6 tháng không cần dùng thuốc",
+        "Uống kháng sinh phổ rộng trong 5 ngày"
+      ],
+      "answer": 1,
+      "explanation": "HIV/AIDS hiện chưa có vaccine phòng ngừa; biện pháp dự phòng sau phơi nhiễm máu/dịch tiết là dùng thuốc ARV.",
+      "page": "Slide 32"
+    },
+    {
+      "id": "dc-061",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Tại một bệnh viện huyện, lúc 22 giờ đêm phát hiện 2 ca nghi ngờ bệnh tả (Nhóm A) có tiêu chảy ồ ạt, mất nước nặng. Trưởng trực gọi điện báo ngay cho Trung tâm Kiểm soát bệnh tật (CDC) tỉnh. Thủ tục pháp lý nào bắt buộc phải hoàn tất tiếp theo?",
+      "options": [
+        "Không cần làm thêm thủ tục nào vì đã gọi điện báo trực tiếp",
+        "Gửi báo cáo bằng văn bản chính thức trong thời hạn 24 giờ kể từ lúc báo cáo khẩn cấp",
+        "Chờ bệnh nhân ra viện rồi gửi báo cáo tổng kết trong vòng 1 tháng",
+        "Chỉ cần ghi chú vào sổ trực khoa cấp cứu"
+      ],
+      "answer": 1,
+      "explanation": "Trong trường hợp khẩn cấp, sau khi báo qua điện thoại/email/trực tiếp, cơ sở y tế bắt buộc phải gửi báo cáo bằng văn bản trong vòng 24 giờ.",
+      "page": "Slide 38"
+    },
+    {
+      "id": "dc-062",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân mắc bệnh tả đã hết tiêu chảy, ăn uống tốt, điện giải bình thường sau 4 ngày điều trị và xin ra viện. Tuy nhiên, mẫu cấy phân kiểm tra vẫn còn dương tính với Vibrio cholerae. Quyết định đúng nhất theo tiêu chuẩn ra viện là gì?",
+      "options": [
+        "Cho ra viện ngay vì đã hết triệu chứng lâm sàng",
+        "Chưa đủ tiêu chuẩn ra viện vì bệnh nhân vẫn còn mang và bài tiết vi sinh vật gây bệnh ra môi trường",
+        "Cho ra viện và kê thêm thuốc cầm tiêu chảy uống tại nhà",
+        "Chuyển bệnh nhân sang khoa nội tổng quát nằm ghép phòng"
+      ],
+      "answer": 1,
+      "explanation": "Một trong 4 tiêu chuẩn bắt buộc để ra viện đối với bệnh truyền nhiễm là bệnh nhân không còn mang và bài tiết vi sinh vật gây bệnh.",
+      "page": "Slide 36"
+    },
+    {
+      "id": "dc-063",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 55 tuổi nhập viện vì sốt kéo dài 10 ngày không rõ nguyên nhân, đang dùng corticoid kéo dài điều trị viêm khớp dạng thấp và có tiền sử du lịch vùng rừng núi Tây Nguyên 3 tuần trước. Khi tiếp cận chẩn đoán bệnh truyền nhiễm, việc khai thác hai chi tiết 'vùng rừng núi' và 'dùng corticoid kéo dài' thuộc yếu tố nào?",
+      "options": [
+        "Xét nghiệm cận lâm sàng không đặc hiệu",
+        "Yếu tố dịch tễ (nơi lui tới có khả năng nhiễm bệnh và tiền sử dùng thuốc ức chế miễn dịch)",
+        "Tiêu chuẩn ra viện của bệnh truyền nhiễm",
+        "Giám sát trung gian truyền bệnh"
+      ],
+      "answer": 1,
+      "explanation": "Nơi cư trú/lui tới trong thời gian có khả năng nhiễm bệnh và tiền sử sử dụng thuốc (đặc biệt kháng sinh, thuốc ức chế miễn dịch) đều là các thành phần quan trọng của yếu tố dịch tễ.",
+      "page": "Slide 27"
+    },
+    {
+      "id": "dc-064",
+      "topic": "Chẩn đoán, Phòng ngừa & Giám sát",
+      "difficulty": "Khó",
+      "question": "Một địa phương ghi nhận dịch sốt xuất huyết tăng mạnh. Theo nguyên tắc phòng ngừa chung dựa trên đường lây và nội dung giám sát bệnh truyền nhiễm, biện pháp nào sau đây vừa cắt đứt đường lây vừa thực hiện đúng giám sát trung gian truyền bệnh?",
+      "options": [
+        "Đeo khẩu trang N95 cho toàn dân và giám sát nồng độ bụi mịn",
+        "Diệt lăng quăng, loại bỏ hốc nước đọng, phòng muỗi đốt kết hợp giám sát số lượng, mật độ, thành phần và mức độ nhiễm virus ở muỗi Aedes",
+        "Khử khuẩn nguồn nước uống bằng clo và giám sát ruồi nhặng",
+        "Cách ly tuyệt đối người bệnh trong phòng áp lực âm và cấm ăn đồ sống"
+      ],
+      "answer": 1,
+      "explanation": "SXH Dengue lây qua muỗi vằn Aedes aegypti; phòng ngừa chung tập trung diệt lăng quăng/muỗi và tránh muỗi đốt, đồng thời giám sát trung gian truyền bệnh theo dõi số lượng, mật độ, thành phần và mức độ nhiễm tác nhân của muỗi.",
+      "page": "Slide 31, 37, 49"
+    },
+    {
+      "id": "dc-065",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Tác nhân gây bệnh cúm mùa là virus thuộc họ nào và mang hai kháng nguyên vỏ ngoài chính nào?",
+      "options": [
+        "Họ Flaviviridae; kháng nguyên E và NS1",
+        "Họ Orthomyxoviridae (Myxovirus influenzae); kháng nguyên hemagglutinin (HA) và neuraminidase (NA)",
+        "Họ Picornaviridae; kháng nguyên VP1 và VP2",
+        "Họ Coronaviridae; kháng nguyên Spike (S) và Envelope (E)"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh cúm mùa do virus Myxovirus influenzae thuộc họ Orthomyxoviridae với 2 kháng nguyên vỏ ngoài là neuraminidase (NA: N1–N9) và hemagglutinin (HA: H1–H15).",
+      "page": "Slide 42"
+    },
+    {
+      "id": "dc-066",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Liều điều trị chuẩn của oseltamivir ở người lớn và trẻ em > 13 tuổi mắc bệnh cúm mùa là bao nhiêu?",
+      "options": [
+        "75 mg × 1 lần/ngày × 3 ngày",
+        "75 mg × 2 lần/ngày × 5 ngày",
+        "150 mg × 2 lần/ngày × 10 ngày",
+        "500 mg × 2 lần/ngày × 7 ngày"
+      ],
+      "answer": 1,
+      "explanation": "Slide 44 nêu liều oseltamivir điều trị cúm mùa trên người lớn và trẻ em > 13 tuổi là 75 mg × 2 lần/ngày × 5 ngày.",
+      "page": "Slide 44"
+    },
+    {
+      "id": "dc-067",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị dự phòng cúm bằng oseltamivir cho người thuộc nhóm nguy cơ cao có tiếp xúc với bệnh nhân cúm xác định là bao lâu?",
+      "options": [
+        "3 ngày",
+        "5 ngày",
+        "10 ngày",
+        "28 ngày"
+      ],
+      "answer": 2,
+      "explanation": "Slide 45 quy định thời gian điều trị dự phòng cúm bằng oseltamivir cho nhóm nguy cơ cao sau tiếp xúc là 10 ngày.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "dc-068",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Thời gian ủ bệnh trung bình của bệnh sốt xuất huyết Dengue là bao nhiêu?",
+      "options": [
+        "1–2 ngày",
+        "5–7 ngày (dao động 3–10 ngày)",
+        "3 tuần (10 ngày – 10 tuần)",
+        "2–6 tháng"
+      ],
+      "answer": 1,
+      "explanation": "Sốt xuất huyết Dengue có thời gian ủ bệnh 5–7 ngày (dao động 3–10 ngày) và diễn tiến qua 3 giai đoạn: sốt, nguy hiểm (ngày 3–7), hồi phục (ngày 7–10).",
+      "page": "Slide 47"
+    },
+    {
+      "id": "dc-069",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Thuốc hạ sốt nào được lựa chọn trong điều trị triệu chứng sốt xuất huyết Dengue và nhóm thuốc nào KHÔNG được dùng?",
+      "options": [
+        "Dùng paracetamol; không dùng aspirin và NSAIDs",
+        "Dùng ibuprofen; không dùng paracetamol",
+        "Dùng aspirin liều cao; không dùng paracetamol",
+        "Dùng corticoid đường uống để hạ sốt nhanh"
+      ],
+      "answer": 0,
+      "explanation": "Theo QĐ 2760/QĐ-BYT (Slide 49), hạ sốt trong SXH Dengue dùng paracetamol; chống chỉ định aspirin và NSAIDs do tăng nguy cơ xuất huyết tiêu hóa và rối loạn chức năng tiểu cầu.",
+      "page": "Slide 49"
+    },
+    {
+      "id": "dc-070",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng lâm sàng đầu tiên và đặc trưng nhất của bệnh uốn ván là gì?",
+      "options": [
+        "Tiêu chảy phân nhầy máu",
+        "Cứng hàm (khít hàm)",
+        "Phát ban dạng phỏng nước lòng bàn tay",
+        "Vàng da, vàng mắt"
+      ],
+      "answer": 1,
+      "explanation": "Cứng hàm là biểu hiện đầu tiên của uốn ván, sau đó lan ra co cứng cơ mặt ('vẻ mặt uốn ván'), cơ lưng, ngực, liên sườn, chi, thanh quản và hầu họng.",
+      "page": "Slide 51–52"
+    },
+    {
+      "id": "dc-071",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Trong 4 loài vi khuẩn Shigella gây bệnh lỵ trực khuẩn, loài nào hay gây dịch và gây tỷ lệ tử vong cao nhất?",
+      "options": [
+        "Shigella sonnei",
+        "Shigella dysenteriae",
+        "Shigella flexneri",
+        "Shigella boydii"
+      ],
+      "answer": 1,
+      "explanation": "Slide 55 nêu rõ trong 4 loài Shigella, Shigella dysenteriae là loài hay gây dịch và gây tử vong cao nhất.",
+      "page": "Slide 55"
+    },
+    {
+      "id": "dc-072",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Tác nhân gây bệnh giang mai và thời gian ủ bệnh trung bình của bệnh này là gì?",
+      "options": [
+        "Vi khuẩn Neisseria gonorrhoeae; ủ bệnh 2–5 ngày",
+        "Xoắn khuẩn Treponema pallidum; ủ bệnh khoảng 3 tuần (10 ngày – 10 tuần)",
+        "Vi khuẩn Chlamydia trachomatis; ủ bệnh 1–3 ngày",
+        "Virus Herpes simplex; ủ bệnh 6 tháng"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh giang mai do xoắn khuẩn Treponema pallidum gây ra, thời gian ủ bệnh khoảng 3 tuần (dao động 10 ngày – 10 tuần).",
+      "page": "Slide 58"
+    },
+    {
+      "id": "dc-073",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Phác đồ ưu tiên hàng đầu trong điều trị giang mai mắc phải giai đoạn sớm (≤ 2 năm) là gì?",
+      "options": [
+        "Benzathin penicillin 2,4 triệu đơn vị, tiêm bắp sâu, liều duy nhất",
+        "Benzathin penicillin 2,4 triệu đơn vị, tiêm bắp sâu, 1 lần/tuần × 3 tuần liên tiếp",
+        "Erythromycin 500 mg uống 4 lần/ngày × 30 ngày",
+        "Ciprofloxacin 500 mg uống 2 lần/ngày × 7 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Slide 59: Giang mai sớm ưu tiên Benzathin penicillin 2,4 triệu đơn vị tiêm bắp sâu liều duy nhất; còn giang mai muộn tiêm 1 lần/tuần trong 3 tuần liên tiếp.",
+      "page": "Slide 59"
+    },
+    {
+      "id": "dc-074",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Dễ",
+      "question": "Vaccine nào được bài giảng nhắc đến trong biện pháp phòng ngừa bệnh sốt xuất huyết Dengue?",
+      "options": [
+        "Vaccine BCG",
+        "Vaccine tứ giá QDENGA",
+        "Vaccine Influvac Tetra",
+        "Vaccine Vaxigrip Tetra"
+      ],
+      "answer": 1,
+      "explanation": "Slide 49 nêu biện pháp tiêm vaccine tứ giá QDENGA phòng SXH Dengue; Influvac Tetra và Vaxigrip Tetra là vaccine cúm mùa (Slide 45).",
+      "page": "Slide 45, 49"
+    },
+    {
+      "id": "dc-075",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Vì sao người đã từng tiêm vaccine cúm hoặc đã từng mắc cúm vẫn có thể bị mắc lại và cần tiêm vaccine cúm hàng năm?",
+      "options": [
+        "Vì vaccine cúm chỉ có tác dụng bảo vệ trong 2 tuần",
+        "Vì kháng nguyên bề mặt H và N của virus cúm A thường xuyên biến đổi theo thời gian",
+        "Vì virus cúm A nằm ở thể ngủ trong gan và tái phát mỗi năm",
+        "Vì hệ miễn dịch không thể tạo kháng thể chống lại họ Orthomyxoviridae"
+      ],
+      "answer": 1,
+      "explanation": "Slide 42 giải thích: kháng nguyên H (H1–H15) và N (N1–N9) của virus cúm A thường xuyên biến đổi nên vaccine phải cập nhật thường xuyên và người đã tiêm/mắc vẫn có thể nhiễm lại.",
+      "page": "Slide 42"
+    },
+    {
+      "id": "dc-076",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Tổ hợp kháng nguyên H và N nào của virus cúm thường gây bệnh cho người so với nhóm thường gây bệnh cho loài chim?",
+      "options": [
+        "Ở người: H5–H9 và N4–N9; ở chim: H1–H3 và N1–N3",
+        "Ở người: H1–H3 và N1–N3 (H1N1, H2N1, H3N1...); ở chim: H5–H9",
+        "Ở người chỉ có duy nhất H5N1; ở chim chỉ có H1N1",
+        "Cả người và chim đều chỉ nhiễm H10–H15"
+      ],
+      "answer": 1,
+      "explanation": "Slide 42 nêu tổ hợp H1–H3 và N1–N3 là các virus gây cúm cho người, còn từ H5–H9 thường gây bệnh cho loài chim.",
+      "page": "Slide 42"
+    },
+    {
+      "id": "dc-077",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Theo bài giảng, 4 nhóm đối tượng có nguy cơ lây nhiễm cúm cao nên được ưu tiên tiêm phòng vaccine cúm hàng năm bao gồm:",
+      "options": [
+        "Nhân viên y tế; trẻ 6 tháng–8 tuổi; người có bệnh mạn tính; người > 65 tuổi",
+        "Chỉ trẻ sơ sinh dưới 6 tháng tuổi và thanh niên 18–25 tuổi khỏe mạnh",
+        "Chỉ bệnh nhân đang mắc cúm cấp tính để điều trị",
+        "Chỉ nhân viên văn phòng và học sinh trung học"
+      ],
+      "answer": 0,
+      "explanation": "Slide 45 liệt kê 4 nhóm nguy cơ nên tiêm phòng cúm hàng năm: nhân viên y tế, trẻ từ 6 tháng đến 8 tuổi, người có bệnh mạn tính (phổi mạn, tim bẩm sinh, suy tim, ĐTĐ, suy giảm miễn dịch...) và người trên 65 tuổi.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "dc-078",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Trong giai đoạn hồi phục của sốt xuất huyết Dengue (ngày 7–10), biến chứng nguy hiểm nào liên quan đến quá trình điều trị cần đặc biệt lưu ý theo dõi?",
+      "options": [
+        "Cơn co giật kiểu uốn ván",
+        "Nhịp tim chậm và suy hô hấp do quá tải dịch truyền",
+        "Tăng đột ngột số lượng tiểu cầu gây huyết khối động mạch",
+        "Săng giang mai thứ phát"
+      ],
+      "answer": 1,
+      "explanation": "Slide 47 lưu ý ở giai đoạn hồi phục (ngày 7–10), bệnh nhân hết sốt, tiểu nhiều nhưng có thể gặp nhịp tim chậm và suy hô hấp do quá tải dịch truyền (do tái hấp thu dịch ngoại bào).",
+      "page": "Slide 47"
+    },
+    {
+      "id": "dc-079",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Khi nào bệnh nhân sốt xuất huyết Dengue có chỉ định truyền dịch tinh thể (Ringer lactate, Ringer acetate hoặc NaCl 0,9%) theo bài giảng?",
+      "options": [
+        "Ngay từ ngày đầu tiên sốt cho mọi bệnh nhân ngoại trú",
+        "Khi bệnh nhân nôn nhiều, không uống được và Hct cao hoặc có dấu mất nước",
+        "Chỉ khi tiểu cầu tăng > 400.000/mm³",
+        "Chỉ trong giai đoạn hồi phục ngày thứ 9"
+      ],
+      "answer": 1,
+      "explanation": "Slide 49: ưu tiên bù dịch sớm đường uống; truyền dịch (Ringer lactate, Ringer acetate hoặc NaCl 0,9%) khi nôn nhiều, không uống được và Hct cao hoặc có dấu mất nước.",
+      "page": "Slide 49"
+    },
+    {
+      "id": "dc-080",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Mối liên hệ giữa thời gian ủ bệnh và tiên lượng độ nặng của bệnh uốn ván là gì?",
+      "options": [
+        "Thời gian ủ bệnh càng dài bệnh càng nặng",
+        "Thời gian ủ bệnh càng ngắn bệnh càng nặng",
+        "Thời gian ủ bệnh không liên quan đến độ nặng của bệnh",
+        "Bệnh chỉ nặng khi thời gian ủ bệnh trên 2 tháng"
+      ],
+      "answer": 1,
+      "explanation": "Slide 51 nhấn mạnh: thời gian ủ bệnh uốn ván trung bình 8 ngày (2 ngày – 2 tháng), và thời gian ủ bệnh càng ngắn thì bệnh càng nặng.",
+      "page": "Slide 51"
+    },
+    {
+      "id": "dc-081",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Trong chẩn đoán bệnh uốn ván, giá trị của xét nghiệm cấy vi khuẩn tại vết thương như thế nào?",
+      "options": [
+        "Là tiêu chuẩn vàng bắt buộc; nếu cấy âm tính thì loại trừ hoàn toàn uốn ván",
+        "Kết quả thường chậm và cấy âm tính cũng KHÔNG loại trừ được chẩn đoán; chẩn đoán chủ yếu dựa vào lâm sàng",
+        "Cho kết quả chính xác trong vòng 15 phút",
+        "Chỉ cần làm xét nghiệm công thức máu là khẳng định được uốn ván"
+      ],
+      "answer": 1,
+      "explanation": "Slide 52 khẳng định uốn ván chẩn đoán chủ yếu dựa vào biểu hiện lâm sàng (khít hàm, co cứng cơ toàn thân, vẻ mặt uốn ván, cơn co giật) và tiền sử tiêm ngừa; cấy tại vết thương chậm và âm tính không loại trừ bệnh.",
+      "page": "Slide 52"
+    },
+    {
+      "id": "dc-082",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Hai kháng sinh ưu tiên hàng đầu để ngăn chặn Clostridium tetani tiếp tục sản xuất độc tố trong bệnh uốn ván là gì?",
+      "options": [
+        "Metronidazol hoặc Penicillin G",
+        "Ciprofloxacin hoặc Gentamicin",
+        "Vancomycin hoặc Meropenem",
+        "Azithromycin hoặc Doxycyclin"
+      ],
+      "answer": 0,
+      "explanation": "Slide 52: ngăn chặn sản xuất độc tố bằng xử lý vết thương và dùng kháng sinh metronidazol hoặc penicillin G (thay thế: erythromycin, penicillin V, clindamycin).",
+      "page": "Slide 52"
+    },
+    {
+      "id": "dc-083",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Hỗn hợp 'cocktailytique' được sử dụng để kiểm soát co giật và co cứng cơ trong bệnh uốn ván gồm 3 thành phần thuốc nào?",
+      "options": [
+        "Diazepam + Midazolam + Propofol",
+        "Chlorpromazine + Promethazine + Pethidin",
+        "Mg sulfate + Labetalol + Clonidine",
+        "Pancuronium + Vecuronium + Atropin"
+      ],
+      "answer": 1,
+      "explanation": "Slide 52 liệt kê các thuốc ức chế co giật trong uốn ván: diazepam, midazolam, hỗn hợp cocktailytique (chlorpromazine + promethazine + pethidin), thiopental, propofol và các thuốc ức chế thần kinh cơ.",
+      "page": "Slide 52"
+    },
+    {
+      "id": "dc-084",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị bệnh lỵ trực khuẩn (Shigella), 3 nhóm/thuốc kháng sinh được bài giảng khuyến cáo sử dụng là gì?",
+      "options": [
+        "Quinolone, ampicillin hoặc cotrimoxazol",
+        "Penicillin G, metronidazol hoặc clindamycin",
+        "Vancomycin, linezolid hoặc colistin",
+        "Oseltamivir, zanamivir hoặc acyclovir"
+      ],
+      "answer": 0,
+      "explanation": "Slide 56 khuyến cáo dùng kháng sinh sớm và thích hợp trong lỵ trực khuẩn gồm nhóm quinolone, ampicillin hoặc cotrimoxazol, kết hợp bù nước điện giải và điều trị triệu chứng.",
+      "page": "Slide 56"
+    },
+    {
+      "id": "dc-085",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ ưu tiên trong điều trị giang mai muộn (> 2 năm) yêu cầu tiêm Benzathin penicillin 2,4 triệu đơn vị như thế nào?",
+      "options": [
+        "Tiêm bắp sâu 1 liều duy nhất",
+        "Tiêm bắp sâu 1 lần/tuần trong 3 tuần liên tiếp, thời gian giữa 2 lần tiêm không quá 14 ngày",
+        "Tiêm tĩnh mạch 1 lần/ngày trong 10 ngày liên tục",
+        "Tiêm bắp sâu 1 lần/tháng trong 6 tháng"
+      ],
+      "answer": 1,
+      "explanation": "Slide 59 quy định phác đồ ưu tiên giang mai muộn: Benzathin penicillin 2,4 triệu ĐV tiêm bắp sâu 1 lần/tuần × 3 tuần liên tiếp, khoảng cách giữa 2 lần tiêm không quá 14 ngày.",
+      "page": "Slide 59"
+    },
+    {
+      "id": "dc-086",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Theo bảng điều trị giang mai mắc phải, khi bệnh nhân giang mai MUỘN bị dị ứng penicillin (không dùng được benzathin và procain penicillin), phác đồ thay thế được khuyến cáo là gì?",
+      "options": [
+        "Azithromycin 2 g uống liều duy nhất",
+        "Erythromycin 500 mg uống 4 lần/ngày trong 30 ngày",
+        "Erythromycin 500 mg uống 4 lần/ngày trong 14 ngày",
+        "Ceftriaxone 1 g tiêm bắp 1 liều duy nhất"
+      ],
+      "answer": 1,
+      "explanation": "Slide 59: ở giang mai muộn nếu không có procain penicillin hoặc dị ứng penicillin, dùng Erythromycin 500 mg uống 4 lần/ngày trong 30 ngày (còn 14 ngày là cho giang mai sớm).",
+      "page": "Slide 59"
+    },
+    {
+      "id": "dc-087",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Trung bình",
+      "question": "Biện pháp sàng lọc quan trọng nhất được bài giảng khuyến cáo để ngăn ngừa giang mai bẩm sinh (lây truyền từ mẹ sang con) là gì?",
+      "options": [
+        "Chỉ xét nghiệm giang mai khi trẻ sinh ra có phát ban",
+        "Xét nghiệm giang mai bằng test nhanh cho tất cả phụ nữ mang thai vào lần khám thai đầu tiên để phát hiện và điều trị sớm",
+        "Tiêm vaccine phòng giang mai cho phụ nữ trước khi mang thai",
+        "Mổ lấy thai chủ động cho tất cả phụ nữ mang thai"
+      ],
+      "answer": 1,
+      "explanation": "Slide 60 nhấn mạnh: xét nghiệm giang mai cho tất cả phụ nữ mang thai vào lần khám thai đầu tiên sử dụng test nhanh để phát hiện, điều trị sớm và ngăn ngừa lây truyền mẹ–con.",
+      "page": "Slide 60"
+    },
+    {
+      "id": "dc-088",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một cụ ông 72 tuổi mắc COPD và đái tháo đường sống cùng cháu trai vừa được chẩn đoán xác định cúm A (RT-PCR dương tính) cách đây 1 ngày. Hiện cụ ông chưa có triệu chứng sốt hay ho. Hướng xử trí dự phòng bằng thuốc phù hợp nhất cho cụ ông theo bài giảng là gì?",
+      "options": [
+        "Chờ khi cụ ông sốt cao mới cho uống oseltamivir 5 ngày",
+        "Chỉ định điều trị dự phòng bằng oseltamivir trong thời gian 10 ngày vì thuộc nhóm nguy cơ cao mắc cúm biến chứng có tiếp xúc ca xác định",
+        "Cho uống kháng sinh azithromycin 5 ngày để phòng bội nhiễm cúm",
+        "Tiêm vaccine cúm là đủ bảo vệ ngay lập tức trong vòng 24 giờ"
+      ],
+      "answer": 1,
+      "explanation": "Người > 65 tuổi có bệnh mạn tính (COPD, ĐTĐ) thuộc nhóm nguy cơ cao mắc cúm biến chứng; khi tiếp xúc ca cúm xác định cần dự phòng bằng oseltamivir trong 10 ngày.",
+      "page": "Slide 45"
+    },
+    {
+      "id": "dc-089",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 28 tuổi bị sốt xuất huyết Dengue ngày thứ 5, đột ngột hết sốt nhưng mệt lả, đau bụng nhiều vùng hạ sườn phải, nôn ói, mạch nhanh nhẹ khó bắt, huyết áp 90/75 mmHg (kẹt), Hct tăng cao 52%, tiểu cầu 42.000/mm³. Theo bài giảng (QĐ 2760/QĐ-BYT), bệnh nhân đang ở giai đoạn nào và hướng xử trí chống sốc ưu tiên là gì?",
+      "options": [
+        "Giai đoạn hồi phục — ngừng toàn bộ dịch truyền và cho uống nước lọc",
+        "Giai đoạn nguy hiểm có sốc SXH — áp dụng phác đồ chống sốc (lưu ý dung dịch cao phân tử trong chống sốc theo slide) và theo dõi chặt toan máu, xuất huyết, đường huyết, calci huyết",
+        "Giai đoạn sốt — cho uống ibuprofen giảm đau bụng và hạ sốt",
+        "Giai đoạn ủ bệnh — chỉ theo dõi ngoại trú mỗi 24 giờ"
+      ],
+      "answer": 1,
+      "explanation": "Ngày 3–7 là giai đoạn nguy hiểm; bệnh nhân có mạch nhanh nhẹ, HA kẹt (hiệu áp 15 mmHg), Hct tăng là biểu hiện sốc SXH, cần áp dụng ngay phác đồ chống sốc và điều chỉnh toan hóa máu, xuất huyết, hạ đường huyết, hạ calci huyết nếu có.",
+      "page": "Slide 47–49"
+    },
+    {
+      "id": "dc-090",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một nông dân 50 tuổi dẫm phải đinh rỉ dính phân trâu ở ruộng cách đây 4 ngày, chưa từng tiêm vaccine uốn ván. Nay vào viện vì khít hàm, co cứng cơ cổ–lưng, xuất hiện cơn co giật khi có tiếng động, vã mồ hôi, sốt 39,5°C, huyết áp dao động 170/100 lúc tụt 90/60 mmHg. Nhóm thuốc nào sau đây cần phối hợp để giải quyết ĐỦ 4 mục tiêu: (1) diệt VK, (2) trung hòa độc tố, (3) chống co giật, (4) chỉnh rối loạn TK thực vật?",
+      "options": [
+        "Metronidazol + HTIG (hoặc SAT) + Diazepam/Midazolam + Mg sulfate/Labetalol",
+        "Ciprofloxacin + Vaccine uốn ván đơn độc + Paracetamol + Atropin đơn độc",
+        "Oseltamivir + SAT + Aspirin + Furosemid",
+        "Benzathin penicillin + Erythromycin + Hyoscin + Metoclopramide"
+      ],
+      "answer": 0,
+      "explanation": "Điều trị uốn ván nặng có RL TK thực vật cần phối hợp đủ: (1) KS diệt C. tetani (metronidazol/penicillin G), (2) trung hòa độc tố (HTIG/SAT), (3) kiểm soát co giật (diazepam/midazolam/cocktailytique/giãn cơ), (4) chỉnh RL TKTV (Mg sulfate, labetalol, morphin, clonidine...).",
+      "page": "Slide 51–53"
+    },
+    {
+      "id": "dc-091",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 32 tuổi đến khám vì xuất hiện một vết loét đơn độc (săng) không đau ở dương vật 2 tuần nay, test nhanh giang mai dương tính. Bệnh nhân có tiền sử sốc phản vệ nặng với penicillin. Phác đồ điều trị nào sau đây phù hợp theo bài giảng?",
+      "options": [
+        "Benzathin penicillin 2,4 triệu ĐV tiêm bắp sâu 1 liều duy nhất",
+        "Procain penicillin 1,2 triệu ĐV tiêm bắp 1 lần/ngày × 10 ngày",
+        "Azithromycin 2 g uống liều duy nhất, HOẶC Erythromycin 500 mg uống 4 lần/ngày × 14 ngày",
+        "Erythromycin 500 mg uống 4 lần/ngày × 30 ngày"
+      ],
+      "answer": 2,
+      "explanation": "Săng đơn độc là giang mai sớm (thời kỳ 1). Do dị ứng penicillin nặng (tránh benzathin và procain penicillin; thận trọng chéo với ceftriaxone nếu sốc phản vệ), lựa chọn theo bảng là Erythromycin 500 mg × 4 lần/ngày × 14 ngày hoặc Azithromycin 2 g uống liều duy nhất (hoặc Ceftriaxone 1 g IM × 10–14 ngày nếu không dị ứng chéo).",
+      "page": "Slide 58–59"
+    },
+    {
+      "id": "dc-092",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 48 tuổi tình cờ xét nghiệm huyết thanh giang mai dương tính, không có săng hay phát ban, khai nhận từng có vết loét sinh dục tự lành cách đây 5 năm nhưng chưa từng điều trị. Hiện tại bệnh nhân không dị ứng thuốc. Phác đồ ưu tiên đúng nhất là gì?",
+      "options": [
+        "Benzathin penicillin 2,4 triệu ĐV tiêm bắp sâu 1 liều duy nhất",
+        "Benzathin penicillin 2,4 triệu ĐV tiêm bắp sâu 1 lần/tuần × 3 tuần liên tiếp (khoảng cách giữa 2 lần ≤ 14 ngày)",
+        "Azithromycin 2 g uống liều duy nhất",
+        "Procain penicillin 1,2 triệu ĐV tiêm bắp 1 lần/ngày × 10 ngày"
+      ],
+      "answer": 1,
+      "explanation": "Thời gian mắc bệnh > 2 năm (5 năm) được xếp vào giang mai muộn. Phác đồ ưu tiên là Benzathin penicillin 2,4 triệu ĐV tiêm bắp sâu 1 lần/tuần × 3 tuần liên tiếp.",
+      "page": "Slide 58–59"
+    },
+    {
+      "id": "dc-093",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân giang mai muộn đang điều trị phác đồ Benzathin penicillin 2,4 triệu ĐV tiêm bắp 1 lần/tuần × 3 tuần. Sau mũi 1, bệnh nhân bận công tác nên 18 ngày sau mới quay lại tiêm mũi 2. Nhận định nào sau đây ĐÚNG theo hướng dẫn trong bài giảng?",
+      "options": [
+        "Khoảng cách 18 ngày vẫn đạt chuẩn, chỉ cần tiêm tiếp mũi 2 và mũi 3",
+        "Đã vượt quá giới hạn thời gian giữa 2 lần tiêm (không được quá 14 ngày), ảnh hưởng đến hiệu quả phác đồ chuẩn của giang mai muộn",
+        "Chuyển sang uống Azithromycin 2 g liều duy nhất là đủ cho giang mai muộn",
+        "Không cần tiêm thêm mũi nào nữa vì mũi 1 đã đủ diệt xoắn khuẩn"
+      ],
+      "answer": 1,
+      "explanation": "Slide 59 quy định rõ trong phác đồ ưu tiên giang mai muộn: tiêm 1 lần/tuần trong 3 tuần liên tiếp và thời gian giữa 2 lần tiêm không quá 14 ngày.",
+      "page": "Slide 59"
+    },
+    {
+      "id": "dc-094",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bé trai 3 tuổi vào viện vì sốt cao 39°C, đau bụng quặn từng cơn, mót rặn liên tục đến mức có dấu hiệu sa trực tràng, đi tiêu phân nhầy máu 12 lần/ngày, thể trạng suy sụp nhanh. Kết quả cấy phân phân lập được Shigella. Phác đồ xử trí toàn diện nào sau đây là phù hợp nhất?",
+      "options": [
+        "Bù nước điện giải sớm + kháng sinh phù hợp (quinolone/ampicillin/cotrimoxazol theo KSĐ) + hạ sốt paracetamol + chống co thắt/chống nôn nếu cần + cách ly và khử khuẩn chất thải",
+        "Chỉ cho uống thuốc cầm tiêu chảy và ăn kiêng hoàn toàn không dùng kháng sinh",
+        "Dùng metronidazol đường tĩnh mạch kết hợp tiêm huyết thanh SAT",
+        "Cho uống paracetamol và cho trẻ đi học lại bình thường vì bệnh không lây"
+      ],
+      "answer": 0,
+      "explanation": "Lỵ trực khuẩn (Shigella) cần dùng kháng sinh sớm và thích hợp (quinolone, ampicillin, cotrimoxazol), bù nước điện giải kịp thời tránh sốc, điều trị triệu chứng (paracetamol, atropin/hyoscin, metoclopramide), cách ly và khử khuẩn chất thải.",
+      "page": "Slide 55–56"
+    },
+    {
+      "id": "dc-095",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân bị uốn ván sau điều trị khỏi bệnh hoàn toàn (hết co cứng, ra viện). Về mặt dự phòng lâu dài, bệnh nhân có cần tiêm vaccine uốn ván sau khi đã mắc bệnh không và vì sao?",
+      "options": [
+        "Không cần tiêm nữa vì mắc uốn ván tự nhiên tạo miễn dịch bền vững suốt đời",
+        "Vẫn cần tiêm vaccine uốn ván theo đúng liệu trình sau khi bị uốn ván để tạo miễn dịch chủ động bảo vệ",
+        "Chỉ cần uống metronidazol mỗi 6 tháng 1 lần",
+        "Chỉ cần tiêm SAT định kỳ hàng năm"
+      ],
+      "answer": 1,
+      "explanation": "Slide 53 ghi rõ trong mục Phòng ngừa uốn ván: 'Tiêm vaccine uốn ván sau khi bị uốn ván theo đúng liệu trình' (vì lượng độc tố gây bệnh quá nhỏ không đủ tạo miễn dịch tự nhiên lâu dài).",
+      "page": "Slide 53"
+    },
+    {
+      "id": "dc-096",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 35 tuổi mang thai tuần thứ 10, sốt 38,8°C, đau nhức cơ toàn thân, ho khan, chảy nước mũi ngày thứ 2, xét nghiệm RT-PCR dịch tỵ hầu dương tính virus cúm A/H1N1, công thức máu bạch cầu 4.200/mm³. Phác đồ kháng virus và nguyên tắc xử trí nào là hợp lý?",
+      "options": [
+        "Khởi trị sớm oseltamivir 75 mg × 2 lần/ngày × 5 ngày, cách ly y tế, thông báo y tế dự phòng và ưu tiên điều trị tại chỗ nếu đủ điều kiện",
+        "Không dùng thuốc kháng virus vì bạch cầu chưa tăng",
+        "Dùng oseltamivir 75 mg × 1 lần/ngày × 10 ngày",
+        "Chuyển tuyến trung ương ngay lập tức dù cơ sở điều trị có đủ điều kiện và bệnh nhẹ"
+      ],
+      "answer": 0,
+      "explanation": "Cúm mùa có BC bình thường hoặc giảm; cần cách ly y tế, thông báo y tế dự phòng, ưu tiên điều trị tại chỗ nếu cơ sở cho phép, và dùng thuốc kháng virus càng sớm càng tốt (oseltamivir 75 mg × 2 lần/ngày × 5 ngày ở người lớn).",
+      "page": "Slide 43–44"
+    },
+    {
+      "id": "dc-097",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân sốt xuất huyết Dengue ngày thứ 8 đã hết sốt 48 giờ, thèm ăn, tiểu nhiều, nhưng đột ngột khó thở, nghe phổi có ran ẩm hai đáy, nhịp tim 52 lần/phút trong khi vẫn đang được truyền dịch duy trì tốc độ cao. Nguyên nhân phù hợp nhất theo bài giảng là gì?",
+      "options": [
+        "Bệnh nhân mới bước vào giai đoạn sốc thoát huyết tương",
+        "Bệnh nhân đang ở giai đoạn hồi phục (ngày 7–10), bị nhịp tim chậm và suy hô hấp do quá tải dịch truyền",
+        "Bệnh nhân bị bội nhiễm vi khuẩn lỵ trực khuẩn",
+        "Bệnh nhân bị ngộ độc paracetamol cấp tính"
+      ],
+      "answer": 1,
+      "explanation": "Slide 47 lưu ý rõ: giai đoạn hồi phục (ngày 7–10) bệnh nhân hết sốt, tiểu nhiều nhưng có thể xuất hiện nhịp tim chậm và suy hô hấp do quá tải dịch truyền.",
+      "page": "Slide 47"
+    },
+    {
+      "id": "dc-098",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 40 tuổi nhập viện vì sốt cao, nổi hạch, xuất hiện phát ban lan rộng toàn thân ở cả da và niêm mạc (lòng bàn tay, bàn chân), tiền sử có vết loét sinh dục tự khỏi cách đây 2 tháng. Chẩn đoán giai đoạn và phác đồ thay thế (khi hết benzathin penicillin nhưng còn procain penicillin, không dị ứng) là gì?",
+      "options": [
+        "Giang mai sớm (thời kỳ 2) — Procain penicillin 1,2 triệu ĐV tiêm bắp sâu 1 lần/ngày × 10 ngày",
+        "Giang mai muộn — Procain penicillin 1,2 triệu ĐV tiêm bắp sâu 1 lần/ngày × 20 ngày",
+        "Giang mai sớm (thời kỳ 1) — Erythromycin 500 mg uống 4 lần/ngày × 30 ngày",
+        "Giang mai bẩm sinh — Ceftriaxone 1 g tiêm bắp liều duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "Tổn thương da và niêm mạc lan rộng trong vòng ≤ 2 năm là giang mai sớm thời kỳ 2. Phác đồ thay thế ưu tiên khi không có benzathin penicillin là Procain penicillin 1,2 triệu ĐV IM 1 lần/ngày × 10 ngày.",
+      "page": "Slide 58–59"
+    },
+    {
+      "id": "dc-099",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân 60 tuổi bị uốn ván mức độ nặng đang nằm ICU, có tiền sử dị ứng nặng với penicillin (phản vệ) và không có sẵn metronidazol tiêm. Kháng sinh thay thế nào sau đây được liệt kê trong bài giảng để ngăn chặn vi khuẩn sản xuất độc tố?",
+      "options": [
+        "Erythromycin hoặc Clindamycin",
+        "Gentamicin hoặc Amikacin",
+        "Cotrimoxazol hoặc Ciprofloxacin",
+        "Cefazolin hoặc Ceftriaxone"
+      ],
+      "answer": 0,
+      "explanation": "Slide 52 liệt kê kháng sinh điều trị uốn ván: ưu tiên metronidazol hoặc penicillin G; thay thế là erythromycin, penicillin V (tránh nếu dị ứng penicillin) hoặc clindamycin.",
+      "page": "Slide 52"
+    },
+    {
+      "id": "dc-100",
+      "topic": "Điều trị & Các bệnh trọng tâm",
+      "difficulty": "Khó",
+      "question": "Tại một phòng khám, bệnh nhân nam 25 tuổi sốt cao 39,5°C ngày thứ 2, đau đầu, đau nhức 2 hốc mắt, đau cơ khớp, có vài chấm xuất huyết dưới da, chưa nôn ói, uống được nước. Bệnh nhân tự mua ibuprofen 400 mg định uống để giảm đau nhức mạnh hơn. Tư vấn đúng nhất của dược sĩ lâm sàng là gì?",
+      "options": [
+        "Đồng ý cho uống ibuprofen 400 mg mỗi 6 giờ vì giảm đau cơ khớp tốt hơn paracetamol",
+        "Khuyên ngưng ngay ibuprofen (tránh NSAIDs và aspirin do nguy cơ xuất huyết), dùng paracetamol hạ sốt, bù dịch sớm đường uống và hướng dẫn theo dõi sát các dấu hiệu cảnh báo từ ngày thứ 3",
+        "Khuyên uống aspirin 500 mg kết hợp truyền ngay dung dịch cao phân tử tại nhà",
+        "Khuyên uống kháng sinh ciprofloxacin 5 ngày để ngừa bội nhiễm"
+      ],
+      "answer": 1,
+      "explanation": "Bệnh nhân có biểu hiện điển hình SXH Dengue giai đoạn sốt, chưa có dấu hiệu cảnh báo nên điều trị ngoại trú: hạ sốt bằng paracetamol, tuyệt đối tránh aspirin/NSAIDs (ibuprofen), bù dịch đường uống và theo dõi dấu hiệu cảnh báo khi bước sang giai đoạn nguy hiểm (ngày 3–7).",
+      "page": "Slide 47, 49"
+    }
+  ]
+}

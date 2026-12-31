@@ -31,9 +31,12 @@
       "name": "SỬ DỤNG THUỐC TRONG ĐIỀU TRỊ BỆNH NHIỄM",
       "subcategories": [
         "Tất cả",
-        "Kháng sinh dự phòng",
-        "Nhiễm khuẩn bệnh viện",
-        "Nhiễm khuẩn cộng đồng"
+        "Đại cương BTN",
+        "COVID-19",
+        "Bệnh lây nhiễm trẻ em",
+        "Viêm gan C (HCV)",
+        "Bệnh Lao (TB)",
+        "HIV/AIDS"
       ]
     }
   ],
@@ -85,6 +88,102 @@
       "summary": "Nắm vững cơ chế chuyển hóa purin, điều trị cơn gout cấp (NSAID, colchicin, corticoid), chỉ định thuốc hạ urat (allopurinol, febuxostat), dự phòng viêm và sỏi thận urat.",
       "file": "data/bai-25-gout.json",
       "accent": "#8D3B24"
+    },
+    {
+      "id": "bn-01-dai-cuong",
+      "course": "benh-nhiem",
+      "code": "Bài 1",
+      "title": "Đại cương về bệnh truyền nhiễm",
+      "category": "Đại cương BTN",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": true,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "Luật 03/2007 · Luật 114/2025 · QĐ 5642/QĐ-BYT",
+      "summary": "Định nghĩa, phân loại nhóm A–B–C, chu kỳ diễn tiến bệnh truyền nhiễm, nguyên tắc chẩn đoán – phòng ngừa – giám sát và phác đồ 5 bệnh trọng tâm (Cúm, SXH, Uốn ván, Lỵ, Giang mai).",
+      "file": "data/bn-01-dai-cuong.json",
+      "accent": "#0F4C81"
+    },
+    {
+      "id": "bn-02-covid19",
+      "course": "benh-nhiem",
+      "code": "Bài 2",
+      "title": "Sử dụng thuốc trong điều trị COVID-19",
+      "category": "COVID-19",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "QĐ 2671/QĐ-BYT · WHO 2025 · FDA 2026",
+      "summary": "Phân loại 5 mức độ COVID-19, lựa chọn thuốc kháng virus (Remdesivir, Paxlovid, Molnupiravir), điều hòa miễn dịch (Corticoid, Tocilizumab, Baricitinib), chống đông và kháng sinh bội nhiễm.",
+      "file": "data/bn-02-covid19.json",
+      "accent": "#1E3A8A"
+    },
+    {
+      "id": "bn-03-tre-em",
+      "course": "benh-nhiem",
+      "code": "Bài 3",
+      "title": "Sử dụng thuốc trong điều trị bệnh lây nhiễm ở trẻ em",
+      "category": "Bệnh lây nhiễm trẻ em",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "QĐ 2760/QĐ-BYT · QĐ 2554/QĐ-BYT · TT 38/2017",
+      "summary": "Chẩn đoán, phân độ và phác đồ xử trí Sốt xuất huyết Dengue, Bệnh tay–chân–miệng, Viêm tiểu phế quản do RSV và lịch tiêm chủng mở rộng/dịch vụ ở trẻ em Việt Nam.",
+      "file": "data/bn-03-tre-em.json",
+      "accent": "#0F766E"
+    },
+    {
+      "id": "bn-04-hcv",
+      "course": "benh-nhiem",
+      "code": "Bài 4",
+      "title": "Sử dụng thuốc trong điều trị Viêm gan C (HCV)",
+      "category": "Viêm gan C (HCV)",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "AASLD/IDSA · Phân độ xơ hóa & Child-Pugh",
+      "summary": "Cấu trúc virus HCV, đánh giá xơ gan (FibroScan, FIB-4, Child-Pugh), mục tiêu SVR12, phác đồ DAA khởi trị/tái trị liệu, xử trí quên thuốc và tương tác thuốc DAA.",
+      "file": "data/bn-04-hcv.json",
+      "accent": "#9A3412"
+    },
+    {
+      "id": "bn-05-lao",
+      "course": "benh-nhiem",
+      "code": "Bài 5",
+      "title": "Sử dụng thuốc trong điều trị Lao (TB)",
+      "category": "Bệnh Lao (TB)",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "QĐ 162/QĐ-BYT 2024 · WHO 2025 · DiPiro 2026",
+      "summary": "Lao tiềm ẩn vs bệnh lao, test TST/IGRA/Xpert, phác đồ lao nhạy cảm (A1, A1a, A2, A2a, B1, B2, B2a), lao đa kháng (C1a, C2a, C3, BPaLM, D1, D2), đối tượng đặc biệt và xử trí ADR.",
+      "file": "data/bn-05-lao.json",
+      "accent": "#7C2D12"
+    },
+    {
+      "id": "bn-06-hiv",
+      "course": "benh-nhiem",
+      "code": "Bài 6",
+      "title": "Sử dụng thuốc trong điều trị HIV/AIDS",
+      "category": "HIV/AIDS",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "BỆNH NHIỄM · 100 CÂU",
+      "guideline": "BYT Việt Nam · Cập nhật ARV 02/2026",
+      "summary": "Các giai đoạn lâm sàng HIV/AIDS, cơ chế và độc tính các nhóm ARV, dự phòng PrEP/PEP, thời điểm khởi trị ARV khi đồng nhiễm lao/nấm, phác đồ bậc 1–2–3 và tối ưu hóa DTG.",
+      "file": "data/bn-06-hiv.json",
+      "accent": "#581C87"
     }
   ]
 }

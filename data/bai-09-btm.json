@@ -1,0 +1,1977 @@
+{
+  "id": "bai-09-btm",
+  "title": "Bài 9. Bệnh thận mạn",
+  "category": "Tiết niệu",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · QĐ 2388/QĐ-BYT 2024 · KDIGO 2024/2026",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Theo KDIGO 2024 và Bộ Y tế 2024, bệnh thận mạn (BTM) được định nghĩa khi bất thường cấu trúc hoặc chức năng thận tồn tại tối thiểu bao lâu?",
+      "options": [
+        "Ít nhất 3 tháng và ảnh hưởng đến sức khỏe người bệnh",
+        "Ít nhất 24 giờ",
+        "Ít nhất 7 ngày",
+        "Ít nhất 2 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Tiêu chuẩn thời gian ≥ 3 tháng giúp phân biệt BTM với tổn thương thận cấp (AKI).",
+      "page": "Tr. 280, 284–285",
+      "id": "btm-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Theo phân độ giai đoạn BTM của KDIGO, giai đoạn G3a và G3b tương ứng với khoảng độ lọc cầu thận (GFR) nào?",
+      "options": [
+        "G3a: 45–59 mL/phút/1,73 m²; G3b: 30–44 mL/phút/1,73 m²",
+        "G3a: 60–89; G3b: 45–59",
+        "G3a: 15–29; G3b: < 15",
+        "G3a: ≥ 90; G3b: 60–89"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.1: G1 ≥ 90; G2: 60–89; G3a: 45–59; G3b: 30–44; G4: 15–29; G5: < 15 mL/phút/1,73 m².",
+      "page": "Bảng 9.1, Tr. 284",
+      "id": "btm-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Theo phân độ albumin niệu (Bảng 9.2), mức A2 (tăng nhẹ – trung bình) và A3 (tăng nặng) tương ứng với giá trị UACR nào?",
+      "options": [
+        "A2: 30–300 mg/g (3–30 mg/mmol); A3: > 300 mg/g (> 30 mg/mmol)",
+        "A2: < 30 mg/g; A3: 30–300 mg/g",
+        "A2: 300–1.000 mg/g; A3: > 5.000 mg/g",
+        "A2: 1–10 mg/g; A3: 10–30 mg/g"
+      ],
+      "answer": 0,
+      "explanation": "A1: < 30 mg/g; A2: 30–300 mg/g; A3: > 300 mg/g.",
+      "page": "Bảng 9.2, Tr. 284",
+      "id": "btm-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Nguyên nhân thường gặp nhất dẫn đến bệnh thận mạn (BTM) hiện nay là gì?",
+      "options": [
+        "Đái tháo đường (và tăng huyết áp)",
+        "Sỏi mật",
+        "Viêm phế quản cấp",
+        "Suy giáp bẩm sinh"
+      ],
+      "answer": 0,
+      "explanation": "Đái tháo đường là nguyên nhân hàng đầu gây BTM, tiếp theo là tăng huyết áp và bệnh cầu thận.",
+      "page": "Tr. 282, 286",
+      "id": "btm-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Thuật ngữ 'bệnh thận giai đoạn cuối' (ESRD) hiện được thay thế bằng thuật ngữ chuẩn nào?",
+      "options": [
+        "Bệnh thận mạn giai đoạn 5 (G5 — GFR < 15 mL/phút/1,73 m²)",
+        "Tổn thương thận cấp giai đoạn 1",
+        "Hội chứng thận hư tiên phát",
+        "Viêm bể thận cấp"
+      ],
+      "answer": 0,
+      "explanation": "Thuật ngữ BTM giai đoạn 5 (G5) thay thế cho ESRD.",
+      "page": "Tr. 280, 284",
+      "id": "btm-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Các triệu chứng lâm sàng rõ rệt của BTM (mệt mỏi, buồn nôn, chán ăn, ngứa, khó thở, lú lẫn) thường chỉ xuất hiện khi bệnh đã tiến triển đến giai đoạn nào?",
+      "options": [
+        "Giai đoạn G4–G5 (khi mất chức năng thận đáng kể)",
+        "Ngay từ giai đoạn G1",
+        "Chỉ ở giai đoạn G2",
+        "Không bao giờ có triệu chứng ở G5"
+      ],
+      "answer": 0,
+      "explanation": "BTM diễn tiến âm thầm ở G1–G3; do đó cần tầm soát chủ động bằng eGFR và UACR ở nhóm nguy cơ.",
+      "page": "Tr. 283–284",
+      "id": "btm-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào được khuyến cáo dùng ban đầu để đánh giá albumin niệu do thuận tiện và độ đặc hiệu cao?",
+      "options": [
+        "Tỷ số albumin/creatinin nước tiểu (UACR) trên mẫu nước tiểu bất kỳ",
+        "Sinh thiết thận cho tất cả bệnh nhân",
+        "Chụp CT ổ bụng có cản quang",
+        "Định lượng amylase máu"
+      ],
+      "answer": 0,
+      "explanation": "UACR bất kỳ là xét nghiệm sàng lọc ban đầu được ưu tiên để đánh giá albumin niệu.",
+      "page": "Tr. 287",
+      "id": "btm-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế huyết động tại cầu thận nào thúc đẩy mất dần nephron chức năng trong BTM?",
+      "options": [
+        "Giảm tưới máu hoạt hóa RAA → Angiotensin II co tiểu động mạch đi nhiều hơn tiểu động mạch đến → tăng áp lực nội cầu thận kéo dài gây phì đại, tổn thương hàng rào lọc và xơ hóa",
+        "Angiotensin II giãn mạnh cả tiểu động mạch đến và đi làm áp lực cầu thận bằng 0",
+        "Tăng sản xuất prostacyclin làm giảm lọc cầu thận",
+        "Giảm tái hấp thu protein tại ống lượn gần"
+      ],
+      "answer": 0,
+      "explanation": "Co tiểu động mạch đi ưu thế làm tăng áp lực nội cầu thận; kéo dài gây vỡ hàng rào lọc, albumin niệu và xơ hóa thận qua TGF-β.",
+      "page": "Tr. 281–282",
+      "id": "btm-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Vì sao albumin niệu (protein niệu) không chỉ là dấu ấn chẩn đoán mà còn trực tiếp thúc đẩy tiến triển BTM?",
+      "options": [
+        "Sự tái hấp thu quá mức protein tại tế bào ống lượn gần và hoạt hóa bổ thể kích hoạt đáp ứng viêm và tiền xơ hóa ống thận – mô kẽ",
+        "Vì albumin làm tắc nghẽn niệu quản",
+        "Vì albumin biến thành sỏi calci",
+        "Vì albumin ức chế sản xuất hồng cầu tại tủy xương"
+      ],
+      "answer": 0,
+      "explanation": "Albumin niệu gây độc trực tiếp cho tế bào ống lượn gần, thúc đẩy viêm và xơ hóa ống kẽ thận.",
+      "page": "Tr. 282",
+      "id": "btm-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Bằng chứng hình ảnh học nào trên siêu âm giúp phân biệt bệnh thận mạn (BTM) với tổn thương thận cấp (AKI) ở người bệnh mới phát hiện tăng creatinin?",
+      "options": [
+        "Hai thận giảm kích thước và giảm bề dày vỏ thận",
+        "Hai thận phì đại to gấp 3 lần bình thường",
+        "Sỏi niệu quản mới rơi xuống bàng quang",
+        "Bàng quang căng đầy nước tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Giảm kích thước thận và mỏng vỏ thận phản ánh quá trình xơ hóa teo nephron mạn tính kéo dài.",
+      "page": "Tr. 286",
+      "id": "btm-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Biến thể gen nào liên quan đến nguy cơ tiến triển BTM nhanh hơn và tăng nguy cơ BTM giai đoạn 5, đặc biệt ở người gốc Phi?",
+      "options": [
+        "Biến thể gen APOL1",
+        "Gen HLA-B*57:01",
+        "Gen G6PD",
+        "Gen CYP2C19"
+      ],
+      "answer": 0,
+      "explanation": "Biến thể gen APOL1 làm tăng mạnh tốc độ tiến triển BTM ở người gốc Phi.",
+      "page": "Tr. 281",
+      "id": "btm-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo hướng dẫn KDIGO 2024 (Hình 9.2), xét nghiệm nào được khuyến cáo định lượng thêm (nếu có sẵn) để khẳng định chính xác mức lọc cầu thận ở người có kết quả nghi ngờ?",
+      "options": [
+        "eGFRcr-cys (ước tính GFR kết hợp cả creatinin và cystatin C)",
+        "Chỉ định lượng ure máu đơn độc",
+        "Chỉ đo tỷ trọng nước tiểu",
+        "Định lượng troponin I"
+      ],
+      "answer": 0,
+      "explanation": "eGFRcr-cys chính xác hơn eGFR dựa trên creatinin đơn độc (ít bị nhiễu bởi khối cơ hay chế độ ăn).",
+      "page": "Hình 9.2, Tr. 285",
+      "id": "btm-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo bảng phân tầng nguy cơ của KDIGO 2024 (Bảng 9.4), người bệnh có eGFR = 68 mL/phút/1,73 m² (G2) và UACR = 20 mg/g (A1), không có dấu hiệu tổn thương thận khác được xếp loại như thế nào?",
+      "options": [
+        "Nguy cơ thấp — không chẩn đoán BTM (chỉ sàng lọc định kỳ)",
+        "Nguy cơ rất cao — cần lọc máu ngay",
+        "BTM giai đoạn G4",
+        "Bắt buộc sinh thiết thận"
+      ],
+      "answer": 0,
+      "explanation": "G1–G2 chỉ được chẩn đoán BTM khi có kèm chỉ dấu tổn thương thận kéo dài ≥ 3 tháng.",
+      "page": "Bảng 9.3–9.4, Tr. 284–286",
+      "id": "btm-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Chỉ số UPCR (tỷ số protein/creatinin nước tiểu) ngưỡng nào tương đương với chỉ dấu tổn thương thận khi không xét nghiệm được albumin niệu (Bảng 9.3)?",
+      "options": [
+        "UPCR ≥ 150 mg/g (≥ 15 mg/mmol) hoặc UPE ≥ 150 mg/24 giờ",
+        "UPCR ≥ 5 mg/g",
+        "UPCR ≥ 1.000 mg/g",
+        "UPCR = 0 mg/g"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.3: UACR ≥ 30 mg/g hoặc UPCR ≥ 150 mg/g (khi không làm được albumin niệu).",
+      "page": "Bảng 9.3, Tr. 285",
+      "id": "btm-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Trong sinh lý bệnh BTM, sự giảm hoạt tính enzym nào tại thận dẫn đến thiếu hụt vitamin D hoạt tính (calcitriol) và góp phần gây hạ calci máu?",
+      "options": [
+        "Enzym 1-α-hydroxylase",
+        "Enzym HMG-CoA reductase",
+        "Enzym ACE",
+        "Enzym xanthin oxidase"
+      ],
+      "answer": 0,
+      "explanation": "Thận giảm hoạt tính 1-α-hydroxylase nên giảm chuyển 25(OH)D thành 1,25(OH)2D3 (calcitriol).",
+      "page": "Tr. 283",
+      "id": "btm-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Khó",
+      "question": "Một người bệnh có eGFR = 95 mL/phút/1,73 m² (G1), nhưng UACR = 450 mg/g (A3) kéo dài liên tục trên 3 tháng. Theo KDIGO 2024 (Bảng 9.4), người bệnh này có được chẩn đoán BTM không, thuộc nhóm nguy cơ nào và cần theo dõi bao nhiêu lần/năm?",
+      "options": [
+        "Có — chẩn đoán BTM giai đoạn G1A3, xếp nhóm NGUY CƠ CAO (màu cam), cần điều trị và theo dõi 2 lần/năm",
+        "Không chẩn đoán BTM vì eGFR ≥ 60 mL/phút",
+        "Nguy cơ thấp — chỉ theo dõi 5 năm/lần",
+        "Nguy cơ rất cao — cần chạy thận nhân tạo ngay"
+      ],
+      "answer": 0,
+      "explanation": "Dù eGFR ≥ 90 (G1), UACR > 300 mg/g (A3) kéo dài ≥ 3 tháng đủ tiêu chuẩn chẩn đoán BTM G1A3 với nguy cơ tiến triển CAO.",
+      "page": "Câu hỏi lượng giá 3 & Bảng 9.4, Tr. 286, 305",
+      "id": "btm-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 64 tuổi có tiền sử ĐTĐ và THA nhiều năm, xét nghiệm trong 6 tháng liên tiếp cho thấy eGFR = 36 mL/phút/1,73 m² và UACR = 380 mg/g. Theo Bảng 9.4 (KDIGO 2024), phân độ BTM, mức nguy cơ và số lần theo dõi tối thiểu mỗi năm là gì?",
+      "options": [
+        "BTM giai đoạn G3bA3 — nhóm NGUY CƠ RẤT CAO (màu đỏ đậm), cần điều trị và theo dõi tối thiểu 3 lần/năm",
+        "BTM giai đoạn G2A1 — nguy cơ thấp, theo dõi 1 lần/năm",
+        "Tổn thương thận cấp — không phải BTM",
+        "BTM giai đoạn G5 — cần ghép thận ngay"
+      ],
+      "answer": 0,
+      "explanation": "eGFR 30–44 là G3b; UACR > 300 mg/g là A3 → ô G3bA3 thuộc nhóm nguy cơ rất cao, theo dõi 3 lần/năm.",
+      "page": "Câu hỏi lượng giá 4 & Bảng 9.4, Tr. 286, 305",
+      "id": "btm-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 72 tuổi bị thoái hóa khớp tự dùng ibuprofen hàng ngày trong nhiều tháng, đến khám thấy creatinin tăng và eGFR giảm. Cơ chế huyết động nào giải thích tác động bất lợi của NSAID lên chức năng thận?",
+      "options": [
+        "NSAID ức chế tổng hợp prostaglandin gây co tiểu động mạch đến, làm giảm lưu lượng máu qua cầu thận và giảm tưới máu thận",
+        "NSAID làm giãn mạnh tiểu động mạch đến gây tăng lọc cầu thận",
+        "NSAID làm giãn tiểu động mạch đi quá mức",
+        "NSAID kích thích sản xuất erythropoietin"
+      ],
+      "answer": 0,
+      "explanation": "NSAID ức chế COX làm giảm prostaglandin giãn mạch tại tiểu động mạch đến, gây giảm tưới máu cầu thận và giảm GFR.",
+      "page": "Câu hỏi lượng giá 1, Tr. 281, 304",
+      "id": "btm-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Khó",
+      "question": "Bệnh lý nào sau đây là ví dụ điển hình của tổn thương thận chỉ có biểu hiện cấp tính (không tiến triển thành mạn tính) so với bệnh thận do đái tháo đường?",
+      "options": [
+        "Hoại tử ống thận cấp (ATN) là nguyên nhân phổ biến nhất của AKI và không có giai đoạn mạn tính; ngược lại bệnh thận do ĐTĐ là nguyên nhân phổ biến nhất của BTM và thường không có giai đoạn cấp tính",
+        "Viêm cầu thận mạn",
+        "Bệnh thận đa nang di truyền",
+        "Xơ vữa động mạch thận"
+      ],
+      "answer": 0,
+      "explanation": "Trang 286 nêu rõ ví dụ phân biệt này giữa AKI và BTM.",
+      "page": "Tr. 286",
+      "id": "btm-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Khó",
+      "question": "Ngoài UACR ≥ 30 mg/g, tiêu chuẩn nào sau đây (tồn tại ≥ 3 tháng) cũng đủ để chẩn đoán BTM theo Bộ Y tế 2024 ngay cả khi GFR ≥ 60 mL/phút/1,73 m²?",
+      "options": [
+        "Tiền sử ghép thận, thay đổi mô học trên sinh thiết thận, bất thường tế bào/cặn lắng nước tiểu, bất thường cấu trúc trên hình ảnh học hoặc rối loạn điện giải do ống thận",
+        "Chỉ cần đau lưng cơ năng 1 tuần",
+        "Chỉ cần huyết áp 130/80 mmHg 1 lần",
+        "Chỉ cần thiếu máu nhẹ do thiếu sắt ăn uống"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.3 liệt kê đầy đủ các chỉ dấu tổn thương thận tồn tại ≥ 3 tháng.",
+      "page": "Bảng 9.3, Tr. 285",
+      "id": "btm-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Theo VNHA 2022 và ESC 2024 (Hình 9.3), mục tiêu huyết áp ở người bệnh thận mạn là bao nhiêu (và KDIGO 2024 gợi ý HATT bao nhiêu nếu dung nạp)?",
+      "options": [
+        "120–129/70–79 mmHg (KDIGO 2024: HATT < 120 mmHg nếu dung nạp được)",
+        "140–150/90–95 mmHg",
+        "150–160/95–100 mmHg",
+        "< 90/50 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Hình 9.3: mục tiêu HA 120–129/70–79 mmHg (HATT < 120 mmHg nếu dung nạp theo KDIGO 2024).",
+      "page": "Hình 9.3, Tr. 288–289",
+      "id": "btm-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc hạ huyết áp nào được ưu tiên hàng đầu ở người bệnh BTM có albumin niệu (đặc biệt mức A2–A3) dù có hay không có đái tháo đường?",
+      "options": [
+        "ACEI hoặc ARB (dùng đến liều tối đa dung nạp được)",
+        "Chẹn beta đơn độc",
+        "Thuốc giãn mạch trực tiếp hydralazin",
+        "α1-blocker"
+      ],
+      "answer": 0,
+      "explanation": "ACEI hoặc ARB giãn tiểu động mạch đi, giảm áp lực nội cầu thận, giảm albumin niệu và làm chậm tiến triển BTM.",
+      "page": "Tr. 289–290",
+      "id": "btm-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Khuyến cáo về chế độ ăn protein cho người lớn mắc BTM giai đoạn G3–G5 chưa lọc máu theo Bộ Y tế 2024 và KDIGO 2024 là gì?",
+      "options": [
+        "Duy trì khoảng 0,8 g/kg/ngày và tránh khẩu phần protein cao > 1,3 g/kg/ngày",
+        "Ăn càng nhiều đạm càng tốt (> 2,5 g/kg/ngày)",
+        "Kiêng hoàn toàn chất đạm (0 g/kg/ngày)",
+        "Chỉ áp dụng cho người có eGFR > 90 mL/phút"
+      ],
+      "answer": 0,
+      "explanation": "Duy trì protein ~0,8 g/kg/ngày ở BTM G3–G5 chưa lọc máu và tránh > 1,3 g/kg/ngày.",
+      "page": "Tr. 287–288, 290",
+      "id": "btm-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu giảm muối ăn (natri) hàng ngày cho người bệnh BTM theo khuyến cáo là bao nhiêu?",
+      "options": [
+        "Natri < 2 g/ngày (tương đương < 5 g muối ăn/ngày)",
+        "Natri < 10 g/ngày",
+        "Muối ăn < 15 g/ngày",
+        "Không cần hạn chế muối"
+      ],
+      "answer": 0,
+      "explanation": "Giảm natri < 2 g/ngày (< 5 g muối/ngày) giúp kiểm soát huyết áp và giảm đạm niệu.",
+      "page": "Tr. 287",
+      "id": "btm-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Theo KDIGO 2024, thuốc ức chế SGLT2 được khuyến cáo khởi trị cho người bệnh BTM trưởng thành (có hoặc không có ĐTĐ) khi đạt ngưỡng eGFR tối thiểu nào?",
+      "options": [
+        "eGFR ≥ 20 mL/phút/1,73 m² kèm UACR ≥ 200 mg/g hoặc có suy tim bất kể mức albumin niệu (cân nhắc nếu eGFR 20–45 dù UACR < 200)",
+        "Chỉ dùng khi eGFR > 90 mL/phút",
+        "Chống chỉ định hoàn toàn khi eGFR < 60 mL/phút",
+        "Chỉ dùng cho bệnh nhân đái tháo đường type 1"
+      ],
+      "answer": 0,
+      "explanation": "KDIGO 2024 hạ ngưỡng khởi trị SGLT2i xuống eGFR ≥ 20 mL/phút/1,73 m².",
+      "page": "Tr. 291, 299",
+      "id": "btm-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc hạ lipid máu nền tảng để dự phòng biến cố tim mạch xơ vữa (BTMXV) ở người bệnh BTM chưa lọc máu là gì?",
+      "options": [
+        "Statin (đơn độc hoặc phối hợp ezetimib)",
+        "Fibrat đơn độc cho mọi bệnh nhân",
+        "Niacin liều cao",
+        "Cholestyramin"
+      ],
+      "answer": 0,
+      "explanation": "Statin hoặc statin/ezetimib là nền tảng giảm biến cố tim mạch ở người BTM chưa lọc máu.",
+      "page": "Tr. 291–292",
+      "id": "btm-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Sau khi khởi trị hoặc tăng liều ACEI/ARB ở người bệnh BTM, ngưỡng tăng creatinin huyết thanh trong vòng 4 tuần nào vẫn cho phép TIẾP TỤC duy trì thuốc?",
+      "options": [
+        "Creatinin tăng không quá 30% so với ban đầu (kèm theo dõi kali máu và huyết áp)",
+        "Creatinin tăng 80%",
+        "Creatinin tăng gấp 3 lần",
+        "Bất kỳ mức tăng creatinin nào đều phải ngừng thuốc ngay"
+      ],
+      "answer": 0,
+      "explanation": "Giảm nhẹ GFR/tăng creatinin ≤ 30% phản ánh giảm áp lực lọc cầu thận có lợi.",
+      "page": "Tr. 290",
+      "id": "btm-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Nếu người bệnh BTM dùng ACEI/ARB xuất hiện tăng kali máu nhẹ–trung bình nhưng vẫn còn hưởng lợi ích bảo vệ thận/tim, trình tự xử trí ưu tiên theo KDIGO 2024 là gì?",
+      "options": [
+        "Rà soát thuốc tăng kali khác, hạn chế kali khẩu phần, xử trí táo bón, cân nhắc lợi tiểu/natri bicarbonat hoặc thuốc gắn kali đường uống (patiromer, SZC) TRƯỚC khi giảm liều/ngừng ACEI/ARB",
+        "Ngừng vĩnh viễn ACEI/ARB ngay lập tức khi kali = 5,1 mmol/L",
+        "Tăng gấp đôi liều spironolacton",
+        "Uống thêm kali clorid"
+      ],
+      "answer": 0,
+      "explanation": "KDIGO ưu tiên các biện pháp kiểm soát kali để duy trì được ACEI/ARB tối đa dung nạp.",
+      "page": "Tr. 290",
+      "id": "btm-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Đối với thuốc ức chế SGLT2 đã được khởi trị ở người bệnh BTM, nếu sau đó eGFR của người bệnh giảm xuống dưới 20 mL/phút/1,73 m², xử trí đúng theo KDIGO 2024 là gì?",
+      "options": [
+        "Có thể tiếp tục duy trì thuốc ức chế SGLT2 cho đến khi không dung nạp hoặc bắt đầu điều trị thay thế thận (lọc máu/ghép thận)",
+        "Bắt buộc ngừng thuốc ngay lập tức khi eGFR = 19 mL/phút",
+        "Tăng gấp đôi liều dapagliflozin lên 20 mg/ngày",
+        "Chuyển sang dùng sulfonylurea"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi đã khởi trị, SGLT2i vẫn tiếp tục duy trì ngay cả khi eGFR giảm < 20 mL/phút/1,73 m².",
+      "page": "Tr. 291, 299",
+      "id": "btm-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Điều kiện chỉ định thuốc đối kháng thụ thể mineralocorticoid không steroid Finerenon ở người bệnh ĐTĐ type 2 kèm BTM theo KDIGO 2024 là gì?",
+      "options": [
+        "eGFR > 25 mL/phút/1,73 m², kali máu bình thường và albumin niệu > 30 mg/g dù đã dùng ACEI/ARB liều tối đa dung nạp",
+        "eGFR < 10 mL/phút và kali máu 6,0 mmol/L",
+        "Người bệnh không có đái tháo đường và UACR < 10 mg/g",
+        "Dùng thay thế cho statin để hạ LDL-C"
+      ],
+      "answer": 0,
+      "explanation": "Finerenon bổ sung trên nền ACEI/ARB (± SGLT2i) ở ĐTĐ type 2 có albumin niệu dai dẳng.",
+      "page": "Tr. 291, 300",
+      "id": "btm-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Khi dùng Finerenon ở người bệnh ĐTĐ type 2 kèm BTM, lịch theo dõi kali máu và ngưỡng tạm ngừng thuốc được quy định như thế nào?",
+      "options": [
+        "Kiểm tra kali máu sau 1 tháng, sau đó mỗi 4 tháng; tạm ngừng nếu kali máu > 5,5 mmol/L và cân nhắc dùng lại khi kali ≤ 5,0 mmol/L",
+        "Không cần kiểm tra kali máu",
+        "Chỉ ngừng khi kali máu > 7,5 mmol/L",
+        "Kiểm tra mỗi ngày suốt đời"
+      ],
+      "answer": 0,
+      "explanation": "Trang 300 nêu rõ lịch theo dõi K+ của finerenon.",
+      "page": "Tr. 300",
+      "id": "btm-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Về việc sử dụng thuốc chống kết tập tiểu cầu (như aspirin liều thấp) ở người bệnh BTM, khuyến cáo hiện hành là gì?",
+      "options": [
+        "Chủ yếu chỉ định trong dự phòng thứ phát ở người đã có BTMXV; KHÔNG dùng thường quy trong dự phòng tiên phát do lợi ích không rõ ràng trong khi nguy cơ chảy máu tăng cao",
+        "Bắt buộc dùng aspirin 100 mg/ngày cho tất cả bệnh nhân BTM từ giai đoạn G1",
+        "Dùng aspirin kết hợp clopidogrel cho mọi bệnh nhân G4–G5",
+        "Aspirin giúp tăng mức lọc cầu thận"
+      ],
+      "answer": 0,
+      "explanation": "Suy giảm chức năng thận tăng nguy cơ xuất huyết nên không dùng aspirin thường quy cho dự phòng tiên phát ở BTM.",
+      "page": "Tr. 292",
+      "id": "btm-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Theo ESC/EAS 2025 và VNHA 2024, người bệnh BTM mức độ trung bình (GFR 30–59 mL/phút) và mức độ nặng (GFR < 30 mL/phút) có mục tiêu LDL-C lần lượt là bao nhiêu?",
+      "options": [
+        "BTM trung bình (nguy cơ cao): LDL-C < 70 mg/dL và giảm ≥ 50%; BTM nặng (nguy cơ rất cao): LDL-C < 55 mg/dL và giảm ≥ 50%",
+        "Cả hai đều < 115 mg/dL",
+        "BTM nặng: < 100 mg/dL; BTM trung bình: < 130 mg/dL",
+        "Không cần kiểm soát LDL-C ở người BTM"
+      ],
+      "answer": 0,
+      "explanation": "Trang 291: BTM GFR 30–59 xếp nguy cơ cao (< 70 mg/dL), GFR < 30 xếp nguy cơ rất cao (< 55 mg/dL).",
+      "page": "Tr. 291",
+      "id": "btm-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Vì sao thuốc kích thích tạo hồng cầu (ESA) có thể làm nặng thêm tình trạng tăng huyết áp ở người bệnh BTM?",
+      "options": [
+        "ESA có thể gây tăng huyết áp (do tăng độ nhớt máu và co mạch), đặc biệt khi hemoglobin tăng quá nhanh hoặc huyết áp nền chưa kiểm soát tốt",
+        "ESA giữ muối nước mạnh như fludrocortison",
+        "ESA kích thích tiết renin gấp 10 lần",
+        "ESA gây cường giáp cấp"
+      ],
+      "answer": 0,
+      "explanation": "Trang 290 lưu ý ESA có thể làm tăng huyết áp đặc biệt khi Hb tăng nhanh hoặc HA chưa ổn định.",
+      "page": "Tr. 290",
+      "id": "btm-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 58 tuổi có BTM giai đoạn G3b (eGFR 38 mL/phút), UACR 420 mg/g, huyết áp 150/90 mmHg, kali máu 4,6 mmol/L, đang dùng amlodipin 5 mg/ngày. Lựa chọn bổ sung thuốc nào tối ưu nhất để vừa hạ áp vừa giảm albumin niệu và bảo vệ thận?",
+      "options": [
+        "Bổ sung Enalapril (nhóm ACEI — hoặc một thuốc ARB)",
+        "Tăng liều amlodipin lên 10 mg đơn độc",
+        "Bổ sung bisoprolol",
+        "Bổ sung furosemid"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân BTM có tăng huyết áp và albumin niệu mức A3 với K+ bình thường cần bổ sung ngay thuốc ức chế hệ RAA.",
+      "page": "Câu hỏi lượng giá 5, Tr. 305",
+      "id": "btm-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 65 tuổi có BTM giai đoạn G4 (eGFR 25 mL/phút), UACR 80 mg/g, đang dùng losartan liều tối đa dung nạp. Sau 3 tuần tăng liều, creatinin tăng 18% so với ban đầu, kali máu 4,8 mmol/L, huyết áp 125/75 mmHg, không triệu chứng. Xử trí đúng nhất là gì?",
+      "options": [
+        "Tiếp tục duy trì losartan liều hiện tại và theo dõi định kỳ (vì mức tăng creatinin 18% nằm trong giới hạn cho phép ≤ 30% và kali máu < 5,0 mmol/L)",
+        "Ngừng ngay losartan vĩnh viễn",
+        "Đổi losartan sang aliskiren",
+        "Bổ sung patiromer ngay lập tức"
+      ],
+      "answer": 0,
+      "explanation": "Creatinin tăng ≤ 30% trong 4 tuần đầu và K+ 4,8 mmol/L không phải lý do ngừng ARB.",
+      "page": "Câu hỏi lượng giá 6, Tr. 305",
+      "id": "btm-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 66 tuổi mắc ĐTĐ type 2 và BTM G3b (eGFR 33 mL/phút), UACR 520 mg/g, huyết áp 148/86 mmHg, LDL-C 118 mg/dL, đang dùng amlodipin 5 mg, metformin 2.000 mg/ngày, gliclazid MR 60 mg, atorvastatin 10 mg. Phương án tối ưu hóa toàn diện cho bệnh nhân này là gì?",
+      "options": [
+        "Thêm Losartan (giảm HA và đạm niệu), thêm Dapagliflozin (bảo vệ thận–tim), tăng Atorvastatin lên 40 mg/ngày (đạt LDL-C < 70 mg/dL) và chỉnh giảm liều metformin xuống ≤ 1.000 mg/ngày theo eGFR 33",
+        "Giữ nguyên đơn thuốc cũ",
+        "Ngừng atorvastatin và thêm aspirin + epoetin alfa",
+        "Tăng metformin lên 3.000 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân cần ACEI/ARB + SGLT2i cho BTM/ĐTĐ có albumin niệu A3, tăng statin và chỉnh liều metformin theo eGFR 30–44.",
+      "page": "Câu hỏi lượng giá 10, Tr. 306",
+      "id": "btm-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Theo KDIGO 2024, đối với thuốc nhóm MRA steroid (spironolacton, eplerenon) khi cần thêm vào để điều trị tăng huyết áp kháng trị ở người bệnh BTM, ngưỡng chức năng thận tối thiểu khuyến cáo là bao nhiêu?",
+      "options": [
+        "eGFR ≥ 45 mL/phút/1,73 m² (và theo dõi sát kali máu)",
+        "eGFR < 15 mL/phút/1,73 m²",
+        "Dùng không giới hạn ở mọi mức eGFR",
+        "Chỉ dùng khi kali máu > 5,8 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "KDIGO khuyến cáo MRA steroid trong THA kháng trị khi eGFR ≥ 45 mL/phút/1,73 m².",
+      "page": "Tr. 289–290",
+      "id": "btm-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân BTM giai đoạn G4 (eGFR 22 mL/phút) có LDL-C = 135 mg/dL (chưa lọc máu). Phác đồ hạ lipid máu nào sau đây phù hợp với khuyến cáo và an toàn chức năng thận?",
+      "options": [
+        "Atorvastatin 20–40 mg/ngày (hoặc Rosuvastatin khởi đầu 5 mg tối đa 10 mg/ngày) ± Ezetimib 10 mg/ngày để đạt mục tiêu LDL-C < 55 mg/dL (nguy cơ rất cao)",
+        "Rosuvastatin 40 mg/ngày",
+        "Simvastatin 80 mg/ngày + Gemfibrozil 600 mg × 2 lần/ngày",
+        "Không điều trị lipid máu vì eGFR < 30 mL/phút"
+      ],
+      "answer": 0,
+      "explanation": "BTM eGFR < 30 là nguy cơ rất cao (LDL-C < 55 mg/dL); atorvastatin và ezetimib không cần chỉnh liều suy thận.",
+      "page": "Tr. 291–292",
+      "id": "btm-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Chế độ ăn 'rất ít protein' (0,3–0,4 g/kg/ngày bổ sung acid amin thiết yếu/ketoacid) theo KDIGO 2024 chỉ nên cân nhắc trong trường hợp nào?",
+      "options": [
+        "Người bệnh có nguy cơ cao tiến triển suy thận giai đoạn cuối, có khả năng tuân thủ cao và được giám sát dinh dưỡng chặt chẽ (KHÔNG áp dụng cho người không ổn định chuyển hóa)",
+        "Áp dụng đại trà cho tất cả người bệnh BTM từ giai đoạn G1",
+        "Áp dụng cho bệnh nhân đang suy dinh dưỡng nặng và nhiễm khuẩn huyết",
+        "Áp dụng cho phụ nữ mang thai"
+      ],
+      "answer": 0,
+      "explanation": "Chế độ ăn rất ít đạm tiềm ẩn nguy cơ suy dinh dưỡng nếu không được bổ sung ketoacid/acid amin thiết yếu và giám sát chặt.",
+      "page": "Tr. 288",
+      "id": "btm-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Theo KDIGO 2026 và Bộ Y tế 2024, ngưỡng hemoglobin (Hb) chẩn đoán thiếu máu ở người trưởng thành mắc BTM là bao nhiêu?",
+      "options": [
+        "Nam: Hb < 13 g/dL; Nữ: Hb < 12 g/dL",
+        "Nam: Hb < 10 g/dL; Nữ: Hb < 9 g/dL",
+        "Cả hai giới: Hb < 8 g/dL",
+        "Nam: Hb < 15 g/dL; Nữ: Hb < 14 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Định nghĩa thiếu máu ở người lớn mắc BTM: Hb < 13 g/dL ở nam và Hb < 12 g/dL ở nữ.",
+      "page": "Tr. 292",
+      "id": "btm-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Nguyên nhân chính gây thiếu máu đặc trưng khi bệnh thận mạn tiến triển (từ giai đoạn G3 trở đi) là gì?",
+      "options": [
+        "Giảm sản xuất hormon erythropoietin (EPO) tại thận (kèm thiếu sắt, viêm mạn tính và giảm đời sống hồng cầu)",
+        "Thiếu vitamin K bẩm sinh",
+        "Tăng sản xuất erythropoietin quá mức",
+        "Thiếu men G6PD"
+      ],
+      "answer": 0,
+      "explanation": "Thận là nơi sản xuất chính EPO; thiếu EPO và thiếu sắt là hai cơ chế trung tâm gây thiếu máu.",
+      "page": "Tr. 283, 292",
+      "id": "btm-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Hai chỉ số xét nghiệm cơ bản nhất để đánh giá dự trữ sắt và tình trạng sắt chức năng trước và trong khi điều trị thiếu máu ở người bệnh BTM là gì?",
+      "options": [
+        "Ferritin huyết thanh và độ bão hòa transferrin (TSAT)",
+        "AST và ALT",
+        "Creatinin và ure",
+        "Calci và phosphat"
+      ],
+      "answer": 0,
+      "explanation": "Ferritin phản ánh sắt dự trữ và TSAT phản ánh sắt sẵn có cho tạo hồng cầu.",
+      "page": "Tr. 292",
+      "id": "btm-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Theo Bộ Y tế 2024, ngưỡng chỉ số sắt nào ở người bệnh BTM CHƯA lọc máu là chỉ định khởi trị bổ sung sắt trước khi dùng ESA?",
+      "options": [
+        "Ferritin < 100 ng/mL (và/hoặc TSAT < 20%; KDIGO 2026: ferritin < 100 ng/mL và TSAT < 40%, hoặc ferritin 100–<300 ng/mL và TSAT < 25%)",
+        "Ferritin > 800 ng/mL",
+        "TSAT > 50%",
+        "Chỉ bù sắt khi Hb < 5 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Phải đảm bảo đủ sắt trước khi khởi trị ESA để ESA phát huy hiệu quả tạo hồng cầu.",
+      "page": "Tr. 293",
+      "id": "btm-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Khi uống chế phẩm sắt (như sắt sulfat, sắt fumarat, sắt gluconat), người bệnh cần tránh uống cùng với những thuốc/thực phẩm nào vì làm giảm hấp thu sắt?",
+      "options": [
+        "Calci, thuốc gắn phosphat, antacid, trà và cà phê (nên uống cách xa ít nhất 2 giờ)",
+        "Vitamin C (acid ascorbic)",
+        "Nước lọc đun sôi để nguội",
+        "Thịt nạc"
+      ],
+      "answer": 0,
+      "explanation": "Calci, thuốc gắn phosphat, antacid và tanin trong trà/cà phê cản trở hấp thu sắt ở tá tràng.",
+      "page": "Bảng 9.5, Tr. 294",
+      "id": "btm-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc mới đường uống tác động thông qua ổn định yếu tố cảm ứng thiếu oxy (HIF) để kích thích tạo EPO nội sinh và điều hòa chuyển hóa sắt được gọi là gì?",
+      "options": [
+        "Thuốc ức chế enzym HIF prolyl hydroxylase (HIF-PHI: roxadustat, daprodustat, vadadustat, molidustat...)",
+        "Thuốc ức chế SGLT2",
+        "Thuốc ức chế bơm proton",
+        "Thuốc gắn phosphat"
+      ],
+      "answer": 0,
+      "explanation": "HIF-PHI là nhóm thuốc đường uống mới điều trị thiếu máu do BTM.",
+      "page": "Tr. 294–295",
+      "id": "btm-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2026, mục tiêu duy trì Hb khi điều trị bằng thuốc kích thích tạo hồng cầu (ESA) KHÔNG được vượt quá ngưỡng nào và vì sao?",
+      "options": [
+        "Không dùng ESA để duy trì Hb ≥ 11,5 g/dL (Bộ Y tế 2024: mục tiêu 10–12 g/dL, tối ưu 11–12 g/dL) vì mức Hb cao hơn làm tăng nguy cơ tăng huyết áp, đột quỵ, huyết khối và biến cố tim mạch",
+        "Mục tiêu phải đạt Hb ≥ 16 g/dL để bệnh nhân khỏe mạnh nhất",
+        "Không có giới hạn trên của Hb khi dùng ESA",
+        "Chỉ duy trì Hb ở mức 6–7 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Cố gắng nâng Hb lên mức bình thường cao bằng ESA làm tăng biến cố tim mạch và tử vong.",
+      "page": "Tr. 293",
+      "id": "btm-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Tốc độ tăng Hb an toàn khi khởi trị hoặc điều chỉnh liều ESA cần được kiểm soát như thế nào?",
+      "options": [
+        "Không tăng quá nhanh (> 1 g/dL mỗi 2–4 tuần); theo dõi Hb mỗi 2–4 tuần cho đến khi ổn định",
+        "Tăng ít nhất 4 g/dL trong 1 tuần đầu",
+        "Chỉ kiểm tra Hb mỗi 12 tháng",
+        "Tăng liều ESA gấp 3 lần mỗi tuần"
+      ],
+      "answer": 0,
+      "explanation": "Tăng Hb quá nhanh (> 1 g/dL mỗi 2–4 tuần) làm tăng độ nhớt máu, tăng huyết áp và nguy cơ huyết khối.",
+      "page": "Tr. 294",
+      "id": "btm-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2026, khi nào cần tạm ngừng bổ sung sắt ở người bệnh BTM?",
+      "options": [
+        "Khi ferritin > 700 ng/mL hoặc TSAT ≥ 40%, hoặc khi người bệnh đang có nhiễm trùng toàn thân hoạt động",
+        "Khi ferritin = 80 ng/mL",
+        "Khi TSAT = 15%",
+        "Ngay khi Hb đạt 9,5 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Quá tải sắt gây độc mô và sắt tự do thúc đẩy vi khuẩn phát triển nên phải tạm hoãn sắt khi nhiễm trùng toàn thân hoặc ferritin > 700 ng/mL / TSAT ≥ 40%.",
+      "page": "Tr. 293",
+      "id": "btm-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Trong số các chế phẩm sắt đường tĩnh mạch ở Bảng 9.5, hoạt chất nào cho phép bổ sung liều lớn (750–1.000 mg/lần) chỉ trong 1–2 lần truyền nhưng cần lưu ý nguy cơ tác dụng phụ hạ phosphat máu?",
+      "options": [
+        "Sắt (III) carboxymaltose",
+        "Sắt (II) sulfat",
+        "Sắt (II) fumarat",
+        "Sắt (II) gluconat"
+      ],
+      "answer": 0,
+      "explanation": "Sắt (III) carboxymaltose truyền liều cao tiện lợi nhưng có thể gây tăng tiết FGF23 dẫn đến hạ phosphat máu.",
+      "page": "Bảng 9.5, Tr. 295",
+      "id": "btm-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Khi sử dụng thuốc nhóm HIF-PHI (như Roxadustat, Daprodustat), nguyên tắc an toàn quan trọng nào được nhấn mạnh theo KDIGO 2026?",
+      "options": [
+        "Không phối hợp đồng thời HIF-PHI với ESA; ngừng thuốc nếu sau 3–4 tháng không đạt đáp ứng tạo hồng cầu, và tạm ngừng nếu xuất hiện đột quỵ, NMCT, huyết khối hoặc ung thư mới",
+        "Phối hợp thường quy Roxadustat với Epoetin alfa liều cao",
+        "Dùng liên tục suốt đời kể cả khi không đáp ứng sau 6 tháng",
+        "Không cần theo dõi Hb trong 6 tháng đầu"
+      ],
+      "answer": 0,
+      "explanation": "HIF-PHI không dùng chung với ESA, phải ngừng nếu không đáp ứng sau 3–4 tháng và tránh khi có biến cố huyết khối/tim mạch/ung thư.",
+      "page": "Tr. 294–296",
+      "id": "btm-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Đặc điểm dược động học của Darbepoetin alfa và Methoxy polyethylen glycol-epoetin beta so với Epoetin alfa/beta là gì?",
+      "options": [
+        "Có thời gian bán thải dài hơn nên tần suất tiêm thưa hơn (mỗi 1–4 tuần/lần thay vì 1–3 lần/tuần)",
+        "Chỉ dùng được đường uống",
+        "Tác dụng chỉ kéo dài 2 giờ",
+        "Không cần theo dõi huyết áp"
+      ],
+      "answer": 0,
+      "explanation": "Darbepoetin alfa và methoxy PEG-epoetin beta có T1/2 dài hơn epoetin thông thường.",
+      "page": "Bảng 9.5, Tr. 295",
+      "id": "btm-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Khi nào sắt đường tĩnh mạch (như sắt sucrose, sắt carboxymaltose) được ưu tiên hơn sắt đường uống ở người bệnh BTM?",
+      "options": [
+        "Người bệnh đang chạy thận nhân tạo, không dung nạp hoặc không đáp ứng với sắt đường uống, thiếu sắt nặng cần đáp ứng nhanh hoặc đang dùng ESA cần giảm nhu cầu ESA",
+        "Tất cả bệnh nhân BTM giai đoạn G1 không thiếu sắt",
+        "Bệnh nhân đang nhiễm khuẩn huyết nặng",
+        "Khi ferritin > 800 ng/mL"
+      ],
+      "answer": 0,
+      "explanation": "Trang 293 nêu rõ các tình huống ưu tiên sắt tĩnh mạch.",
+      "page": "Tr. 293",
+      "id": "btm-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Về truyền máu (hồng cầu lắng) trong điều trị thiếu máu mạn tính do BTM, khuyến cáo của KDIGO 2026 là gì?",
+      "options": [
+        "Không phải lựa chọn điều trị thường quy; chỉ quyết định truyền máu dựa trên triệu chứng/dấu hiệu thiếu máu nặng, tình trạng lâm sàng cấp tính và nhu cầu nâng Hb nhanh (đặc biệt lưu ý tránh gây mẫn cảm kháng thể ở người chờ ghép thận)",
+        "Truyền máu định kỳ mỗi tháng cho mọi bệnh nhân BTM G3",
+        "Dùng truyền máu thay thế hoàn toàn sắt và ESA",
+        "Truyền máu khi Hb = 11 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Truyền máu chỉ dành cho tình huống có triệu chứng thiếu máu nặng/cấp cứu.",
+      "page": "Tr. 294",
+      "id": "btm-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 72 tuổi mắc BTM giai đoạn G4 (chưa lọc máu) đến khám vì mệt mỏi. Xét nghiệm: Hb = 9,2 g/dL, ferritin = 65 ng/mL, TSAT = 16%, huyết áp 128/76 mmHg. Can thiệp khởi đầu phù hợp nhất là gì?",
+      "options": [
+        "Bổ sung sắt (ví dụ ferrous fumarat/sulfat đường uống) trước; đánh giá lại tình trạng sắt và Hb sau đó mới cân nhắc khởi trị ESA nếu Hb vẫn thấp",
+        "Tiêm ngay epoetin alfa liều cao mà không cần bù sắt",
+        "Truyền ngay 2 đơn vị hồng cầu lắng",
+        "Bổ sung sevelamer carbonat"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có thiếu sắt rõ rệt (ferritin < 100 ng/mL và TSAT < 20%); phải khắc phục tình trạng thiếu sắt trước khi bắt đầu ESA.",
+      "page": "Câu hỏi lượng giá 7, Tr. 293, 305",
+      "id": "btm-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 60 tuổi chạy thận nhân tạo chu kỳ đang dùng epoetin alfa và sắt sucrose IV đạt Hb = 11,8 g/dL (vượt ngưỡng khuyến cáo duy trì < 11,5 g/dL của KDIGO 2026), huyết áp tăng lên 158/92 mmHg. Xử trí tối ưu đối với ESA là gì?",
+      "options": [
+        "Giảm liều epoetin alfa xuống mức thấp nhất có hiệu quả để đưa Hb về khoảng mục tiêu an toàn (10–11,5 g/dL), tránh ngừng đột ngột gây tụt Hb trở lại",
+        "Tăng liều epoetin alfa để đưa Hb lên 14 g/dL",
+        "Ngừng vĩnh viễn epoetin alfa và không bao giờ dùng lại",
+        "Truyền thêm sắt dextran 1.000 mg ngay"
+      ],
+      "answer": 0,
+      "explanation": "Khi Hb vượt mục tiêu không nên ngừng ESA đột ngột mà giảm về liều thấp nhất đủ duy trì Hb trong khoảng an toàn.",
+      "page": "Tr. 293–294",
+      "id": "btm-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân BTM G5 lọc máu đang dùng epoetin alfa liều cao nhưng Hb vẫn giảm từ 10,2 xuống 8,4 g/dL. Xét nghiệm: ferritin 420 ng/mL, TSAT 28%, CRP tăng cao 65 mg/L do nhiễm trùng chân catheter. Nguyên nhân chính gây giảm đáp ứng ESA ở bệnh nhân này là gì?",
+      "options": [
+        "Tình trạng viêm và nhiễm trùng hoạt động (ức chế tạo hồng cầu và giữ sắt trong đại thực bào) — cần điều trị triệt để nhiễm trùng trước khi tăng liều ESA",
+        "Do thiếu sắt tuyệt đối",
+        "Do nồng độ Hb quá cao",
+        "Do uống nhiều nước"
+      ],
+      "answer": 0,
+      "explanation": "Viêm/nhiễm trùng, thiếu sắt, mất máu ẩn, cường cận giáp nặng và thiếu B12/folat là các nguyên nhân hàng đầu gây kháng ESA.",
+      "page": "Tr. 294",
+      "id": "btm-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân BTM G4 bị thiếu máu mạn (Hb 8,8 g/dL, ferritin 240 ng/mL, TSAT 26%) và có tiền sử ung thư đại tràng đang hóa trị. Vì sao cần đặc biệt thận trọng hoặc tránh sử dụng ESA và HIF-PHI ở bệnh nhân này?",
+      "options": [
+        "Vì các thuốc kích thích tạo hồng cầu (ESA và HIF-PHI) có thể làm tăng nguy cơ tiến triển/tái phát khối u và biến cố huyết khối ở người bệnh ung thư hoạt động",
+        "Vì ESA làm giảm bạch cầu trung tính",
+        "Vì HIF-PHI gây sỏi thận urat",
+        "Vì thuốc làm hạ đường huyết nặng"
+      ],
+      "answer": 0,
+      "explanation": "Trang 294 và 296 cảnh báo tránh/tạm ngừng ESA và HIF-PHI ở người bệnh có ung thư hoạt động hoặc biến cố huyết khối.",
+      "page": "Tr. 294, 296",
+      "id": "btm-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Khi tư vấn bệnh nhân dùng Roxadustat (thuốc nhóm HIF-PHI, uống 3 lần/tuần), thông số nội tiết đặc biệt nào được ghi chú trong Bảng 9.5 cần theo dõi trong 3 tháng đầu điều trị?",
+      "options": [
+        "Chức năng tuyến giáp (TSH, FT4) trong 3 tháng đầu (bên cạnh theo dõi Hb mỗi 2–4 tuần)",
+        "Nồng độ amylase tụy mỗi tuần",
+        "Nồng độ acid uric mỗi ngày",
+        "Thị lực màu sắc"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.5 lưu ý rõ khi dùng Roxadustat cần theo dõi chức năng tuyến giáp trong 3 tháng đầu điều trị.",
+      "page": "Bảng 9.5, Tr. 295",
+      "id": "btm-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 55 tuổi BTM G3b uống viên sắt (II) sulfat 325 mg × 2 lần/ngày nhưng sau 2 tháng ferritin và Hb hầu như không cải thiện. Khai thác thấy bệnh nhân uống viên sắt ngay sau bữa sáng cùng với viên calci carbonat và 1 ly trà đặc. Nguyên nhân thất bại và cách khắc phục là gì?",
+      "options": [
+        "Calci carbonat và tanin trong trà cản trở hấp thu sắt đường uống — hướng dẫn uống sắt cách xa calci/thuốc gắn phosphat/trà/cà phê ít nhất 2 giờ (hoặc chuyển sang sắt đường tĩnh mạch nếu vẫn không đáp ứng)",
+        "Tăng liều sắt sulfat lên 10 viên/ngày uống chung với trà",
+        "Ngừng bù sắt vĩnh viễn",
+        "Uống viên sắt cùng với sữa tươi"
+      ],
+      "answer": 0,
+      "explanation": "Tương tác giảm hấp thu đường uống là nguyên nhân rất phổ biến khiến bù sắt uống thất bại.",
+      "page": "Bảng 9.5, Tr. 294",
+      "id": "btm-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Rối loạn chuyển hóa xương và khoáng xương do BTM (CKD-MBD) đặc trưng bởi bộ thay đổi sinh hóa kinh điển nào khi GFR giảm?",
+      "options": [
+        "Tăng phosphat máu, giảm vitamin D hoạt tính (calcitriol), hạ calci máu và tăng hormon tuyến cận giáp (PTH — cường cận giáp thứ phát)",
+        "Giảm phosphat máu, tăng calci máu và giảm PTH xuống 0",
+        "Tăng vitamin D hoạt tính và hạ phosphat máu",
+        "Chỉ tăng natri máu"
+      ],
+      "answer": 0,
+      "explanation": "Thận giảm thải phosphat và giảm hoạt tính enzym 1-α-hydroxylase dẫn đến tăng phosphat, hạ calci và cường cận giáp thứ phát.",
+      "page": "Hình 9.1, Tr. 282–283, 296",
+      "id": "btm-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Thời điểm uống bắt buộc của tất cả các thuốc gắn phosphat (như calci carbonat, calci acetat, sevelamer, lanthanum) là khi nào?",
+      "options": [
+        "Uống CÙNG BỮA ĂN để gắn kết trực tiếp với phosphat từ thức ăn trong lòng ruột",
+        "Uống lúc đói trước khi đi ngủ 4 giờ",
+        "Uống trước bữa ăn sáng 2 giờ",
+        "Chỉ tiêm tĩnh mạch"
+      ],
+      "answer": 0,
+      "explanation": "Thuốc gắn phosphat hoạt động tại lòng ống tiêu hóa nên bắt buộc uống trong/cùng bữa ăn.",
+      "page": "Tr. 296, Bảng 9.6",
+      "id": "btm-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Thuốc gắn phosphat nào sau đây thuộc nhóm KHÔNG chứa calci?",
+      "options": [
+        "Sevelamer carbonat (và lanthanum carbonat, sucroferric oxyhydroxid, ferric citrat)",
+        "Calci carbonat",
+        "Calci acetat",
+        "Calci gluconat"
+      ],
+      "answer": 0,
+      "explanation": "Sevelamer và lanthanum không chứa calci nên tránh được nguy cơ tăng calci máu và vôi hóa mạch máu.",
+      "page": "Tr. 296, Bảng 9.6",
+      "id": "btm-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Vì sao các thuốc gắn phosphat chứa NHÔM (như nhôm hydroxid) KHÔNG được khuyến cáo sử dụng kéo dài ở người bệnh BTM?",
+      "options": [
+        "Do nguy cơ tích lũy nhôm gây nhiễm độc thần kinh (bệnh não do nhôm), nhuyễn xương và thiếu máu kháng EPO",
+        "Vì nhôm làm tăng kali máu cấp",
+        "Vì nhôm gây hạ đường huyết nặng",
+        "Vì nhôm làm tăng hấp thu phosphat"
+      ],
+      "answer": 0,
+      "explanation": "Nhôm không được thải trừ qua thận suy nên tích lũy gây độc xương và não nghiêm trọng.",
+      "page": "Tr. 297",
+      "id": "btm-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Theo khuyến cáo của Bộ Y tế, nhóm thuốc hạ PTH đặc hiệu Calcimimetic (Cinacalcet) được chỉ định cho người bệnh BTM giai đoạn cuối / lọc máu khi giá trị PTH vượt ngưỡng nào?",
+      "options": [
+        "PTH > 300 pg/mL",
+        "PTH > 50 pg/mL",
+        "PTH < 100 pg/mL",
+        "Mọi mức PTH"
+      ],
+      "answer": 0,
+      "explanation": "Cinacalcet chỉ định khi PTH > 300 pg/mL ở BTM G5/lọc máu.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2017, việc sử dụng thường quy vitamin D có hoạt tính (như calcitriol, alfacalcidol, paricalcitol) ở người bệnh BTM giai đoạn G3a–G5 CHƯA lọc máu được khuyến cáo như thế nào?",
+      "options": [
+        "KHÔNG dùng thường quy; chỉ cân nhắc ở người BTM G4–G5 có cường cận giáp thứ phát nặng và tiến triển sau khi đã điều chỉnh tăng phosphat, hạ calci và thiếu vitamin D tự nhiên",
+        "Bắt buộc dùng calcitriol liều cao cho mọi bệnh nhân từ giai đoạn G2",
+        "Dùng calcitriol thay thế cho thuốc gắn phosphat",
+        "Chỉ dùng khi calci máu > 3,0 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "Dùng calcitriol thường quy ở BTM chưa lọc máu làm tăng nguy cơ tăng calci máu và vôi hóa mạch máu.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính về tác động lên calci máu giữa Vitamin D hoạt tính (calcitriol) và nhóm Calcimimetic (cinacalcet) trong điều trị cường cận giáp thứ phát ở BTM G5 là gì?",
+      "options": [
+        "Calcitriol làm tăng hấp thu calci/phosphat nên dễ gây tăng calci và phosphat máu; Cinacalcet hạ PTH đồng thời làm GIẢM calci máu (phù hợp khi calci hoặc phosphat máu đang cao)",
+        "Cả hai đều gây hạ calci máu nặng",
+        "Cinacalcet gây tăng calci máu mạnh hơn calcitriol",
+        "Cả hai đều không ảnh hưởng đến PTH"
+      ],
+      "answer": 0,
+      "explanation": "Khi calci hoặc phosphat máu đang cao, ưu tiên cinacalcet; khi calci máu thấp/bình thường thì có thể cân nhắc vitamin D hoạt tính.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Mức PTH giảm xuống quá thấp (< 100–150 pg/mL) trong quá trình điều trị cường cận giáp thứ phát ở BTM G5 cảnh báo biến chứng xương nào và cần xử trí ra sao?",
+      "options": [
+        "Nguy cơ bệnh xương chu chuyển thấp (adynamic bone disease) — cần giảm liều hoặc tạm ngừng thuốc hạ PTH (vitamin D hoạt tính/calcimimetic)",
+        "Nguy cơ nhuyễn xương do thiếu calci — cần tăng gấp đôi liều calcitriol",
+        "Chứng tỏ bệnh thận đã khỏi hoàn toàn",
+        "Cần tiêm thêm PTH tái tổ hợp"
+      ],
+      "answer": 0,
+      "explanation": "Ức chế PTH quá mức (< 100–150 pg/mL) gây bệnh xương bất động/chu chuyển thấp.",
+      "page": "Tr. 297–298",
+      "id": "btm-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Biện pháp đầu tiên trong kiểm soát tăng phosphat máu ở người bệnh BTM là gì?",
+      "options": [
+        "Hạn chế phosphat trong chế độ ăn (đặc biệt tránh thực phẩm chế biến sẵn chứa phụ gia phosphat vô cơ như xúc xích, thịt nguội, nước ngọt có gas) trong khi vẫn đảm bảo đủ đạm phù hợp",
+        "Uống ngay 3 loại thuốc gắn phosphat cùng lúc mà không cần chỉnh chế độ ăn",
+        "Ăn thật nhiều phô mai và nước ngọt",
+        "Truyền tĩnh mạch calci clorid hàng ngày"
+      ],
+      "answer": 0,
+      "explanation": "Hạn chế nguồn phosphat vô cơ dễ hấp thu là bước đầu tiên.",
+      "page": "Tr. 296",
+      "id": "btm-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Thận trọng đặc biệt khi lựa chọn thuốc gắn phosphat chứa calci (calci carbonat, calci acetat) ở những đối tượng BTM nào?",
+      "options": [
+        "Người bệnh có tăng calci máu, vôi hóa mạch máu tiến triển, PTH thấp hoặc bệnh xương chu chuyển thấp (nên chuyển sang nhóm không chứa calci như sevelamer)",
+        "Người bệnh đang hạ calci máu nặng",
+        "Người bệnh có phosphat máu bình thường",
+        "Chỉ ở người trẻ dưới 20 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Quá tải calci ngoại sinh thúc đẩy vôi hóa động mạch vành/mô mềm ở người bệnh BTM.",
+      "page": "Bảng 9.6, Tr. 298",
+      "id": "btm-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Liều khởi đầu thông thường của Sevelamer carbonat và tần suất điều chỉnh liều theo Bảng 9.6 là gì?",
+      "options": [
+        "Khởi đầu 800–1.600 mg × 3 lần/ngày uống cùng bữa ăn; chỉnh liều mỗi 2–3 tuần theo phosphat máu",
+        "Khởi đầu 10 mg × 1 lần/ngày lúc đói",
+        "Khởi đầu 50 mg tiêm tĩnh mạch mỗi tuần",
+        "Chỉ dùng 1 liều duy nhất trong 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.6: Sevelamer carbonat 800–1.600 mg × 3 lần/ngày cùng bữa ăn, chỉnh liều mỗi 2–3 tuần.",
+      "page": "Bảng 9.6, Tr. 298",
+      "id": "btm-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Thời điểm uống khuyến cáo của viên uống Cinacalcet để tối ưu hấp thu và giảm tác dụng phụ tiêu hóa (buồn nôn, nôn) là gì?",
+      "options": [
+        "Uống cùng hoặc ngay sau bữa ăn (khởi đầu 30 mg/ngày, tăng từng bước mỗi 2–4 tuần theo PTH, calci và phosphat)",
+        "Uống lúc đói giữa đêm",
+        "Uống cùng với thuốc kháng acid chứa nhôm",
+        "Chỉ tiêm dưới da"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.6: Cinacalcet uống cùng hoặc ngay sau bữa ăn, chỉnh liều mỗi 2–4 tuần.",
+      "page": "Bảng 9.6, Tr. 298",
+      "id": "btm-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Theo khuyến cáo của Bộ Y tế 2024, nên bắt đầu tầm soát và điều trị cường cận giáp ở người bệnh BTM từ giai đoạn nào để ngăn ngừa tăng sản tuyến cận giáp?",
+      "options": [
+        "Từ giai đoạn 3 (G3)",
+        "Chỉ khi đã ghép thận",
+        "Chỉ ở giai đoạn G1",
+        "Không cần điều trị cường cận giáp"
+      ],
+      "answer": 0,
+      "explanation": "Trang 296: Bộ Y tế 2024 khuyến cáo điều trị cường cận giáp từ giai đoạn 3.",
+      "page": "Tr. 296",
+      "id": "btm-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Bên cạnh PTH, calci và phosphat, chỉ số sinh hóa xương nào được nhắc đến trong đánh giá tổng thể CKD-MBD?",
+      "options": [
+        "Phosphatase kiềm (alkaline phosphatase — ALP) và nồng độ 25(OH)D",
+        "Amylase và lipase",
+        "Bilirubin trực tiếp",
+        "Troponin T"
+      ],
+      "answer": 0,
+      "explanation": "Trang 296 nêu đánh giá đồng thời phosphat, calci, PTH, phosphatase kiềm và vitamin D.",
+      "page": "Tr. 296",
+      "id": "btm-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Tác dụng không mong muốn tiêu hóa thường gặp nhất của Sevelamer carbonat được liệt kê trong Bảng 9.6 là gì?",
+      "options": [
+        "Đầy bụng, buồn nôn, táo bón, tiêu chảy",
+        "Xuất huyết tiêu hóa ồ ạt",
+        "Viêm tụy cấp hoại tử",
+        "Vàng da tắc mật"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 9.6 liệt kê đầy bụng, buồn nôn, táo bón, tiêu chảy là ADR tiêu hóa của sevelamer.",
+      "page": "Bảng 9.6, Tr. 298",
+      "id": "btm-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 66 tuổi mắc ĐTĐ type 2, THA và BTM giai đoạn G3b (eGFR 33 mL/phút) có xét nghiệm: calci máu = 2,25 mmol/L (bình thường: 2,20–2,60), phosphat máu = 1,85 mmol/L (tăng; bình thường: 0,81–1,45), PTH = 84 pg/mL (tăng nhẹ; bình thường: 15–65). Lựa chọn thuốc nào phù hợp nhất để điều chỉnh rối loạn khoáng xương này?",
+      "options": [
+        "Bổ sung thuốc gắn phosphat uống cùng bữa ăn (như Calci acetat hoặc Sevelamer) kết hợp hạn chế phosphat khẩu phần (chưa dùng calcitriol hay cinacalcet ở giai đoạn này)",
+        "Khởi trị ngay Calcitriol 0,5 µg/ngày",
+        "Khởi trị ngay Cinacalcet 60 mg/ngày",
+        "Không cần điều chỉnh vì phosphat 1,85 mmol/L là bình thường"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân BTM G3b có tăng phosphat máu và calci máu bình thường thấp, PTH tăng nhẹ — điều trị tăng phosphat bằng thuốc gắn phosphat cùng bữa ăn là bước đầu tiên.",
+      "page": "Câu hỏi lượng giá 9, Tr. 296–297, 306",
+      "id": "btm-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 58 tuổi đang chạy thận nhân tạo chu kỳ (BTM G5) có PTH = 680 pg/mL, calci máu = 2,68 mmol/L (tăng calci máu) và phosphat máu = 2,10 mmol/L (tăng phosphat máu) dù đã dùng sevelamer. Thuốc hạ PTH nào phù hợp nhất để khởi trị trong tình huống này?",
+      "options": [
+        "Cinacalcet (khởi đầu 30 mg/ngày uống cùng/ngay sau bữa ăn) — giúp giảm mạnh PTH mà không làm tăng thêm calci và phosphat máu",
+        "Calcitriol 0,5 µg/ngày",
+        "Alfacalcidol 1 µg/ngày",
+        "Tăng liều calci carbonat"
+      ],
+      "answer": 0,
+      "explanation": "Vì calci máu và phosphat máu đều đang cao nên chống chỉ định vitamin D hoạt tính; Cinacalcet là lựa chọn tối ưu.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân BTM G5 lọc máu đang dùng Cinacalcet 60 mg/ngày xuất hiện tê quanh môi, chuột rút bàn tay, dấu Chvostek (+), xét nghiệm calci máu giảm còn 1,82 mmol/L. Nguyên nhân và xử trí đúng là gì?",
+      "options": [
+        "Hạ calci máu do tác dụng phụ của Cinacalcet — giảm liều hoặc tạm ngừng Cinacalcet, theo dõi calci máu và điều chỉnh calci/vitamin D theo hướng dẫn",
+        "Tăng liều Cinacalcet lên 90 mg/ngày",
+        "Tiêm ngay furosemid 80 mg IV",
+        "Chuyển sang dùng sevelamer liều gấp đôi"
+      ],
+      "answer": 0,
+      "explanation": "Hạ calci máu là TDKMM quan trọng của calcimimetic; Bảng 9.6 yêu cầu giảm liều hoặc ngừng thuốc khi hạ calci máu có triệu chứng.",
+      "page": "Bảng 9.6, Tr. 298",
+      "id": "btm-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Ngoài tác dụng gắn phosphat trong lòng ruột, Sevelamer carbonat còn mang lại lợi ích chuyển hóa phụ trợ nào có lợi cho bệnh nhân BTM?",
+      "options": [
+        "Giúp giảm nhẹ LDL-C (do gắn kết acid mật trong ruột) và không chứa calci hay kim loại nên tránh quá tải calci/vôi hóa mạch máu",
+        "Tăng hấp thu vitamin D ở ruột non",
+        "Kích thích tiết erythropoietin tại thận",
+        "Làm tăng nồng độ sắt huyết thanh trực tiếp như ferric citrat"
+      ],
+      "answer": 0,
+      "explanation": "Sevelamer gắn cả phosphat và acid mật, giúp giảm LDL-C và tránh tích lũy calci.",
+      "page": "Tr. 296, Bảng 9.6",
+      "id": "btm-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân BTM G4 có nồng độ 25(OH)D huyết thanh là 14 ng/mL (thiếu vitamin D), calci máu 2,18 mmol/L, phosphat máu 1,35 mmol/L, PTH 110 pg/mL. Dạng vitamin D nào nên bổ sung đầu tiên trước khi nghĩ đến calcitriol?",
+      "options": [
+        "Vitamin D tự nhiên (cholecalciferol hoặc ergocalciferol) để điều chỉnh tình trạng thiếu 25(OH)D, đồng thời theo dõi calci và phosphat máu",
+        "Calcitriol liều cao ngay lập tức",
+        "Paricalcitol tiêm tĩnh mạch",
+        "Không cần bổ sung bất kỳ dạng vitamin D nào"
+      ],
+      "answer": 0,
+      "explanation": "Bổ sung vitamin D tự nhiên khi thiếu 25(OH)D trước khi cân nhắc vitamin D hoạt tính ở BTM chưa lọc máu.",
+      "page": "Tr. 297",
+      "id": "btm-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Theo KDIGO 2024, ngưỡng chức năng thận (eGFR) đối với việc sử dụng Metformin ở người bệnh ĐTĐ type 2 kèm BTM là như thế nào?",
+      "options": [
+        "Dùng khi eGFR ≥ 30 mL/phút/1,73 m² (giảm liều khi eGFR 30–44 mL/phút); KHÔNG khởi trị hoặc phải NGỪNG metformin khi eGFR < 30 mL/phút/1,73 m²",
+        "Dùng liều tối đa 2.550 mg/ngày kể cả khi eGFR = 10 mL/phút",
+        "Chống chỉ định tuyệt đối metformin ngay khi eGFR < 90 mL/phút",
+        "Chỉ dùng metformin cho bệnh nhân đang chạy thận nhân tạo"
+      ],
+      "answer": 0,
+      "explanation": "Metformin chống chỉ định khi eGFR < 30 mL/phút và cần giảm liều khi eGFR 30–44 mL/phút.",
+      "page": "Tr. 299",
+      "id": "btm-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Khi điều trị ĐTĐ type 2 kèm BTM chưa đạt mục tiêu đường huyết với metformin và thuốc ức chế SGLT2 (hoặc không dùng được hai thuốc này), nhóm thuốc nào được KDIGO ưu tiên lựa chọn tiếp theo nhờ lợi ích bảo vệ tim mạch và thận?",
+      "options": [
+        "Thuốc chủ vận thụ thể GLP-1 tác dụng kéo dài (GLP-1 RA: semaglutid, liraglutid, dulaglutid)",
+        "Sulfonylurea thế hệ cũ (glibenclamid)",
+        "Thiazolidinedion (pioglitazon)",
+        "Acarbose"
+      ],
+      "answer": 0,
+      "explanation": "GLP-1 RA tác dụng kéo dài giảm biến cố BTMXV, giảm cân, giảm albumin niệu và ít gây hạ đường huyết khi suy thận.",
+      "page": "Tr. 299",
+      "id": "btm-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Vì sao cần thận trọng và giảm liều khi sử dụng Insulin, Sulfonylurea hoặc Meglitinid ở người bệnh BTM tiến triển?",
+      "options": [
+        "Do thận giảm thanh thải insulin và các chất chuyển hóa có hoạt tính của thuốc, làm tăng mạnh nguy cơ hạ đường huyết nặng kéo dài",
+        "Do các thuốc này gây tăng đường huyết kịch phát khi suy thận",
+        "Do thuốc làm tăng đào thải kali qua nước tiểu",
+        "Do thuốc gây xơ phổi cấp"
+      ],
+      "answer": 0,
+      "explanation": "Thận tham gia giáng hóa insulin và thải trừ chất chuyển hóa sulfonylurea nên nguy cơ hạ đường huyết rất cao.",
+      "page": "Tr. 283, 300",
+      "id": "btm-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu HbA1c ở người bệnh ĐTĐ kèm BTM chưa lọc máu theo KDIGO được cá thể hóa trong khoảng nào (và cần lưu ý gì về độ tin cậy của HbA1c ở BTM G4–G5)?",
+      "options": [
+        "Khoảng < 6,5% đến < 8,0% tùy nguy cơ hạ đường huyết; lưu ý độ tin cậy của HbA1c giảm ở BTM G4–G5 và lọc máu nên cần kết hợp đo đường huyết mao mạch/CGM",
+        "Luôn bắt buộc đưa HbA1c < 5,5% ở mọi bệnh nhân G5",
+        "HbA1c tăng giả tạo lên 15% ở mọi bệnh nhân G1",
+        "Không bao giờ cần theo dõi đường huyết ở bệnh nhân BTM"
+      ],
+      "answer": 0,
+      "explanation": "Ở BTM nặng, đời sống hồng cầu rút ngắn và điều trị thiếu máu làm HbA1c kém chính xác hơn.",
+      "page": "Tr. 283, 299",
+      "id": "btm-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Trong điều trị suy tim phân suất tống máu giảm (HFrEF) kèm BTM, 4 nhóm thuốc nền tảng (tứ trụ) bao gồm những nhóm nào?",
+      "options": [
+        "Thuốc ức chế SGLT2, ACEI/ARB hoặc ARNI, chẹn beta giao cảm và MRA steroid (spironolacton/eplerenon — thận trọng khi eGFR > 30 mL/phút và theo dõi kali)",
+        "Lợi tiểu quai, digoxin, nitrat và aspirin",
+        "NSAID, corticoid, verapamil và amlodipin",
+        "Metformin, gliclazid, insulin và acarbose"
+      ],
+      "answer": 0,
+      "explanation": "Tứ trụ HFrEF giúp giảm tử vong và nhập viện ngay cả trên nền BTM.",
+      "page": "Tr. 300",
+      "id": "btm-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Thuốc ức chế SGLT2 cần được TẠM NGỪNG trong những tình huống lâm sàng cấp tính nào ở người bệnh BTM/ĐTĐ để phòng ngừa biến chứng nhiễm toan ceton (euglycemic DKA) và giảm thể tích?",
+      "options": [
+        "Khi phẫu thuật theo chương trình (ngừng ít nhất 3 ngày trước mổ), nhịn ăn kéo dài, mất nước/nôn tiêu chảy nhiều hoặc bệnh lý cấp tính nặng",
+        "Khi huyết áp đạt 125/75 mmHg",
+        "Khi UACR giảm từ 400 xuống 150 mg/g",
+        "Khi bệnh nhân đi bộ nhẹ 20 phút"
+      ],
+      "answer": 0,
+      "explanation": "Tạm ngừng SGLT2i trong các stress chuyển hóa/nhịn ăn/phẫu thuật giúp phòng nhiễm toan ceton bình đường huyết.",
+      "page": "Tr. 299",
+      "id": "btm-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Khi người bệnh BTM kèm suy tim có quá tải dịch, phù nặng và kháng với lợi tiểu quai đơn độc liều cao, phối hợp lợi tiểu nào giúp phong bế đa tầng ống thận ('sequential nephron blockade') để tăng thải natri và nước?",
+      "options": [
+        "Phối hợp lợi tiểu quai với lợi tiểu thiazid hoặc giống thiazid (như metolazon hoặc hydrochlorothiazid), đồng thời theo dõi chặt điện giải (K+, Na+), creatinin và tình trạng dịch",
+        "Phối hợp furosemid với NSAID (ibuprofen)",
+        "Ngừng lợi tiểu quai và chỉ uống nước muối sinh lý",
+        "Phối hợp furosemid với tolvaptan liều tối đa cho mọi bệnh nhân"
+      ],
+      "answer": 0,
+      "explanation": "Kết hợp lợi tiểu quai + metolazon/HCTZ vượt qua phì đại bù trừ ống lượn xa.",
+      "page": "Tr. 301",
+      "id": "btm-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhóm thuốc điều trị ĐTĐ nào có tác dụng cải thiện triệu chứng, khả năng vận động và giảm cân ở người bệnh suy tim phân suất tống máu bảo tồn (HFpEF) kèm béo phì được nhắc đến trong bài giảng?",
+      "options": [
+        "Thuốc chủ vận thụ thể GLP-1 (đặc biệt Semaglutid)",
+        "Sulfonylurea (gliclazid)",
+        "Thiazolidinedion (pioglitazon — chống chỉ định ở suy tim do giữ muối nước)",
+        "Ức chế alpha-glucosidase"
+      ],
+      "answer": 0,
+      "explanation": "Semaglutid cải thiện triệu chứng và gắng sức ở HFpEF béo phì.",
+      "page": "Tr. 301",
+      "id": "btm-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Vì sao nồng độ BNP/NT-proBNP ở người bệnh BTM tiến triển có thể tăng cao ngay cả khi không có suy tim cấp mất bù?",
+      "options": [
+        "Do thận giảm thanh thải các peptid lợi niệu (đặc biệt NT-proBNP) và thường có tăng thể tích dịch mạn tính; do đó chẩn đoán suy tim ở người BTM cần kết hợp triệu chứng, siêu âm tim và diễn tiến lâm sàng",
+        "Do gan tăng sản xuất NT-proBNP khi uống nước nhiều",
+        "Do xét nghiệm bị nhiễu bởi vitamin D",
+        "Không bao giờ tăng BNP/NT-proBNP ở người BTM"
+      ],
+      "answer": 0,
+      "explanation": "Suy giảm chức năng thận làm tăng ngưỡng nền của NT-proBNP.",
+      "page": "Tr. 300",
+      "id": "btm-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong bước 'Thu thập và Đánh giá thông tin' của quy trình chăm sóc dược cho người bệnh BTM, dược sĩ cần đặc biệt rà soát những nhóm thuốc nào có nguy cơ gây hại cho thận hoặc tích lũy độc tính?",
+      "options": [
+        "NSAID, kháng sinh thải trừ qua thận (aminoglycosid, vancomycin, fluoroquinolon...), thuốc cản quang, thuốc làm tăng kali máu, thuốc gây giữ muối nước và thuốc hạ đường huyết thải qua thận",
+        "Chỉ kiểm tra thuốc nhỏ mắt và kem dưỡng da",
+        "Không cần chỉnh liều bất kỳ thuốc nào ở người bệnh BTM",
+        "Chỉ kiểm tra các thuốc điều trị đau đầu"
+      ],
+      "answer": 0,
+      "explanation": "Rà soát thuốc độc thận và hiệu chỉnh liều theo eGFR là nhiệm vụ trọng tâm của dược sĩ lâm sàng.",
+      "page": "Tr. 301–302",
+      "id": "btm-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Các thuốc ức chế hệ RAA (ACEI, ARB hoặc ARNI) ở người bệnh suy tim HFrEF có thể tiếp tục duy trì ngay cả khi eGFR giảm xuống dưới 30 mL/phút/1,73 m² với điều kiện nào?",
+      "options": [
+        "Người bệnh vẫn dung nạp tốt (không hạ huyết áp có triệu chứng, không tăng kali máu không kiểm soát và không tăng creatinin > 30%) và được theo dõi sát chức năng thận, kali máu",
+        "Không cần bất kỳ theo dõi xét nghiệm nào",
+        "Bắt buộc phối hợp cả 3 thuốc ACEI + ARB + ARNI cùng lúc",
+        "Tăng gấp 3 lần liều tối đa"
+      ],
+      "answer": 0,
+      "explanation": "Trang 300: ACEI/ARB/ARNI có thể tiếp tục dùng ở suy tim ngay cả khi eGFR < 30 mL/phút nếu còn dung nạp và theo dõi sát.",
+      "page": "Tr. 300",
+      "id": "btm-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong quản lý toan chuyển hóa ở người bệnh BTM tiến triển (giảm bicarbonat huyết thanh), thuốc nào thường được sử dụng đường uống để điều chỉnh toan chuyển hóa và hỗ trợ kiểm soát kali máu?",
+      "options": [
+        "Natri bicarbonat đường uống (theo dõi huyết áp và tình trạng dịch do tải lượng natri)",
+        "Kali clorid đường tĩnh mạch",
+        "Ammonium clorid",
+        "Acid ascorbic liều cao"
+      ],
+      "answer": 0,
+      "explanation": "Natri bicarbonat giúp điều chỉnh toan chuyển hóa và hỗ trợ kiểm soát kali máu ở BTM.",
+      "page": "Tr. 290, 302",
+      "id": "btm-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong bước 'Theo dõi và đánh giá' của chăm sóc dược ở bệnh nhân BTM, việc đánh giá mức độ tuân thủ điều trị nên dựa trên những nguồn thông tin nào?",
+      "options": [
+        "Kết hợp nhiều nguồn thông tin: hỏi trực tiếp người bệnh, kiểm tra đơn thuốc, đếm số lượng thuốc còn lại và đối chiếu kết quả xét nghiệm cận lâm sàng",
+        "Chỉ hỏi một câu duy nhất 'bác có uống thuốc không'",
+        "Chỉ nhìn vào cân nặng",
+        "Không cần đánh giá tuân thủ"
+      ],
+      "answer": 0,
+      "explanation": "Trang 303 nêu rõ phối hợp nhiều nguồn để đánh giá tuân thủ chính xác.",
+      "page": "Tr. 303",
+      "id": "btm-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 68 tuổi có BTM giai đoạn G4 (eGFR 24 mL/phút), ĐTĐ type 2 và suy tim HFrEF (EF 34%), đang dùng Metformin 1.000 mg/ngày, Empagliflozin 10 mg/ngày, Sacubitril/valsartan 49/51 mg × 2 lần/ngày, Bisoprolol 5 mg/ngày. Vấn đề liên quan đến thuốc (DRP) nghiêm trọng nhất cần can thiệp ngay trong đơn thuốc này là gì?",
+      "options": [
+        "Phải NGỪNG ngay Metformin vì eGFR đã giảm xuống < 30 mL/phút/1,73 m² (24 mL/phút — chống chỉ định do nguy cơ nhiễm toan lactic); vẫn có thể tiếp tục Empagliflozin và Sacubitril/valsartan nếu dung nạp và theo dõi sát K+, creatinin",
+        "Ngừng ngay Empagliflozin và Bisoprolol, tăng Metformin lên 2.000 mg/ngày",
+        "Ngừng tất cả các thuốc tim mạch và chỉ giữ Metformin",
+        "Tăng Sacubitril/valsartan lên liều tối đa ngay lập tức"
+      ],
+      "answer": 0,
+      "explanation": "Metformin chống chỉ định tuyệt đối khi eGFR < 30 mL/phút; ngược lại Empagliflozin đã khởi trị trước đó vẫn tiếp tục dùng được.",
+      "page": "Tr. 299–300",
+      "id": "btm-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 62 tuổi mắc ĐTĐ type 2 và BTM G3b (eGFR 36 mL/phút), UACR 340 mg/g, đang dùng Losartan 100 mg/ngày (liều tối đa) và Dapagliflozin 10 mg/ngày, kali máu = 4,4 mmol/L. Bác sĩ bổ sung Finerenon 10 mg/ngày để giảm thêm albumin niệu và biến cố tim mạch–thận. Sau 1 tháng, kali máu tăng lên 5,7 mmol/L. Xử trí đúng theo KDIGO 2024 là gì?",
+      "options": [
+        "Tạm ngừng Finerenon (do K+ > 5,5 mmol/L), rà soát chế độ ăn giàu kali/thuốc kèm theo, kiểm tra lại kali máu và cân nhắc dùng lại Finerenon liều 10 mg khi kali giảm về ≤ 5,0 mmol/L",
+        "Tiếp tục tăng Finerenon lên 20 mg/ngày",
+        "Ngừng vĩnh viễn cả Losartan, Dapagliflozin và Finerenon",
+        "Uống thêm spironolacton 25 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Theo KDIGO 2024 (trang 300), tạm ngừng finerenon khi kali máu > 5,5 mmol/L và khởi động lại khi kali ≤ 5,0 mmol/L.",
+      "page": "Tr. 300",
+      "id": "btm-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 70 tuổi bị BTM G4 (eGFR 22 mL/phút) và ĐTĐ type 2 đang dùng Glibenclamid 5 mg × 2 lần/ngày, nhập viện cấp cứu vì hôn mê hạ đường huyết (glucose máu 32 mg/dL) kéo dài dù đã ngừng thuốc 24 giờ. Nguyên nhân dược động học nào giải thích tình trạng này và thuốc hạ đường huyết nào an toàn hơn khi thay thế?",
+      "options": [
+        "Glibenclamid tạo các chất chuyển hóa có hoạt tính hạ đường huyết thải trừ qua thận nên tích lũy gây hạ đường huyết nặng kéo dài ở BTM nặng (chống chỉ định khi eGFR < 30); nên thay bằng GLP-1 RA (semaglutid/dulaglutid) hoặc ức chế DPP-4 chỉnh liều (linagliptin không cần chỉnh liều)",
+        "Do glibenclamid chuyển hóa hoàn toàn qua phổi; nên thay bằng metformin 2.000 mg/ngày",
+        "Do bệnh nhân ăn quá nhiều đường; nên tăng liều glibenclamid",
+        "Do glibenclamid gây tăng huyết áp"
+      ],
+      "answer": 0,
+      "explanation": "Glibenclamid có chất chuyển hóa hoạt tính thải qua thận gây hạ đường huyết kéo dài ở suy thận.",
+      "page": "Tr. 299–300",
+      "id": "btm-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 58 tuổi bị BTM G4 (eGFR 26 mL/phút), tăng huyết áp và đau thần kinh ngoại biên do đái tháo đường, được kê Pregabalin 150 mg × 2 lần/ngày (liều người bình thường) và Ciprofloxacin 500 mg × 2 lần/ngày để điều trị nhiễm khuẩn tiết niệu. Dược sĩ lâm sàng cần lưu ý điều gì về liều dùng của hai thuốc này?",
+      "options": [
+        "Cả Pregabalin và Ciprofloxacin đều thải trừ chủ yếu qua thận nên BẮT BUỘC phải giảm liều theo eGFR < 30 mL/phút để tránh ngộ độc thần kinh trung ương (ngủ gà, lú lẫn, rung giật cơ) và độc tính gân/QT",
+        "Cả hai thuốc đều thải trừ hoàn toàn qua gan nên không cần chỉnh liều",
+        "Tăng gấp đôi liều Pregabalin vì thận suy làm giảm hấp thu",
+        "Chỉ cần uống cách nhau 1 giờ là đủ"
+      ],
+      "answer": 0,
+      "explanation": "Pregabalin thải trừ > 90% qua thận dạng nguyên vẹn và Ciprofloxacin thải trừ qua thận; không chỉnh liều ở eGFR < 30 gây tích lũy độc tính nặng.",
+      "page": "Tr. 301–302",
+      "id": "btm-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Trong giáo dục người bệnh BTM ngoại trú (bước 'Thực hiện chăm sóc dược'), những dấu hiệu cảnh báo nào dược sĩ cần dặn người bệnh phải đi khám ngay lập tức?",
+      "options": [
+        "Phù tăng nhanh, khó thở tăng, tiểu ít/vô niệu, yếu cơ/hồi hộp (dấu hiệu rối loạn kali máu), đau ngực, triệu chứng hạ đường huyết, chóng mặt ngất hoặc chảy máu bất thường",
+        "Chỉ cần đi khám khi thấy ăn ngon miệng hơn",
+        "Tự ý mua thuốc giảm đau NSAID uống nếu thấy đau nhức chân tay",
+        "Tự ý ngừng thuốc huyết áp khi thấy huyết áp về 120/75 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Trang 302 liệt kê đầy đủ các dấu hiệu cảnh báo cần tái khám sớm.",
+      "page": "Tr. 302",
+      "id": "btm-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 64 tuổi mắc BTM G3b (eGFR 35 mL/phút) và suy tim phân suất tống máu giảm (HFrEF, EF 35%) đang ổn định với Sacubitril/valsartan, Carvedilol, Dapagliflozin và Furosemid. Bác sĩ cân nhắc thêm Spironolacton 12,5 mg/ngày (kali máu hiện tại 4,3 mmol/L). Điều kiện an toàn bắt buộc để thực hiện phối hợp này là gì?",
+      "options": [
+        "Khởi đầu liều thấp (12,5 mg/ngày), theo dõi chặt chẽ kali máu và creatinin/eGFR sau 1–2 tuần và định kỳ sau đó (ngừng/giảm nếu K+ tăng cao không kiểm soát hoặc eGFR giảm nhanh)",
+        "Dùng ngay spironolacton 100 mg/ngày và bổ sung thêm kali clorid",
+        "Không bao giờ được dùng bất kỳ thuốc ức chế RAA nào ở BTM G3b",
+        "Ngừng dapagliflozin trước khi thêm spironolacton"
+      ],
+      "answer": 0,
+      "explanation": "Khởi đầu liều thấp và giám sát chặt K+ và eGFR.",
+      "page": "Tr. 300",
+      "id": "btm-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Khi lập kế hoạch dinh dưỡng cho người bệnh đồng mắc cả Đái tháo đường type 2 và Bệnh thận mạn giai đoạn G4 (eGFR 22 mL/phút, kali máu 5,1 mmol/L, phosphat 1,75 mmol/L), nguyên tắc phối hợp nào được nhấn mạnh trong bài giảng?",
+      "options": [
+        "Cá thể hóa cân bằng giữa kiểm soát đường huyết với hạn chế muối (< 5 g/ngày), đạm (~0,8 g/kg/ngày), kali và phosphat dễ hấp thu — tránh mâu thuẫn khi khuyên ăn nhiều trái cây/hạt giàu kali-phosphat ở người suy thận nặng",
+        "Áp dụng chế độ ăn giàu đạm (> 2 g/kg/ngày) và ăn nhiều chuối, cam, đậu hạt mỗi ngày",
+        "Nhịn ăn hoàn toàn tinh bột và chất đạm",
+        "Chỉ kiêng đường và ăn mặn thoải mái"
+      ],
+      "answer": 0,
+      "explanation": "Cần cá thể hóa lượng kali, phosphat và protein để tránh mâu thuẫn giữa khuyến cáo dinh dưỡng cho ĐTĐ và BTM.",
+      "page": "Tr. 288, 299",
+      "id": "btm-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Bệnh thận mạn (BTM) được định nghĩa khi bất thường cấu trúc hoặc chức năng thận tồn tại ít nhất _____ tháng.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 tháng",
+        "3 thang"
+      ],
+      "placeholder": "Nhập số tháng...",
+      "explanation": "Tồn tại ≥ 3 tháng giúp phân biệt với tổn thương thận cấp.",
+      "page": "Tr. 280, 284",
+      "id": "btm-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Bệnh thận mạn giai đoạn 5 (G5) được xác định khi độ lọc cầu thận (GFR) giảm xuống dưới _____ mL/phút/1,73 m².",
+      "answerText": "15",
+      "acceptedAnswers": [
+        "15",
+        "<15",
+        "< 15"
+      ],
+      "placeholder": "Nhập số mL/phút...",
+      "explanation": "G5: GFR < 15 mL/phút/1,73 m².",
+      "page": "Bảng 9.1, Tr. 284",
+      "id": "btm-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo phân độ albumin niệu của KDIGO, mức A3 (tăng nặng) tương ứng với UACR > _____ mg/g (> 30 mg/mmol).",
+      "answerText": "300",
+      "acceptedAnswers": [
+        "300",
+        ">300",
+        "> 300"
+      ],
+      "placeholder": "Nhập số mg/g...",
+      "explanation": "A1 < 30; A2: 30–300; A3 > 300 mg/g.",
+      "page": "Bảng 9.2, Tr. 284",
+      "id": "btm-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Theo khuyến cáo cho người lớn mắc BTM giai đoạn G3–G5 chưa lọc máu, lượng protein khẩu phần nên duy trì khoảng _____ g/kg/ngày.",
+      "answerText": "0,8",
+      "acceptedAnswers": [
+        "0,8",
+        "0.8"
+      ],
+      "placeholder": "Nhập con số...",
+      "explanation": "Duy trì protein ~0,8 g/kg/ngày và tránh > 1,3 g/kg/ngày.",
+      "page": "Tr. 287–288",
+      "id": "btm-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2024, thuốc ức chế SGLT2 được khuyến cáo khởi trị cho người bệnh BTM trưởng thành khi eGFR ≥ _____ mL/phút/1,73 m² (kèm UACR ≥ 200 mg/g hoặc có suy tim).",
+      "answerText": "20",
+      "acceptedAnswers": [
+        "20",
+        "≥20",
+        "≥ 20"
+      ],
+      "placeholder": "Nhập số mL/phút...",
+      "explanation": "Ngưỡng khởi trị SGLT2i theo KDIGO 2024 là eGFR ≥ 20 mL/phút/1,73 m².",
+      "page": "Tr. 291, 299",
+      "id": "btm-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Sau khi khởi trị hoặc tăng liều ACEI/ARB ở người bệnh BTM, có thể tiếp tục thuốc nếu creatinin huyết thanh tăng không quá _____% trong vòng 4 tuần.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30",
+        "30%"
+      ],
+      "placeholder": "Nhập tỷ lệ (%)...",
+      "explanation": "Creatinin tăng ≤ 30% không phải lý do ngừng ACEI/ARB.",
+      "page": "Tr. 290",
+      "id": "btm-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Theo KDIGO 2026 và Bộ Y tế 2024, thiếu máu ở nữ giới trưởng thành mắc BTM được định nghĩa khi nồng độ hemoglobin (Hb) < _____ g/dL.",
+      "answerText": "12",
+      "acceptedAnswers": [
+        "12",
+        "12 g/dl"
+      ],
+      "placeholder": "Nhập số g/dL...",
+      "explanation": "Nam Hb < 13 g/dL; Nữ Hb < 12 g/dL.",
+      "page": "Tr. 292",
+      "id": "btm-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2026, không nên dùng thuốc kích thích tạo hồng cầu (ESA) để duy trì nồng độ Hb ≥ _____ g/dL vì làm tăng nguy cơ biến cố tim mạch và huyết khối.",
+      "answerText": "11,5",
+      "acceptedAnswers": [
+        "11,5",
+        "11.5"
+      ],
+      "placeholder": "Nhập số g/dL...",
+      "explanation": "KDIGO 2026 khuyến cáo không duy trì Hb ≥ 11,5 g/dL bằng ESA.",
+      "page": "Tr. 293",
+      "id": "btm-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Theo KDIGO 2026, nên tạm ngừng bổ sung sắt khi ferritin > _____ ng/mL hoặc TSAT ≥ 40%, hoặc khi có nhiễm trùng toàn thân.",
+      "answerText": "700",
+      "acceptedAnswers": [
+        "700",
+        ">700",
+        "> 700"
+      ],
+      "placeholder": "Nhập số ng/mL...",
+      "explanation": "Tạm ngừng sắt khi ferritin > 700 ng/mL hoặc TSAT ≥ 40%.",
+      "page": "Tr. 293",
+      "id": "btm-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Dễ",
+      "question": "Tất cả các thuốc gắn phosphat (calci acetat, sevelamer, lanthanum...) đều phải được uống cùng _____ để gắn kết phosphat từ thức ăn.",
+      "answerText": "bữa ăn",
+      "acceptedAnswers": [
+        "bữa ăn",
+        "bua an",
+        "trong bữa ăn",
+        "trong bua an"
+      ],
+      "placeholder": "Nhập thời điểm uống...",
+      "explanation": "Uống thuốc gắn phosphat ngay trong/cùng bữa ăn.",
+      "page": "Tr. 296, Bảng 9.6",
+      "id": "btm-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Theo hướng dẫn của Bộ Y tế, thuốc hạ PTH nhóm calcimimetic (_____) được chỉ định cho người bệnh BTM giai đoạn cuối/lọc máu khi PTH > 300 pg/mL.",
+      "answerText": "Cinacalcet",
+      "acceptedAnswers": [
+        "cinacalcet"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Cinacalcet giảm PTH mà không làm tăng calci/phosphat máu.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Trong điều trị cường cận giáp thứ phát ở BTM G5, cần giảm liều hoặc tạm ngừng thuốc hạ PTH khi PTH giảm xuống dưới 100– _____ pg/mL để tránh bệnh xương chu chuyển thấp.",
+      "answerText": "150",
+      "acceptedAnswers": [
+        "150"
+      ],
+      "placeholder": "Nhập số pg/mL...",
+      "explanation": "PTH < 100–150 pg/mL cảnh báo nguy cơ bệnh xương chu chuyển thấp.",
+      "page": "Tr. 298",
+      "id": "btm-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Ở người bệnh ĐTĐ type 2 kèm BTM, phải ngừng ngay _____ khi eGFR giảm xuống dưới 30 mL/phút/1,73 m² để tránh nguy cơ nhiễm toan lactic.",
+      "answerText": "Metformin",
+      "acceptedAnswers": [
+        "metformin"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Metformin chống chỉ định khi eGFR < 30 mL/phút/1,73 m².",
+      "page": "Tr. 299",
+      "id": "btm-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Khi dùng Finerenon ở người bệnh ĐTĐ type 2 kèm BTM, cần tạm ngừng thuốc nếu kali máu tăng vượt quá _____ mmol/L và cân nhắc dùng lại khi kali ≤ 5,0 mmol/L.",
+      "answerText": "5,5",
+      "acceptedAnswers": [
+        "5,5",
+        "5.5"
+      ],
+      "placeholder": "Nhập số mmol/L...",
+      "explanation": "Tạm ngừng finerenon khi kali máu > 5,5 mmol/L.",
+      "page": "Tr. 300",
+      "id": "btm-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Ở người bệnh ĐTĐ type 2 kèm BTM có albumin niệu dai dẳng (> 30 mg/g) dù đã dùng ACEI/ARB tối đa dung nạp, thuốc MRA không steroid được KDIGO 2024 khuyến cáo bổ sung (khi eGFR > 25 mL/phút và K+ bình thường) là _____ .",
+      "answerText": "Finerenon",
+      "acceptedAnswers": [
+        "finerenon",
+        "finerenone"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Finerenon là MRA không steroid bảo vệ thận và tim ở ĐTĐ type 2 kèm BTM.",
+      "page": "Tr. 291, 300",
+      "id": "btm-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Một người bệnh có eGFR = 95 mL/phút/1,73 m² nhưng có UACR = 450 mg/g kéo dài trên 3 tháng vẫn đủ tiêu chuẩn chẩn đoán bệnh thận mạn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. BTM được chẩn đoán khi GFR < 60 mL/phút HOẶC có chỉ dấu tổn thương thận (như UACR ≥ 30 mg/g) tồn tại ≥ 3 tháng.",
+      "page": "Câu hỏi lượng giá 3, Tr. 285, 305",
+      "id": "btm-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân độ BTM",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Trong cơ chế huyết động của BTM, Angiotensin II gây giãn tiểu động mạch đi mạnh hơn tiểu động mạch đến, làm giảm áp lực nội cầu thận.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Angiotensin II co tiểu động mạch đi nhiều hơn tiểu động mạch đến, làm TĂNG áp lực nội cầu thận gây tổn thương hàng rào lọc.",
+      "page": "Tr. 281–282",
+      "id": "btm-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Nên phối hợp đồng thời ACEI và ARB ở người bệnh BTM có albumin niệu mức A3 để tăng gấp đôi hiệu quả bảo vệ thận.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Chống chỉ định phối hợp ACEI + ARB (hoặc + aliskiren) vì làm tăng nguy cơ tăng kali máu, hạ huyết áp và tổn thương thận cấp mà không tăng lợi ích.",
+      "page": "Tr. 289–290",
+      "id": "btm-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Thuốc chống kết tập tiểu cầu (như aspirin liều thấp) được khuyến cáo dùng thường quy để dự phòng tiên phát cho tất cả người bệnh BTM từ giai đoạn G3.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không dùng thường quy cho dự phòng tiên phát ở BTM vì lợi ích không rõ ràng trong khi nguy cơ xuất huyết tăng cao khi giảm chức năng thận.",
+      "page": "Tr. 292",
+      "id": "btm-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Huyết áp, Albumin niệu & Lipid máu",
+      "difficulty": "Khó",
+      "question": "Nhận định: Sau khi đã khởi trị thuốc ức chế SGLT2 cho người bệnh BTM (khi eGFR ≥ 20 mL/phút), có thể tiếp tục duy trì thuốc ngay cả khi eGFR giảm xuống dưới 20 mL/phút/1,73 m² cho đến khi bắt đầu lọc máu hoặc ghép thận.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Theo KDIGO 2024, tiếp tục SGLT2i cho đến khi khởi trị thay thế thận nếu người bệnh vẫn dung nạp.",
+      "page": "Tr. 291, 299",
+      "id": "btm-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Nên bắt đầu tiêm thuốc kích thích tạo hồng cầu (ESA) ngay lập tức cho người bệnh BTM thiếu máu kể cả khi ferritin < 100 ng/mL mà chưa bổ sung sắt.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không bắt đầu ESA khi còn thiếu sắt tuyệt đối chưa được khắc phục (ferritin < 100 ng/mL), cần bổ sung sắt trước.",
+      "page": "Tr. 293",
+      "id": "btm-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Thiếu máu trong BTM",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Có thể phối hợp đồng thời thuốc nhóm HIF-PHI (như Roxadustat) với thuốc tiêm ESA để tăng nhanh nồng độ hemoglobin lên > 13 g/dL.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không phối hợp đồng thời HIF-PHI với ESA và không nâng Hb vượt ngưỡng an toàn (< 11,5 g/dL theo KDIGO 2026) do nguy cơ huyết khối và biến cố tim mạch.",
+      "page": "Tr. 293, 295",
+      "id": "btm-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Vitamin D có hoạt tính (như Calcitriol, Alfacalcidol) được khuyến cáo sử dụng thường quy cho tất cả người bệnh BTM giai đoạn G3a–G5 chưa lọc máu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. KDIGO không khuyến cáo dùng thường quy calcitriol ở BTM G3a–G5 chưa lọc máu; chỉ cân nhắc ở G4–G5 có cường cận giáp thứ phát nặng tiến triển sau khi đã chỉnh phosphat, calci và 25(OH)D.",
+      "page": "Tr. 297, Bảng 9.6",
+      "id": "btm-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Kiểm soát Rối loạn khoáng xương (CKD-MBD)",
+      "difficulty": "Khó",
+      "question": "Nhận định: Khi người bệnh BTM giai đoạn cuối có cường cận giáp thứ phát (PTH > 300 pg/mL) kèm tăng calci máu và tăng phosphat máu, Cinacalcet là lựa chọn phù hợp hơn Calcitriol.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Cinacalcet hạ PTH đồng thời làm giảm calci máu, trong khi calcitriol làm tăng calci và phosphat máu.",
+      "page": "Tr. 297",
+      "id": "btm-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Bệnh kèm (ĐTĐ, Suy tim) & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Finerenon có thể thay thế hoàn toàn spironolacton/eplerenon trong phác đồ tứ trụ điều trị suy tim phân suất tống máu giảm (HFrEF).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Trang 300 nêu rõ finerenon không thay thế spironolacton/eplerenon ở người bệnh HFrEF, mà chủ yếu chỉ định ở ĐTĐ type 2 kèm BTM có albumin niệu dai dẳng.",
+      "page": "Tr. 300",
+      "id": "btm-125"
+    }
+  ]
+}

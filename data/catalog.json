@@ -67,9 +67,9 @@
       "dateMonth": "TH12",
       "dateFull": "29 tháng 12, 2026",
       "featured": false,
-      "badge": "CẬP NHẬT 2026",
+      "badge": "TIM MẠCH · 125 CÂU",
       "guideline": "VNHA 2024 · ESC/EAS 2025 · ACC/AHA 2026",
-      "summary": "Tổng hợp cơ chế chuyển hóa lipoprotein, phân tầng nguy cơ BTMXV (SCORE2, ASCVD-PREVENT), mục tiêu LDL-C và lựa chọn statin, ezetimib, PCSK9, acid bempedoic, fibrat.",
+      "summary": "Chuyển hóa lipoprotein, phân tầng nguy cơ (SCORE2, PREVENT), mục tiêu LDL-C/Non-HDL-C, statin và thuốc không phải statin (100 ABCD + 15 điền khuyết + 10 Đúng/Sai).",
       "file": "data/bai-06-lipid.json",
       "accent": "#1B5E20"
     },
@@ -232,6 +232,38 @@
       "summary": "STEMI/NSTE-ACS, ECG & hs-cTn, phân tầng nguy cơ, PCI/CABG, DAPT/NOAC, điền khuyết và đúng/sai.",
       "file": "data/bai-08-hcmvc.json",
       "accent": "#8D3B24"
+    },
+    {
+      "id": "bai-01-loet-ddtt",
+      "course": "dls-yds-2026",
+      "code": "Bài 1",
+      "title": "Loét dạ dày – tá tràng",
+      "category": "Tiêu hoá",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "TIÊU HOÁ · 125 CÂU",
+      "guideline": "VNAGE 2023 · ACG 2024 · SCCM/ASHP 2024",
+      "summary": "Sinh lý bệnh H. pylori/NSAID/stress, chẩn đoán RUT/UBT, PPI & P-CAB, phác đồ tiệt trừ H. pylori 14 ngày, dự phòng NSAID/SUP (100 ABCD + 15 điền khuyết + 10 Đúng/Sai).",
+      "file": "data/bai-01-loet-ddtt.json",
+      "accent": "#9A3412"
+    },
+    {
+      "id": "bai-09-btm",
+      "course": "dls-yds-2026",
+      "code": "Bài 9",
+      "title": "Bệnh thận mạn",
+      "category": "Tiết niệu",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "TIẾT NIỆU · 125 CÂU",
+      "guideline": "QĐ 2388/QĐ-BYT 2024 · KDIGO 2024/2026",
+      "summary": "Phân độ G1–G5 & A1–A3, kiểm soát HA/albumin niệu/lipid, thiếu máu (sắt, ESA, HIF-PHI), CKD-MBD và bệnh kèm ĐTĐ/suy tim (100 ABCD + 15 điền khuyết + 10 Đúng/Sai).",
+      "file": "data/bai-09-btm.json",
+      "accent": "#0F766E"
     }
   ]
 }

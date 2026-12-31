@@ -2,10 +2,10 @@
   "id": "bai-06-lipid",
   "title": "Bài 6. Rối loạn lipid máu",
   "category": "Tim mạch",
-  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026)",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · VNHA 2024 · ESC/EAS 2025 · ACC/AHA 2026",
   "questions": [
     {
-      "id": "lip-01",
+      "id": "lip-001",
       "topic": "Phân tầng nguy cơ & Mục tiêu",
       "difficulty": "Dễ",
       "question": "Theo phân tầng nguy cơ của VNHA năm 2024, người bệnh nào sau đây được xếp vào nhóm nguy cơ rất cao và có mục tiêu LDL-C nghiêm ngặt nhất?",
@@ -17,10 +17,11 @@
       ],
       "answer": 3,
       "explanation": "Người đã có BTMXV lâm sàng (như tiền sử nhồi máu cơ tim) thuộc nhóm nguy cơ rất cao, mục tiêu LDL-C < 55 mg/dL (< 1,4 mmol/L) và giảm ≥ 50% so với ban đầu.",
-      "page": "Trang 188–189, 195"
+      "page": "Trang 188–189, 195",
+      "type": "mcq"
     },
     {
-      "id": "lip-02",
+      "id": "lip-002",
       "topic": "Điều trị bằng Statin",
       "difficulty": "Trung bình",
       "question": "Một người bệnh nam 62 tuổi có tiền sử tăng huyết áp, nhập viện vì nhồi máu cơ tim cấp. Lựa chọn điều trị RLLM nào là tối ưu nhất cho người bệnh này ngay trong đợt cấp?",
@@ -32,10 +33,11 @@
       ],
       "answer": 2,
       "explanation": "Bệnh nhân hội chứng mạch vành cấp cần khởi trị statin cường độ cao. Atorvastatin 80 mg/ngày là lựa chọn tối ưu; lưu ý rosuvastatin 40 mg chống chỉ định ở người châu Á và không lưu hành tại Việt Nam.",
-      "page": "Trang 175, 176–177, 195"
+      "page": "Trang 175, 176–177, 195",
+      "type": "mcq"
     },
     {
-      "id": "lip-03",
+      "id": "lip-003",
       "topic": "Theo dõi hiệu quả & An toàn",
       "difficulty": "Dễ",
       "question": "Sau khi khởi trị statin, thời điểm cần kiểm tra lại lipid máu nhằm đánh giá hiệu quả điều trị là khi nào?",
@@ -47,10 +49,11 @@
       ],
       "answer": 1,
       "explanation": "Statin đạt hiệu quả tối đa sau 4–6 tuần; khuyến cáo xét nghiệm lại bộ lipid máu sau 4–12 tuần từ lúc khởi trị hoặc điều chỉnh liều, sau khi đạt mục tiêu theo dõi mỗi 6–12 tháng.",
-      "page": "Trang 174, 191, 195"
+      "page": "Trang 174, 191, 195",
+      "type": "mcq"
     },
     {
-      "id": "lip-04",
+      "id": "lip-004",
       "topic": "Điều trị không dùng thuốc",
       "difficulty": "Dễ",
       "question": "Theo khuyến cáo của VNHA năm 2024 và ESC/EAS năm 2025, biện pháp thay đổi lối sống nào có hiệu quả giảm LDL-C rõ rệt nhất khi áp dụng đơn độc?",
@@ -62,10 +65,11 @@
       ],
       "answer": 0,
       "explanation": "Thay chất béo bão hòa bằng chất béo không bão hòa giúp giảm TC và LDL-C từ 5–10%, hiệu quả hơn việc chỉ hạn chế cholesterol khẩu phần (< 5%). Dầu cá bổ sung không có bằng chứng giảm biến cố tim mạch.",
-      "page": "Trang 172–173, 195"
+      "page": "Trang 172–173, 195",
+      "type": "mcq"
     },
     {
-      "id": "lip-05",
+      "id": "lip-005",
       "topic": "Điều trị bằng Statin",
       "difficulty": "Trung bình",
       "question": "Một người bệnh đang điều trị với thuốc kháng nấm itraconazol đường uống. Lựa chọn nào trong nhóm statin ít gây nguy cơ tương tác làm tăng độc tính nhất?",
@@ -77,10 +81,11 @@
       ],
       "answer": 2,
       "explanation": "Itraconazol ức chế mạnh CYP3A4, làm tăng mạnh nồng độ simvastatin, lovastatin và atorvastatin (chuyển hóa qua CYP3A4). Pravastatin chuyển hóa qua con đường sulfat hóa nên ít tương tác nhất.",
-      "page": "Trang 177, 196"
+      "page": "Trang 177, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-06",
+      "id": "lip-006",
       "topic": "Thuốc không phải Statin",
       "difficulty": "Dễ",
       "question": "Nhóm thuốc hạ lipid máu nào nên được ưu tiên bổ sung khi statin liều tối đa dung nạp được không giúp người bệnh đạt mục tiêu LDL-C?",
@@ -92,10 +97,11 @@
       ],
       "answer": 2,
       "explanation": "Phối hợp ezetimib với statin là lựa chọn ưu tiên hàng đầu khi LDL-C chưa đạt mục tiêu dù đã dùng statin liều tối đa dung nạp, giúp giảm thêm ~20% LDL-C và đã chứng minh giảm biến cố tim mạch (IMPROVE-IT).",
-      "page": "Trang 178, 190, 196"
+      "page": "Trang 178, 190, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-07",
+      "id": "lip-007",
       "topic": "Thuốc không phải Statin",
       "difficulty": "Trung bình",
       "question": "Acid bempedoic nên được sử dụng thận trọng ở đối tượng nào để hạn chế nguy cơ tác dụng không mong muốn của thuốc?",
@@ -107,10 +113,11 @@
       ],
       "answer": 1,
       "explanation": "Acid bempedoic có thể làm tăng nồng độ acid uric huyết thanh và làm tăng nguy cơ xuất hiện cơn gout, đặc biệt ở người có tiền sử tăng acid uric máu hoặc gout; ngoài ra cần lưu ý nguy cơ viêm/đứt gân.",
-      "page": "Trang 180, 196"
+      "page": "Trang 180, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-08",
+      "id": "lip-008",
       "topic": "Theo dõi hiệu quả & An toàn",
       "difficulty": "Dễ",
       "question": "Sau khi bắt đầu dùng statin, cần theo dõi nồng độ creatin kinase (CK) như thế nào?",
@@ -122,10 +129,11 @@
       ],
       "answer": 3,
       "explanation": "Không khuyến cáo đo CK thường quy trong quá trình dùng statin; chỉ đo CK khi người bệnh có triệu chứng nghi ngờ như đau cơ, yếu cơ hoặc nước tiểu sậm màu.",
-      "page": "Trang 176, 192, 196"
+      "page": "Trang 176, 192, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-09",
+      "id": "lip-009",
       "topic": "Sinh lý bệnh & Chẩn đoán",
       "difficulty": "Trung bình",
       "question": "Một người bệnh nam 45 tuổi vào viện với tình trạng tăng TG cấp, nồng độ TG là 1.060 mg/dL (12 mmol/L). Yếu tố nào là nguyên nhân thứ phát cần được ưu tiên rà soát và kiểm soát tích cực?",
@@ -137,10 +145,11 @@
       ],
       "answer": 1,
       "explanation": "Đái tháo đường, béo phì, suy giáp và uống rượu quá mức là các nguyên nhân thứ phát thường gặp gây tăng TG. Cần đánh giá và kiểm soát tích cực nguyên nhân thứ phát bên cạnh điều trị hạ TG.",
-      "page": "Trang 166–167, 196"
+      "page": "Trang 166–167, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-10",
+      "id": "lip-010",
       "topic": "Thuốc không phải Statin",
       "difficulty": "Trung bình",
       "question": "Người bệnh nam 45 tuổi có nồng độ TG là 1.060 mg/dL (12 mmol/L). Lựa chọn dùng thuốc thích hợp cho người bệnh này là gì?",
@@ -152,10 +161,11 @@
       ],
       "answer": 1,
       "explanation": "Khi TG ≥ 500 mg/dL (đặc biệt ≥ 1.000 mg/dL), mục tiêu ưu tiên hàng đầu là hạ TG xuống < 500 mg/dL để phòng ngừa viêm tụy cấp bằng thay đổi lối sống kết hợp fibrat (ưu tiên fenofibrat) hoặc omega-3 kê đơn.",
-      "page": "Trang 181, 192, 196"
+      "page": "Trang 181, 192, 196",
+      "type": "mcq"
     },
     {
-      "id": "lip-11",
+      "id": "lip-011",
       "topic": "Sinh lý bệnh & Chẩn đoán",
       "difficulty": "Trung bình",
       "question": "Trong hướng dẫn ACC/AHA năm 2026, công thức nào được khuyến cáo thay thế cho công thức Friedewald để ước tính LDL-C chính xác hơn trên nhiều mức TG và LDL-C thấp?",
@@ -167,10 +177,11 @@
       ],
       "answer": 1,
       "explanation": "Công thức Friedewald chỉ chấp nhận được khi TG < 400 mg/dL. Hướng dẫn ACC 2026 khuyến cáo dùng công thức Martin/Hopkins hoặc Sampson/NIH do độ chính xác cao hơn kể cả khi TG tăng hoặc LDL-C thấp.",
-      "page": "Trang 168–169"
+      "page": "Trang 168–169",
+      "type": "mcq"
     },
     {
-      "id": "lip-12",
+      "id": "lip-012",
       "topic": "Phân tầng nguy cơ & Mục tiêu",
       "difficulty": "Khó",
       "question": "Một người bệnh nam 58 tuổi có tiền sử nhồi máu cơ tim cách đây 2 năm, đang dùng atorvastatin 40 mg/ngày (liều tối đa dung nạp), nay tái phát cơn đau thắt ngực không ổn định. Theo ESC/EAS 2025 và VNHA 2024, mục tiêu LDL-C cần cân nhắc cho phân nhóm nguy cơ 'Cực cao' này là bao nhiêu?",
@@ -182,10 +193,11 @@
       ],
       "answer": 3,
       "explanation": "Người có BTMXV tái phát biến cố khi đang dùng statin liều tối đa dung nạp (hoặc có nhiều loại BTMXV như bệnh mạch vành kèm PAD) thuộc nhóm nguy cơ Cực cao với mục tiêu LDL-C < 40 mg/dL (1 mmol/L).",
-      "page": "Trang 188"
+      "page": "Trang 188",
+      "type": "mcq"
     },
     {
-      "id": "lip-13",
+      "id": "lip-013",
       "topic": "Thuốc không phải Statin",
       "difficulty": "Khó",
       "question": "Một bệnh nhân BTMXV đã đạt mục tiêu LDL-C với atorvastatin 40 mg/ngày, nhưng nồng độ TG vẫn duy trì ở mức 260 mg/dL. Theo nghiên cứu REDUCE-IT và khuyến cáo hiện hành, thuốc nào có bằng chứng giảm thêm biến cố tim mạch chính?",
@@ -197,10 +209,11 @@
       ],
       "answer": 1,
       "explanation": "Nghiên cứu REDUCE-IT chứng minh icosapent ethyl liều cao (2 g × 2 lần/ngày) bổ sung vào statin ở người BTMXV hoặc ĐTĐ nguy cơ cao có TG 150–499 mg/dL giúp giảm ~25% biến cố tim mạch chính. Fibrat (ACCORD, PROMINENT) và hỗn hợp EPA/DHA (STRENGTH) không chứng minh được lợi ích này.",
-      "page": "Trang 181–182, 192"
+      "page": "Trang 181–182, 192",
+      "type": "mcq"
     },
     {
-      "id": "lip-14",
+      "id": "lip-014",
       "topic": "Thuốc không phải Statin",
       "difficulty": "Khó",
       "question": "Bệnh nhân tăng cholesterol máu gia đình đồng hợp tử (HoFH) mang đột biến mất hoàn toàn hoạt tính thụ thể LDLR (gen 'null') chưa đạt mục tiêu LDL-C dù đã tối ưu statin và ezetimib. Thuốc nào có cơ chế hạ LDL-C KHÔNG phụ thuộc vào LDLR?",
@@ -212,10 +225,11 @@
       ],
       "answer": 2,
       "explanation": "Evinacumab ức chế ANGPTL3, giúp hạ LDL-C thêm ~50% và TG ~55% theo cơ chế hầu như không phụ thuộc LDLR, nên hiệu quả ngay cả ở bệnh nhân HoFH mang biến thể gen 'null'.",
-      "page": "Trang 162, 183"
+      "page": "Trang 162, 183",
+      "type": "mcq"
     },
     {
-      "id": "lip-15",
+      "id": "lip-015",
       "topic": "Theo dõi hiệu quả & An toàn",
       "difficulty": "Khó",
       "question": "Bệnh nhân đang dùng simvastatin 40 mg/ngày được bác sĩ dự kiến phối hợp thêm acid bempedoic 180 mg/ngày để tăng hiệu quả hạ LDL-C. Dược sĩ lâm sàng cần lưu ý điều gì về tương tác thuốc?",
@@ -227,7 +241,1737 @@
       ],
       "answer": 1,
       "explanation": "Acid bempedoic làm tăng nồng độ simvastatin và pravastatin trong máu; do đó cần tránh phối hợp với simvastatin > 20 mg/ngày hoặc pravastatin > 40 mg/ngày để giảm nguy cơ bệnh cơ.",
-      "page": "Trang 180, 185"
+      "page": "Trang 180, 185",
+      "type": "mcq"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Lipoprotein nào vận chuyển chủ yếu triglycerid ngoại sinh từ ruột non vào hệ tuần hoàn?",
+      "options": [
+        "Chylomicron",
+        "LDL",
+        "HDL",
+        "Lp(a)"
+      ],
+      "answer": 0,
+      "explanation": "Chylomicron vận chuyển lipid (chủ yếu triglycerid) hấp thu từ ruột non vào tuần hoàn qua hệ bạch huyết.",
+      "page": "Bài 6 – Chuyển hóa lipoprotein",
+      "id": "lip-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Lipoprotein nào vận chuyển triglycerid nội sinh do gan tổng hợp ra mô ngoại biên?",
+      "options": [
+        "VLDL",
+        "Chylomicron",
+        "HDL",
+        "Albumin"
+      ],
+      "answer": 0,
+      "explanation": "Gan tổng hợp và bài tiết VLDL giàu triglycerid nội sinh; VLDL sau đó thủy phân tạo IDL và LDL.",
+      "page": "Bài 6 – Chuyển hóa lipoprotein",
+      "id": "lip-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Apolipoprotein đặc trưng trên bề mặt của VLDL, IDL và LDL là gì?",
+      "options": [
+        "ApoB-100",
+        "ApoA-I",
+        "ApoB-48",
+        "ApoC-II"
+      ],
+      "answer": 0,
+      "explanation": "ApoB-100 có mặt trên VLDL, IDL, LDL và Lp(a) (mỗi hạt chứa 1 phân tử ApoB-100); ApoB-48 đặc trưng cho chylomicron; ApoA-I đặc trưng cho HDL.",
+      "page": "Bài 6 – Apolipoprotein",
+      "id": "lip-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Vai trò sinh lý chính của HDL (cholesterol tỷ trọng cao) là gì?",
+      "options": [
+        "Vận chuyển cholesterol ngược từ mô ngoại biên/thành mạch về gan để thải trừ",
+        "Vận chuyển triglycerid từ ruột vào mô mỡ",
+        "Gây lắng đọng cholesterol trực tiếp vào đại thực bào tạo tế bào bọt",
+        "Hoạt hóa enzyme HMG-CoA reductase ở gan"
+      ],
+      "answer": 0,
+      "explanation": "HDL thực hiện quá trình vận chuyển cholesterol ngược (reverse cholesterol transport) thông qua ApoA-I và thụ thể SR-BI.",
+      "page": "Bài 6 – Chuyển hóa lipoprotein",
+      "id": "lip-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Công thức Friedewald truyền thống để ước tính LDL-C chỉ áp dụng được khi nồng độ triglycerid (TG) ở mức nào?",
+      "options": [
+        "TG < 400 mg/dL (< 4,5 mmol/L)",
+        "TG > 1.000 mg/dL",
+        "TG từ 500–800 mg/dL",
+        "Mọi mức TG bất kể cao bao nhiêu"
+      ],
+      "answer": 0,
+      "explanation": "Công thức Friedewald (LDL-C = TC − HDL-C − TG/5 tính theo mg/dL) sai số lớn khi TG ≥ 400 mg/dL hoặc khi LDL-C rất thấp.",
+      "page": "Trang 168–169",
+      "id": "lip-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Chỉ số Non-HDL-C được tính bằng công thức nào?",
+      "options": [
+        "Non-HDL-C = Cholesterol toàn phần (TC) − HDL-C",
+        "Non-HDL-C = TC + HDL-C",
+        "Non-HDL-C = LDL-C − TG",
+        "Non-HDL-C = TC − LDL-C"
+      ],
+      "answer": 0,
+      "explanation": "Non-HDL-C phản ánh toàn bộ cholesterol trong các lipoprotein gây xơ vữa chứa ApoB (LDL, VLDL, IDL, tàn dư chylomicron, Lp(a)).",
+      "page": "Bài 6 – Thông số lipid",
+      "id": "lip-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Bệnh lý nội tiết nào sau đây là nguyên nhân thứ phát kinh điển gây tăng LDL-C và cholesterol toàn phần?",
+      "options": [
+        "Suy giáp (nhược giáp)",
+        "Cường giáp",
+        "Suy thượng thận",
+        "Đái tháo nhạt"
+      ],
+      "answer": 0,
+      "explanation": "Suy giáp làm giảm biểu hiện và hoạt tính thụ thể LDL ở gan, dẫn đến tăng LDL-C thứ phát; điều trị hormon giáp giúp cải thiện lipid máu.",
+      "page": "Trang 166–167",
+      "id": "lip-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Thụ thể LDL (LDLR) trên bề mặt tế bào gan bị thoái giáng bởi protein nào sau đây?",
+      "options": [
+        "PCSK9 (Proprotein convertase subtilisin/kexin type 9)",
+        "LPL (Lipoprotein lipase)",
+        "LCAT",
+        "CETP"
+      ],
+      "answer": 0,
+      "explanation": "PCSK9 gắn vào phức hợp LDL–LDLR và hướng thụ thể LDL vào lysosom để phân hủy, làm giảm số lượng LDLR tái tuần hoàn lên màng tế bào gan.",
+      "page": "Bài 6 – Sinh lý bệnh",
+      "id": "lip-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Đột biến mất chức năng ở gen nào gây tăng cholesterol máu có tính gia đình (FH) thể điển hình?",
+      "options": [
+        "Gen mã hóa thụ thể LDL (LDLR), ApoB hoặc đột biến tăng chức năng PCSK9",
+        "Gen mã hóa insulin",
+        "Gen mã hóa renin",
+        "Gen mã hóa uricase"
+      ],
+      "answer": 0,
+      "explanation": "FH chủ yếu do đột biến mất chức năng LDLR (>85–90%), đột biến ApoB-100 hoặc đột biến tăng chức năng PCSK9.",
+      "page": "Bài 6 – Rối loạn lipid máu tiên phát",
+      "id": "lip-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Nồng độ triglycerid huyết thanh ở mức nào làm tăng rõ rệt nguy cơ viêm tụy cấp?",
+      "options": [
+        "TG ≥ 500 mg/dL (đặc biệt ≥ 880–1.000 mg/dL)",
+        "TG 150–199 mg/dL",
+        "TG < 150 mg/dL",
+        "TG 200–250 mg/dL"
+      ],
+      "answer": 0,
+      "explanation": "Tăng TG nặng (≥ 500 mg/dL, đặc biệt ≥ 1.000 mg/dL) làm tăng tích tụ chylomicron và thủy phân tạo acid béo tự do gây độc tụy, dẫn đến viêm tụy cấp.",
+      "page": "Trang 181, 192",
+      "id": "lip-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Lipoprotein(a) — Lp(a) — có cấu trúc đặc trưng là một hạt giống LDL gắn cộng hóa trị với protein nào?",
+      "options": [
+        "Apolipoprotein(a) — Apo(a)",
+        "Apolipoprotein C-III",
+        "Apolipoprotein E2",
+        "Albumin"
+      ],
+      "answer": 0,
+      "explanation": "Lp(a) gồm hạt giống LDL chứa ApoB-100 liên kết cầu disulfid với Apo(a), là yếu tố nguy cơ di truyền độc lập của BTMXV và hẹp van động mạch chủ vôi hóa.",
+      "page": "Bài 6 – Lipoprotein(a)",
+      "id": "lip-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Trong tình huống nào người bệnh BẮT BUỘC phải lấy mẫu máu xét nghiệm bộ lipid lúc đói (nhịn ăn 9–12 giờ) thay vì mẫu không đói?",
+      "options": [
+        "Khi nồng độ triglycerid không đói > 400 mg/dL (> 4,5 mmol/L) hoặc đang theo dõi tăng TG nặng/viêm tụy",
+        "Mọi người bệnh đều bắt buộc nhịn ăn 14 giờ cho mọi lần xét nghiệm",
+        "Chỉ khi đo HDL-C",
+        "Chỉ ở trẻ em dưới 5 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Bộ lipid không đói chấp nhận được trong đa số trường hợp sàng lọc, nhưng nếu TG không đói > 400 mg/dL cần lặp lại xét nghiệm lúc đói.",
+      "page": "Bài 6 – Chẩn đoán",
+      "id": "lip-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Thuốc điều trị nào sau đây có thể gây tăng triglycerid và/hoặc tăng LDL-C thứ phát đáng kể?",
+      "options": [
+        "Glucocorticoid, estrogen đường uống, retinoid (isotretinoin), thuốc ức chế protease HIV, thuốc chống loạn thần không điển hình",
+        "Metformin",
+        "Ezetimib",
+        "Evolocumab"
+      ],
+      "answer": 0,
+      "explanation": "Corticoid, estrogen uống, retinoid, cyclosporin, thiazid, chẹn beta không chọn lọc và thuốc chống loạn thần không điển hình (olanzapin, clozapin) có thể gây RLLM thứ phát.",
+      "page": "Trang 166–167",
+      "id": "lip-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Hội chứng thận hư thường gây ra kiểu hình rối loạn lipid máu đặc trưng nào?",
+      "options": [
+        "Tăng rất cao cholesterol toàn phần và LDL-C (kèm tăng triglycerid khi giảm albumin nặng)",
+        "Chỉ giảm đơn độc LDL-C xuống < 30 mg/dL",
+        "Tăng cao HDL-C > 120 mg/dL",
+        "Không ảnh hưởng đến lipid máu"
+      ],
+      "answer": 0,
+      "explanation": "Mất protein qua nước tiểu và giảm áp lực keo kích thích gan tăng tổng hợp lipoprotein chứa ApoB và giảm dị hóa lipid, làm tăng mạnh TC và LDL-C.",
+      "page": "Bài 6 – Nguyên nhân thứ phát",
+      "id": "lip-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 35 tuổi có LDL-C 245 mg/dL, có u vàng gân gót (tendon xanthoma) và tiền sử bố bị nhồi máu cơ tim năm 44 tuổi. Tiêu chuẩn chẩn đoán lâm sàng nào thường dùng để chẩn đoán tăng cholesterol máu gia đình dị hợp tử (HeFH)?",
+      "options": [
+        "Tiêu chuẩn Dutch Lipid Clinic Network (DLCN) hoặc Simon Broome",
+        "Thang điểm CHA2DS2-VASc",
+        "Thang điểm Child-Pugh",
+        "Tiêu chuẩn Wells"
+      ],
+      "answer": 0,
+      "explanation": "Tiêu chuẩn DLCN (dựa trên tiền sử gia đình, tiền sử bản thân, khám u vàng gân/vòng giác mạc sớm, mức LDL-C và xét nghiệm gen) là công cụ chuẩn đoán HeFH.",
+      "page": "Trang 168–169",
+      "id": "lip-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân có TC = 210 mg/dL, HDL-C = 40 mg/dL, TG = 480 mg/dL. Vì sao KHÔNG nên tính LDL-C bằng công thức Friedewald trong trường hợp này và giá trị Non-HDL-C của bệnh nhân là bao nhiêu?",
+      "options": [
+        "Do TG > 400 mg/dL làm Friedewald ước tính sai thấp LDL-C; Non-HDL-C = 210 − 40 = 170 mg/dL",
+        "Do HDL-C < 50 mg/dL; Non-HDL-C = 250 mg/dL",
+        "Friedewald vẫn chính xác tuyệt đối; Non-HDL-C = 170 mg/dL",
+        "Non-HDL-C = 480 − 210 = 270 mg/dL"
+      ],
+      "answer": 0,
+      "explanation": "Khi TG ≥ 400 mg/dL, Friedewald không chính xác (cần dùng đo trực tiếp hoặc công thức Martin/Hopkins, Sampson/NIH); Non-HDL-C = TC − HDL-C = 170 mg/dL.",
+      "page": "Trang 168–169",
+      "id": "lip-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Theo hướng dẫn ESC/EAS năm 2025 và VNHA 2024, xét nghiệm Lp(a) được khuyến cáo thực hiện như thế nào ở người trưởng thành?",
+      "options": [
+        "Đo ít nhất 1 lần trong đời ở mỗi người trưởng thành để nhận diện người có mức Lp(a) rất cao (> 180 mg/dL hoặc > 430 nmol/L) mang nguy cơ tim mạch tương đương HeFH",
+        "Đo mỗi tuần trong suốt quá trình dùng statin",
+        "Chỉ đo ở trẻ sơ sinh",
+        "Không bao giờ cần đo Lp(a)"
+      ],
+      "answer": 0,
+      "explanation": "Nồng độ Lp(a) chủ yếu do di truyền quyết định nên chỉ cần đo ít nhất 1 lần trong đời để phân tầng nguy cơ tim mạch.",
+      "page": "Bài 6 – Cập nhật ESC/EAS 2025",
+      "id": "lip-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân có kiểu hình rối loạn lipid máu hỗn hợp nặng, nhiều đợt viêm tụy cấp, huyết thanh đục như sữa khi để lạnh qua đêm tạo lớp váng kem trên bề mặt, TG = 2.400 mg/dL. Rối loạn di truyền nào cần nghĩ đến?",
+      "options": [
+        "Hội chứng tăng chylomicron máu gia đình (FCS — thiếu hụt lipoprotein lipase hoặc ApoC-II)",
+        "Tăng cholesterol máu gia đình đồng hợp tử (HoFH)",
+        "Thiếu men G6PD",
+        "Hội chứng Gilbert"
+      ],
+      "answer": 0,
+      "explanation": "Tăng chylomicron máu nặng (TG > 1.000–2.000 mg/dL) tạo lớp váng kem trên huyết thanh và gây viêm tụy cấp tái diễn liên quan khiếm khuyết LPL/ApoC-II.",
+      "page": "Bài 6 – RLLM tiên phát",
+      "id": "lip-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Theo VNHA 2024 và ESC/EAS 2025, mục tiêu LDL-C cho người bệnh thuộc nhóm nguy cơ RẤT CAO là gì?",
+      "options": [
+        "< 55 mg/dL (< 1,4 mmol/L) VÀ giảm ≥ 50% so với mức nền ban đầu",
+        "< 100 mg/dL (< 2,6 mmol/L)",
+        "< 115 mg/dL (< 3,0 mmol/L)",
+        "< 130 mg/dL (< 3,4 mmol/L)"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm nguy cơ rất cao cần đạt đồng thời cả hai tiêu chí: LDL-C < 55 mg/dL (< 1,4 mmol/L) và giảm ≥ 50% so với ban đầu.",
+      "page": "Trang 188–189, 195",
+      "id": "lip-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Theo VNHA 2024 và ESC/EAS 2025, mục tiêu LDL-C cho người bệnh thuộc nhóm nguy cơ CAO là gì?",
+      "options": [
+        "< 70 mg/dL (< 1,8 mmol/L) VÀ giảm ≥ 50% so với mức nền ban đầu",
+        "< 55 mg/dL (< 1,4 mmol/L)",
+        "< 115 mg/dL (< 3,0 mmol/L)",
+        "< 160 mg/dL"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm nguy cơ cao có mục tiêu LDL-C < 70 mg/dL và giảm ≥ 50%.",
+      "page": "Trang 188–189",
+      "id": "lip-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu LDL-C cho người bệnh thuộc nhóm nguy cơ TRUNG BÌNH theo VNHA 2024 và ESC/EAS 2025 là bao nhiêu?",
+      "options": [
+        "< 100 mg/dL (< 2,6 mmol/L)",
+        "< 55 mg/dL (< 1,4 mmol/L)",
+        "< 40 mg/dL (< 1,0 mmol/L)",
+        "< 160 mg/dL"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm nguy cơ trung bình có mục tiêu LDL-C < 100 mg/dL (< 2,6 mmol/L); nhóm nguy cơ thấp là < 115 mg/dL (< 3,0 mmol/L).",
+      "page": "Trang 188–189",
+      "id": "lip-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu Non-HDL-C thường được đặt cao hơn mục tiêu LDL-C tương ứng bao nhiêu mg/dL (mmol/L)?",
+      "options": [
+        "Cao hơn 30 mg/dL (0,8 mmol/L) — ví dụ < 85 mg/dL ở nguy cơ rất cao và < 100 mg/dL ở nguy cơ cao",
+        "Thấp hơn 30 mg/dL",
+        "Cao hơn 100 mg/dL",
+        "Bằng đúng giá trị LDL-C"
+      ],
+      "answer": 0,
+      "explanation": "Non-HDL-C mục tiêu = mục tiêu LDL-C + 30 mg/dL (0,8 mmol/L).",
+      "page": "Bài 6 – Mục tiêu Non-HDL-C",
+      "id": "lip-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Bệnh nhân nào sau đây được xếp ngay vào nhóm nguy cơ RẤT CAO mà không cần dùng thang điểm SCORE2?",
+      "options": [
+        "Người có bệnh tim mạch do xơ vữa (BTMXV) lâm sàng (tiền sử NMCT, hội chứng vành cấp, đột quỵ thiếu máu não, TIA, bệnh động mạch ngoại biên) hoặc BTMXV rõ trên hình ảnh học",
+        "Người 42 tuổi khỏe mạnh, không hút thuốc, huyết áp 118/75 mmHg",
+        "Người có LDL-C 120 mg/dL và không bệnh nền",
+        "Phụ nữ 35 tuổi có BMI 21 kg/m²"
+      ],
+      "answer": 0,
+      "explanation": "BTMXV lâm sàng hoặc trên hình ảnh học tự động xếp nhóm nguy cơ rất cao.",
+      "page": "Trang 188–189",
+      "id": "lip-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Theo cập nhật ESC/EAS 2025, thang điểm nào được sử dụng để ước tính nguy cơ biến cố tim mạch 10 năm ở người 40–69 tuổi chưa có BTMXV, ĐTĐ hay CKD?",
+      "options": [
+        "SCORE2 (và SCORE2-OP cho người ≥ 70 tuổi)",
+        "Thang điểm Framingham cổ điển năm 1998",
+        "Thang điểm Wells",
+        "Thang điểm Glasgow"
+      ],
+      "answer": 0,
+      "explanation": "ESC/EAS 2025 sử dụng SCORE2 (40–69 tuổi) và SCORE2-OP (≥ 70 tuổi).",
+      "page": "Trang 188",
+      "id": "lip-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Theo hướng dẫn ACC/AHA năm 2026 được đề cập trong giáo trình, mô hình tính nguy cơ tim mạch nào được sử dụng để ước tính nguy cơ 10 năm và 30 năm ở người trưởng thành?",
+      "options": [
+        "Mô hình PREVENT (ASCVD-PREVENT)",
+        "Chỉ dùng tuổi đơn thuần",
+        "Thang điểm APACHE II",
+        "Thang điểm MELD"
+      ],
+      "answer": 0,
+      "explanation": "ACC/AHA 2026 áp dụng phương trình PREVENT tích hợp chức năng thận (eGFR) và yếu tố chuyển hóa.",
+      "page": "Trang 188",
+      "id": "lip-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Bệnh nhân mắc bệnh thận mạn (CKD) chưa lọc máu có eGFR = 24 mL/phút/1,73 m² được xếp vào nhóm nguy cơ tim mạch nào theo ESC/EAS và VNHA?",
+      "options": [
+        "Nguy cơ RẤT CAO (mục tiêu LDL-C < 55 mg/dL và giảm ≥ 50%)",
+        "Nguy cơ trung bình",
+        "Nguy cơ thấp",
+        "Không có nguy cơ tim mạch"
+      ],
+      "answer": 0,
+      "explanation": "CKD nặng (eGFR < 30 mL/phút/1,73 m²) xếp nhóm nguy cơ rất cao; CKD trung bình (eGFR 30–59) xếp nhóm nguy cơ cao.",
+      "page": "Trang 188–189",
+      "id": "lip-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Người bệnh đái tháo đường type 2 có tổn thương cơ quan đích (như albumin niệu, bệnh võng mạc, bệnh thần kinh) hoặc có ≥ 3 yếu tố nguy cơ chính được xếp vào nhóm nguy cơ tim mạch nào?",
+      "options": [
+        "Nguy cơ RẤT CAO",
+        "Nguy cơ thấp",
+        "Nguy cơ trung bình",
+        "Không cần điều trị lipid"
+      ],
+      "answer": 0,
+      "explanation": "ĐTĐ có tổn thương cơ quan đích hoặc ≥ 3 YTNC chính xếp nhóm nguy cơ rất cao.",
+      "page": "Trang 188–189",
+      "id": "lip-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Người trưởng thành có nồng độ LDL-C > 190 mg/dL (> 4,9 mmol/L) hoặc cholesterol toàn phần > 310 mg/dL (> 8 mmol/L) đơn độc được xếp tối thiểu vào nhóm nguy cơ tim mạch nào?",
+      "options": [
+        "Nguy cơ CAO (mục tiêu LDL-C < 70 mg/dL và giảm ≥ 50%)",
+        "Nguy cơ thấp",
+        "Không cần điều trị thuốc",
+        "Chỉ cần theo dõi 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tăng cholesterol đơn độc mức độ nặng xếp tối thiểu nhóm nguy cơ cao.",
+      "page": "Trang 188–189",
+      "id": "lip-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Chỉ số vôi hóa động mạch vành (CAC score) trên chụp cắt lớp vi tính ngực có vai trò gì trong phân tầng nguy cơ phòng ngừa tiên phát?",
+      "options": [
+        "Giúp tái phân loại nguy cơ ở nhóm nguy cơ trung bình/ranh giới (CAC ≥ 100 đơn vị Agatston hoặc ≥ bách phân vị 75 ủng hộ mạnh việc khởi trị statin)",
+        "Thay thế hoàn toàn xét nghiệm bộ lipid máu",
+        "Chỉ dùng để chẩn đoán viêm phổi",
+        "Chống chỉ định statin nếu CAC > 0"
+      ],
+      "answer": 0,
+      "explanation": "CAC score giúp cá thể hóa quyết định khởi trị statin ở nhóm nguy cơ trung bình khi còn phân vân.",
+      "page": "Bài 6 – Phân tầng nguy cơ",
+      "id": "lip-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Mức nồng độ HDL-C nào được xem là thấp (yếu tố nguy cơ tim mạch) ở nam giới và nữ giới?",
+      "options": [
+        "Nam < 40 mg/dL (< 1,0 mmol/L); Nữ < 50 mg/dL (< 1,3 mmol/L)",
+        "Nam < 70 mg/dL; Nữ < 80 mg/dL",
+        "Cả hai giới < 20 mg/dL",
+        "HDL-C > 60 mg/dL là yếu tố nguy cơ"
+      ],
+      "answer": 0,
+      "explanation": "HDL-C thấp (< 40 mg/dL ở nam, < 50 mg/dL ở nữ) là một chỉ dấu nguy cơ tim mạch tăng.",
+      "page": "Bài 6 – Đánh giá nguy cơ",
+      "id": "lip-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 54 tuổi bị nhồi máu cơ tim cấp ST chênh lên cách đây 6 tháng, được đặt stent mạch vành và dùng atorvastatin 40 mg/ngày. Hôm nay xét nghiệm LDL-C là 78 mg/dL (mức nền trước điều trị là 150 mg/dL). Nhận định nào sau đây ĐÚNG?",
+      "options": [
+        "Chưa đạt mục tiêu — bệnh nhân thuộc nhóm nguy cơ rất cao nên cần LDL-C < 55 mg/dL và giảm ≥ 50% (≤ 75 mg/dL); cần tăng lên atorvastatin 80 mg hoặc phối hợp thêm ezetimib",
+        "Đã đạt mục tiêu vì LDL-C < 100 mg/dL",
+        "Ngừng atorvastatin vì LDL-C đã giảm gần một nửa",
+        "Chuyển sang dùng fenofibrat đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có BTMXV (nguy cơ rất cao) cần đạt cả LDL-C < 55 mg/dL và giảm ≥ 50% (≤ 75 mg/dL).",
+      "page": "Trang 188–190",
+      "id": "lip-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 63 tuổi mắc đái tháo đường type 2 được 6 năm, chưa có biến chứng mạch máu, không hút thuốc, huyết áp 128/78 mmHg, eGFR 75 mL/phút, LDL-C 112 mg/dL. Phân tầng nguy cơ và mục tiêu LDL-C phù hợp theo ESC/EAS & VNHA là gì?",
+      "options": [
+        "Nguy cơ CAO → mục tiêu LDL-C < 70 mg/dL (< 1,8 mmol/L) và giảm ≥ 50%",
+        "Nguy cơ thấp → mục tiêu LDL-C < 115 mg/dL",
+        "Nguy cơ cực cao → mục tiêu LDL-C < 40 mg/dL",
+        "Không cần điều trị hạ lipid máu"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân ĐTĐ type 2 trên 50 tuổi không tổn thương cơ quan đích được xếp nhóm nguy cơ cao với mục tiêu LDL-C < 70 mg/dL và giảm ≥ 50%.",
+      "page": "Trang 188–189",
+      "id": "lip-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 61 tuổi có tiền sử đặt stent mạch vành 1 năm trước, đang dùng rosuvastatin 20 mg + ezetimib 10 mg, nay lại nhập viện vì đột quỵ thiếu máu não cấp (tái phát biến cố mạch máu thứ 2 trong vòng 2 năm). Mục tiêu LDL-C mới cần cân nhắc cho bệnh nhân này là bao nhiêu?",
+      "options": [
+        "< 40 mg/dL (< 1,0 mmol/L) — phân nhóm nguy cơ CỰC CAO",
+        "< 70 mg/dL (< 1,8 mmol/L)",
+        "< 100 mg/dL (< 2,6 mmol/L)",
+        "Giữ nguyên mức hiện tại không cần chỉnh"
+      ],
+      "answer": 0,
+      "explanation": "Người có BTMXV tái phát biến cố trong vòng 2 năm dù đang dùng statin liều tối đa dung nạp thuộc nhóm nguy cơ cực cao với mục tiêu LDL-C < 40 mg/dL.",
+      "page": "Trang 188",
+      "id": "lip-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 48 tuổi có tăng cholesterol máu gia đình dị hợp tử (HeFH) kèm đái tháo đường type 2 (một yếu tố nguy cơ chính), chưa có BTMXV lâm sàng. Phân tầng nguy cơ và mục tiêu LDL-C của bệnh nhân này là gì?",
+      "options": [
+        "Nguy cơ RẤT CAO → mục tiêu LDL-C < 55 mg/dL và giảm ≥ 50%",
+        "Nguy cơ trung bình → mục tiêu LDL-C < 100 mg/dL",
+        "Nguy cơ thấp → mục tiêu LDL-C < 115 mg/dL",
+        "Chỉ cần thay đổi lối sống"
+      ],
+      "answer": 0,
+      "explanation": "HeFH kèm BTMXV hoặc kèm ≥ 1 YTNC chính được nâng lên nhóm nguy cơ RẤT CAO.",
+      "page": "Trang 188–189",
+      "id": "lip-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân có LDL-C = 52 mg/dL nhưng TG = 310 mg/dL, TC = 165 mg/dL, HDL-C = 35 mg/dL, tiền sử nhồi máu cơ tim cũ. Đánh giá mục tiêu lipid toàn diện ở bệnh nhân này là gì?",
+      "options": [
+        "LDL-C đã đạt (< 55 mg/dL), nhưng Non-HDL-C = 165 − 35 = 130 mg/dL vẫn CAO hơn mục tiêu (< 85 mg/dL cho nhóm nguy cơ rất cao) do giàu lipoprotein tàn dư chứa TG",
+        "Cả LDL-C và Non-HDL-C đều đã đạt mục tiêu tối ưu",
+        "Cần ngừng statin vì LDL-C quá thấp",
+        "Không cần quan tâm đến Non-HDL-C"
+      ],
+      "answer": 0,
+      "explanation": "Non-HDL-C (130 mg/dL vs mục tiêu < 85 mg/dL) phản ánh chính xác nguy cơ tồn dư cần tối ưu hóa điều trị.",
+      "page": "Bài 6 – Đánh giá Non-HDL-C",
+      "id": "lip-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Khó",
+      "question": "Theo cập nhật ESC/EAS 2025, khi tính nguy cơ tim mạch bằng SCORE2/SCORE2-OP, yếu tố bổ sung nào (risk modifiers) có thể giúp nâng bậc nguy cơ và quyết định khởi trị statin ở người có nguy cơ ranh giới?",
+      "options": [
+        "Tiền sử gia đình mắc BTMXV sớm, chỉ số CAC cao, bệnh viêm mạn tính, tiền sản giật/THA thai kỳ, hoặc Lp(a) tăng cao",
+        "Chỉ dựa vào nhóm máu ABO",
+        "Chỉ dựa vào chiều cao cơ thể",
+        "Không có yếu tố điều chỉnh nguy cơ nào được công nhận"
+      ],
+      "answer": 0,
+      "explanation": "ESC/EAS 2025 nhấn mạnh các yếu tố điều chỉnh nguy cơ giúp cá thể hóa quyết định điều trị.",
+      "page": "Bài 6 – Cập nhật ESC/EAS 2025",
+      "id": "lip-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Tỷ lệ chất béo bão hòa (saturated fat) trong tổng năng lượng khẩu phần hàng ngày được khuyến cáo nên giới hạn ở mức nào để giảm LDL-C?",
+      "options": [
+        "< 10% tổng năng lượng (và < 7% ở người có tăng LDL-C)",
+        "25–30% tổng năng lượng",
+        "40–50% tổng năng lượng",
+        "Không cần giới hạn chất béo bão hòa"
+      ],
+      "answer": 0,
+      "explanation": "Giảm chất béo bão hòa xuống < 7–10% tổng năng lượng và thay thế bằng chất béo không bão hòa đơn/đa giúp giảm LDL-C hiệu quả.",
+      "page": "Trang 172–173",
+      "id": "lip-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Loại chất béo nào trong thực phẩm chế biến sẵn làm tăng mạnh LDL-C, giảm HDL-C và cần tránh tối đa (< 1% năng lượng)?",
+      "options": [
+        "Chất béo chuyển hóa (trans-fat)",
+        "Acid béo omega-3 (EPA/DHA)",
+        "Chất béo không bão hòa đơn (dầu ô liu)",
+        "Phospholipid màng tế bào"
+      ],
+      "answer": 0,
+      "explanation": "Trans-fat vừa làm tăng LDL-C vừa làm giảm HDL-C nên khuyến cáo tránh tối đa (< 1% tổng năng lượng).",
+      "page": "Trang 172–173",
+      "id": "lip-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Bổ sung chất xơ hòa tan (từ yến mạch, lúa mạch, đậu, rau quả, psyllium) ở liều khoảng 5–10 g/ngày giúp giảm LDL-C khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 3–5% (hoặc tới 5–10% khi dùng 10–25 g/ngày)",
+        "Khoảng 50–60%",
+        "Làm tăng LDL-C lên 20%",
+        "Không có tác dụng gì lên hấp thu cholesterol"
+      ],
+      "answer": 0,
+      "explanation": "Chất xơ hòa tan gắn kết acid mật và cholesterol trong lòng ruột, làm tăng thải qua phân.",
+      "page": "Trang 172–173",
+      "id": "lip-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Biện pháp thay đổi lối sống nào có hiệu quả rõ rệt nhất trong việc TĂNG nồng độ HDL-C và GIẢM triglycerid?",
+      "options": [
+        "Tăng cường hoạt động thể lực đều đặn (150–300 phút/tuần cường độ trung bình), giảm cân và cai thuốc lá",
+        "Ăn nhiều đường tinh luyện và nước ngọt có gas",
+        "Uống nhiều bia rượu mỗi tối",
+        "Nằm nghỉ ngơi tuyệt đối tại giường"
+      ],
+      "answer": 0,
+      "explanation": "Vận động thể lực hiếu khí đều đặn, giảm cân ở người thừa cân và ngừng hút thuốc lá giúp tăng HDL-C và giảm TG đáng kể.",
+      "page": "Trang 172–173",
+      "id": "lip-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Đối với người bệnh có tăng triglycerid máu, biện pháp dinh dưỡng nào sau đây là QUAN TRỌNG NHẤT cần thực hiện ngay?",
+      "options": [
+        "Kiêng/hạn chế tối đa rượu bia và giảm đường đơn, fructose, tinh bột tinh chế",
+        "Uống bổ sung 100 g đường mỗi ngày",
+        "Ăn thêm nhiều mỡ động vật",
+        "Uống thêm nước ngọt có gas"
+      ],
+      "answer": 0,
+      "explanation": "Rượu bia và đường đơn/fructose kích thích gan tổng hợp VLDL-triglycerid mạnh mẽ.",
+      "page": "Trang 172–173",
+      "id": "lip-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Phytosterol (plant sterols/stanols) bổ sung khoảng 2 g/ngày trong khẩu phần giúp giảm LDL-C thông qua cơ chế nào?",
+      "options": [
+        "Cạnh tranh với cholesterol tại micelle ruột non, làm giảm hấp thu cholesterol từ thức ăn và mật (giảm LDL-C khoảng 7–10%)",
+        "Ức chế trực tiếp HMG-CoA reductase tại gan giống statin",
+        "Kích thích tiết insulin từ tụy",
+        "Tiêu hủy trực tiếp mảng xơ vữa động mạch"
+      ],
+      "answer": 0,
+      "explanation": "Phytosterol cạnh tranh hấp thu cholesterol tại kênh NPC1L1 ở ruột non, giúp giảm LDL-C ~7–10%.",
+      "page": "Trang 172–173",
+      "id": "lip-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Giảm cân ở người thừa cân/béo phì (giảm khoảng 5–10% cân nặng ban đầu) mang lại tác động trung bình như thế nào lên bộ lipid máu?",
+      "options": [
+        "Giảm triglycerid khoảng 20%, giảm LDL-C khoảng 5–8% và tăng HDL-C",
+        "Chỉ giảm HDL-C mà không ảnh hưởng TG",
+        "Làm tăng triglycerid lên gấp đôi",
+        "Không thay đổi bất kỳ chỉ số lipid nào"
+      ],
+      "answer": 0,
+      "explanation": "Giảm cân bền vững cải thiện đề kháng insulin, giảm rõ rệt TG (~20%) và cải thiện nhẹ LDL-C, HDL-C.",
+      "page": "Trang 172–173",
+      "id": "lip-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Theo khuyến cáo của ESC/EAS 2025 và VNHA 2024, việc sử dụng thực phẩm chức năng (như men gạo đỏ — red yeast rice, tỏi, coenzyme Q10, dầu cá không kê đơn) để thay thế statin ở bệnh nhân có nguy cơ tim mạch cao được đánh giá như thế nào?",
+      "options": [
+        "KHÔNG khuyến cáo dùng thay thế statin do thiếu bằng chứng giảm biến cố tim mạch và không chuẩn hóa được hàm lượng/độ tinh khiết",
+        "Khuyến cáo dùng đầu tay thay cho statin ở mọi bệnh nhân nhồi máu cơ tim",
+        "Men gạo đỏ hoàn toàn không có tác dụng phụ giống statin",
+        "Dầu cá không kê đơn giúp giảm 50% nhồi máu cơ tim"
+      ],
+      "answer": 0,
+      "explanation": "ESC/EAS 2025 nhấn mạnh không khuyến cáo thực phẩm chức năng/men gạo đỏ thay thế liệu pháp hạ lipid có bằng chứng.",
+      "page": "Trang 172–173",
+      "id": "lip-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Lượng cholesterol ăn vào hàng ngày (từ lòng đỏ trứng, nội tạng động vật) được khuyến cáo nên giới hạn ở mức nào ở người có rối loạn lipid máu?",
+      "options": [
+        "< 300 mg/ngày (và < 200 mg/ngày ở người có nguy cơ tim mạch cao hoặc ĐTĐ)",
+        "< 2.000 mg/ngày",
+        "Không giới hạn ở người có tăng LDL-C",
+        "0 mg/ngày tuyệt đối"
+      ],
+      "answer": 0,
+      "explanation": "Hạn chế cholesterol khẩu phần < 200–300 mg/ngày kết hợp giảm chất béo bão hòa.",
+      "page": "Trang 172–173",
+      "id": "lip-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Trong trường hợp tăng triglycerid cực nặng (TG > 1.000 mg/dL, nguy cơ viêm tụy cấp), chế độ ăn đặc biệt nào cần áp dụng tạm thời trong giai đoạn cấp tính?",
+      "options": [
+        "Chế độ ăn rất ít chất béo (tổng chất béo < 10–15% tổng năng lượng, ~20–30 g/ngày), kiêng tuyệt đối rượu bia và đường đơn cho đến khi TG giảm xuống < 500 mg/dL",
+        "Chế độ ăn giàu chất béo ketogenic (75% chất béo)",
+        "Tăng cường uống dầu dừa và bơ động vật",
+        "Ăn nhiều đồ ngọt để bù năng lượng"
+      ],
+      "answer": 0,
+      "explanation": "Giảm mạnh tổng chất béo khẩu phần (< 10–15% năng lượng) giúp ngăn tạo chylomicron mới và giảm nhanh TG.",
+      "page": "Bài 6 – Dinh dưỡng trong tăng TG nặng",
+      "id": "lip-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Chế độ ăn Địa Trung Hải (Mediterranean diet) bổ sung dầu ô liu nguyên chất hoặc các loại hạt đã được chứng minh qua thử nghiệm PREDIMED giúp làm gì?",
+      "options": [
+        "Giảm có ý nghĩa các biến cố tim mạch chính (nhồi máu cơ tim, đột quỵ, tử vong tim mạch)",
+        "Làm tăng huyết áp tâm thu 15 mmHg",
+        "Gây tăng triglycerid nặng",
+        "Chỉ áp dụng cho người dưới 30 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Chế độ ăn Địa Trung Hải giúp giảm biến cố tim mạch chính ~30% trong nghiên cứu PREDIMED.",
+      "page": "Trang 172–173",
+      "id": "lip-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Trung bình",
+      "question": "Hút thuốc lá ảnh hưởng bất lợi đến chuyển hóa lipid máu và nguy cơ tim mạch như thế nào?",
+      "options": [
+        "Làm giảm HDL-C, tăng quá trình oxy hóa LDL (tạo ox-LDL dễ gây xơ vữa) và tổn thương nội mô mạch máu",
+        "Làm tăng HDL-C bảo vệ tim mạch",
+        "Làm giảm LDL-C xuống mức tối ưu",
+        "Không liên quan đến xơ vữa động mạch"
+      ],
+      "answer": 0,
+      "explanation": "Hút thuốc làm giảm HDL-C và thúc đẩy oxy hóa hạt LDL.",
+      "page": "Trang 172–173",
+      "id": "lip-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 50 tuổi có LDL-C 145 mg/dL, TG 280 mg/dL, HDL-C 36 mg/dL, BMI 28 kg/m², thường uống 3 lon bia mỗi tối và ăn nhiều cơm trắng, bánh ngọt. Nếu áp dụng đồng bộ các biện pháp thay đổi lối sống tối ưu trong 8–12 tuần, mức giảm LDL-C kỳ vọng tối đa từ lối sống đơn thuần thường nằm trong khoảng nào?",
+      "options": [
+        "Khoảng 10–15% (hiếm khi vượt quá 15–20% nếu không có rối loạn thứ phát nặng)",
+        "Khoảng 55–65% tương đương rosuvastatin 20 mg + ezetimib",
+        "Khoảng 80%",
+        "0% hoàn toàn không giảm"
+      ],
+      "answer": 0,
+      "explanation": "Thay đổi lối sống toàn diện thường giúp giảm LDL-C khoảng 10–15%.",
+      "page": "Trang 172–173",
+      "id": "lip-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 58 tuổi bị rối loạn lipid máu tự ý mua viên uống 'men gạo đỏ' (red yeast rice) trên mạng để uống cùng với simvastatin 20 mg/ngày bác sĩ kê đơn vì nghĩ là thảo dược lành tính. Dược sĩ lâm sàng cần giải thích nguy cơ gì?",
+      "options": [
+        "Men gạo đỏ chứa monacolin K có cấu trúc hóa học y hệt lovastatin — uống chung với simvastatin làm trùng lặp nhóm statin, tăng nguy cơ đau cơ, tiêu cơ vân và độc gan",
+        "Men gạo đỏ hoàn toàn vô hại và nên tăng gấp đôi liều",
+        "Men gạo đỏ làm mất tác dụng của simvastatin",
+        "Men gạo đỏ chỉ chứa vitamin C"
+      ],
+      "answer": 0,
+      "explanation": "Monacolin K trong men gạo đỏ chính là lovastatin; phối hợp với statin kê đơn gây quá liều statin.",
+      "page": "Bài 6 – Tư vấn thực phẩm chức năng",
+      "id": "lip-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 46 tuổi có TG = 620 mg/dL, đường huyết đói 118 mg/dL, vòng eo 98 cm, thích ăn cá. Dược sĩ nên tư vấn lựa chọn loại cá và cách chế biến nào để hỗ trợ kiểm soát TG và nguy cơ tim mạch?",
+      "options": [
+        "Ăn cá béo giàu omega-3 (cá hồi, cá thu, cá trích, cá mòi) ít nhất 2 bữa/tuần theo cách hấp/nướng ít dầu, đồng thời giảm tinh bột tinh chế và kiêng rượu",
+        "Ăn cá chiên giòn ngập dầu mỗi ngày kèm uống bia",
+        "Chỉ ăn da cá và mỡ động vật",
+        "Tránh hoàn toàn mọi loại cá"
+      ],
+      "answer": 0,
+      "explanation": "Cá béo giàu EPA/DHA giúp hạ triglycerid và giảm viêm, chế biến hấp/nướng tránh trans-fat.",
+      "page": "Trang 172–173",
+      "id": "lip-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Thời gian áp dụng thay đổi lối sống đơn thuần trước khi cân nhắc khởi trị thuốc ở người bệnh thuộc nhóm nguy cơ THẤP hoặc TRUNG BÌNH (không có BTMXV, ĐTĐ, CKD hay LDL-C ≥ 190 mg/dL) thường là bao lâu?",
+      "options": [
+        "Khoảng 3–6 tháng, sau đó đánh giá lại bộ lipid và nguy cơ tim mạch",
+        "Phải chờ đủ 5 năm mới được dùng thuốc",
+        "Không bao giờ được dùng thuốc ở nhóm nguy cơ trung bình",
+        "Chỉ thử lối sống trong 3 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Ở nhóm nguy cơ thấp–trung bình chưa cần dùng thuốc ngay, đánh giá đáp ứng thay đổi lối sống sau 3–6 tháng.",
+      "page": "Bài 6 – Tiếp cận điều trị",
+      "id": "lip-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Khi tư vấn vận động thể lực cho bệnh nhân rối loạn lipid máu có kèm bệnh mạch vành mạn ổn định, dược sĩ cần lưu ý điều gì?",
+      "options": [
+        "Tập luyện đều đặn 150–300 phút/tuần cường độ trung bình (đi bộ nhanh, đạp xe, bơi) theo khả năng gắng sức/chương trình phục hồi chức năng tim mạch, khởi động kỹ và tránh gắng sức đột ngột quá mức",
+        "Tập chạy nước rút cường độ tối đa ngay ngày đầu tiên",
+        "Ngừng vận động hoàn toàn suốt đời",
+        "Chỉ tập khi huyết áp > 180/110 mmHg"
+      ],
+      "answer": 0,
+      "explanation": "Vận động đều đặn an toàn theo ngưỡng gắng sức giúp tăng HDL-C, giảm TG và cải thiện chức năng nội mô.",
+      "page": "Trang 172–173",
+      "id": "lip-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân mắc hội chứng tăng chylomicron máu (TG 1.850 mg/dL) cần bổ sung chất béo để tránh thiếu acid béo thiết yếu nhưng vẫn không làm tăng chylomicron máu. Loại triglycerid nào có thể sử dụng vì hấp thu trực tiếp qua tĩnh mạch cửa về gan mà KHÔNG tạo chylomicron?",
+      "options": [
+        "Triglycerid chuỗi trung bình (MCT — medium-chain triglycerides)",
+        "Triglycerid chuỗi dài từ mỡ lợn",
+        "Dầu cọ bão hòa",
+        "Bơ thực vật chứa trans-fat"
+      ],
+      "answer": 0,
+      "explanation": "Acid béo chuỗi trung bình (MCT) hấp thu trực tiếp vào máu tĩnh mạch cửa tới gan mà không cần đóng gói thành chylomicron.",
+      "page": "Bài 6 – Dinh dưỡng chuyên sâu",
+      "id": "lip-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Khó",
+      "question": "Người bệnh hỏi về việc uống cà phê hàng ngày có làm tăng cholesterol máu không. Dựa trên bằng chứng dinh dưỡng học, câu trả lời chính xác nhất của dược sĩ là gì?",
+      "options": [
+        "Cà phê pha phin/lọc giấy loại bỏ phần lớn diterpen (cafestol, kahweol) nên hầu như không làm tăng LDL-C; ngược lại cà phê không lọc (cà phê đun sôi, French press) chứa nhiều cafestol có thể làm tăng nhẹ LDL-C",
+        "Mọi loại cà phê đều làm tăng LDL-C lên 80%",
+        "Cà phê giúp giảm LDL-C mạnh như atorvastatin 40 mg",
+        "Uống cà phê gây tiêu cơ vân cấp"
+      ],
+      "answer": 0,
+      "explanation": "Cafestol và kahweol trong cà phê không lọc làm tăng nhẹ LDL-C, trong khi cà phê lọc giấy giữ lại hầu hết các chất này.",
+      "page": "Bài 6 – Tư vấn dinh dưỡng",
+      "id": "lip-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Cơ chế tác dụng chính của nhóm thuốc Statin là gì?",
+      "options": [
+        "Ức chế cạnh tranh enzym HMG-CoA reductase tại gan, làm giảm tổng hợp cholesterol nội sinh và tăng biểu hiện thụ thể LDL (LDLR) trên bề mặt tế bào gan",
+        "Ức chế hấp thu cholesterol tại diềm bàn chải ruột non",
+        "Gắn kết acid mật trong lòng ruột",
+        "Kích hoạt thụ thể PPAR-alpha làm tăng lipoprotein lipase"
+      ],
+      "answer": 0,
+      "explanation": "Statin ức chế HMG-CoA reductase → tăng biểu hiện LDLR để bắt giữ LDL từ máu.",
+      "page": "Trang 174–175",
+      "id": "lip-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Phác đồ Statin nào được xếp vào nhóm 'Statin cường độ cao' (giảm LDL-C ≥ 50%)?",
+      "options": [
+        "Atorvastatin 40–80 mg/ngày hoặc Rosuvastatin 20–40 mg/ngày",
+        "Simvastatin 10 mg/ngày",
+        "Pravastatin 20 mg/ngày",
+        "Fluvastatin 40 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Statin cường độ cao gồm atorvastatin 40–80 mg/ngày và rosuvastatin 20–40 mg/ngày.",
+      "page": "Trang 175–176",
+      "id": "lip-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Vì sao các Statin có thời gian bán thải ngắn (như Simvastatin, Lovastatin, Pravastatin, Fluvastatin phóng thích tức thì) nên được uống vào BUỔI TỐI?",
+      "options": [
+        "Vì quá trình tổng hợp cholesterol nội sinh tại gan diễn ra mạnh nhất vào ban đêm (nửa đêm đến rạng sáng)",
+        "Vì thuốc gây buồn ngủ mạnh",
+        "Vì thuốc chỉ hấp thu khi dạ dày hoàn toàn rỗng ban đêm",
+        "Vì uống buổi sáng sẽ bị thải trừ hết trong 5 phút"
+      ],
+      "answer": 0,
+      "explanation": "HMG-CoA reductase hoạt động mạnh nhất vào ban đêm nên các statin T1/2 ngắn uống buổi tối đạt hiệu quả hạ LDL-C cao hơn.",
+      "page": "Trang 175–177",
+      "id": "lip-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Nhóm đối tượng nào bị CHỐNG CHỈ ĐỊNH tuyệt đối sử dụng Statin?",
+      "options": [
+        "Phụ nữ có thai, phụ nữ đang cho con bú và người bệnh gan hoạt động/tăng transaminase dai dẳng không rõ nguyên nhân",
+        "Người cao tuổi trên 70 tuổi có bệnh mạch vành",
+        "Người bệnh đái tháo đường type 2",
+        "Người bệnh tăng huyết áp có rối loạn lipid máu"
+      ],
+      "answer": 0,
+      "explanation": "Statin chống chỉ định ở phụ nữ mang thai, cho con bú và bệnh gan tiến triển.",
+      "page": "Trang 176–177",
+      "id": "lip-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Liều tối đa khuyến cáo của Simvastatin ở đa số người bệnh (để hạn chế nguy cơ bệnh cơ và tiêu cơ vân) là bao nhiêu?",
+      "options": [
+        "40 mg/ngày (không khuyến cáo khởi trị hay tăng lên liều 80 mg/ngày do nguy cơ cao tổn thương cơ)",
+        "160 mg/ngày",
+        "10 mg/ngày",
+        "120 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "FDA cảnh báo tránh dùng simvastatin 80 mg/ngày do nguy cơ tổn thương cơ cao.",
+      "page": "Trang 176–177",
+      "id": "lip-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Ngoài tác dụng hạ LDL-C, lợi ích bảo vệ tim mạch của Statin còn đến từ các tác dụng đa hướng (pleiotropic effects) nào?",
+      "options": [
+        "Chống viêm thành mạch, cải thiện chức năng nội mô, giảm stress oxy hóa và ổn định mảng xơ vữa",
+        "Tăng nhịp tim và tăng co bóp cơ tim",
+        "Gây giãn phế quản mạnh",
+        "Tăng đông máu để cầm máu vết thương"
+      ],
+      "answer": 0,
+      "explanation": "Statin làm giảm CRP, cải thiện sinh khả dụng NO nội mô và ổn định mảng xơ vữa.",
+      "page": "Trang 174–175",
+      "id": "lip-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Statin nào sau đây có tính thân nước (hydrophilic) và ít chuyển hóa qua hệ enzym CYP450, giúp giảm nguy cơ tương tác thuốc và ít qua hàng rào máu não?",
+      "options": [
+        "Pravastatin và Rosuvastatin (pitavastatin cũng ít qua CYP3A4)",
+        "Simvastatin và Lovastatin",
+        "Chỉ có Atorvastatin",
+        "Tất cả statin đều chuyển hóa 100% qua CYP3A4"
+      ],
+      "answer": 0,
+      "explanation": "Pravastatin và rosuvastatin có tính thân nước và ít tương tác qua CYP3A4.",
+      "page": "Trang 177",
+      "id": "lip-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Khi nhân đôi liều một Statin (ví dụ tăng atorvastatin từ 20 mg lên 40 mg), mức giảm thêm LDL-C trung bình chỉ đạt khoảng bao nhiêu ('quy tắc số 6')?",
+      "options": [
+        "Khoảng 6% (giảm thêm rất khiêm tốn trong khi nguy cơ tác dụng phụ tăng lên)",
+        "Giảm thêm 50%",
+        "Giảm thêm 30%",
+        "Không giảm thêm chút nào (0%)"
+      ],
+      "answer": 0,
+      "explanation": "Theo quy tắc số 6, mỗi lần nhân đôi liều statin chỉ giảm thêm ~6% LDL-C.",
+      "page": "Trang 175, 178",
+      "id": "lip-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Trong quá trình điều trị Statin, nếu xét nghiệm men gan ALT/AST tăng ≥ 3 lần giới hạn trên bình thường (ULN) lặp lại 2 lần, xử trí đúng của bác sĩ và dược sĩ là gì?",
+      "options": [
+        "Tạm ngừng statin (hoặc giảm liều), tìm nguyên nhân gây tăng men gan khác; khi men gan về bình thường có thể thử dùng lại liều thấp hơn hoặc đổi sang statin khác",
+        "Tiếp tục tăng gấp đôi liều statin đang dùng",
+        "Ngừng tất cả thuốc tim mạch vĩnh viễn",
+        "Chỉ cần uống thêm paracetamol 4 g/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tăng men gan ≥ 3 ULN khẳng định lại cần tạm ngừng/giảm liều statin.",
+      "page": "Trang 176, 192",
+      "id": "lip-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Về mối liên quan giữa Statin và nguy cơ đái tháo đường mới mắc, nhận định nào sau đây là ĐÚNG theo khuyến cáo của ESC/EAS và AHA/ACC?",
+      "options": [
+        "Statin có thể làm tăng nhẹ nguy cơ đái tháo đường mới mắc, nhưng lợi ích giảm biến cố tim mạch vượt trội hoàn toàn nguy cơ này nên KHÔNG ngừng statin",
+        "Statin gây đái tháo đường ở 80% người dùng nên phải ngừng ngay nếu đường huyết đói 105 mg/dL",
+        "Statin làm hạ đường huyết nặng gây hôn mê",
+        "Chỉ pravastatin mới làm tăng đường huyết"
+      ],
+      "answer": 0,
+      "explanation": "Lợi ích giảm biến cố tim mạch của statin vượt trội nguy cơ tăng nhẹ đường huyết.",
+      "page": "Trang 176",
+      "id": "lip-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Kháng sinh macrolid nào sau đây ức chế mạnh CYP3A4 và CHỐNG CHỈ ĐỊNH/tránh phối hợp với Simvastatin, Lovastatin (và thận trọng với Atorvastatin)?",
+      "options": [
+        "Clarithromycin và Erythromycin (Azithromycin không ức chế CYP3A4 nên an toàn hơn)",
+        "Azithromycin",
+        "Amoxicillin",
+        "Cephalexin"
+      ],
+      "answer": 0,
+      "explanation": "Clarithromycin và erythromycin ức chế mạnh CYP3A4 làm tăng vọt nồng độ simvastatin/lovastatin.",
+      "page": "Trang 177",
+      "id": "lip-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân suy thận nặng chưa lọc máu (eGFR < 30 mL/phút/1,73 m²), liều khởi đầu và liều tối đa của Rosuvastatin được khuyến cáo như thế nào?",
+      "options": [
+        "Khởi đầu 5 mg/ngày và liều tối đa không vượt quá 10 mg/ngày (Atorvastatin không cần chỉnh liều theo chức năng thận)",
+        "Dùng liều 40 mg/ngày ngay từ đầu",
+        "Chống chỉ định tuyệt đối mọi statin khi eGFR < 60",
+        "Tăng liều rosuvastatin lên 80 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Khi eGFR < 30 mL/phút cần khởi đầu rosuvastatin 5 mg/ngày, tối đa 10 mg/ngày.",
+      "page": "Trang 176–177",
+      "id": "lip-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Thuốc chống loạn nhịp Amiodarone tương tác với Simvastatin như thế nào theo khuyến cáo an toàn của FDA?",
+      "options": [
+        "Amiodarone ức chế CYP3A4/P-gp làm tăng nồng độ simvastatin; không dùng simvastatin vượt quá 20 mg/ngày khi phối hợp với amiodarone",
+        "Phối hợp hoàn toàn không tương tác ở mọi mức liều",
+        "Phải tăng simvastatin lên 80 mg/ngày",
+        "Cấm dùng amiodone với mọi loại statin kể cả pravastatin"
+      ],
+      "answer": 0,
+      "explanation": "FDA giới hạn liều simvastatin tối đa 20 mg/ngày khi dùng chung với amiodarone.",
+      "page": "Trang 177",
+      "id": "lip-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 66 tuổi đang dùng Atorvastatin 40 mg/ngày được 3 tuần thì than đau mỏi cơ đùi hai bên đối xứng, yếu cơ nhẹ khi leo cầu thang. Xét nghiệm CK máu = 1.450 U/L (ULN = 200 U/L, tức CK ≈ 7,25 × ULN), creatinin bình thường, nước tiểu vàng trong. Hướng xử trí phù hợp nhất theo VNHA 2024 / ESC là gì?",
+      "options": [
+        "Tạm ngừng atorvastatin (do có triệu chứng cơ kèm CK > 4 × ULN nhưng < 10 × ULN), loại trừ nguyên nhân khác, theo dõi triệu chứng và CK về bình thường rồi thử lại statin khác liều thấp hoặc cách ngày",
+        "Tiếp tục giữ nguyên atorvastatin 40 mg/ngày",
+        "Tăng lên atorvastatin 80 mg/ngày",
+        "Truyền dịch kiềm hóa nước tiểu cấp cứu tại ICU ngay lập tức"
+      ],
+      "answer": 0,
+      "explanation": "Khi CK > 4 × ULN (< 10 × ULN) kèm triệu chứng cơ, cần ngưng statin, đánh giá nguyên nhân và theo dõi hồi phục trước khi tái thử thách.",
+      "page": "Trang 176, 192",
+      "id": "lip-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân dùng Simvastatin 40 mg/ngày kèm Clarithromycin 500 mg × 2 lần/ngày nhập viện vì đau cơ dữ dội toàn thân, yếu liệt chi, tiểu ít nước tiểu sậm màu nâu đỏ (myoglobin niệu), CK máu = 18.500 U/L (> 40 × ULN) và creatinin tăng từ 1,0 lên 2,8 mg/dL. Chẩn đoán và xử trí khẩn cấp là gì?",
+      "options": [
+        "Tiêu cơ vân cấp (rhabdomyolysis) gây tổn thương thận cấp — NGỪNG NGAY simvastatin và clarithromycin, nhập viện truyền dịch tĩnh mạch tích cực để bảo vệ thận và theo dõi điện giải, chức năng thận",
+        "Giảm simvastatin xuống 20 mg/ngày và cho về nhà",
+        "Đổi ngay sang rosuvastatin 40 mg/ngày ngay trong ngày nhập viện",
+        "Chỉ cần uống paracetamol giảm đau cơ"
+      ],
+      "answer": 0,
+      "explanation": "CK > 10 × ULN kèm tăng creatinin và myoglobin niệu là tiêu cơ vân cấp: ngừng statin ngay và truyền dịch tích cực bảo vệ thận.",
+      "page": "Trang 176, 192",
+      "id": "lip-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 58 tuổi bị tăng huyết áp và rối loạn lipid máu đang dùng Amlodipine 10 mg/ngày và Simvastatin 40 mg/ngày. Dược sĩ lâm sàng phát hiện vấn đề gì trong đơn thuốc này và đề xuất chỉnh sửa như thế nào?",
+      "options": [
+        "Simvastatin 40 mg vượt quá giới hạn tối đa cho phép (20 mg/ngày) khi dùng chung với amlodipine — đề xuất giảm simvastatin xuống ≤ 20 mg/ngày hoặc đổi sang atorvastatin/rosuvastatin",
+        "Đơn thuốc hoàn toàn hợp lý",
+        "Tăng simvastatin lên 80 mg/ngày",
+        "Ngừng amlodipine và giữ simvastatin 40 mg"
+      ],
+      "answer": 0,
+      "explanation": "FDA khuyến cáo không dùng simvastatin > 20 mg/ngày khi phối hợp amlodipine.",
+      "page": "Trang 177",
+      "id": "lip-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 64 tuổi được chẩn đoán 'không dung nạp statin hoàn toàn' sau khi đã thử ít nhất 2–3 statin khác nhau nhưng đều tái phát đau cơ không chịu nổi. Bệnh nhân có tiền sử đặt stent mạch vành và LDL-C hiện tại là 132 mg/dL. Phác đồ thay thế nào phù hợp nhất?",
+      "options": [
+        "Phối hợp Ezetimib 10 mg/ngày + Acid bempedoic 180 mg/ngày (và/hoặc thuốc ức chế PCSK9) để đạt mục tiêu LDL-C < 55 mg/dL",
+        "Ngừng mọi thuốc hạ lipid và chỉ ăn kiêng",
+        "Dùng niacin liều cao 2 g/ngày",
+        "Dùng fenofibrat đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Ezetimib, acid bempedoic và thuốc ức chế PCSK9 là các lựa chọn thay thế có bằng chứng giảm biến cố tim mạch ở người không dung nạp statin.",
+      "page": "Trang 178–183, 190",
+      "id": "lip-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nhiễm HIV đang điều trị phác đồ ARV có Ritonavir (ức chế mạnh CYP3A4) kèm tăng LDL-C cần dùng statin. Lựa chọn statin nào AN TOÀN và ít bị tăng nồng độ qua CYP3A4 nhất?",
+      "options": [
+        "Pitavastatin hoặc Pravastatin (hoặc Rosuvastatin liều thấp thận trọng); CHỐNG CHỈ ĐỊNH Simvastatin và Lovastatin",
+        "Simvastatin 40 mg/ngày",
+        "Lovastatin 40 mg/ngày",
+        "Atorvastatin 80 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Ritonavir chống chỉ định tuyệt đối simvastatin và lovastatin; pitavastatin và pravastatin an toàn nhất.",
+      "page": "Trang 177",
+      "id": "lip-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Cơ chế tác dụng của Ezetimib là gì?",
+      "options": [
+        "Ức chế chọn lọc protein vận chuyển NPC1L1 tại diềm bàn chải ruột non, làm giảm hấp thu cholesterol từ thức ăn và dịch mật",
+        "Ức chế enzym HMG-CoA reductase tại gan",
+        "Kích hoạt thụ thể PPAR-alpha",
+        "Ức chế enzym ATP-citrat lyase"
+      ],
+      "answer": 0,
+      "explanation": "Ezetimib ức chế NPC1L1 tại ruột non → giảm LDL-C ~18–20%.",
+      "page": "Trang 178",
+      "id": "lip-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Liều dùng chuẩn của Ezetimib cho người lớn là bao nhiêu và uống vào thời điểm nào?",
+      "options": [
+        "10 mg × 1 lần/ngày, uống bất kỳ lúc nào trong ngày (cùng hoặc không cùng bữa ăn)",
+        "100 mg × 2 lần/ngày, bắt buộc uống khi đói",
+        "5 mg × 3 lần/ngày",
+        "40 mg trước khi đi ngủ"
+      ],
+      "answer": 0,
+      "explanation": "Ezetimib dùng liều cố định 10 mg × 1 lần/ngày.",
+      "page": "Trang 178",
+      "id": "lip-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Thuốc nào sau đây thuộc nhóm kháng thể đơn dòng ức chế PCSK9 dùng đường tiêm dưới da?",
+      "options": [
+        "Evolocumab và Alirocumab",
+        "Inclisiran",
+        "Evinacumab",
+        "Ezetimib"
+      ],
+      "answer": 0,
+      "explanation": "Evolocumab và Alirocumab là kháng thể đơn dòng gắn trực tiếp PCSK9 trong huyết tương.",
+      "page": "Trang 179",
+      "id": "lip-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Inclisiran hạ LDL-C thông qua cơ chế phân tử đặc biệt nào và lịch tiêm duy trì ra sao?",
+      "options": [
+        "Là phân tử siRNA (RNA can thiệp nhỏ) ức chế dịch mã mRNA tổng hợp protein PCSK9 tại tế bào gan; tiêm dưới da ngày 1, tháng thứ 3, sau đó duy trì mỗi 6 tháng/lần",
+        "Là kháng thể đơn dòng tiêm tĩnh mạch mỗi tuần",
+        "Là thuốc uống hàng ngày ức chế NPC1L1",
+        "Là dẫn xuất acid fibric uống 2 lần/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Inclisiran sử dụng công nghệ siRNA gắn GalNAc nhắm trúng đích tế bào gan, tiêm duy trì mỗi 6 tháng.",
+      "page": "Trang 179–180",
+      "id": "lip-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Cơ chế tác dụng của Acid bempedoic (180 mg/ngày) và vì sao thuốc này KHÔNG gây tác dụng phụ đau cơ tại cơ vân như statin?",
+      "options": [
+        "Ức chế enzym ATP-citrat lyase (ACL) ở thượng nguồn HMG-CoA reductase; là tiền dược chỉ được hoạt hóa bởi enzym ACSVL1 có ở gan mà KHÔNG có ở cơ vân",
+        "Ức chế trực tiếp kênh calci ở cơ vân",
+        "Ức chế hấp thu chất béo ở ruột non",
+        "Kích hoạt PPAR-gamma ở mô mỡ"
+      ],
+      "answer": 0,
+      "explanation": "Acid bempedoic được hoạt hóa bởi enzym ACSVL1 chỉ biểu hiện ở gan, không có ở cơ vân.",
+      "page": "Trang 180",
+      "id": "lip-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc nhựa gắn acid mật (Cholestyramin, Colestipol, Colesevelam) cần lưu ý quy tắc khoảng cách thời gian uống như thế nào với các thuốc khác?",
+      "options": [
+        "Uống các thuốc khác TRƯỚC ít nhất 1–4 giờ hoặc SAU ít nhất 4–6 giờ để tránh bị nhựa gắn acid mật hấp phụ làm giảm hấp thu",
+        "Uống cùng một lúc với tất cả các thuốc khác",
+        "Chỉ dùng đường tiêm tĩnh mạch",
+        "Không bao giờ tương tác với thuốc khác"
+      ],
+      "answer": 0,
+      "explanation": "Nhựa gắn acid mật hấp phụ nhiều thuốc nếu uống gần nhau.",
+      "page": "Trang 181",
+      "id": "lip-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Tác dụng của nhóm Fibrat (Fenofibrat, Gemfibrozil) lên bộ lipid máu và thận trọng khi phối hợp với Statin là gì?",
+      "options": [
+        "Giảm mạnh triglycerid (30–50%) và tăng nhẹ HDL-C (10–20%); tránh dùng Gemfibrozil chung với statin vì tăng mạnh nguy cơ tiêu cơ vân (nếu cần phối hợp ưu tiên Fenofibrat)",
+        "Giảm LDL-C 60% và làm giảm triglycerid 5%",
+        "Gemfibrozil an toàn tuyệt đối khi dùng với simvastatin 80 mg",
+        "Fibrat làm tăng triglycerid lên gấp đôi"
+      ],
+      "answer": 0,
+      "explanation": "Gemfibrozil ức chế glucuronid hóa/OATP1B1 của statin gây tiêu cơ vân; ưu tiên fenofibrat nếu cần phối hợp.",
+      "page": "Trang 181, 185",
+      "id": "lip-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Trong nhóm nhựa gắn acid mật, chống chỉ định tuyệt đối của thuốc này liên quan đến nồng độ triglycerid là gì?",
+      "options": [
+        "Chống chỉ định khi triglycerid > 400–500 mg/dL vì thuốc kích thích gan tăng tổng hợp VLDL làm nặng thêm tình trạng tăng TG và gây viêm tụy",
+        "Chống chỉ định khi TG < 100 mg/dL",
+        "Chống chỉ định khi LDL-C > 130 mg/dL",
+        "Không có chống chỉ định nào liên quan đến TG"
+      ],
+      "answer": 0,
+      "explanation": "Nhựa gắn acid mật làm tăng tiết VLDL từ gan nên có thể làm bùng phát viêm tụy cấp ở người tăng TG.",
+      "page": "Trang 181",
+      "id": "lip-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Mức giảm LDL-C trung bình khi phối hợp cả 3 thuốc: Statin cường độ cao + Ezetimib + Thuốc ức chế PCSK9 đạt khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 85%",
+        "Khoảng 15%",
+        "Khoảng 25%",
+        "Khoảng 35%"
+      ],
+      "answer": 0,
+      "explanation": "Phối hợp 3 thuốc giúp hạ LDL-C tới ~85%.",
+      "page": "Trang 175, 179",
+      "id": "lip-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Thuốc ức chế MTP (Lomitapide) được chỉ định chuyên biệt cho đối tượng hiếm gặp nào và cảnh báo độc tính chính của thuốc là gì?",
+      "options": [
+        "Tăng cholesterol máu gia đình đồng hợp tử (HoFH); cảnh báo nguy cơ gan nhiễm mỡ/tăng men gan nặng",
+        "Tăng triglycerid nhẹ ở người khỏe mạnh",
+        "Dự phòng tiên phát ở người 30 tuổi",
+        "Không có độc tính trên gan"
+      ],
+      "answer": 0,
+      "explanation": "Lomitapide dùng cho HoFH nhưng gây tích tụ mỡ trong gan.",
+      "page": "Trang 183",
+      "id": "lip-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 62 tuổi bị đái tháo đường type 2, bệnh thận mạn giai đoạn 3b (eGFR 38 mL/phút) và tăng triglycerid máu nặng (TG = 720 mg/dL), được chỉ định Fenofibrat để phòng viêm tụy cấp. Dược sĩ lâm sàng cần lưu ý gì về liều lượng và theo dõi creatinin khi dùng Fenofibrat?",
+      "options": [
+        "Phải giảm liều fenofibrat theo chức năng thận (eGFR 30–59 mL/phút dùng liều thấp, chống chỉ định khi eGFR < 30 mL/phút) và lưu ý fenofibrat có thể gây tăng nhẹ creatinin huyết thanh có hồi phục",
+        "Dùng liều tối đa không cần chỉnh liều theo eGFR",
+        "Fenofibrat không thải trừ qua thận nên an toàn cả khi lọc máu",
+        "Tăng liều fenofibrat gấp đôi khi eGFR < 40"
+      ],
+      "answer": 0,
+      "explanation": "Fenofibrat cần giảm liều khi eGFR 30–59 mL/phút và chống chỉ định khi eGFR < 30 mL/phút.",
+      "page": "Trang 181, 185",
+      "id": "lip-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 55 tuổi có tiền sử tăng huyết áp và rung nhĩ, đang dùng Apixaban và Atorvastatin 40 mg/ngày. Bác sĩ kê thêm Icosapent ethyl 2 g × 2 lần/ngày (tổng 4 g/ngày) để giảm nguy cơ tim mạch tồn dư do TG = 240 mg/dL. Dược sĩ cần lưu ý tác dụng không mong muốn đặc trưng nào của Icosapent ethyl liều cao được ghi nhận trong nghiên cứu REDUCE-IT?",
+      "options": [
+        "Tăng nhẹ nguy cơ rung nhĩ/cuồng nhĩ nhập viện và tăng nguy cơ chảy máu (đặc biệt khi phối hợp với thuốc chống đông/kháng tiểu cầu)",
+        "Gây tăng acid uric và cơn gout cấp",
+        "Gây hạ kali máu nặng",
+        "Gây suy giáp cấp"
+      ],
+      "answer": 0,
+      "explanation": "Nghiên cứu REDUCE-IT ghi nhận icosapent ethyl 4 g/ngày có tăng nhẹ tỷ lệ rung nhĩ và chảy máu.",
+      "page": "Trang 181–182",
+      "id": "lip-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Non-HDL-C được tính bằng Cholesterol toàn phần trừ đi _____ .",
+      "answerText": "HDL-C",
+      "acceptedAnswers": [
+        "hdl-c",
+        "hdl",
+        "hdl cholesterol"
+      ],
+      "placeholder": "Nhập tên chỉ số...",
+      "explanation": "Non-HDL-C = TC − HDL-C.",
+      "page": "Bài 6 – Chẩn đoán",
+      "id": "lip-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Công thức Friedewald ước tính LDL-C không chính xác và không nên dùng khi nồng độ triglycerid ≥ _____ mg/dL.",
+      "answerText": "400",
+      "acceptedAnswers": [
+        "400",
+        "400 mg/dl"
+      ],
+      "placeholder": "Nhập số mg/dL...",
+      "explanation": "Friedewald chỉ dùng khi TG < 400 mg/dL.",
+      "page": "Trang 168–169",
+      "id": "lip-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Theo hướng dẫn ACC/AHA 2026, hai công thức ước tính LDL-C được khuyến cáo thay thế Friedewald là Martin/Hopkins và _____ /NIH.",
+      "answerText": "Sampson",
+      "acceptedAnswers": [
+        "sampson",
+        "sampson/nih"
+      ],
+      "placeholder": "Nhập tên công thức...",
+      "explanation": "Công thức Martin/Hopkins hoặc Sampson/NIH.",
+      "page": "Trang 168–169",
+      "id": "lip-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Theo VNHA 2024 và ESC/EAS 2025, mục tiêu LDL-C cho nhóm nguy cơ RẤT CAO là giảm ≥ 50% và đạt < _____ mg/dL (< 1,4 mmol/L).",
+      "answerText": "55",
+      "acceptedAnswers": [
+        "55",
+        "55 mg/dl"
+      ],
+      "placeholder": "Nhập số mg/dL...",
+      "explanation": "Mục tiêu LDL-C < 55 mg/dL (< 1,4 mmol/L).",
+      "page": "Trang 188–189",
+      "id": "lip-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Mục tiêu LDL-C cho nhóm nguy cơ CAO là giảm ≥ 50% và đạt < _____ mg/dL (< 1,8 mmol/L).",
+      "answerText": "70",
+      "acceptedAnswers": [
+        "70",
+        "70 mg/dl"
+      ],
+      "placeholder": "Nhập số mg/dL...",
+      "explanation": "Mục tiêu LDL-C < 70 mg/dL (< 1,8 mmol/L).",
+      "page": "Trang 188–189",
+      "id": "lip-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Trung bình",
+      "question": "Ở người có BTMXV tái phát biến cố trong vòng 2 năm dù đã dùng statin liều tối đa dung nạp (nguy cơ cực cao), mục tiêu LDL-C cần cân nhắc là < _____ mg/dL (< 1,0 mmol/L).",
+      "answerText": "40",
+      "acceptedAnswers": [
+        "40",
+        "40 mg/dl"
+      ],
+      "placeholder": "Nhập số mg/dL...",
+      "explanation": "Mục tiêu LDL-C < 40 mg/dL (< 1,0 mmol/L).",
+      "page": "Trang 188",
+      "id": "lip-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Bổ sung phytosterol (plant sterols/stanols) khoảng _____ g/ngày trong khẩu phần giúp giảm LDL-C khoảng 7–10%.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2g",
+        "2 g"
+      ],
+      "placeholder": "Nhập số gam...",
+      "explanation": "Phytosterol 2 g/ngày cạnh tranh hấp thu cholesterol tại ruột.",
+      "page": "Trang 172–173",
+      "id": "lip-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Statin hạ LDL-C thông qua cơ chế ức chế cạnh tranh enzym _____ reductase tại gan.",
+      "answerText": "HMG-CoA",
+      "acceptedAnswers": [
+        "hmg-coa",
+        "hmg coa",
+        "hmgcoa"
+      ],
+      "placeholder": "Nhập tên enzym...",
+      "explanation": "Statin ức chế HMG-CoA reductase.",
+      "page": "Trang 174–175",
+      "id": "lip-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Sau khi khởi trị hoặc điều chỉnh liều statin, cần kiểm tra lại bộ lipid máu sau _____ –12 tuần.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4",
+        "4 tuần",
+        "4 tuan"
+      ],
+      "placeholder": "Nhập số tuần...",
+      "explanation": "Kiểm tra lại lipid máu sau 4–12 tuần.",
+      "page": "Trang 174, 191",
+      "id": "lip-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Theo quy tắc số 6, mỗi lần nhân đôi liều statin chỉ làm giảm thêm trung bình khoảng _____% LDL-C.",
+      "answerText": "6",
+      "acceptedAnswers": [
+        "6",
+        "6%"
+      ],
+      "placeholder": "Nhập tỷ lệ (%)...",
+      "explanation": "Nhân đôi liều statin giảm thêm ~6% LDL-C.",
+      "page": "Trang 175",
+      "id": "lip-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Lựa chọn statin ít gây nguy cơ tương tác nhất khi người bệnh đang dùng thuốc kháng nấm itraconazol (ức chế mạnh CYP3A4) là _____ .",
+      "answerText": "Pravastatin",
+      "acceptedAnswers": [
+        "pravastatin",
+        "rosuvastatin",
+        "pitavastatin"
+      ],
+      "placeholder": "Nhập tên statin...",
+      "explanation": "Pravastatin chuyển hóa qua sulfat hóa nên ít tương tác CYP3A4.",
+      "page": "Trang 177",
+      "id": "lip-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Dễ",
+      "question": "Ezetimib ức chế chọn lọc protein vận chuyển _____ tại diềm bàn chải ruột non để giảm hấp thu cholesterol.",
+      "answerText": "NPC1L1",
+      "acceptedAnswers": [
+        "npc1l1"
+      ],
+      "placeholder": "Nhập tên protein...",
+      "explanation": "Ezetimib ức chế NPC1L1.",
+      "page": "Trang 178",
+      "id": "lip-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Acid bempedoic làm tăng nồng độ acid uric huyết thanh nên cần thận trọng ở người có tiền sử bệnh _____ .",
+      "answerText": "gout",
+      "acceptedAnswers": [
+        "gout",
+        "gút",
+        "gut"
+      ],
+      "placeholder": "Nhập tên bệnh...",
+      "explanation": "Thận trọng acid bempedoic ở người có tiền sử gout.",
+      "page": "Trang 180",
+      "id": "lip-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Tránh phối hợp acid bempedoic với simvastatin liều > _____ mg/ngày do làm tăng nồng độ simvastatin và tăng nguy cơ bệnh cơ.",
+      "answerText": "20",
+      "acceptedAnswers": [
+        "20",
+        "20 mg"
+      ],
+      "placeholder": "Nhập số mg...",
+      "explanation": "Tránh phối hợp với simvastatin > 20 mg/ngày (và pravastatin > 40 mg/ngày).",
+      "page": "Trang 180, 185",
+      "id": "lip-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Ở bệnh nhân tăng cholesterol máu gia đình đồng hợp tử (HoFH) mang đột biến mất hoàn toàn thụ thể LDLR (gen 'null'), kháng thể đơn dòng ức chế ANGPTL3 giúp hạ LDL-C độc lập với LDLR là _____ .",
+      "answerText": "Evinacumab",
+      "acceptedAnswers": [
+        "evinacumab"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Evinacumab ức chế ANGPTL3.",
+      "page": "Trang 162, 183",
+      "id": "lip-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Sinh lý bệnh & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Dầu cá bổ sung không kê đơn (OTC) đã được chứng minh giúp giảm rõ rệt biến cố tim mạch chính và nên dùng thay thế statin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Dầu cá bổ sung không kê đơn không có bằng chứng giảm biến cố tim mạch; chỉ icosapent ethyl liều cao kê đơn (4 g/ngày) mới có bằng chứng từ REDUCE-IT.",
+      "page": "Trang 172, 181",
+      "id": "lip-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Phân tầng nguy cơ & Mục tiêu",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Người đã có tiền sử nhồi máu cơ tim thuộc nhóm nguy cơ tim mạch rất cao với mục tiêu LDL-C < 55 mg/dL và giảm ≥ 50% so với ban đầu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Người có BTMXV lâm sàng xếp nhóm nguy cơ rất cao.",
+      "page": "Trang 188–189",
+      "id": "lip-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị không dùng thuốc",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Thay thế chất béo bão hòa bằng chất béo không bão hòa trong chế độ ăn giúp giảm LDL-C hiệu quả hơn so với chỉ hạn chế cholesterol khẩu phần.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Thay chất béo bão hòa bằng không bão hòa giảm TC và LDL-C 5–10% (< 5% nếu chỉ giảm cholesterol khẩu phần).",
+      "page": "Trang 172–173",
+      "id": "lip-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Cần xét nghiệm creatin kinase (CK) thường quy mỗi 3 tháng cho tất cả người bệnh đang dùng statin dù không có triệu chứng.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Không đo CK thường quy; chỉ đo khi người bệnh có triệu chứng về cơ (đau cơ, yếu cơ, nước tiểu sậm màu).",
+      "page": "Trang 176, 192",
+      "id": "lip-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị bằng Statin",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Atorvastatin 80 mg/ngày là lựa chọn statin cường độ cao tối ưu cho người bệnh hội chứng mạch vành cấp ngay trong đợt cấp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Khởi trị statin cường độ cao sớm giúp ổn định mảng xơ vữa và giảm biến cố.",
+      "page": "Trang 175–177",
+      "id": "lip-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Khi người bệnh đã dùng statin liều tối đa dung nạp mà chưa đạt mục tiêu LDL-C, Ezetimib là thuốc được ưu tiên bổ sung hàng đầu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Ezetimib giảm thêm ~20% LDL-C và đã chứng minh giảm biến cố tim mạch (IMPROVE-IT).",
+      "page": "Trang 178, 190",
+      "id": "lip-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Khi triglycerid huyết thanh ≥ 1.000 mg/dL, ưu tiên hàng đầu là dùng fibrat (như fenofibrat) kết hợp thay đổi lối sống để phòng ngừa viêm tụy cấp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Khi TG ≥ 500–1.000 mg/dL, ưu tiên hạ TG < 500 mg/dL để ngăn viêm tụy cấp.",
+      "page": "Trang 181, 192",
+      "id": "lip-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Phối hợp Gemfibrozil với Statin hoàn toàn an toàn và là lựa chọn ưu tiên hơn Fenofibrat khi cần phối hợp fibrat với statin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Gemfibrozil ức chế mạnh glucuronid hóa/OATP1B1 làm tăng nguy cơ tiêu cơ vân khi phối hợp statin; nếu cần phối hợp chỉ chọn fenofibrat.",
+      "page": "Trang 181, 185",
+      "id": "lip-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Nhận định: Acid bempedoic được hoạt hóa bởi enzym ACSVL1 chỉ có ở gan mà không có ở cơ vân nên ít gây tác dụng phụ đau cơ tại cơ vân như statin.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Đặc tính hoạt hóa chọn lọc tại gan giúp acid bempedoic dung nạp tốt ở người không dung nạp statin.",
+      "page": "Trang 180",
+      "id": "lip-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Thuốc không phải Statin & Theo dõi",
+      "difficulty": "Khó",
+      "question": "Nhận định: Thuốc nhựa gắn acid mật (như cholestyramin) là lựa chọn đầu tay để điều trị tăng triglycerid nặng (> 500 mg/dL).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Nhựa gắn acid mật có thể làm tăng tiết VLDL và làm nặng thêm tình trạng tăng triglycerid (chống chỉ định khi TG > 400–500 mg/dL).",
+      "page": "Trang 181",
+      "id": "lip-125"
     }
   ]
 }

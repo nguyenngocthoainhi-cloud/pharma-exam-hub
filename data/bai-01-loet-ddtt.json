@@ -1,0 +1,1980 @@
+{
+  "id": "bai-01-loet-ddtt",
+  "title": "Bài 1. Loét dạ dày – tá tràng",
+  "category": "Tiêu hoá",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · VNAGE 2023 · ACG 2024 · SCCM/ASHP 2024",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Hai nguyên nhân phổ biến nhất gây loét dạ dày – tá tràng mạn tính là gì?",
+      "options": [
+        "Nhiễm vi khuẩn Helicobacter pylori và sử dụng NSAID (kể cả aspirin)",
+        "Uống cà phê và ăn thức ăn cay",
+        "Nhiễm virus cúm và stress tâm lý nhẹ",
+        "Thiếu vitamin C và ăn nhiều rau xanh"
+      ],
+      "answer": 0,
+      "explanation": "Nhiễm H. pylori và dùng NSAID là 2 nguyên nhân hàng đầu; thực phẩm cay/cà phê chỉ làm nặng triệu chứng khó tiêu chứ không gây loét.",
+      "page": "Tr. 2, 4",
+      "id": "ldd-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Vết loét dạ dày – tá tràng điển hình được định nghĩa khi tổn thương ăn sâu đến lớp dưới niêm mạc (lớp cơ niêm) và có đường kính tối thiểu bao nhiêu?",
+      "options": [
+        "≥ 5 mm",
+        "≥ 1 mm",
+        "≥ 50 mm",
+        "≥ 100 mm"
+      ],
+      "answer": 0,
+      "explanation": "Tổn thương ăn sâu đến lớp cơ niêm, đường kính ≥ 5 mm; vị trí thường gặp ở bờ cong nhỏ, hang vị, môn vị và hành tá tràng.",
+      "page": "Tr. 3",
+      "id": "ldd-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Vị trí loét do stress (SRMD) ở người bệnh nguy kịch tại ICU thường gặp nhất ở vùng nào của dạ dày?",
+      "options": [
+        "Thân vị và đáy vị (tổn thương niêm mạc nông, nhiều ổ)",
+        "Chỉ ở hành tá tràng",
+        "Chỉ ở thực quản đoạn trên",
+        "Chỉ ở hồi tràng"
+      ],
+      "answer": 0,
+      "explanation": "Loét do stress thường xuất hiện nhiều ổ nông ở thân vị và đáy vị; trong khi loét mạn tính hay gặp ở bờ cong nhỏ, hang vị, môn vị và hành tá tràng.",
+      "page": "Hình 1.1, Tr. 3, 7",
+      "id": "ldd-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Biến chứng thường gặp nhất của loét dạ dày – tá tràng (xảy ra ở 26–69% người bệnh có biến chứng và chiếm ~73% số ca nhập viện) là gì?",
+      "options": [
+        "Xuất huyết tiêu hóa trên",
+        "Hẹp môn vị",
+        "Rò ổ loét vào đường mật",
+        "Viêm tụy cấp"
+      ],
+      "answer": 0,
+      "explanation": "Xuất huyết tiêu hóa trên là biến chứng phổ biến nhất, biểu hiện nôn máu đỏ tươi/bã cà phê, đi tiêu phân đen.",
+      "page": "Tr. 6",
+      "id": "ldd-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Biến chứng phổ biến thứ hai của loét dạ dày – tá tràng, gây đau bụng thượng vị đột ngột dữ dội như dao đâm và viêm phúc mạc là gì?",
+      "options": [
+        "Thủng ổ loét",
+        "Hẹp môn vị",
+        "Trào ngược dạ dày – thực quản",
+        "Viêm đại tràng"
+      ],
+      "answer": 0,
+      "explanation": "Thủng ổ loét (4–14 ca/100.000 người bệnh) làm dịch tiêu hóa tràn vào khoang phúc mạc gây viêm phúc mạc, tỷ lệ tử vong 9–24%.",
+      "page": "Tr. 6",
+      "id": "ldd-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Yếu tố bảo vệ niêm mạc dạ dày – tá tràng bao gồm những thành phần nào?",
+      "options": [
+        "Chất nhầy – bicarbonat, prostaglandin (PGE2/PGI2), tưới máu niêm mạc, sự toàn vẹn và tái tạo biểu mô",
+        "Acid HCl và pepsin",
+        "H. pylori và độc tố CagA, VacA",
+        "NSAID và corticosteroid"
+      ],
+      "answer": 0,
+      "explanation": "Loét hình thành khi mất cân bằng giữa yếu tố tấn công (acid, pepsin, H. pylori, NSAID, stress) và yếu tố bảo vệ niêm mạc.",
+      "page": "Hình 1.2, Tr. 4–5",
+      "id": "ldd-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Tỷ lệ người nhiễm H. pylori có nguy cơ tiến triển thành ung thư dạ dày trong đời ước tính khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 1% (trong khi 10–20% bị loét dạ dày – tá tràng)",
+        "Khoảng 80%",
+        "Khoảng 50%",
+        "0% tuyệt đối"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng 10–20% người nhiễm H. pylori bị loét DD–TT và ~1% tiến triển thành ung thư dạ dày.",
+      "page": "Tr. 2",
+      "id": "ldd-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt chính về cơ chế tiết acid dịch vị giữa loét tá tràng và loét dạ dày là gì?",
+      "options": [
+        "Loét tá tràng thường liên quan tăng tiết acid (đặc biệt khi nhiễm H. pylori ở hang vị); Loét dạ dày chủ yếu do suy yếu hàng rào bảo vệ niêm mạc (tiết acid có thể bình thường hoặc giảm)",
+        "Loét dạ dày luôn tăng tiết acid gấp 10 lần loét tá tràng",
+        "Loét tá tràng không liên quan đến acid và pepsin",
+        "Cả hai đều chỉ do thiếu tiết acid"
+      ],
+      "answer": 0,
+      "explanation": "Loét tá tràng thường tăng tiết acid nên lành nhanh với thuốc kháng tiết; loét dạ dày do suy yếu hàng rào bảo vệ nên cần thời gian điều trị dài hơn.",
+      "page": "Tr. 4, 17",
+      "id": "ldd-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "H. pylori làm tổn thương niêm mạc dạ dày và tăng độc lực thông qua những yếu tố nào?",
+      "options": [
+        "Tiết urease tạo amoniac và bicarbonat giúp sống trong môi trường acid, tiết phospholipase, catalase và các gen độc lực CagA, VacA",
+        "Tiết insulin làm hạ đường huyết tại chỗ",
+        "Tiết prostaglandin E2 quá mức",
+        "Tiết renin làm co mạch vành"
+      ],
+      "answer": 0,
+      "explanation": "Urease trung hòa acid xung quanh vi khuẩn; gen CagA và VacA làm tăng độc lực và tổn thương viêm mạn tính.",
+      "page": "Hình 1.2, Tr. 5, 17",
+      "id": "ldd-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế chính gây loét dạ dày – tá tràng của nhóm thuốc NSAID là gì?",
+      "options": [
+        "Ức chế enzym COX-1 tại dạ dày làm giảm tổng hợp PGE2/PGI2 (giảm tiết chất nhầy, bicarbonat, giảm tưới máu và tái tạo biểu mô), kết hợp kích ứng trực tiếp tại chỗ",
+        "Kích thích tiết gastrin quá mức từ tế bào G",
+        "Làm tăng tiết acid HCl gấp 5 lần",
+        "Tiêu diệt lợi khuẩn đường ruột"
+      ],
+      "answer": 0,
+      "explanation": "NSAID ức chế COX-1 làm giảm prostaglandin bảo vệ niêm mạc, khiến acid và pepsin dễ dàng ăn mòn gây loét/xuất huyết.",
+      "page": "Hình 1.2, Tr. 5, 21",
+      "id": "ldd-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế chính gây tổn thương niêm mạc do stress (SRMD) ở bệnh nhân nguy kịch tại ICU là gì?",
+      "options": [
+        "Giảm cung lượng tim, tăng catecholamin và cytokin gây giảm tưới máu tạng → thiếu máu niêm mạc dạ dày → giảm tiết bicarbonat, giảm lưu lượng máu và nhu động dạ dày",
+        "Tăng tiết acid dịch vị lên gấp 20 lần ở mọi bệnh nhân",
+        "Do bệnh nhân uống nhiều cà phê trong ICU",
+        "Do tác dụng phụ của paracetamol"
+      ],
+      "answer": 0,
+      "explanation": "Ở bệnh nhân nguy kịch (đặc biệt thở máy > 48h hoặc rối loạn đông máu), thiếu máu niêm mạc dạ dày làm suy yếu hàng rào bảo vệ gây loét nông nhiều ổ và xuất huyết.",
+      "page": "Hình 1.2, Tr. 5, 23",
+      "id": "ldd-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Biến chứng 'Hẹp môn vị' do loét dạ dày – tá tràng mạn tính biểu hiện lâm sàng đặc trưng bằng triệu chứng nào?",
+      "options": [
+        "Mau no, đầy bụng sau ăn, buồn nôn, nôn ra thức ăn cũ chưa tiêu, sụt cân và rối loạn nước – điện giải",
+        "Đau bụng dữ dội đột ngột kèm bụng cứng như gỗ",
+        "Nôn máu đỏ tươi ồ ạt ngay sau khi uống aspirin",
+        "Chỉ có ợ nóng nhẹ ban đêm"
+      ],
+      "answer": 0,
+      "explanation": "Viêm mạn tính và sẹo xơ gây hẹp lòng ống tiêu hóa vùng môn vị – hành tá tràng làm cản trở lưu thông thức ăn.",
+      "page": "Tr. 6",
+      "id": "ldd-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Vì sao khoảng 2% các tổn thương giống loét dạ dày trên thực tế lại là ung thư dạ dày tiềm ẩn?",
+      "options": [
+        "Do biểu hiện nội soi ban đầu có thể giống ổ loét lành tính, nên mọi bệnh nhân loét dạ dày cần sinh thiết/nội soi kiểm tra sau điều trị để xác nhận lành loét và loại trừ ác tính",
+        "Vì mọi ổ loét tá tràng đều biến thành ung thư sau 1 tuần",
+        "Vì thuốc PPI gây ung thư dạ dày trong 4 tuần",
+        "Vì H. pylori chỉ gây ung thư ở tá tràng"
+      ],
+      "answer": 0,
+      "explanation": "Loét dạ dày có nguy cơ ác tính tiềm ẩn (~2%) nên bắt buộc nội soi kiểm tra lành loét sau điều trị (khác với loét tá tràng đơn giản).",
+      "page": "Tr. 6, 16",
+      "id": "ldd-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Hội chứng Zollinger-Ellison gây loét dạ dày – tá tràng nặng, đa ổ và kháng trị thông qua cơ chế nào?",
+      "options": [
+        "U tiết gastrin (gastrinoma) làm tăng tiết acid dịch vị quá mức liên tục",
+        "Thiếu hụt bẩm sinh enzym urease ở dạ dày",
+        "Giảm tiết gastrin xuống bằng 0",
+        "Tăng tiết prostaglandin E2 quá mức"
+      ],
+      "answer": 0,
+      "explanation": "Zollinger-Ellison tăng tiết gastrin không kiểm soát gây tăng tiết acid ồ ạt và nhiều ổ loét kháng trị.",
+      "page": "Tr. 4, 12",
+      "id": "ldd-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 68 tuổi đang dùng aspirin 81 mg/ngày + clopidogrel 75 mg/ngày sau đặt stent mạch vành và uống thêm naproxen trị đau khớp. Hôm nay nhập viện vì nôn ra dịch nâu đen như bã cà phê, đi tiêu phân đen, huyết áp 95/60 mmHg, mạch 112 lần/phút. Yếu tố nguy cơ phối hợp nào dẫn đến biến chứng này?",
+      "options": [
+        "Phối hợp đồng thời NSAID (naproxen) với liệu pháp kháng kết tập tiểu cầu kép (aspirin + clopidogrel) ở người cao tuổi làm tăng mạnh nguy cơ loét và xuất huyết tiêu hóa trên",
+        "Do uống nhiều nước lọc buổi sáng",
+        "Do dùng omeprazol liều cao",
+        "Chỉ do ăn thức ăn cay"
+      ],
+      "answer": 0,
+      "explanation": "Tuổi cao + dùng đồng thời NSAID + aspirin + clopidogrel là tổ hợp yếu tố nguy cơ cực cao gây loét và XHTH trên.",
+      "page": "Tr. 6, 21–22",
+      "id": "ldd-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 52 tuổi tiền sử loét hành tá tràng nhiều năm không điều trị dứt điểm, nay đến khám vì gầy sút 6 kg trong 2 tháng, ăn vào rất mau no, đầy tức thượng vị và hay nôn ra thức ăn của bữa ăn từ ngày hôm trước. Biến chứng nào phù hợp nhất với bệnh cảnh này?",
+      "options": [
+        "Hẹp môn vị do sẹo xơ biến dạng vùng môn vị – hành tá tràng",
+        "Thủng ổ loét tự do vào ổ bụng",
+        "Viêm tụy cấp do tăng triglycerid",
+        "Trào ngược thực quản đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Nôn thức ăn cũ, mau no, đầy bụng sau ăn và sụt cân trên nền loét hành tá tràng lâu năm là triệu chứng kinh điển của hẹp môn vị.",
+      "page": "Tr. 6",
+      "id": "ldd-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Giải thích vì sao nhiễm H. pylori khu trú chủ yếu ở vùng HANG VỊ thường dẫn đến loét tá tràng, trong khi nhiễm H. pylori lan tỏa vùng THÂN VỊ/ĐÁY VỊ lại thường dẫn đến loét dạ dày và ung thư dạ dày?",
+      "options": [
+        "Nhiễm ở hang vị làm tăng tiết gastrin và tăng tiết acid đổ xuống tá tràng; nhiễm ở thân vị/đáy vị gây viêm teo niêm mạc dạ dày, giảm tiết acid và suy yếu hàng rào bảo vệ",
+        "Nhiễm ở hang vị làm ngừng tiết hoàn toàn gastrin",
+        "Nhiễm ở thân vị làm tăng tiết acid gấp 10 lần",
+        "Hai vị trí nhiễm có cơ chế giống hệt nhau"
+      ],
+      "answer": 0,
+      "explanation": "Hình 1.2 và trang 17 phân biệt rõ: 5a (viêm hang vị → tăng gastrin, tăng tiết acid → loét tá tràng) và 5b (viêm lan tỏa/thân vị → teo niêm mạc, suy yếu hàng rào bảo vệ → loét dạ dày).",
+      "page": "Hình 1.2, Tr. 5, 17",
+      "id": "ldd-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 60 tuổi nhập viện vì đau bụng thượng vị đột ngột dữ dội cách đây 2 giờ, sau đó đau lan khắp bụng, sốt 38,5°C, khám bụng co cứng như gỗ. Bước tiếp cận đầu tiên theo sơ đồ điều trị loét dạ dày – tá tràng (Hình 1.3) là gì?",
+      "options": [
+        "Ưu tiên xử trí biến chứng cấp (nghi thủng ổ loét — hồi sức, hội chẩn ngoại khoa/phẫu thuật) trước khi điều trị nội khoa loét mạn tính",
+        "Cho uống omeprazol 20 mg và hẹn nội soi kiểm tra sau 8 tuần",
+        "Bắt đầu ngay phác đồ PBMT đường uống 14 ngày tại phòng khám",
+        "Cho uống sucralfat và cho về nhà theo dõi"
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 1.3, khi có biến chứng cấp (XHTH, thủng ổ loét) phải ưu tiên xử trí biến chứng cấp trước khi tiến hành phác đồ loét mạn.",
+      "page": "Hình 1.3, Tr. 6, 10",
+      "id": "ldd-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Tỷ lệ người bệnh loét dạ dày – tá tràng 'không có triệu chứng' (loét câm) ước tính khoảng bao nhiêu và hay gặp nhất ở đối tượng nào?",
+      "options": [
+        "Khoảng 70% không có triệu chứng, đặc biệt ở người cao tuổi và người đang dùng NSAID (do tác dụng giảm đau của NSAID che lấp triệu chứng)",
+        "Khoảng 5%, chỉ gặp ở thanh niên",
+        "0% — tất cả người loét đều đau dữ dội",
+        "Chỉ gặp ở trẻ sơ sinh"
+      ],
+      "answer": 0,
+      "explanation": "Khoảng 70% người loét DD–TT không có triệu chứng đau điển hình (loét câm), đặc biệt ở người cao tuổi và người dùng NSAID, thường chỉ phát hiện khi đã biến chứng XHTH/thủng.",
+      "page": "Tr. 7",
+      "id": "ldd-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Khó",
+      "question": "Ngoài NSAID, nhóm thuốc nào sau đây được bài giảng liệt kê có khả năng gây tổn thương trực tiếp hoặc làm tăng nguy cơ loét dạ dày – tá tràng?",
+      "options": [
+        "Glucocorticoid, thuốc hóa trị, các bisphosphonat và cocain",
+        "Thuốc kháng histamin H2 và antacid",
+        "Paracetamol liều 500 mg",
+        "Probiotic Lactobacillus"
+      ],
+      "answer": 0,
+      "explanation": "Trang 4 liệt kê các thuốc gây tổn thương niêm mạc/tăng nguy cơ loét gồm NSAID, glucocorticoid, thuốc hóa trị, bisphosphonat và cocain.",
+      "page": "Tr. 4",
+      "id": "ldd-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng lâm sàng phổ biến nhất (ghi nhận ở ~80% người bệnh được chẩn đoán xác định qua nội soi) của loét dạ dày – tá tràng là gì?",
+      "options": [
+        "Đau bụng vùng thượng vị",
+        "Đau hố chậu phải",
+        "Đau thắt lưng lan xuống đùi",
+        "Đau đầu nửa bên"
+      ],
+      "answer": 0,
+      "explanation": "Đau thượng vị gặp ở ~80% bệnh nhân có triệu chứng, tính chất nóng rát, âm ỉ hoặc quặn thắt.",
+      "page": "Tr. 7",
+      "id": "ldd-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Phương pháp chẩn đoán xác định loét dạ dày – tá tràng bắt buộc là gì?",
+      "options": [
+        "Nội soi đường tiêu hóa trên (kèm sinh thiết tìm H. pylori và loại trừ ác tính khi cần)",
+        "Chỉ dựa vào hỏi triệu chứng đau thượng vị",
+        "Xét nghiệm công thức máu đơn thuần",
+        "Siêu âm ổ bụng thông thường"
+      ],
+      "answer": 0,
+      "explanation": "Không thể chẩn đoán xác định chỉ bằng triệu chứng lâm sàng; bắt buộc nội soi tiêu hóa trên để thấy ổ loét, đánh giá biến chứng và sinh thiết.",
+      "page": "Tr. 7–8",
+      "id": "ldd-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm xâm lấn (qua nội soi) nào được ưu tiên lựa chọn trong chẩn đoán ban đầu H. pylori nhờ đơn giản, cho kết quả nhanh (trong 24 giờ) và độ nhạy/đặc hiệu > 90%?",
+      "options": [
+        "Xét nghiệm urease nhanh (RUT / CLO-test)",
+        "Nuôi cấy vi khuẩn",
+        "Phản ứng chuỗi polymerase (PCR)",
+        "Xét nghiệm kháng thể IgG trong máu"
+      ],
+      "answer": 0,
+      "explanation": "RUT (CLO-test) là xét nghiệm ưu tiên khi nội soi tiêu hóa trên để chẩn đoán H. pylori hoạt động.",
+      "page": "Bảng 1.1, Tr. 8–9",
+      "id": "ldd-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm không xâm lấn nào được ưu tiên hàng đầu để đánh giá hiệu quả sau điều trị tiệt trừ H. pylori?",
+      "options": [
+        "Xét nghiệm urea hơi thở (UBT — dùng urea gắn C13 hoặc C14)",
+        "Xét nghiệm tìm kháng thể IgG trong huyết thanh",
+        "Nội soi sinh thiết nuôi cấy cho mọi bệnh nhân",
+        "Xét nghiệm công thức máu"
+      ],
+      "answer": 0,
+      "explanation": "UBT (độ nhạy/đặc hiệu ~95%) là xét nghiệm ưu tiên đánh giá hiệu quả diệt H. pylori; kháng nguyên trong phân cũng có thể dùng để đánh giá hiệu quả.",
+      "page": "Bảng 1.1, Tr. 9, 20",
+      "id": "ldd-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Vì sao KHÔNG được dùng xét nghiệm tìm kháng thể IgG trong máu để đánh giá hiệu quả sau điều trị diệt H. pylori?",
+      "options": [
+        "Vì kháng thể IgG có thể tồn tại dương tính kéo dài 6–12 tháng sau khi đã tiệt trừ sạch vi khuẩn",
+        "Vì xét nghiệm IgG chỉ dương tính khi bệnh nhân đã chết",
+        "Vì IgG bị âm tính giả ngay sau khi uống kháng sinh 1 ngày",
+        "Vì H. pylori không tạo kháng thể IgG"
+      ],
+      "answer": 0,
+      "explanation": "IgG huyết thanh tồn tại 6–12 tháng sau khi diệt sạch H. pylori nên không phân biệt được nhiễm đang hoạt động với tiền sử đã nhiễm.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Để tránh kết quả âm tính giả khi làm xét nghiệm RUT (CLO-test) hoặc UBT tìm H. pylori, người bệnh cần ngưng thuốc PPI tối thiểu bao lâu trước khi xét nghiệm?",
+      "options": [
+        "Tối thiểu 2 tuần",
+        "24 giờ",
+        "3 ngày",
+        "6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngưng PPI/P-CAB tối thiểu 2 tuần và ngưng kháng sinh, bismuth tối thiểu 4 tuần trước khi xét nghiệm RUT hoặc UBT.",
+      "page": "Tr. 9, 20",
+      "id": "ldd-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Đặc điểm cơn đau thượng vị giúp gợi ý phân biệt giữa loét tá tràng và loét dạ dày là gì?",
+      "options": [
+        "Loét tá tràng thường đau khi đói (2–5 giờ sau ăn) và về đêm (23h–2h sáng), giảm khi ăn hoặc dùng antacid; Loét dạ dày thường đau tăng lên ngay sau khi ăn",
+        "Loét dạ dày chỉ đau lúc nửa đêm và hết hoàn toàn khi ăn đồ chua",
+        "Loét tá tràng đau dữ dội ngay khi vừa nuốt miếng thức ăn đầu tiên",
+        "Hai bệnh có thời điểm đau hoàn toàn giống nhau"
+      ],
+      "answer": 0,
+      "explanation": "Ở loét tá tràng, thức ăn đệm trung hòa acid nên giảm đau, khi đói/đêm acid tăng làm đau; ở loét dạ dày thức ăn kích thích ổ loét gây đau tăng.",
+      "page": "Tr. 7",
+      "id": "ldd-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Khi nào xét nghiệm 'Nuôi cấy vi khuẩn H. pylori' từ mẫu sinh thiết mới được chỉ định trên lâm sàng?",
+      "options": [
+        "Sau khi điều trị tiệt trừ H. pylori thất bại, nhằm thực hiện kháng sinh đồ chọn phác đồ cứu vãn",
+        "Dùng thường quy cho tất cả bệnh nhân mới đi khám lần đầu",
+        "Dùng để theo dõi sau điều trị ở bệnh nhân đã hết triệu chứng",
+        "Không bao giờ sử dụng nuôi cấy trong thực hành"
+      ],
+      "answer": 0,
+      "explanation": "Nuôi cấy có độ đặc hiệu 100% nhưng kết quả chậm, chỉ chỉ định khi điều trị thất bại để làm kháng sinh đồ.",
+      "page": "Bảng 1.1, Tr. 8",
+      "id": "ldd-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm tìm H. pylori nào được xem là 'tiêu chuẩn vàng' giúp đồng thời đánh giá tình trạng viêm dạ dày (cấp, mạn, teo niêm mạc, ung thư)?",
+      "options": [
+        "Giải phẫu bệnh (mô học)",
+        "Test nhanh urease (RUT)",
+        "Xét nghiệm kháng thể máu",
+        "Urea hơi thở (UBT)"
+      ],
+      "answer": 0,
+      "explanation": "Giải phẫu bệnh có độ nhạy và đặc hiệu > 95%, giúp phân biệt viêm cấp, mạn, dị sản ruột và ung thư dạ dày.",
+      "page": "Bảng 1.1, Tr. 8",
+      "id": "ldd-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Để tránh kết quả âm tính giả khi làm RUT hoặc UBT, người bệnh cần ngưng kháng sinh và bismuth tối thiểu bao lâu trước xét nghiệm?",
+      "options": [
+        "Tối thiểu 4 tuần",
+        "Tối thiểu 2 tuần",
+        "Tối thiểu 3 ngày",
+        "Không cần ngưng kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Kháng sinh và bismuth ức chế vi khuẩn làm giảm hoạt tính urease kéo dài nên phải ngưng ít nhất 4 tuần (PPI ngưng ≥ 2 tuần).",
+      "page": "Tr. 9, 20",
+      "id": "ldd-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm tìm H. pylori nào ít bị ảnh hưởng nhất bởi việc người bệnh đang dùng PPI, kháng sinh hoặc bismuth?",
+      "options": [
+        "Xét nghiệm tìm kháng thể IgG trong máu",
+        "Test nhanh urease (RUT)",
+        "Xét nghiệm urea hơi thở (UBT)",
+        "Nuôi cấy vi khuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Kháng thể IgG trong máu phản ánh đáp ứng miễn dịch đã có nên không bị âm tính giả bởi PPI, kháng sinh hay bismuth.",
+      "page": "Tr. 9",
+      "id": "ldd-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế hóa học của xét nghiệm urea hơi thở (UBT) phát hiện H. pylori đang hoạt động là gì?",
+      "options": [
+        "Urease của H. pylori thủy phân urea gắn đồng vị C13 hoặc C14 tạo thành NH3 và giải phóng CO2 chứa C13/C14 đo được trong khí thở ra",
+        "H. pylori lên men glucose tạo khí hydro trong hơi thở",
+        "Urea gắn trực tiếp vào kháng thể IgG trong phổi",
+        "Acid dạ dày tự phân hủy urea thành CO2"
+      ],
+      "answer": 0,
+      "explanation": "H. pylori tiết nhiều enzym urease phân giải urea đánh dấu C13/C14 thành CO2 có đồng vị trong hơi thở.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm tìm kháng nguyên H. pylori trong phân có đặc điểm lâm sàng nào theo Bảng 1.1?",
+      "options": [
+        "Tìm H. pylori dạng hoạt động, độ nhạy và độ đặc hiệu ~95% khi chẩn đoán ban đầu và có thể dùng đánh giá hiệu quả diệt H. pylori",
+        "Chỉ tìm được vi khuẩn đã chết",
+        "Không bao giờ bị ảnh hưởng bởi PPI hay kháng sinh",
+        "Độ đặc hiệu chỉ đạt 20%"
+      ],
+      "answer": 0,
+      "explanation": "Kháng nguyên trong phân tìm H. pylori hoạt động và dùng được cho cả chẩn đoán ban đầu lẫn theo dõi sau tiệt trừ.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Vì sao PPI, kháng sinh và bismuth có thể gây âm tính giả khi làm xét nghiệm RUT hoặc UBT?",
+      "options": [
+        "Vì làm giảm mật độ hoặc chuyển H. pylori sang trạng thái ngủ/ức chế hoạt tính enzym urease của vi khuẩn",
+        "Vì các thuốc này phá hủy máy đo khí thở",
+        "Vì làm tăng tiết urease quá mức",
+        "Vì làm tăng số lượng vi khuẩn lên gấp 100 lần"
+      ],
+      "answer": 0,
+      "explanation": "RUT và UBT chỉ phát hiện H. pylori dạng hoạt động có hoạt tính urease.",
+      "page": "Tr. 9",
+      "id": "ldd-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 50 tuổi nhập viện vì xuất huyết tiêu hóa trên cấp do loét hành tá tràng, được nội soi cầm máu và làm CLO-test (RUT) ngay trong đợt xuất huyết cho kết quả ÂM TÍNH. Hướng xử trí đúng tiếp theo đối với chẩn đoán H. pylori là gì?",
+      "options": [
+        "Xét nghiệm lại H. pylori sau ít nhất 4 tuần (khi đã ngưng PPI ≥ 2 tuần và kháng sinh/bismuth ≥ 4 tuần) vì xuất huyết tiêu hóa cấp làm giảm độ nhạy của RUT/UBT/kháng nguyên phân gây âm tính giả",
+        "Kết luận chắc chắn bệnh nhân không nhiễm H. pylori và không bao giờ xét nghiệm lại",
+        "Dùng kết quả IgG máu dương tính để đánh giá sau điều trị 1 tháng",
+        "Bắt đầu ngay phác đồ kháng sinh cứu vãn PAR"
+      ],
+      "answer": 0,
+      "explanation": "Trong XHTH cấp, độ nhạy của các xét nghiệm tìm H. pylori hoạt động giảm mạnh gây âm tính giả; nếu âm tính cần lặp lại xét nghiệm sau 4 tuần.",
+      "page": "Tr. 9",
+      "id": "ldd-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 38 tuổi đau thượng vị đi khám, tuần trước bệnh nhân tự mua omeprazol 20 mg uống mỗi sáng trong 7 ngày và uống amoxicillin 3 ngày vì viêm họng. Hôm nay bác sĩ định cho làm test hơi thở UBT tìm H. pylori. Dược sĩ lâm sàng cần tư vấn gì?",
+      "options": [
+        "Hoãn làm UBT vì bệnh nhân mới dùng PPI và kháng sinh (dễ gây âm tính giả); cần ngưng PPI tối thiểu 2 tuần và ngưng kháng sinh tối thiểu 4 tuần rồi mới làm UBT (có thể dùng H2RA hoặc antacid nếu cần kiểm soát triệu chứng tạm thời)",
+        "Làm UBT ngay hôm nay vì PPI và amoxicillin không ảnh hưởng kết quả",
+        "Uống thêm bismuth 1 tuần trước khi thổi UBT",
+        "Làm xét nghiệm kháng thể IgG máu để thay thế hoàn toàn"
+      ],
+      "answer": 0,
+      "explanation": "PPI (< 2 tuần) và kháng sinh (< 4 tuần) gây âm tính giả UBT; H2RA ít ảnh hưởng hơn nên có thể dùng tạm kiểm soát triệu chứng trong thời gian chờ xét nghiệm.",
+      "page": "Tr. 9, 14",
+      "id": "ldd-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân đã điều trị tiệt trừ H. pylori cách đây 8 tháng. Hôm nay đến phòng khám tư nhân làm xét nghiệm máu tìm kháng thể IgG H. pylori cho kết quả dương tính và lo lắng mình vẫn còn nhiễm vi khuẩn. Giải thích chính xác nhất của dược sĩ là gì?",
+      "options": [
+        "Kháng thể IgG có thể tồn tại dương tính 6–12 tháng sau khi đã diệt sạch H. pylori nên không thể dùng để kết luận còn nhiễm; cần làm UBT hoặc kháng nguyên trong phân để kiểm tra vi khuẩn hoạt động",
+        "Chắc chắn phác đồ trước đã thất bại hoàn toàn và phải uống lại kháng sinh ngay",
+        "Phải tiêm vaccine diệt H. pylori",
+        "Xét nghiệm máu có độ chính xác cao hơn UBT trong theo dõi sau điều trị"
+      ],
+      "answer": 0,
+      "explanation": "IgG huyết thanh tồn tại 6–12 tháng sau tiệt trừ thành công nên không dùng đánh giá hiệu quả điều trị.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Vì sao xét nghiệm PCR tìm ADN của H. pylori từ mẫu sinh thiết mô hiện thường chỉ dùng trong nghiên cứu mà không dùng thường quy trên lâm sàng?",
+      "options": [
+        "Vì tỷ lệ dương tính giả và âm tính giả cao, đồng thời phát hiện ADN dương tính không đồng nghĩa với vi khuẩn đang sống hoạt động",
+        "Vì PCR không thể phát hiện gen của vi khuẩn",
+        "Vì PCR chỉ thực hiện được trên mẫu nước tiểu",
+        "Vì PCR mất 6 tháng mới có kết quả"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 1.1 lưu ý PCR có tỷ lệ dương/âm tính giả cao và ADN (+) không phân biệt được vi khuẩn sống hay xác vi khuẩn.",
+      "page": "Bảng 1.1, Tr. 8",
+      "id": "ldd-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Sau khi bệnh nhân hoàn thành phác đồ diệt H. pylori 14 ngày và tiếp tục dùng PPI thêm 4 tuần để làm lành ổ loét dạ dày (tổng 6 tuần), thời điểm sớm nhất có thể thực hiện xét nghiệm UBT kiểm tra hiệu quả tiệt trừ là khi nào?",
+      "options": [
+        "Sau khi ngưng PPI tối thiểu 2 tuần (tức ít nhất 2 tuần sau khi kết thúc đợt PPI làm lành loét, và đã qua ít nhất 4 tuần kể từ khi kết thúc kháng sinh/bismuth)",
+        "Ngay ngày cuối cùng uống PPI",
+        "Sau khi ngưng PPI đúng 24 giờ",
+        "Sau 1 năm"
+      ],
+      "answer": 0,
+      "explanation": "UBT yêu cầu ngưng PPI ≥ 2 tuần và ngưng kháng sinh/bismuth ≥ 4 tuần.",
+      "page": "Tr. 9, 20",
+      "id": "ldd-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Khó",
+      "question": "Trong chẩn đoán loét dạ dày – tá tràng, ngoài xét nghiệm tìm H. pylori, bước khai thác bắt buộc song song đối với mọi bệnh nhân có ổ loét trên nội soi là gì?",
+      "options": [
+        "Khai thác đầy đủ tiền sử dùng thuốc (NSAID, aspirin liều thấp, glucocorticoid, bisphosphonat, thuốc chống kết tập tiểu cầu, chống đông...) để xác định căn nguyên phối hợp",
+        "Chỉ hỏi tiền sử tiêm chủng lúc nhỏ",
+        "Chỉ hỏi nhóm máu",
+        "Không cần hỏi tiền sử dùng thuốc nếu H. pylori dương tính"
+      ],
+      "answer": 0,
+      "explanation": "Loét DD–TT có thể do đồng thời cả H. pylori và NSAID; khai thác tiền sử dùng thuốc là bắt buộc ở mọi ca.",
+      "page": "Tr. 8, 10",
+      "id": "ldd-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Cơ chế tác dụng của nhóm thuốc ức chế bơm proton (PPI) là gì?",
+      "options": [
+        "Ức chế không hồi phục enzym H+/K+-ATPase trên tế bào viền dạ dày, ngăn tiết acid vào lòng dạ dày",
+        "Trung hòa trực tiếp acid HCl trong lòng dạ dày",
+        "Ức chế cạnh tranh thụ thể H2 của histamin",
+        "Tạo lớp màng bao phủ ổ loét mà không giảm tiết acid"
+      ],
+      "answer": 0,
+      "explanation": "PPI là tiền dược hoạt hóa trong môi trường acid, gắn cộng hóa trị không thuận nghịch vào bơm proton H+/K+-ATPase.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Thời điểm uống thuốc PPI tối ưu nhất để đạt hiệu quả ức chế tiết acid cao nhất là khi nào?",
+      "options": [
+        "Uống trước bữa ăn 30–60 phút với nhiều nước (thường trước bữa ăn sáng)",
+        "Uống ngay sau bữa ăn no",
+        "Uống trước khi đi ngủ lúc bụng no",
+        "Uống cùng với thuốc kháng acid (antacid)"
+      ],
+      "answer": 0,
+      "explanation": "PPI chỉ ức chế các bơm proton đang hoạt động (được kích hoạt bởi bữa ăn) nên cần uống trước ăn 30–60 phút.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Nhóm thuốc kháng acid cạnh tranh kali (P-CAB, ví dụ Vonoprazan) khác biệt với PPI ở đặc điểm dược lý nổi bật nào?",
+      "options": [
+        "Cạnh tranh thuận nghịch với ion K+ trên bơm proton, ức chế cả bơm đang hoạt động lẫn không hoạt động, đạt hiệu quả tối đa ngay từ liều đầu và không phụ thuộc bữa ăn hay CYP2C19",
+        "Cần 4 ngày mới bắt đầu có tác dụng",
+        "Bắt buộc phải uống trước bữa ăn 60 phút",
+        "Bị bất hoạt hoàn toàn bởi CYP2C19"
+      ],
+      "answer": 0,
+      "explanation": "P-CAB tác dụng nhanh, mạnh ngay liều đầu, không cần acid hoạt hóa nên uống không phụ thuộc bữa ăn và không bị ảnh hưởng bởi đa hình gen CYP2C19.",
+      "page": "Bảng 1.2, Tr. 13",
+      "id": "ldd-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Liều dùng chuẩn của Vonoprazan trong điều trị làm lành loét dạ dày – tá tràng và trong phác đồ diệt H. pylori lần lượt là bao nhiêu?",
+      "options": [
+        "Làm lành loét: 20 mg × 1 lần/ngày; Diệt H. pylori: 20 mg × 2 lần/ngày",
+        "Làm lành loét: 5 mg/ngày; Diệt H. pylori: 10 mg/ngày",
+        "Làm lành loét: 80 mg/ngày; Diệt H. pylori: 160 mg/ngày",
+        "Chỉ dùng đường tiêm tĩnh mạch"
+      ],
+      "answer": 0,
+      "explanation": "Theo Bảng 1.3: Vonoprazan 20 mg × 1 lần/ngày để lành loét và 20 mg × 2 lần/ngày trong phác đồ tiệt trừ H. pylori.",
+      "page": "Bảng 1.3, Tr. 16",
+      "id": "ldd-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Dạng bào chế 'viên bao vi hạt (MUPS)' của Esomeprazol có ưu điểm gì cho người bệnh khó nuốt hoặc nuôi ăn qua sonde mũi – dạ dày?",
+      "options": [
+        "Có thể phân tán viên trong nước hoặc bẻ nhỏ theo vạch (KHÔNG được nghiền nát các vi hạt) để uống hoặc bơm qua sonde",
+        "Có thể nghiền mịn thành bột bằng cối chày trước khi uống",
+        "Chỉ dùng để đặt dưới lưỡi",
+        "Chỉ dùng để tiêm bắp"
+      ],
+      "answer": 0,
+      "explanation": "Các vi hạt trong viên MUPS được bao tan trong ruột riêng lẻ nên có thể hòa tan/bẻ viên nhưng tuyệt đối không nghiền nát.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Thuốc bảo vệ niêm mạc Sucralfat hoạt động theo cơ chế nào và cần lưu ý khoảng cách uống với các thuốc khác ra sao?",
+      "options": [
+        "Tạo phức hợp dính bao phủ ổ loét trong môi trường acid (pH < 4); uống khi đói và cách xa các thuốc khác ít nhất 2 giờ để tránh giảm hấp thu",
+        "Trung hòa acid dịch vị mạnh như NaHCO3",
+        "Ức chế bơm proton không thuận nghịch",
+        "Kích thích co bóp tử cung"
+      ],
+      "answer": 0,
+      "explanation": "Sucralfat cần pH < 4 để tạo gel dính bảo vệ và hấp phụ nhiều thuốc nên uống cách xa ≥ 2 giờ.",
+      "page": "Bảng 1.2, Tr. 15",
+      "id": "ldd-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Hiện tượng 'dung nạp nhanh' (tachyphylaxis — giảm hiệu quả ức chế tiết acid sau 2–14 ngày dùng liên tục) là nhược điểm đặc trưng của nhóm thuốc nào?",
+      "options": [
+        "Thuốc kháng thụ thể histamin H2 (H2RA: famotidin, cimetidin, nizatidin)",
+        "Thuốc ức chế bơm proton (PPI)",
+        "Thuốc kháng acid cạnh tranh kali (P-CAB)",
+        "Sucralfat"
+      ],
+      "answer": 0,
+      "explanation": "H2RA xuất hiện hiện tượng dung nạp nhanh trong vòng 2–14 ngày.",
+      "page": "Bảng 1.2, Tr. 14, 23",
+      "id": "ldd-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Trong nhóm H2RA, hoạt chất nào ức chế mạnh CYP3A4 và CYP2C19 (gây tương tác với warfarin, phenytoin, theophyllin, clopidogrel) và có thể gây vú to ở nam giới khi dùng kéo dài?",
+      "options": [
+        "Cimetidin",
+        "Famotidin",
+        "Nizatidin",
+        "Vonoprazan"
+      ],
+      "answer": 0,
+      "explanation": "Cimetidin ức chế mạnh CYP450 và có tác dụng kháng androgen gây vú to ở nam giới; famotidin ít tương tác hơn nhiều.",
+      "page": "Bảng 1.2, Tr. 14",
+      "id": "ldd-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "PPI nào ít chuyển hóa qua enzym CYP2C19 nhất nên ít bị ảnh hưởng bởi kiểu hình CYP2C19 chuyển hóa nhanh và ít tương tác dược động học với clopidogrel?",
+      "options": [
+        "Rabeprazol (và Pantoprazol ít ức chế CYP2C19 hơn omeprazol/esomeprazol)",
+        "Omeprazol",
+        "Esomeprazol",
+        "Cimetidin"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 1.2 ghi nhận các PPI chuyển hóa mạnh qua CYP2C19 ngoại trừ rabeprazol; riêng omeprazol và esomeprazol ức chế CYP2C19.",
+      "page": "Bảng 1.2, Tr. 13",
+      "id": "ldd-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Vì sao không nên ngừng đột ngột thuốc PPI sau khi đã dùng liều cao hoặc kéo dài nhiều tháng?",
+      "options": [
+        "Có thể gây hiện tượng tăng tiết acid hồi ứng (rebound acid hypersecretion) làm nặng lại các triệu chứng tiêu hóa; nên giảm liều dần hoặc dùng tạm H2RA/antacid khi ngưng",
+        "Vì sẽ gây xuất huyết não ngay lập tức",
+        "Vì gây suy thận cấp do ngừng thuốc đột ngột",
+        "Vì làm vi khuẩn H. pylori tự sinh ra từ dạ dày"
+      ],
+      "answer": 0,
+      "explanation": "Tăng gastrin kéo dài trong thời gian dùng PPI gây phì đại tế bào ECL; khi ngưng đột ngột sẽ tăng tiết acid hồi ứng.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Theo Bảng 1.4, thời gian điều trị kháng tiết acid thông thường để làm lành loét tá tràng không biến chứng có H. pylori dương tính so với loét tá tràng vô căn là bao lâu?",
+      "options": [
+        "Loét tá tràng H. pylori (+): 2 tuần (đủ liệu trình diệt H. pylori 14 ngày); Loét tá tràng vô căn: 4 tuần",
+        "Cả hai đều 12 tuần",
+        "Loét tá tràng H. pylori (+): 12 tuần; Loét vô căn: 1 tuần",
+        "Cả hai đều 1 tuần"
+      ],
+      "answer": 0,
+      "explanation": "Theo Bảng 1.4: loét tá tràng H. pylori (+) không biến chứng chỉ cần 2 tuần, trong khi loét dạ dày H. pylori (+) cần 6–8 tuần.",
+      "page": "Bảng 1.4, Tr. 17",
+      "id": "ldd-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Theo Bảng 1.4, nếu người bệnh bị loét dạ dày – tá tràng do NSAID và KHÔNG thể ngưng NSAID, thời gian điều trị kháng tiết acid để làm lành loét là bao lâu (so với trường hợp ngưng được NSAID)?",
+      "options": [
+        "12 tuần (so với 8 tuần nếu ngưng được NSAID)",
+        "2 tuần (so với 1 tuần)",
+        "4 tuần (so với 2 tuần)",
+        "24 tuần (so với 12 tuần)"
+      ],
+      "answer": 0,
+      "explanation": "Nếu có thể ngưng NSAID: 8 tuần; nếu tiếp tục phải dùng NSAID: 12 tuần.",
+      "page": "Bảng 1.4, Tr. 17",
+      "id": "ldd-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Khi sử dụng PPI kéo dài (hàng tháng đến nhiều năm), những nguy cơ tiềm tàng nào cần lưu ý theo Bảng 1.2?",
+      "options": [
+        "Giảm hấp thu vitamin B12, sắt, magnesi; loãng xương/gãy xương; nhiễm khuẩn tiêu hóa (C. difficile, Salmonella, Campylobacter), viêm phổi cộng đồng và suy thận cấp/mạn",
+        "Tăng huyết áp ác tính và rung thất",
+        "Vú to ở nam giới và rậm lông",
+        "Hạ kali máu nặng ngay sau 2 liều đầu"
+      ],
+      "answer": 0,
+      "explanation": "Giảm acid kéo dài ảnh hưởng hấp thu vi chất (B12, Fe, Mg), xương và hàng rào diệt khuẩn của dạ dày.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Tác dụng ức chế tiết acid của PPI đường uống tăng dần và đạt hiệu quả tối đa sau bao nhiêu ngày dùng liên tục?",
+      "options": [
+        "Sau 3–4 ngày dùng liên tục",
+        "Sau 30 ngày",
+        "Sau 6 tháng",
+        "Ngay trong 5 phút đầu tiên giống antacid"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 1.2: PPI đạt hiệu quả ức chế tiết acid tối đa sau 3–4 ngày dùng liên tục (do mỗi ngày chỉ ức chế được khoảng 70% bơm proton đang hoạt động).",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Vai trò của thuốc kháng acid trung hòa dịch vị (antacid) trong điều trị loét dạ dày – tá tràng là gì?",
+      "options": [
+        "Hỗ trợ giảm đau thượng vị nhanh nhưng KHÔNG có tác dụng làm lành loét nếu dùng đơn độc; uống cách các thuốc khác ≥ 2 giờ",
+        "Là thuốc đầu tay duy nhất để làm lành loét dạ dày nặng",
+        "Dùng thay thế kháng sinh để tiệt trừ H. pylori",
+        "Tăng tiết acid dịch vị"
+      ],
+      "answer": 0,
+      "explanation": "Antacid trung hòa nhanh acid giúp giảm đau nhưng không làm lành loét khi dùng đơn độc; thận trọng ở suy thận do nhôm/magnesi.",
+      "page": "Tr. 16",
+      "id": "ldd-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 58 tuổi bị loét dạ dày không biến chứng do NSAID (đã ngưng NSAID), được điều trị bằng pantoprazol 40 mg/ngày đủ 8 tuần. Nội soi kiểm tra lại cho thấy ổ loét đã thu nhỏ nhưng vẫn chưa lành hoàn toàn. Hướng xử trí tiếp theo đúng theo giáo trình là gì?",
+      "options": [
+        "Tiếp tục dùng PPI kéo dài thêm 2–4 tuần và nội soi đánh giá lại (đồng thời rà soát tuân thủ và loại trừ nguyên nhân ác tính/H. pylori)",
+        "Ngừng pantoprazol ngay lập tức và chuyển sang uống antacid đơn độc",
+        "Phẫu thuật cắt toàn bộ dạ dày ngay",
+        "Đổi sang uống aspirin 300 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Trang 16 quy định: nếu nội soi xác nhận ổ loét chưa lành sau đợt chuẩn, dùng PPI kéo dài thêm 2–4 tuần và đánh giá lại.",
+      "page": "Tr. 16",
+      "id": "ldd-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 62 tuổi đang dùng Digoxin điều trị suy tim và Atazanavir/ritonavir điều trị HIV, được bác sĩ kê thêm Esomeprazol 40 mg/ngày. Tương tác dược động học nào cần lưu ý khi phối hợp PPI/P-CAB với các thuốc này?",
+      "options": [
+        "PPI/P-CAB làm tăng pH dạ dày, gây giảm hòa tan và giảm hấp thu đáng kể các thuốc cần môi trường acid như atazanavir (giảm hiệu quả kháng HIV) và có thể làm thay đổi hấp thu digoxin",
+        "Esomeprazol làm tăng hấp thu atazanavir lên gấp 10 lần",
+        "Không có bất kỳ tương tác nào qua pH dạ dày",
+        "Esomeprazol làm digoxin thải trừ hoàn toàn qua phổi"
+      ],
+      "answer": 0,
+      "explanation": "Tăng pH dạ dày do PPI/P-CAB làm giảm hấp thu các thuốc phụ thuộc pH acid như atazanavir, rilpivirine và ảnh hưởng digoxin.",
+      "page": "Bảng 1.2, Tr. 12–13",
+      "id": "ldd-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 65 tuổi bị suy thận giai đoạn 4 (CrCl 22 mL/phút) bị loét dạ dày đang dùng Sucralfat hỗn dịch 1 g × 4 lần/ngày kéo dài 3 tháng. Nguy cơ độc tính đặc biệt nào cần cảnh giác ở bệnh nhân suy thận nặng này?",
+      "options": [
+        "Nguy cơ tích lũy nhôm gây độc thần kinh/co giật và hạ phosphat máu khi dùng kéo dài ở người suy thận nặng",
+        "Nguy cơ tăng kali máu nặng",
+        "Nguy cơ tiêu cơ vân cấp",
+        "Nguy cơ hội chứng giống lupus"
+      ],
+      "answer": 0,
+      "explanation": "Sucralfat chứa nhôm hydroxid; ở bệnh nhân suy thận nặng/lọc máu, nhôm tích lũy gây độc thần kinh và xương.",
+      "page": "Bảng 1.2, Tr. 15",
+      "id": "ldd-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 55 tuổi có tiền sử nhồi máu cơ tim đang dùng Clopidogrel 75 mg/ngày, nay bị loét tá tràng cần dùng thuốc ức chế tiết acid mạnh. Lựa chọn thuốc kháng tiết acid nào tránh được tương tác ức chế CYP2C19 làm giảm hoạt tính chống kết tập tiểu cầu của Clopidogrel?",
+      "options": [
+        "Pantoprazol, Rabeprazol hoặc Vonoprazan (tránh Omeprazol, Esomeprazol và Cimetidin)",
+        "Omeprazol 40 mg/ngày",
+        "Esomeprazol 40 mg/ngày",
+        "Cimetidin 800 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Omeprazol, esomeprazol và cimetidin ức chế CYP2C19 làm giảm hoạt hóa clopidogrel; nên chọn pantoprazol, rabeprazol hoặc vonoprazan.",
+      "page": "Bảng 1.2, Tr. 13–14",
+      "id": "ldd-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 28 tuổi đang mang thai tuần thứ 10 được chỉ định dự phòng/điều trị loét do NSAID. Thuốc bảo vệ niêm mạc nào bị CHỐNG CHỈ ĐỊNH tuyệt đối ở phụ nữ có thai?",
+      "options": [
+        "Misoprostol (do kích thích co thắt tử cung gây sảy thai)",
+        "Sucralfat",
+        "Antacid chứa calci carbonat",
+        "Famotidin"
+      ],
+      "answer": 0,
+      "explanation": "Misoprostol gây tăng co thắt tử cung dẫn đến sảy thai nên chống chỉ định tuyệt đối ở phụ nữ mang thai.",
+      "page": "Bảng 1.2, Tr. 15",
+      "id": "ldd-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị tiêu chuẩn được khuyến cáo cho các phác đồ tiệt trừ H. pylori hiện nay tại Việt Nam và trên thế giới là bao nhiêu ngày?",
+      "options": [
+        "14 ngày",
+        "3 ngày",
+        "5 ngày",
+        "7 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Kéo dài liệu trình lên 14 ngày giúp nâng cao hiệu quả tiệt trừ trong bối cảnh kháng kháng sinh gia tăng.",
+      "page": "Tr. 18",
+      "id": "ldd-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Tại Việt Nam, tỷ lệ đề kháng kháng sinh tiên phát của H. pylori với Clarithromycin và Metronidazol được ghi nhận trong bài giảng ở mức khoảng bao nhiêu?",
+      "options": [
+        "Clarithromycin ~34% và Metronidazol ~69%",
+        "Clarithromycin < 2% và Metronidazol < 5%",
+        "Cả hai đều 0%",
+        "Cả hai đều 100%"
+      ],
+      "answer": 0,
+      "explanation": "Việt Nam có tỷ lệ kháng clarithromycin tiên phát ~34% (> 15%) và metronidazol ~69%.",
+      "page": "Tr. 18",
+      "id": "ldd-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Thành phần 4 thuốc trong phác đồ đầu tay PBMT (14 ngày) theo đồng thuận của Hội Tiêu hóa Việt Nam (VNAGE 2023) bao gồm:",
+      "options": [
+        "PPI (2 lần/ngày) + Muối Bismuth (4 lần/ngày) + Metronidazol (500 mg × 3 lần/ngày) + Tetracyclin (500 mg × 4 lần/ngày)",
+        "PPI + Amoxicillin + Clarithromycin",
+        "PPI + Amoxicillin + Levofloxacin",
+        "Vonoprazan + Amoxicillin đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "PBMT 14 ngày là lựa chọn hàng đầu tại Việt Nam theo VNAGE 2023.",
+      "page": "Bảng 1.5, Tr. 18–19",
+      "id": "ldd-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Khi sử dụng phác đồ diệt H. pylori có chứa muối Bismuth, dược sĩ cần cảnh báo trước cho người bệnh tác dụng phụ lành tính nào để tránh người bệnh hoảng sợ tự ý ngưng thuốc?",
+      "options": [
+        "Phân có màu đen (và có thể đen lưỡi nếu dùng dạng lỏng)",
+        "Nước tiểu đổi sang màu xanh lá cây",
+        "Rụng tóc toàn bộ sau 3 ngày",
+        "Tăng huyết áp kịch phát"
+      ],
+      "answer": 0,
+      "explanation": "Bismuth tạo muối sulfid trong ruột làm phân (và lưỡi) có màu đen.",
+      "page": "Tr. 21",
+      "id": "ldd-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Liều dùng của Amoxicillin trong đa số các phác đồ 3 thuốc hoặc 4 thuốc diệt H. pylori (như PAC, PAL, PBMA, VAC) là bao nhiêu?",
+      "options": [
+        "1.000 mg × 2 lần/ngày (hoặc 1.000 mg × 3 lần/ngày trong phác đồ kép với vonoprazan)",
+        "250 mg × 1 lần/ngày",
+        "500 mg × 1 lần/ngày",
+        "2.000 mg × 4 lần/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Amoxicillin dùng liều 1.000 mg × 2 lần/ngày (hoặc × 3 lần/ngày trong liệu pháp kép vonoprazan + amoxicillin).",
+      "page": "Bảng 1.5, Tr. 19",
+      "id": "ldd-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Vai trò của việc phối hợp PPI (hoặc P-CAB) liều cao (2 lần/ngày) cùng kháng sinh trong phác đồ diệt H. pylori là gì?",
+      "options": [
+        "Tăng pH dạ dày giúp kháng sinh bền vững và đạt nồng độ cao tại chỗ, đồng thời thúc đẩy H. pylori nhân bản để nhạy cảm hơn với kháng sinh diệt khuẩn",
+        "PPI trực tiếp tiêu diệt vi khuẩn như một kháng sinh nhóm beta-lactam",
+        "Giảm pH dạ dày xuống < 1 để hòa tan vỏ vi khuẩn",
+        "Ngăn cản hoàn toàn hấp thu kháng sinh vào máu"
+      ],
+      "answer": 0,
+      "explanation": "Tăng pH dạ dày giúp vi khuẩn phân chia (nhạy cảm với amoxicillin) và bảo vệ kháng sinh khỏi bị acid phá hủy.",
+      "page": "Bảng 1.2, Tr. 12, 17",
+      "id": "ldd-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế nào giúp muối Bismuth nâng cao hiệu quả tiệt trừ H. pylori và vượt qua đề kháng với clarithromycin, metronidazol hay levofloxacin?",
+      "options": [
+        "Phá hủy thành tế bào vi khuẩn, ngăn bám dính lên niêm mạc, bảo vệ niêm mạc tại chỗ, kích thích prostaglandin và chưa ghi nhận H. pylori đề kháng bismuth",
+        "Ức chế chọn lọc CYP2C19 của người",
+        "Kích thích tiết acid HCl mạnh",
+        "Thay thế hoàn toàn vai trò của mọi kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Bismuth có tác dụng diệt khuẩn trực tiếp tại chỗ, chưa ghi nhận đề kháng và hiệp đồng vượt qua đề kháng kháng sinh.",
+      "page": "Tr. 18",
+      "id": "ldd-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ 3 thuốc cổ điển PAC (PPI + Amoxicillin + Clarithromycin) chỉ được phép sử dụng khi tỷ lệ H. pylori đề kháng Clarithromycin tại địa phương ở mức nào?",
+      "options": [
+        "< 15% (do đó không khuyến cáo dùng đầu tay tại Việt Nam vì tỷ lệ kháng là ~34%)",
+        "< 50%",
+        "< 80%",
+        "Bất kể tỷ lệ kháng là bao nhiêu"
+      ],
+      "answer": 0,
+      "explanation": "PAC chỉ dùng ở vùng có tỷ lệ kháng clarithromycin < 15%.",
+      "page": "Bảng 1.5, Tr. 18–19",
+      "id": "ldd-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Theo đồng thuận VNAGE 2023, phác đồ 4 thuốc thay thế cho PBMT (khi không có sẵn tetracyclin hoặc người bệnh không dung nạp tetracyclin) là phác đồ nào?",
+      "options": [
+        "PALB (PPI + Amoxicillin 1.000 mg × 2 + Levofloxacin 500 mg × 1 + Bismuth × 4 lần/ngày) hoặc PBMA",
+        "PAC 7 ngày",
+        "PAM 7 ngày",
+        "PAR (chứa rifabutin) dùng đầu tay"
+      ],
+      "answer": 0,
+      "explanation": "VNAGE 2023 đề cao PALB và PBMA khi không dùng được PBMT.",
+      "page": "Bảng 1.5, Tr. 18–20",
+      "id": "ldd-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Vì sao phác đồ cứu vãn PAR (chứa Rifabutin) KHÔNG được khuyến cáo sử dụng tại Việt Nam theo Bảng 1.5?",
+      "options": [
+        "Do lo ngại tình hình phức tạp của bệnh lao kháng thuốc tại Việt Nam (rifabutin cùng nhóm rifamycin với rifampicin điều trị lao)",
+        "Vì rifabutin không có hoạt tính trên H. pylori",
+        "Vì rifabutin gây tiêu chảy ở 100% người bệnh",
+        "Vì rifabutin chỉ dùng được cho trẻ sơ sinh"
+      ],
+      "answer": 0,
+      "explanation": "Việt Nam là quốc gia gánh nặng bệnh lao cao nên hạn chế dùng rifabutin ngoài chỉ định lao.",
+      "page": "Bảng 1.5, Tr. 20",
+      "id": "ldd-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Chế độ thời điểm uống thuốc tối ưu cho phác đồ 4 thuốc có Bismuth (PBMT 14 ngày) được hướng dẫn trong Bảng 1.5 như thế nào?",
+      "options": [
+        "PPI uống trước ăn 30 phút; kháng sinh (tetracyclin, metronidazol) và bismuth uống ngay sau bữa ăn và trước khi ngủ (với thuốc dùng 4 lần/ngày)",
+        "Uống tất cả các thuốc cùng một lúc vào lúc đói buổi sáng",
+        "Uống bismuth chung với sữa tươi để tăng hấp thu",
+        "Ngừng PPI trong 7 ngày đầu rồi mới uống kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Uống PPI trước ăn 30 phút; kháng sinh và bismuth uống sau ăn và trước ngủ.",
+      "page": "Chú thích Bảng 1.5, Tr. 20",
+      "id": "ldd-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Việc bổ sung Probiotic (như Lactobacillus, Bifidobacterium hoặc Saccharomyces boulardii) trong quá trình điều trị tiệt trừ H. pylori 14 ngày nhằm mục đích chính là gì?",
+      "options": [
+        "Hạn chế tác dụng không mong muốn của kháng sinh trên đường tiêu hóa (như tiêu chảy do loạn khuẩn ruột), giúp người bệnh tuân thủ đủ 14 ngày và tăng hiệu quả điều trị",
+        "Thay thế hoàn toàn kháng sinh trong diệt H. pylori",
+        "Trung hòa acid dịch vị mạnh hơn PPI",
+        "Ngăn ngừa phân đen do bismuth"
+      ],
+      "answer": 0,
+      "explanation": "Probiotic giúp giảm ADR tiêu hóa của phác đồ 14 ngày và nâng cao tuân thủ điều trị.",
+      "page": "Tr. 20–21",
+      "id": "ldd-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Sau khi kết thúc liệu trình diệt H. pylori 14 ngày đối với LOÉT DẠ DÀY, người bệnh cần làm gì tiếp theo?",
+      "options": [
+        "Tiếp tục dùng thuốc kháng tiết acid (PPI/P-CAB) thêm 4–6 tuần cho đủ 6–8 tuần để làm lành hoàn toàn ổ loét dạ dày, sau đó mới ngưng PPI ≥ 2 tuần để làm UBT",
+        "Ngừng toàn bộ thuốc ngay ngày thứ 15 và không cần làm lành ổ loét dạ dày",
+        "Uống kháng sinh kéo dài đủ 8 tuần",
+        "Dùng aspirin 100 mg/ngày để làm lành ổ loét"
+      ],
+      "answer": 0,
+      "explanation": "Loét dạ dày H. pylori (+) cần tổng thời gian kháng tiết acid 6–8 tuần (14 ngày diệt HP + 4–6 tuần PPI làm lành loét).",
+      "page": "Bảng 1.4, Tr. 17, 20",
+      "id": "ldd-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Kháng sinh duy nhất hiện nay tại Việt Nam có tỷ lệ H. pylori đề kháng vẫn duy trì ở mức rất thấp (giải thích vì sao PBMT là lựa chọn đầu tay) là hoạt chất nào?",
+      "options": [
+        "Tetracyclin",
+        "Clarithromycin",
+        "Metronidazol",
+        "Levofloxacin"
+      ],
+      "answer": 0,
+      "explanation": "Trang 18 nêu rõ Tetracyclin là kháng sinh có tỷ lệ đề kháng thấp nhất tại Việt Nam.",
+      "page": "Tr. 18",
+      "id": "ldd-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Nguyên nhân hàng đầu dẫn đến thất bại trong điều trị tiệt trừ H. pylori (bên cạnh tình trạng đề kháng kháng sinh) là gì?",
+      "options": [
+        "Không tuân thủ điều trị của người bệnh (tự ý bỏ thuốc giữa chừng do nhiều viên thuốc hoặc tác dụng phụ)",
+        "Do người bệnh ăn cháo loãng",
+        "Do uống nước lọc nhiều",
+        "Do dùng PPI trước ăn 30 phút"
+      ],
+      "answer": 0,
+      "explanation": "Tuân thủ điều trị kém là một trong hai nguyên nhân chính gây thất bại tiệt trừ H. pylori.",
+      "page": "Tr. 20, 27",
+      "id": "ldd-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 44 tuổi được chẩn đoán loét tá tràng H. pylori (+), tiền sử dị ứng nặng (nổi mề đay, khó thở) với Penicillin (Amoxicillin), chưa từng điều trị diệt H. pylori trước đây. Phác đồ đầu tay phù hợp nhất tại Việt Nam theo VNAGE 2023 là gì?",
+      "options": [
+        "PBMT 14 ngày (PPI 2 lần/ngày + Muối Bismuth 4 lần/ngày + Metronidazol 500 mg × 3 lần/ngày + Tetracyclin 500 mg × 4 lần/ngày) — không chứa penicillin",
+        "PALB 14 ngày (có amoxicillin)",
+        "VAC 14 ngày (có amoxicillin)",
+        "Liệu pháp kép PPI + Amoxicillin liều cao"
+      ],
+      "answer": 0,
+      "explanation": "PBMT không chứa amoxicillin nên vừa là phác đồ đầu tay ưu tiên số 1 tại Việt Nam vừa an toàn cho người dị ứng penicillin.",
+      "page": "Bảng 1.5, Tr. 19",
+      "id": "ldd-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 39 tuổi bị loét dạ dày H. pylori (+) đã điều trị thất bại với phác đồ PBMT 14 ngày (dù tuân thủ tốt). Theo đồng thuận VNAGE 2023 (Bảng 1.5), phác đồ 4 thuốc nào nên được lựa chọn tiếp theo (hạn chế lặp lại kháng sinh cũ)?",
+      "options": [
+        "PALB 14 ngày (PPI 2 lần/ngày + Amoxicillin 1.000 mg × 2 lần/ngày + Levofloxacin 500 mg × 1 lần/ngày + Muối Bismuth 4 lần/ngày)",
+        "Lặp lại đúng phác đồ PBMT thêm 7 ngày",
+        "Dùng PAC 14 ngày (không có bismuth trong vùng kháng clarithromycin 34%)",
+        "Dùng PAR 14 ngày chứa rifabutin"
+      ],
+      "answer": 0,
+      "explanation": "Sau thất bại PBMT, phác đồ 4 thuốc thay thế chứa levofloxacin và bismuth (PALB 14 ngày) thay thế nhóm kháng sinh cũ.",
+      "page": "Bảng 1.5, Tr. 18–20",
+      "id": "ldd-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 52 tuổi bị loét tá tràng H. pylori (+) đã thất bại liên tiếp cả phác đồ PBMT 14 ngày và phác đồ PALB 14 ngày, không dị ứng penicillin. Phác đồ cứu vãn nào trong Bảng 1.5 phù hợp tại Việt Nam?",
+      "options": [
+        "Liệu pháp kép liều cao 14 ngày (PPI 4 lần/ngày + Amoxicillin 500–750 mg × 4 lần/ngày) hoặc PBFT/PBFA (chứa furazolidon nếu có sẵn); tránh PAR (rifabutin)",
+        "Dùng lại PAC 7 ngày",
+        "Chỉ dùng antacid đơn thuần",
+        "Dùng metronidazol 250 mg × 2 lần/ngày đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Sau thất bại PBMT và PALB, lựa chọn cứu vãn là liệu pháp kép liều cao (PPI 4 lần/ngày + Amoxicillin 4 lần/ngày) hoặc phác đồ chứa furazolidon.",
+      "page": "Bảng 1.5, Tr. 20",
+      "id": "ldd-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 25 tuổi mới phát hiện có thai tuần thứ 8, nội soi có loét hành tá tràng nhẹ không biến chứng, CLO-test (+). Phác đồ PBMT (chứa tetracyclin, metronidazol, bismuth) có nên dùng ngay lúc này không?",
+      "options": [
+        "Chống chỉ định/trì hoãn phác đồ tiệt trừ H. pylori có tetracyclin, bismuth, kháng sinh cho đến sau khi sinh và ngừng cho con bú; trong thai kỳ chỉ kiểm soát triệu chứng an toàn",
+        "Dùng ngay phác đồ PBMT 14 ngày trong tam cá nguyệt 1",
+        "Dùng ngay PALB 14 ngày có levofloxacin",
+        "Dùng misoprostol 200 mcg × 4 lần/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Tetracyclin, fluoroquinolon và bismuth chống chỉ định trong thai kỳ; ở thai phụ loét không biến chứng nên trì hoãn tiệt trừ H. pylori đến sau sinh.",
+      "page": "Bảng 1.5 & Dược lý kháng sinh",
+      "id": "ldd-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân đang dùng phác đồ PBMT 14 ngày đến ngày thứ 5 gọi điện cho dược sĩ báo rằng sáng nay đi tiêu thấy phân màu đen sệt, nhưng bệnh nhân hoàn toàn tỉnh táo, không chóng mặt, không vã mồ hôi, không đau bụng tăng và không nôn ói. Tư vấn đúng nhất của dược sĩ là gì?",
+      "options": [
+        "Giải thích đây là tác dụng phụ lành tính thường gặp của muối Bismuth (tạo bismuth sulfid màu đen trong phân), động viên bệnh nhân yên tâm tiếp tục uống đủ liệu trình 14 ngày (đồng thời dặn dấu hiệu cảnh báo XHTH thật sự)",
+        "Yêu cầu ngừng ngay toàn bộ phác đồ PBMT vĩnh viễn",
+        "Chuyển sang uống aspirin 325 mg",
+        "Tăng gấp đôi liều metronidazol"
+      ],
+      "answer": 0,
+      "explanation": "Phân đen không kèm triệu chứng mất máu toàn thân khi đang uống bismuth là hiện tượng bình thường; cảnh báo trước giúp tránh bỏ trị.",
+      "page": "Tr. 21",
+      "id": "ldd-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Trong dự phòng loét dạ dày – tá tràng ở người dùng NSAID dài hạn có nguy cơ cao, nhóm thuốc nào được khuyến cáo ưu tiên hàng đầu?",
+      "options": [
+        "PPI liều thông thường (hoặc P-CAB)",
+        "Sucralfat",
+        "Antacid",
+        "Misoprostol liều cao dùng đầu tay cho mọi người"
+      ],
+      "answer": 0,
+      "explanation": "PPI liều chuẩn giúp giảm 54–76% nguy cơ loét do NSAID và là lựa chọn hàng đầu; antacid và sucralfat không có hiệu quả dự phòng loét do NSAID.",
+      "page": "Tr. 22–23",
+      "id": "ldd-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Theo Bảng 1.6, người dùng NSAID dài hạn được xếp vào nhóm 'Nguy cơ loét dạ dày – tá tràng CAO' khi có ít nhất một trong các yếu tố nào?",
+      "options": [
+        "Tuổi ≥ 60; tiền sử loét DD–TT; dùng NSAID liều cao; hoặc dùng đồng thời với aspirin, thuốc kháng tiểu cầu, thuốc chống đông hoặc glucocorticoid",
+        "Tuổi 25 khỏe mạnh, không bệnh nền, dùng liều thấp ngắn ngày",
+        "Uống nhiều nước lọc mỗi ngày",
+        "Tập thể dục 30 phút/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Chú thích Bảng 1.6 liệt kê 4 yếu tố nguy cơ cao của loét do NSAID.",
+      "page": "Bảng 1.6, Tr. 22",
+      "id": "ldd-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Thuốc NSAID ức chế chọn lọc COX-2 điển hình (tỷ lệ ức chế COX-2/COX-1 > 50) được nêu trong Bảng 1.6 là hoạt chất nào?",
+      "options": [
+        "Etoricoxib (và celecoxib là thuốc ức chế chọn lọc một phần COX-2)",
+        "Indomethacin",
+        "Piroxicam",
+        "Ketorolac"
+      ],
+      "answer": 0,
+      "explanation": "Etoricoxib (COX-2/COX-1 > 50) và celecoxib có nguy cơ gây loét tiêu hóa thấp hơn các NSAID không chọn lọc.",
+      "page": "Bảng 1.6, Tr. 22",
+      "id": "ldd-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Theo hướng dẫn của SCCM và ASHP (2024), hai nhóm bệnh nhân nguy kịch tại ICU có nguy cơ cao xuất huyết tiêu hóa nghiêm trọng và có chỉ định dự phòng loét do stress (SUP) rõ ràng nhất là gì?",
+      "options": [
+        "Rối loạn đông máu (tiểu cầu < 50.000/mm³, INR > 1,5 hoặc aPTT > 2 lần chứng) VÀ Bệnh gan mạn tính (bên cạnh thở máy > 48h, tiền sử loét/XHTH 1 năm qua, chấn thương sọ não/cột sống, bỏng > 35%)",
+        "Tất cả bệnh nhân nằm khoa nội tổng quát trên 2 ngày",
+        "Mọi bệnh nhân sau phẫu thuật ruột thừa nội soi đã ăn uống bình thường",
+        "Bệnh nhân tăng huyết áp nhẹ ngoại trú"
+      ],
+      "answer": 0,
+      "explanation": "Trang 23–24 nêu rõ tiêu chí chỉ định SUP tại ICU nhằm tránh lạm dụng PPI quá mức.",
+      "page": "Tr. 23–24",
+      "id": "ldd-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Khi nào cần NGỪNG thuốc dự phòng loét do stress (SUP) ở bệnh nhân hồi sức tích cực?",
+      "options": [
+        "Khi người bệnh đã thoát tình trạng nguy kịch (xuất ICU) và/hoặc không còn thỏa các yếu tố nguy cơ xuất huyết tiêu hóa nghiêm trọng",
+        "Duy trì PPI suốt đời cho tất cả bệnh nhân từng nằm ICU",
+        "Ngưng ngay sau 1 liều duy nhất dù vẫn đang thở máy và rối loạn đông máu",
+        "Chỉ ngưng khi bệnh nhân bị gãy xương"
+      ],
+      "answer": 0,
+      "explanation": "Ngưng SUP khi hết yếu tố nguy cơ/ra khỏi ICU để tránh lạm dụng PPI kéo dài.",
+      "page": "Tr. 24",
+      "id": "ldd-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Theo Bảng 1.6, đối với người bệnh có NGUY CƠ TIM MẠCH CAO (đang dùng aspirin/kháng tiểu cầu/chống đông dự phòng thứ phát) VÀ NGUY CƠ TIÊU HÓA CAO nhưng bắt buộc phải dùng NSAID, chiến lược khuyến cáo là gì?",
+      "options": [
+        "Tránh dùng NSAID nếu có thể; nếu bắt buộc dùng thì phối hợp NSAID không chọn lọc với PPI hoặc P-CAB (tránh COX-2 chọn lọc mạnh ở nguy cơ tim mạch cao)",
+        "Dùng etoricoxib đơn độc không cần PPI",
+        "Dùng piroxicam liều cao đơn độc",
+        "Dùng sucralfat thay cho PPI"
+      ],
+      "answer": 0,
+      "explanation": "Ở người nguy cơ tim mạch cao + nguy cơ tiêu hóa cao, tránh NSAID nếu được hoặc phối hợp NSAID với PPI/P-CAB.",
+      "page": "Bảng 1.6, Tr. 22",
+      "id": "ldd-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Vì sao Misoprostol (400–800 mcg/ngày) tuy có hiệu quả dự phòng loét do NSAID tương đương PPI nhưng hiện KHÔNG được khuyến cáo ưu tiên hàng đầu?",
+      "options": [
+        "Do tỷ lệ tác dụng phụ tiêu hóa rất cao (đau bụng, tiêu chảy 30–40%) làm tỷ lệ bỏ thuốc lên tới 41%, và chống chỉ định ở phụ nữ mang thai",
+        "Vì misoprostol làm tăng tiết acid dạ dày",
+        "Vì misoprostol gây tăng huyết áp ác tính",
+        "Vì misoprostol không có dạng uống"
+      ],
+      "answer": 0,
+      "explanation": "Misoprostol gây tiêu chảy, đau bụng co thắt nhiều và gây sảy thai nên kém tuân thủ hơn nhiều so với PPI.",
+      "page": "Tr. 15, 23",
+      "id": "ldd-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Ngoài việc dùng PPI/P-CAB, biện pháp chủ động nào được khuyến cáo cho TẤT CẢ người bệnh chuẩn bị dùng NSAID dài hạn?",
+      "options": [
+        "Chủ động tầm soát H. pylori và điều trị tiệt trừ nếu dương tính (vì H. pylori hiệp đồng với NSAID làm tăng mạnh nguy cơ loét và xuất huyết)",
+        "Cho uống kháng sinh dự phòng mỗi tuần",
+        "Cho uống corticoid liều thấp kèm theo",
+        "Không cần tầm soát bất cứ yếu tố nào"
+      ],
+      "answer": 0,
+      "explanation": "Nhiễm H. pylori là yếu tố nguy cơ độc lập và hiệp đồng với NSAID nên cần tầm soát và tiệt trừ.",
+      "page": "Tr. 23",
+      "id": "ldd-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong dự phòng loét do stress (SUP) tại ICU, việc lựa chọn thuốc và đường dùng dựa trên yếu tố nào?",
+      "options": [
+        "Khả năng nuôi ăn qua đường tiêu hóa: nếu nuôi ăn tiêu hóa được thì ưu tiên PPI đường uống (hoặc qua sonde); nếu không nuôi ăn tiêu hóa được thì dùng PPI hoặc H2RA đường tĩnh mạch",
+        "Luôn bắt buộc tiêm tĩnh mạch PPI cho mọi bệnh nhân dù ăn uống bình thường",
+        "Chỉ dùng antacid qua sonde cho tất cả bệnh nhân",
+        "Chỉ dùng misoprostol đường tiêm"
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên PPI đường uống/sonde khi tiêu hóa hoạt động; chỉ dùng IV khi không thể nuôi ăn đường tiêu hóa.",
+      "page": "Tr. 24",
+      "id": "ldd-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Người bệnh nào có chỉ định điều trị duy trì PPI dài hạn (tương đương omeprazol 20 mg/ngày) để phòng ngừa TÁI PHÁT loét dạ dày – tá tràng?",
+      "options": [
+        "Loét kháng trị (chưa lành sau 8–12 tuần PPI), loét vô căn tái phát, ổ loét lớn > 2 cm ở người > 50 tuổi/nhiều bệnh nền, thất bại diệt H. pylori nhiều lần, tái phát > 2 lần/năm, hoặc không thể ngưng NSAID ở nhóm nguy cơ cao",
+        "Tất cả bệnh nhân loét tá tràng H. pylori (+) đã diệt sạch vi khuẩn và hết triệu chứng",
+        "Người trẻ 20 tuổi bị đầy bụng thoáng qua 1 ngày",
+        "Người chỉ uống paracetamol khi sốt"
+      ],
+      "answer": 0,
+      "explanation": "Trang 24–25 liệt kê đầy đủ 6 nhóm đối tượng nguy cơ tái phát cao cần duy trì PPI dài hạn.",
+      "page": "Tr. 24–25",
+      "id": "ldd-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong dự phòng loét dạ dày do NSAID dài hạn, vì sao H2RA liều thông thường KHÔNG được khuyến cáo ưu tiên?",
+      "options": [
+        "Vì H2RA liều chuẩn chỉ giảm được nguy cơ loét tá tràng chứ không giảm hiệu quả nguy cơ loét dạ dày do NSAID (muốn có hiệu quả phải dùng H2RA liều gấp đôi và vẫn kém PPI, lại bị dung nạp nhanh sau 2–14 ngày)",
+        "Vì H2RA gây loét dạ dày nặng hơn NSAID",
+        "Vì H2RA chống chỉ định cho mọi người trên 50 tuổi",
+        "Vì H2RA chỉ có dạng tiêm"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 1.2 và trang 22–23 giải thích rõ hạn chế của H2RA trong dự phòng loét do NSAID.",
+      "page": "Bảng 1.2, Tr. 14, 22–23",
+      "id": "ldd-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Theo Bảng 1.6, nếu người bệnh có nguy cơ tim mạch THẤP nhưng nguy cơ tiêu hóa CAO khi dùng NSAID dài hạn, hai lựa chọn dự phòng tương đương nhau được khuyến cáo là gì?",
+      "options": [
+        "Dùng NSAID ức chế chọn lọc COX-2 (etoricoxib, celecoxib) HOẶC phối hợp NSAID không chọn lọc với PPI hoặc P-CAB",
+        "Chỉ dùng aspirin 325 mg/ngày",
+        "Chỉ dùng paracetamol 500 mg/ngày",
+        "Chỉ dùng sucralfat"
+      ],
+      "answer": 0,
+      "explanation": "Khi nguy cơ tim mạch thấp + nguy cơ tiêu hóa cao: chọn COX-2 inhibitor hoặc NSAID không chọn lọc + PPI/P-CAB.",
+      "page": "Bảng 1.6, Tr. 22",
+      "id": "ldd-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Tỷ lệ tái phát loét dạ dày – tá tràng trong năm đầu tiên nếu nguyên nhân gây loét (như H. pylori hoặc NSAID) không được loại trừ hoàn toàn có thể lên tới bao nhiêu?",
+      "options": [
+        "Lên đến 30% trong năm đầu tiên",
+        "Chỉ khoảng 0,1%",
+        "0%",
+        "100% trong vòng 24 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Trang 24 ghi nhận tỷ lệ tái phát có thể lên đến 30% trong năm đầu nếu không loại trừ căn nguyên.",
+      "page": "Tr. 24",
+      "id": "ldd-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Trong bước 'Thu thập thông tin' của chăm sóc dược ở bệnh nhân đang dùng NSAID nghi ngờ loét dạ dày – tá tràng, ngoài tên thuốc, dược sĩ cần khai thác thêm chi tiết nào?",
+      "options": [
+        "Vị trí và mức độ đau, liều dùng, thời gian dùng NSAID, các thuốc phối hợp (aspirin, kháng tiểu cầu, chống đông, corticoid), tiền sử loét/XHTH, tuổi và thói quen hút thuốc/rượu bia",
+        "Chỉ hỏi chiều cao của bệnh nhân",
+        "Chỉ hỏi nhóm máu",
+        "Không cần khai thác gì thêm"
+      ],
+      "answer": 0,
+      "explanation": "Trang 25 liệt kê đầy đủ các thông tin cần khai thác trong quy trình chăm sóc dược.",
+      "page": "Tr. 25",
+      "id": "ldd-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 68 tuổi có tiền sử xuất huyết tiêu hóa trên do loét dạ dày cách đây 1 năm (đã diệt sạch H. pylori), không có bệnh tim mạch (nguy cơ tim mạch thấp), nay bị thoái hóa khớp gối nặng bắt buộc phải dùng thuốc kháng viêm giảm đau kéo dài. Phác đồ nào giúp hạn chế TỐI ĐA nguy cơ tái phát loét và xuất huyết tiêu hóa?",
+      "options": [
+        "Phối hợp NSAID ức chế chọn lọc COX-2 (celecoxib hoặc etoricoxib) VỚI PPI liều thông thường (hoặc P-CAB)",
+        "Dùng indomethacin đơn độc không cần PPI",
+        "Dùng celecoxib đơn độc không cần PPI",
+        "Phối hợp ibuprofen + aspirin + sucralfat"
+      ],
+      "answer": 0,
+      "explanation": "Trang 22 nêu rõ: ở người dùng NSAID dài hạn có tiền sử XHTH trên do loét DD–TT, nên phối hợp NSAID ức chế chọn lọc COX-2 với PPI.",
+      "page": "Tr. 22",
+      "id": "ldd-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 54 tuổi đang điều trị tại ICU ngày thứ 4 do viêm tụy cấp nặng, tự thở khí phòng (không thở máy), tiểu cầu 210.000/mm³, INR 1,1, không có bệnh gan mạn, không tiền sử loét/XHTH và đã bắt đầu ăn qua sonde dạ dày tốt. Nhận định nào sau đây ĐÚNG về chỉ định dự phòng loét do stress (SUP)?",
+      "options": [
+        "Chưa có chỉ định SUP (không thuộc nhóm nguy cơ cao xuất huyết tiêu hóa nghiêm trọng); cần tránh lạm dụng PPI không cần thiết",
+        "Bắt buộc truyền tĩnh mạch pantoprazol 40 mg × 2 lần/ngày suốt thời gian nằm viện",
+        "Bắt buộc uống sucralfat 4 lần/ngày",
+        "Bắt buộc dùng misoprostol"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân không có rối loạn đông máu, không bệnh gan mạn, không thở máy > 48h, không tiền sử loét/XHTH và đã nuôi ăn qua sonde nên không cần SUP thường quy.",
+      "page": "Tr. 23–24",
+      "id": "ldd-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 65 tuổi nằm ICU vì sốc nhiễm khuẩn, đang thở máy ngày thứ 3, tiểu cầu giảm còn 42.000/mm³, INR 1,7, đang được nuôi ăn qua sonde mũi – dạ dày. Lựa chọn dự phòng loét do stress (SUP) tối ưu nhất là gì?",
+      "options": [
+        "Esomeprazol dạng MUPS 20–40 mg/ngày phân tán trong nước bơm qua sonde mũi – dạ dày (ưu tiên đường tiêu hóa khi nuôi ăn được)",
+        "Không cần dự phòng SUP",
+        "Dùng sucralfat hỗn dịch qua sonde mũi – dạ dày (dễ gây tắc sonde)",
+        "Dùng misoprostol 800 mcg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân có cả rối loạn đông máu và thở máy > 48h nên bắt buộc SUP; do nuôi ăn được qua sonde nên ưu tiên PPI đường uống/sonde (dạng MUPS không gây tắc sonde).",
+      "page": "Bảng 1.2, Tr. 12, 15, 24",
+      "id": "ldd-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Bệnh nhân nam 65 tuổi trên sau khi điều trị ổn định tại ICU đã được rút nội khí quản, hết nhiễm khuẩn huyết, tiểu cầu tăng lên 165.000/mm³, INR 1,1 và chuẩn bị chuyển sang khoa nội thường. Xử trí đối với thuốc PPI dự phòng loét do stress là gì?",
+      "options": [
+        "Ngưng thuốc dự phòng loét do stress (SUP) vì người bệnh đã thoát tình trạng nguy kịch và không còn yếu tố nguy cơ xuất huyết nghiêm trọng",
+        "Tiếp tục kê đơn PPI mang về nhà uống suốt đời",
+        "Tăng gấp đôi liều PPI khi chuyển khoa",
+        "Đổi sang cimetidin uống 6 tháng"
+      ],
+      "answer": 0,
+      "explanation": "Cần ngưng SUP khi người bệnh đã thoát tình trạng nguy kịch (xuất ICU) và không còn thỏa tiêu chí nguy cơ để tránh lạm dụng PPI.",
+      "page": "Tr. 24",
+      "id": "ldd-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 66 tuổi bị loét dạ dày H. pylori (-), tiền sử đặt stent mạch vành 3 tháng trước đang dùng Clopidogrel 75 mg/ngày. Khi thăm khám, dược sĩ phát hiện bệnh nhân thường xuyên tự mua thuốc giảm đau nhức xương khớp ở tiệm thuốc tây. Hành động ưu tiên nhất của dược sĩ trong bước 'Thu thập và Đánh giá thông tin' là gì?",
+      "options": [
+        "Khai thác kỹ tiền sử dùng thuốc (đặc biệt các NSAID tự mua, aspirin, corticoid), tư vấn ngưng NSAID tự ý và đề xuất dùng PPI ít tương tác CYP2C19 (như pantoprazol/rabeprazol) hoặc vonoprazan",
+        "Chỉ khuyên bệnh nhân ăn cháo loãng và không hỏi về thuốc giảm đau",
+        "Tăng liều clopidogrel lên 150 mg/ngày",
+        "Đổi clopidogrel sang ibuprofen"
+      ],
+      "answer": 0,
+      "explanation": "Ở bệnh nhân đang dùng clopidogrel có loét dạ dày, việc tự ý dùng NSAID là nguyên nhân phổ biến gây loét/XHTH.",
+      "page": "Câu hỏi lượng giá 6–7, Tr. 25, 29",
+      "id": "ldd-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 50 tuổi bị loét dạ dày H. pylori (+) vừa hoàn tất 14 ngày phác đồ PBMT. Bác sĩ muốn kiểm tra lại xem đã tiệt trừ sạch H. pylori chưa và nội soi kiểm tra lành loét. Vì bệnh nhân vẫn còn đau thượng vị nhẹ trong thời gian chờ 2 tuần ngưng PPI để thổi UBT, thuốc nào có thể dùng tạm thời để giảm triệu chứng mà ít ảnh hưởng nhất đến độ chính xác của UBT?",
+      "options": [
+        "Thuốc kháng thụ thể H2 (như famotidin) hoặc thuốc kháng acid (antacid) — ngưng trước UBT khoảng 24–48 giờ",
+        "Tiếp tục uống omeprazol 40 mg đến sát ngày thổi UBT",
+        "Uống bismuth subcitrat 4 lần/ngày trong 2 tuần chờ đợi",
+        "Uống thêm amoxicillin 1.000 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "H2RA ít ảnh hưởng đến độ chính xác của xét nghiệm tìm H. pylori nên phù hợp để kiểm soát triệu chứng khi chờ xét nghiệm.",
+      "page": "Bảng 1.2, Tr. 14",
+      "id": "ldd-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Vết loét dạ dày – tá tràng điển hình được xác định khi tổn thương ăn sâu đến lớp cơ niêm và có đường kính ≥ _____ mm.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 mm",
+        "5mm"
+      ],
+      "placeholder": "Nhập số mm...",
+      "explanation": "Đường kính ổ loét ≥ 5 mm.",
+      "page": "Tr. 3",
+      "id": "ldd-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Biến chứng thường gặp nhất của loét dạ dày – tá tràng (chiếm ~73% số ca nhập viện liên quan loét) là _____ tiêu hóa trên.",
+      "answerText": "xuất huyết",
+      "acceptedAnswers": [
+        "xuất huyết",
+        "xuat huyet",
+        "chảy máu",
+        "chay mau"
+      ],
+      "placeholder": "Nhập từ...",
+      "explanation": "Xuất huyết tiêu hóa trên là biến chứng phổ biến nhất.",
+      "page": "Tr. 6",
+      "id": "ldd-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm xâm lấn qua nội soi được ưu tiên hàng đầu trong chẩn đoán ban đầu H. pylori là xét nghiệm _____ nhanh (RUT / CLO-test).",
+      "answerText": "urease",
+      "acceptedAnswers": [
+        "urease"
+      ],
+      "placeholder": "Nhập tên enzym...",
+      "explanation": "RUT phát hiện hoạt tính enzym urease của H. pylori.",
+      "page": "Bảng 1.1, Tr. 8",
+      "id": "ldd-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Để tránh kết quả âm tính giả khi làm xét nghiệm UBT hoặc RUT, người bệnh phải ngưng PPI tối thiểu _____ tuần trước xét nghiệm.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 tuần",
+        "2 tuan"
+      ],
+      "placeholder": "Nhập số tuần...",
+      "explanation": "Ngưng PPI/P-CAB ≥ 2 tuần.",
+      "page": "Tr. 9, 20",
+      "id": "ldd-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Để tránh âm tính giả khi làm UBT hoặc RUT, người bệnh phải ngưng kháng sinh và bismuth tối thiểu _____ tuần trước xét nghiệm.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4",
+        "4 tuần",
+        "4 tuan"
+      ],
+      "placeholder": "Nhập số tuần...",
+      "explanation": "Ngưng kháng sinh và bismuth ≥ 4 tuần.",
+      "page": "Tr. 9, 20",
+      "id": "ldd-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Kháng thể _____ kháng H. pylori trong máu có thể tồn tại 6–12 tháng sau khi đã tiệt trừ sạch vi khuẩn nên không dùng để đánh giá hiệu quả điều trị.",
+      "answerText": "IgG",
+      "acceptedAnswers": [
+        "igg"
+      ],
+      "placeholder": "Nhập lớp kháng thể...",
+      "explanation": "Kháng thể IgG tồn tại 6–12 tháng sau tiệt trừ.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Thuốc ức chế bơm proton (PPI) cần được uống trước bữa ăn _____ –60 phút với nhiều nước để đạt hiệu quả tối đa.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30",
+        "30 phút",
+        "30 phut"
+      ],
+      "placeholder": "Nhập số phút...",
+      "explanation": "Uống PPI trước ăn 30–60 phút.",
+      "page": "Bảng 1.2, Tr. 12",
+      "id": "ldd-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Thuốc bảo vệ niêm mạc _____ tạo phức hợp dính trong môi trường acid (pH < 4) và phải uống cách xa các thuốc khác ít nhất 2 giờ.",
+      "answerText": "Sucralfat",
+      "acceptedAnswers": [
+        "sucralfat",
+        "sucralfate"
+      ],
+      "placeholder": "Nhập tên thuốc...",
+      "explanation": "Sucralfat uống khi đói, cách các thuốc khác ≥ 2 giờ.",
+      "page": "Bảng 1.2, Tr. 15",
+      "id": "ldd-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Nhóm thuốc kháng acid cạnh tranh kali (P-CAB) tiêu biểu đang lưu hành tại Việt Nam với liều 20 mg × 1–2 lần/ngày là _____ .",
+      "answerText": "Vonoprazan",
+      "acceptedAnswers": [
+        "vonoprazan"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Vonoprazan cạnh tranh với ion K+ trên bơm proton.",
+      "page": "Bảng 1.3, Tr. 16",
+      "id": "ldd-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị tiêu chuẩn cho tất cả các phác đồ tiệt trừ H. pylori hiện nay tại Việt Nam là _____ ngày.",
+      "answerText": "14",
+      "acceptedAnswers": [
+        "14",
+        "14 ngày",
+        "14 ngay"
+      ],
+      "placeholder": "Nhập số ngày...",
+      "explanation": "Khuyến cáo dùng phác đồ diệt H. pylori 14 ngày.",
+      "page": "Tr. 18–19",
+      "id": "ldd-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Phác đồ 4 thuốc đầu tay được Hội Tiêu hóa Việt Nam (VNAGE 2023) khuyến cáo ưu tiên hàng đầu để diệt H. pylori là phác đồ _____ (viết tắt 4 chữ cái).",
+      "answerText": "PBMT",
+      "acceptedAnswers": [
+        "pbmt"
+      ],
+      "placeholder": "Nhập ký hiệu viết tắt...",
+      "explanation": "PBMT = PPI + Bismuth + Metronidazol + Tetracyclin.",
+      "page": "Bảng 1.5, Tr. 19",
+      "id": "ldd-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Trong phác đồ PBMT 14 ngày, liều dùng của Tetracyclin là 500 mg × _____ lần/ngày.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4",
+        "4 lần",
+        "4 lan"
+      ],
+      "placeholder": "Nhập số lần/ngày...",
+      "explanation": "Tetracyclin 500 mg × 4 lần/ngày, Metronidazol 500 mg × 3 lần/ngày.",
+      "page": "Bảng 1.5, Tr. 19",
+      "id": "ldd-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Dễ",
+      "question": "Thuốc bảo vệ niêm mạc _____ (dẫn chất PGE1) chống chỉ định tuyệt đối ở phụ nữ có thai vì gây co thắt tử cung dẫn tới sảy thai.",
+      "answerText": "Misoprostol",
+      "acceptedAnswers": [
+        "misoprostol"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Misoprostol gây co thắt tử cung gây sảy thai.",
+      "page": "Bảng 1.2, Tr. 15",
+      "id": "ldd-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Theo Bảng 1.6, người dùng NSAID dài hạn từ _____ tuổi trở lên được xếp vào nhóm nguy cơ loét dạ dày – tá tràng cao và cần dự phòng.",
+      "answerText": "60",
+      "acceptedAnswers": [
+        "60",
+        "60 tuổi",
+        "60 tuoi"
+      ],
+      "placeholder": "Nhập số tuổi...",
+      "explanation": "Tuổi ≥ 60 là yếu tố nguy cơ cao của loét do NSAID.",
+      "page": "Bảng 1.6, Tr. 22",
+      "id": "ldd-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Theo hướng dẫn SCCM/ASHP, người bệnh nguy kịch tại ICU có giảm tiểu cầu dưới _____ /mm³ được xếp vào nhóm nguy cơ cao cần dự phòng loét do stress (SUP).",
+      "answerText": "50.000",
+      "acceptedAnswers": [
+        "50.000",
+        "50000",
+        "50 000",
+        "50 g/l",
+        "50"
+      ],
+      "placeholder": "Nhập số lượng tiểu cầu...",
+      "explanation": "PLT < 50.000/mm³ (hoặc INR > 1,5; aPTT > 2 lần chứng).",
+      "page": "Tr. 23",
+      "id": "ldd-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Thức ăn cay, cà phê và nước có gas là nguyên nhân trực tiếp gây ra loét dạ dày – tá tràng mạn tính.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Các thực phẩm này chỉ có bằng chứng làm nặng thêm triệu chứng khó tiêu, không phải nguyên nhân gây loét.",
+      "page": "Tr. 4",
+      "id": "ldd-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Đại cương, Sinh lý bệnh & Biến chứng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Khoảng 70% người bệnh loét dạ dày – tá tràng không có triệu chứng đau điển hình (loét câm), đặc biệt ở người cao tuổi và người dùng NSAID.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Nhiều ca chỉ được phát hiện khi đã xuất hiện biến chứng XHTH hoặc thủng ổ loét.",
+      "page": "Tr. 7",
+      "id": "ldd-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Xét nghiệm tìm kháng thể IgG kháng H. pylori trong máu là phương pháp ưu tiên hàng đầu để kiểm tra hiệu quả sau điều trị tiệt trừ H. pylori.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. IgG tồn tại 6–12 tháng sau khi đã diệt sạch vi khuẩn nên không dùng đánh giá hiệu quả; phải dùng UBT hoặc kháng nguyên trong phân.",
+      "page": "Bảng 1.1, Tr. 9",
+      "id": "ldd-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Triệu chứng & Chẩn đoán H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Tất cả người bệnh loét dạ dày cần được nội soi kiểm tra lại sau điều trị để xác nhận ổ loét đã lành và loại trừ ung thư dạ dày tiềm ẩn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Loét dạ dày có ~2% nguy cơ ung thư tiềm ẩn nên cần nội soi kiểm tra lành loét (khác với loét tá tràng đơn giản không bắt buộc nội soi lại nếu hết triệu chứng).",
+      "page": "Tr. 6, 16",
+      "id": "ldd-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Thuốc ức chế acid cạnh tranh kali (P-CAB) như Vonoprazan đạt hiệu quả ức chế tiết acid tối đa ngay từ liều đầu tiên và thời điểm uống không phụ thuộc bữa ăn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. P-CAB ức chế cả bơm proton hoạt động lẫn không hoạt động và không cần acid hoạt hóa.",
+      "page": "Bảng 1.2, Tr. 13",
+      "id": "ldd-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị làm lành ổ loét (PPI, P-CAB, H2RA)",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Omeprazol và Esomeprazol là hai thuốc PPI ưu tiên nhất cho người bệnh đang dùng Clopidogrel vì không ảnh hưởng đến enzym CYP2C19.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Omeprazol và esomeprazol ức chế CYP2C19 làm giảm hoạt hóa clopidogrel; nên ưu tiên pantoprazol, rabeprazol hoặc vonoprazan.",
+      "page": "Bảng 1.2, Tr. 13",
+      "id": "ldd-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Tại Việt Nam, phác đồ 3 thuốc PAC (PPI + Amoxicillin + Clarithromycin) vẫn là lựa chọn đầu tay hàng đầu vì tỷ lệ kháng clarithromycin ở nước ta dưới 5%.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Tỷ lệ kháng clarithromycin tiên phát tại Việt Nam lên tới ~34% (> 15%) nên VNAGE 2023 khuyến cáo ưu tiên phác đồ 4 thuốc có bismuth (PBMT hoặc PALB).",
+      "page": "Tr. 18–19",
+      "id": "ldd-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Phác đồ tiệt trừ H. pylori",
+      "difficulty": "Khó",
+      "question": "Nhận định: Phác đồ cứu vãn PAR (chứa Rifabutin) không được khuyến cáo sử dụng rộng rãi tại Việt Nam do lo ngại tình hình phức tạp của bệnh lao kháng thuốc.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Hạn chế dùng rifabutin ngoài chỉ định lao để bảo tồn nhóm rifamycin.",
+      "page": "Bảng 1.5, Tr. 20",
+      "id": "ldd-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Thuốc kháng acid (antacid) và Sucralfat có hiệu quả tương đương PPI trong dự phòng loét dạ dày – tá tràng ở người dùng NSAID dài hạn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Antacid và thuốc tạo màng bảo vệ không có tác dụng dự phòng loét do NSAID; PPI (hoặc P-CAB) mới là lựa chọn hàng đầu.",
+      "page": "Tr. 22–23",
+      "id": "ldd-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Dự phòng loét do NSAID, Stress & Chăm sóc dược",
+      "difficulty": "Khó",
+      "question": "Nhận định: Ở người bệnh nguy kịch tại ICU có chỉ định dự phòng loét do stress (SUP) nhưng vẫn nuôi ăn được qua đường tiêu hóa, nên ưu tiên PPI đường uống/sonde thay vì truyền tĩnh mạch.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Ưu tiên PPI đường uống/sonde (dạng MUPS nếu qua sonde) khi đường tiêu hóa hoạt động, và phải ngưng SUP khi thoát tình trạng nguy kịch.",
+      "page": "Tr. 12, 24",
+      "id": "ldd-125"
+    }
+  ]
+}

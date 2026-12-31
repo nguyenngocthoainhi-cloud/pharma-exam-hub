@@ -176,6 +176,38 @@
       font-weight: 700;
       border-bottom-color: var(--navy);
     }
+    .subnav-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 0 12px;
+      border-top: 1px solid #F1F5F9;
+      background: #FAFCFF;
+    }
+    .subnav-pill {
+      background: #fff;
+      border: 1px solid #D1D5DB;
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: #374151;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .subnav-pill:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+    .subnav-pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      font-weight: 600;
+    }
+
 
     /* Buttons */
     .btn {
@@ -931,6 +963,7 @@
         <div class="nav-tabs" id="categoryTabs"></div>
         <button class="btn btn-soft btn-sm" id="btnQuickMixed">⚡ Thi thử tổng hợp</button>
       </nav>
+      <div class="subnav-bar hidden" id="subCategoryBar"></div>
     </div>
   </header>
 
@@ -1142,7 +1175,8 @@
     let appState = {
       catalog: null,
       loadedSubjects: {},
-      activeCategory: 'Trang chủ',
+      activeCourse: 'all',
+      activeCategory: 'Tất cả',
       searchQuery: '',
       currentSubjectData: null,
       builderMode: 'practice',
@@ -1225,27 +1259,65 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function getCoursesList() {
+      if (Array.isArray(appState.catalog.courses) && appState.catalog.courses.length > 0) {
+        return appState.catalog.courses;
+      }
+      const cats = (appState.catalog.categories || []).filter(c => c !== 'Trang chủ');
+      return [
+        { id: 'all', name: 'Trang chủ', subcategories: [] },
+        { id: 'dls-yds-2026', name: 'DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ YDS 2026', subcategories: ['Tất cả', ...cats] }
+      ];
+    }
+
     function renderCategories() {
       const wrap = document.getElementById('categoryTabs');
+      const subWrap = document.getElementById('subCategoryBar');
       wrap.innerHTML = '';
-      appState.catalog.categories.forEach(cat => {
+      subWrap.innerHTML = '';
+
+      const courses = getCoursesList();
+      courses.forEach(course => {
         const btn = document.createElement('button');
-        btn.className = 'nav-tab' + (appState.activeCategory === cat ? ' active' : '');
-        btn.textContent = cat;
+        btn.className = 'nav-tab' + (appState.activeCourse === course.id ? ' active' : '');
+        btn.textContent = course.name;
         btn.onclick = () => {
-          appState.activeCategory = cat;
+          appState.activeCourse = course.id;
+          appState.activeCategory = 'Tất cả';
           renderCategories();
           renderPortal();
           showView('portalView');
         };
         wrap.appendChild(btn);
       });
+
+      const currentCourse = courses.find(c => c.id === appState.activeCourse);
+      if (currentCourse && Array.isArray(currentCourse.subcategories) && currentCourse.subcategories.length > 0) {
+        subWrap.classList.remove('hidden');
+        currentCourse.subcategories.forEach(sub => {
+          const pill = document.createElement('button');
+          pill.className = 'subnav-pill' + (appState.activeCategory === sub ? ' active' : '');
+          pill.textContent = sub;
+          pill.onclick = () => {
+            appState.activeCategory = sub;
+            renderCategories();
+            renderPortal();
+            showView('portalView');
+          };
+          subWrap.appendChild(pill);
+        });
+      } else {
+        subWrap.classList.add('hidden');
+      }
     }
 
     function getFilteredSubjects() {
       const q = appState.searchQuery.trim().toLowerCase();
       return appState.catalog.subjects.filter(s => {
-        const matchCat = appState.activeCategory === 'Trang chủ' || s.category === appState.activeCategory;
+        const sCourse = s.course || 'dls-yds-2026';
+        const matchCourse = appState.activeCourse === 'all' || sCourse === appState.activeCourse;
+        if (!matchCourse) return false;
+        const matchCat = appState.activeCategory === 'Tất cả' || s.category === appState.activeCategory;
         if (!matchCat) return false;
         if (!q) return true;
         const data = appState.loadedSubjects[s.id];
@@ -1262,7 +1334,17 @@
         `Đang có ${appState.catalog.subjects.length} học phần với tổng cộng ${totalAllQs} câu hỏi chuẩn giáo trình. Trộn đề linh hoạt theo chuyên đề & độ khó.`;
 
       // Featured card (left)
-      const featured = list.find(s => s.featured) || list[0] || appState.catalog.subjects[0];
+      const featured = list.find(s => s.featured) || list[0];
+      if (!featured) {
+        const curCourse = getCoursesList().find(c => c.id === appState.activeCourse);
+        document.getElementById('featuredCard').innerHTML = `
+          <div class="featured-body" style="padding:36px 28px; text-align:center;">
+            <span class="tag-pill">${curCourse ? curCourse.name : 'HỌC PHẦN MỚI'}</span>
+            <h2 class="featured-title" style="font-size:24px; margin-top:14px;">Chưa có bài học nào trong mục này</h2>
+            <p class="featured-desc">Bạn có thể thêm tệp đề <code>.json</code> vào thư mục <code>data/</code> và khai báo trong <code>data/catalog.json</code>, hoặc bấm <strong>+ Nạp JSON</strong> ở góc trên để luyện ngay.</p>
+          </div>
+        `;
+      } else {
       const fData = appState.loadedSubjects[featured.id];
       const fCount = fData ? fData.questions.length : 0;
       const fTopics = fData ? new Set(fData.questions.map(q => q.topic)).size : 0;
@@ -1292,9 +1374,17 @@
         </div>
       `;
 
+      }
+
       // Right sidebar list
-      document.getElementById('sidebarTitle').textContent =
-        appState.activeCategory === 'Trang chủ' ? 'Học phần gần đây' : `Nhóm: ${appState.activeCategory}`;
+      const activeCourseObj = getCoursesList().find(c => c.id === appState.activeCourse);
+      if (appState.activeCourse === 'all') {
+        document.getElementById('sidebarTitle').textContent = 'Học phần gần đây';
+      } else if (appState.activeCategory === 'Tất cả') {
+        document.getElementById('sidebarTitle').textContent = activeCourseObj ? activeCourseObj.name : 'Danh sách học phần';
+      } else {
+        document.getElementById('sidebarTitle').textContent = `Nhóm: ${appState.activeCategory}`;
+      }
       document.getElementById('subjectCountLabel').textContent = `${list.length} học phần`;
 
       const listEl = document.getElementById('subjectList');
@@ -1657,7 +1747,8 @@
     document.getElementById('brandHome').onclick = e => {
       e.preventDefault();
       clearInterval(appState.timerId);
-      appState.activeCategory = 'Trang chủ';
+      appState.activeCourse = 'all';
+      appState.activeCategory = 'Tất cả';
       renderCategories();
       renderPortal();
       showView('portalView');

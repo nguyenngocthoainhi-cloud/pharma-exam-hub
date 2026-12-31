@@ -1,6 +1,6 @@
 {
-  "siteTitle": "R's Pharma Practice Hub",
-  "siteSubtitle": "CLINICAL PHARMACY",
+  "siteTitle": "Pharma Exam Hub",
+  "siteSubtitle": "CLINICAL PHARMACY · YDS 2026",
   "topBarLeft": "Dược lý - Dược lâm sàng",
   "topBarRight": "Hệ thống ôn thi trắc nghiệm",
   "courses": [
@@ -11,7 +11,7 @@
     },
     {
       "id": "dls-yds-2026",
-      "name": "DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ YDS",
+      "name": "DƯỢC LÂM SÀNG VÀ ĐIỀU TRỊ YDS 2026",
       "subcategories": [
         "Tất cả",
         "Tim mạch",
@@ -184,6 +184,54 @@
       "summary": "Các giai đoạn lâm sàng HIV/AIDS, cơ chế và độc tính các nhóm ARV, dự phòng PrEP/PEP, thời điểm khởi trị ARV khi đồng nhiễm lao/nấm, phác đồ bậc 1–2–3 và tối ưu hóa DTG.",
       "file": "data/bn-06-hiv.json",
       "accent": "#581C87"
+    },
+    {
+      "id": "bai-05-tha",
+      "course": "dls-yds-2026",
+      "code": "Bài 5",
+      "title": "Tăng huyết áp",
+      "category": "Tim mạch",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "TIM MẠCH · 125 CÂU",
+      "guideline": "VSH/VNHA 2024 · ESC 2024",
+      "summary": "Sinh lý bệnh, phân độ, đo HATN 3-7-2-2, phân tầng nguy cơ, 5 nhóm thuốc hạ áp chính, điền khuyết và đúng/sai.",
+      "file": "data/bai-05-tha.json",
+      "accent": "#0F4C81"
+    },
+    {
+      "id": "bai-07-suy-tim",
+      "course": "dls-yds-2026",
+      "code": "Bài 7",
+      "title": "Suy tim mạn tính",
+      "category": "Tim mạch",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "TIM MẠCH · 125 CÂU",
+      "guideline": "ESC 2023/2026 · AHA/ACC/ESC/WHF 2026",
+      "summary": "HFrEF/HFmrEF/HFpEF, BNP/NT-proBNP, tứ trụ nền tảng, thuốc hàng hai, tương tác, điền khuyết và đúng/sai.",
+      "file": "data/bai-07-suy-tim.json",
+      "accent": "#1B5E20"
+    },
+    {
+      "id": "bai-08-hcmvc",
+      "course": "dls-yds-2026",
+      "code": "Bài 8",
+      "title": "Hội chứng mạch vành cấp",
+      "category": "Tim mạch",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "TIM MẠCH · 125 CÂU",
+      "guideline": "ESC 2023/2026 · ACC/AHA 2025",
+      "summary": "STEMI/NSTE-ACS, ECG & hs-cTn, phân tầng nguy cơ, PCI/CABG, DAPT/NOAC, điền khuyết và đúng/sai.",
+      "file": "data/bai-08-hcmvc.json",
+      "accent": "#8D3B24"
     }
   ]
 }

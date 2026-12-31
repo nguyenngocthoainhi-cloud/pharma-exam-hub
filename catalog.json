@@ -1,0 +1,59 @@
+{
+  "siteTitle": "Pharma Exam Hub",
+  "siteSubtitle": "CLINICAL PHARMACY · YDS 2026",
+  "topBarLeft": "Tri thức dược lâm sàng, luyện đề mỗi ngày",
+  "topBarRight": "Hệ thống ôn thi trắc nghiệm đa học phần",
+  "categories": [
+    "Trang chủ",
+    "Tim mạch",
+    "Cơ xương khớp",
+    "Truyền nhiễm"
+  ],
+  "subjects": [
+    {
+      "id": "bai-27-nkdt",
+      "code": "Bài 27",
+      "title": "Nhiễm khuẩn đường tiết niệu",
+      "category": "Truyền nhiễm",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": true,
+      "badge": "HỌC PHẦN TIÊU ĐIỂM",
+      "guideline": "IDSA 2025 · UpToDate 2026 · FDA 2026",
+      "summary": "Ôn tập phân loại NKĐTN không phức tạp/phức tạp, chẩn đoán cận lâm sàng, yếu tố nguy cơ vi khuẩn Gram âm đa kháng và phác đồ kháng sinh ngoại trú – nội trú.",
+      "file": "data/bai-27-nkdt.json",
+      "accent": "#0F4C81"
+    },
+    {
+      "id": "bai-06-lipid",
+      "code": "Bài 6",
+      "title": "Rối loạn lipid máu",
+      "category": "Tim mạch",
+      "dateDay": "29",
+      "dateMonth": "TH12",
+      "dateFull": "29 tháng 12, 2026",
+      "featured": false,
+      "badge": "CẬP NHẬT 2026",
+      "guideline": "VNHA 2024 · ESC/EAS 2025 · ACC/AHA 2026",
+      "summary": "Tổng hợp cơ chế chuyển hóa lipoprotein, phân tầng nguy cơ BTMXV (SCORE2, ASCVD-PREVENT), mục tiêu LDL-C và lựa chọn statin, ezetimib, PCSK9, acid bempedoic, fibrat.",
+      "file": "data/bai-06-lipid.json",
+      "accent": "#1B5E20"
+    },
+    {
+      "id": "bai-25-gout",
+      "code": "Bài 25",
+      "title": "Bệnh Gout và Tăng acid uric máu",
+      "category": "Cơ xương khớp",
+      "dateDay": "25",
+      "dateMonth": "TH12",
+      "dateFull": "25 tháng 12, 2026",
+      "featured": false,
+      "badge": "DƯỢC LÂM SÀNG",
+      "guideline": "ACR 2020 · EULAR 2016 · UpToDate 2026",
+      "summary": "Nắm vững cơ chế chuyển hóa purin, điều trị cơn gout cấp (NSAID, colchicin, corticoid), chỉ định thuốc hạ urat (allopurinol, febuxostat), dự phòng viêm và sỏi thận urat.",
+      "file": "data/bai-25-gout.json",
+      "accent": "#8D3B24"
+    }
+  ]
+}

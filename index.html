@@ -561,6 +561,85 @@
     .diff-De { background: #ECFDF5; color: #047857; }
     .diff-TB { background: #FFFBEB; color: #B45309; }
     .diff-Kho { background: #FEF2F2; color: #B91C1C; }
+    .type-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #EEF2FF;
+      color: #3730A3;
+    }
+    .type-fill { background: #FDF2F8; color: #9D174D; }
+    .type-tf { background: #ECFEFF; color: #0E7490; }
+
+    .blank-slot {
+      display: inline-block;
+      min-width: 72px;
+      border-bottom: 2.5px dashed var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+      text-align: center;
+      padding: 0 6px;
+      margin: 0 2px;
+    }
+    .fill-wrap {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .fill-input {
+      flex: 1;
+      min-width: 240px;
+      padding: 13px 16px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 15px;
+      outline: none;
+      transition: all 0.15s;
+    }
+    .fill-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+    }
+    .fill-input.correct {
+      border-color: var(--ok);
+      background: var(--ok-bg);
+      color: var(--ok);
+      font-weight: 600;
+    }
+    .fill-input.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 600;
+    }
+    .fill-answer-hint {
+      margin-top: 8px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--ok-bg);
+      border: 1px solid #BBF7D0;
+      color: #166534;
+      font-size: 14px;
+    }
+    .tf-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 520px) {
+      .tf-grid { grid-template-columns: 1fr; }
+    }
+    .tf-grid .option-btn {
+      margin-bottom: 0;
+      justify-content: center;
+      font-weight: 600;
+      padding: 16px;
+    }
+
 
     .q-text {
       font-size: 17px;
@@ -1034,6 +1113,15 @@
               <button class="filter-chip active" data-diff="Khó">Khó</button>
             </div>
 
+            <div id="typeFilterSection">
+              <p class="section-label">2b. Lọc theo dạng câu hỏi</p>
+              <div class="chip-group" id="typeChips">
+                <button class="filter-chip active" data-qtype="mcq">Trắc nghiệm ABCD</button>
+                <button class="filter-chip active" data-qtype="fill">Điền khuyết</button>
+                <button class="filter-chip active" data-qtype="tf">Đúng / Sai</button>
+              </div>
+            </div>
+
             <p class="section-label">3. Chế độ làm bài</p>
             <div class="chip-group" id="modeChips">
               <button class="filter-chip active" data-mode="practice">Luyện tập (xem giải thích ngay)</button>
@@ -1078,6 +1166,7 @@
           <div class="q-header">
             <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
               <span class="tag-pill" id="qTopicTag"></span>
+              <span class="type-badge" id="qTypeBadge"></span>
               <span class="diff-badge" id="qDiffBadge"></span>
               <span style="font-size:13px; color:var(--muted); font-weight:600;" id="qCounter"></span>
             </div>
@@ -1181,6 +1270,7 @@
       currentSubjectData: null,
       builderMode: 'practice',
       activeDiffs: new Set(['Dễ', 'Trung bình', 'Khó']),
+      activeTypes: new Set(['mcq', 'fill', 'tf']),
       quizQuestions: [],
       quizIndex: 0,
       userAnswers: {},
@@ -1467,12 +1557,62 @@
       document.getElementById('builderDesc').textContent = subjectData.desc;
       document.getElementById('builderSource').textContent = subjectData.source || '';
 
+      const presentTypes = new Set(subjectData.questions.map(q => getQType(q)));
+      document.getElementById('typeFilterSection').classList.toggle('hidden', presentTypes.size <= 1);
+      appState.activeTypes = new Set(['mcq', 'fill', 'tf']);
+      document.querySelectorAll('#typeChips .filter-chip').forEach(btn => {
+        const t = btn.dataset.qtype;
+        btn.classList.toggle('hidden', !presentTypes.has(t));
+        btn.classList.add('active');
+      });
       renderTopicAllocations();
       showView('builderView');
     }
 
+    function getQType(q) {
+      return q.type || 'mcq';
+    }
+
+    function normalizeAnswerStr(s) {
+      return String(s || '')
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, ' ')
+        .replace(/,/g, '.')
+        .replace(/[–—]/g, '-');
+    }
+
+    function isQuestionAnswered(q, ans) {
+      if (ans === undefined || ans === null) return false;
+      if (getQType(q) === 'fill') return String(ans).trim().length > 0;
+      return true;
+    }
+
+    function isQuestionCorrect(q, ans) {
+      if (!isQuestionAnswered(q, ans)) return false;
+      if (getQType(q) === 'fill') {
+        const norm = normalizeAnswerStr(ans);
+        const accepted = Array.isArray(q.acceptedAnswers) && q.acceptedAnswers.length > 0
+          ? q.acceptedAnswers
+          : [q.answerText || q.answer];
+        return accepted.some(a => normalizeAnswerStr(a) === norm);
+      }
+      return ans === q.answer;
+    }
+
+    function formatQuestionText(q) {
+      const escaped = String(q.question || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+      if (getQType(q) === 'fill') {
+        return escaped.replace(/_{3,}/g, '<span class="blank-slot">_____</span>');
+      }
+      return escaped;
+    }
+
     function renderTopicAllocations() {
-      const qs = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty));
+      const qs = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty) && appState.activeTypes.has(getQType(q)));
       const counts = {};
       qs.forEach(q => counts[q.topic] = (counts[q.topic] || 0) + 1);
 
@@ -1532,7 +1672,7 @@
       if (customQuestions) {
         picked = customQuestions;
       } else {
-        const eligible = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty));
+        const eligible = appState.currentSubjectData.questions.filter(q => appState.activeDiffs.has(q.difficulty) && appState.activeTypes.has(getQType(q)));
         const shuffleQ = document.getElementById('chkShuffleQ').checked;
         const shuffleOpt = document.getElementById('chkShuffleOpt').checked;
 
@@ -1549,6 +1689,14 @@
         if (shuffleQ) picked = shuffle(picked);
 
         picked = picked.map(q => {
+          const qtype = getQType(q);
+          if (qtype === 'fill') {
+            return { ...q };
+          }
+          if (qtype === 'tf') {
+            const opts = Array.isArray(q.options) && q.options.length === 2 ? q.options : ['Đúng', 'Sai'];
+            return { ...q, options: opts };
+          }
           const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
           const finalOpts = shuffleOpt ? shuffle(indexed) : indexed;
           return {
@@ -1596,16 +1744,22 @@
 
     function renderQuizQuestion() {
       const q = appState.quizQuestions[appState.quizIndex];
+      const qtype = getQType(q);
       const total = appState.quizQuestions.length;
       const chosen = appState.userAnswers[q.id];
-      const showFeedback = (appState.builderMode === 'practice' && chosen !== undefined) || appState.submitted;
+      const answered = isQuestionAnswered(q, chosen);
+      const showFeedback = (appState.builderMode === 'practice' && answered) || appState.submitted;
 
       document.getElementById('qTopicTag').textContent = q.topic;
+      const tBadge = document.getElementById('qTypeBadge');
+      tBadge.textContent = qtype === 'fill' ? 'Điền khuyết' : qtype === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm';
+      tBadge.className = 'type-badge ' + (qtype === 'fill' ? 'type-fill' : qtype === 'tf' ? 'type-tf' : '');
+
       const dBadge = document.getElementById('qDiffBadge');
       dBadge.textContent = q.difficulty;
       dBadge.className = 'diff-badge ' + (q.difficulty === 'Dễ' ? 'diff-De' : q.difficulty === 'Khó' ? 'diff-Kho' : 'diff-TB');
       document.getElementById('qCounter').textContent = `Câu ${appState.quizIndex + 1} / ${total}`;
-      document.getElementById('qText').textContent = q.question;
+      document.getElementById('qText').innerHTML = formatQuestionText(q);
 
       const bmBtn = document.getElementById('btnBookmark');
       const isBm = appState.bookmarks.has(q.id);
@@ -1613,21 +1767,87 @@
 
       const optWrap = document.getElementById('optionsContainer');
       optWrap.innerHTML = '';
-      const keys = ['A', 'B', 'C', 'D'];
-      q.options.forEach((opt, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'option-btn';
+
+      if (qtype === 'fill') {
+        const wrap = document.createElement('div');
+        wrap.className = 'fill-wrap';
+        const inp = document.createElement('input');
+        inp.type = 'text';
+        inp.className = 'fill-input';
+        inp.placeholder = q.placeholder || 'Nhập từ/con số cần điền vào chỗ trống...';
+        inp.value = chosen || '';
+
         if (showFeedback) {
-          if (idx === q.answer) btn.classList.add('correct');
-          else if (idx === chosen) btn.classList.add('wrong');
-          btn.disabled = true;
-        } else if (idx === chosen) {
-          btn.classList.add('selected');
+          inp.disabled = true;
+          inp.classList.add(isQuestionCorrect(q, chosen) ? 'correct' : 'wrong');
         }
-        btn.innerHTML = `<span class="option-key">${keys[idx]}</span><span>${opt}</span>`;
-        btn.onclick = () => selectOption(idx);
-        optWrap.appendChild(btn);
-      });
+
+        wrap.appendChild(inp);
+
+        if (!showFeedback) {
+          if (appState.builderMode === 'practice') {
+            const checkBtn = document.createElement('button');
+            checkBtn.className = 'btn btn-primary';
+            checkBtn.textContent = 'Kiểm tra đáp án';
+            const submitFill = () => {
+              const val = inp.value.trim();
+              if (!val) return inp.focus();
+              appState.userAnswers[q.id] = val;
+              renderQuizQuestion();
+            };
+            checkBtn.onclick = submitFill;
+            inp.addEventListener('keydown', e => {
+              if (e.key === 'Enter') { e.preventDefault(); submitFill(); }
+            });
+            wrap.appendChild(checkBtn);
+          } else {
+            inp.addEventListener('input', () => {
+              const val = inp.value.trim();
+              if (val) appState.userAnswers[q.id] = val;
+              else delete appState.userAnswers[q.id];
+              const answeredCount = appState.quizQuestions.filter(item => isQuestionAnswered(item, appState.userAnswers[item.id])).length;
+              document.getElementById('answeredCounter').textContent = `${answeredCount}/${total} câu`;
+              document.getElementById('quizProgressFill').style.width = `${(answeredCount / total) * 100}%`;
+              renderPalette();
+            });
+          }
+        }
+        optWrap.appendChild(wrap);
+
+        if (showFeedback) {
+          const ok = isQuestionCorrect(q, chosen);
+          const hint = document.createElement('div');
+          hint.className = 'fill-answer-hint';
+          if (!ok) {
+            hint.style.background = '#FEF2F2';
+            hint.style.borderColor = '#FECACA';
+            hint.style.color = '#991B1B';
+            hint.innerHTML = `✗ Chưa chính xác. Đáp án chuẩn: <strong style="color:#15803D;">${q.answerText || q.answer}</strong>`;
+          } else {
+            hint.innerHTML = `✓ Chính xác! Đáp án chuẩn: <strong>${q.answerText || q.answer}</strong>`;
+          }
+          optWrap.appendChild(hint);
+        }
+      } else {
+        const container = document.createElement('div');
+        if (qtype === 'tf') container.className = 'tf-grid';
+        const keys = qtype === 'tf' ? ['Đ', 'S'] : ['A', 'B', 'C', 'D'];
+        q.options.forEach((opt, idx) => {
+          const btn = document.createElement('button');
+          btn.className = 'option-btn';
+          if (showFeedback) {
+            if (idx === q.answer) btn.classList.add('correct');
+            else if (idx === chosen) btn.classList.add('wrong');
+            btn.disabled = true;
+          } else if (idx === chosen) {
+            btn.classList.add('selected');
+          }
+          btn.innerHTML = `<span class="option-key">${keys[idx]}</span><span>${opt}</span>`;
+          btn.onclick = () => selectOption(idx);
+          container.appendChild(btn);
+        });
+        optWrap.appendChild(container);
+      }
 
       const expBox = document.getElementById('explainBox');
       if (showFeedback) {
@@ -1648,7 +1868,7 @@
       document.getElementById('btnPrevQ').disabled = appState.quizIndex === 0;
       document.getElementById('btnNextQ').textContent = appState.quizIndex === total - 1 ? 'Hoàn thành ✓' : 'Câu tiếp →';
 
-      const answeredCount = Object.keys(appState.userAnswers).length;
+      const answeredCount = appState.quizQuestions.filter(item => isQuestionAnswered(item, appState.userAnswers[item.id])).length;
       document.getElementById('answeredCounter').textContent = `${answeredCount}/${total} câu`;
       document.getElementById('quizProgressFill').style.width = `${(answeredCount / total) * 100}%`;
 
@@ -1657,7 +1877,8 @@
 
     function selectOption(idx) {
       const q = appState.quizQuestions[appState.quizIndex];
-      if (appState.submitted) return;
+      if (appState.submitted || getQType(q) === 'fill') return;
+      if (idx >= q.options.length) return;
       if (appState.builderMode === 'practice' && appState.userAnswers[q.id] !== undefined) return;
       appState.userAnswers[q.id] = idx;
       renderQuizQuestion();
@@ -1672,9 +1893,9 @@
         if (i === appState.quizIndex) b.classList.add('current');
         if (appState.bookmarks.has(q.id)) b.classList.add('marked');
         const ans = appState.userAnswers[q.id];
-        if (ans !== undefined) {
+        if (isQuestionAnswered(q, ans)) {
           if (appState.builderMode === 'practice' || appState.submitted) {
-            b.classList.add(ans === q.answer ? 'ok' : 'bad');
+            b.classList.add(isQuestionCorrect(q, ans) ? 'ok' : 'bad');
           } else {
             b.classList.add('answered');
           }
@@ -1696,7 +1917,7 @@
       const wrongQs = [];
 
       appState.quizQuestions.forEach(q => {
-        if (appState.userAnswers[q.id] === q.answer) correct++;
+        if (isQuestionCorrect(q, appState.userAnswers[q.id])) correct++;
         else wrongQs.push(q);
       });
 
@@ -1723,14 +1944,28 @@
       rev.innerHTML = '<p class="section-label">Xem lại chi tiết từng câu</p>';
       const keys = ['A', 'B', 'C', 'D'];
       appState.quizQuestions.forEach((q, idx) => {
+        const qtype = getQType(q);
         const ua = appState.userAnswers[q.id];
-        const ok = ua === q.answer;
+        const ok = isQuestionCorrect(q, ua);
         const box = document.createElement('div');
         box.style.cssText = `border:1px solid ${ok ? '#BBF7D0' : '#FECACA'}; background:${ok ? '#F0FDF4' : '#FEF2F2'}; border-radius:10px; padding:14px 16px; margin-bottom:12px; font-size:14px;`;
+        const typeLabel = qtype === 'fill' ? 'Điền khuyết' : qtype === 'tf' ? 'Đúng/Sai' : 'Trắc nghiệm';
+        let userText = 'Chưa trả lời';
+        let correctText = '';
+        if (qtype === 'fill') {
+          userText = isQuestionAnswered(q, ua) ? ua : 'Chưa trả lời';
+          correctText = q.answerText || q.answer;
+        } else if (qtype === 'tf') {
+          userText = ua !== undefined ? q.options[ua] : 'Chưa trả lời';
+          correctText = q.options[q.answer];
+        } else {
+          userText = ua !== undefined ? keys[ua] + '. ' + q.options[ua] : 'Chưa trả lời';
+          correctText = keys[q.answer] + '. ' + q.options[q.answer];
+        }
         box.innerHTML = `
-          <div style="font-weight:700; margin-bottom:6px;">Câu ${idx + 1} (${q.topic} · ${q.difficulty}): ${q.question}</div>
-          <div>Bạn chọn: <strong>${ua !== undefined ? keys[ua] + '. ' + q.options[ua] : 'Chưa trả lời'}</strong></div>
-          <div>Đáp án đúng: <strong style="color:#15803D;">${keys[q.answer]}. ${q.options[q.answer]}</strong></div>
+          <div style="font-weight:700; margin-bottom:6px;">Câu ${idx + 1} (${typeLabel} · ${q.topic} · ${q.difficulty}): ${q.question}</div>
+          <div>Bạn trả lời: <strong>${userText}</strong></div>
+          <div>Đáp án đúng: <strong style="color:#15803D;">${correctText}</strong></div>
           <div style="margin-top:6px; color:#374151;"><em>Giải thích:</em> ${q.explanation || ''} ${q.page ? `(${q.page})` : ''}</div>
         `;
         rev.appendChild(box);
@@ -1771,6 +2006,21 @@
           btn.classList.remove('active');
         } else {
           appState.activeDiffs.add(d);
+          btn.classList.add('active');
+        }
+        renderTopicAllocations();
+      };
+    });
+
+    document.querySelectorAll('#typeChips .filter-chip').forEach(btn => {
+      btn.onclick = () => {
+        const t = btn.dataset.qtype;
+        if (appState.activeTypes.has(t)) {
+          if (appState.activeTypes.size === 1) return;
+          appState.activeTypes.delete(t);
+          btn.classList.remove('active');
+        } else {
+          appState.activeTypes.add(t);
           btn.classList.add('active');
         }
         renderTopicAllocations();
@@ -1849,12 +2099,11 @@
           source: parsed.source || 'Tệp JSON cá nhân',
           desc: 'Bộ đề được nạp tạm thời để ôn luyện ngay.',
           questions: qs.map((q, i) => ({
+            ...q,
             id: q.id || 'c-' + i,
+            type: q.type || 'mcq',
             topic: q.topic || 'Tổng hợp',
             difficulty: q.difficulty || 'Trung bình',
-            question: q.question,
-            options: q.options,
-            answer: q.answer,
             explanation: q.explanation || '',
             page: q.page || ''
           }))

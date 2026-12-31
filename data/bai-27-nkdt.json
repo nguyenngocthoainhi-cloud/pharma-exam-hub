@@ -1,11 +1,11 @@
 {
   "id": "bai-27-nkdt",
   "title": "Bài 27. Nhiễm khuẩn đường tiết niệu",
-  "category": "Truyền nhiễm",
-  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026)",
+  "category": "Nhiễm trùng - KS",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · IDSA 2025 · UpToDate 2026 · FDA 2026",
   "questions": [
     {
-      "id": "uti-01",
+      "id": "uti-001",
       "topic": "Đại cương & Cơ chế bệnh sinh",
       "difficulty": "Dễ",
       "question": "Đối tượng nào sau đây có ít nguy cơ bị nhiễm khuẩn đường tiết niệu nhất?",
@@ -17,10 +17,11 @@
       ],
       "answer": 2,
       "explanation": "Nam giới trẻ tuổi có niệu đạo dài, dịch tuyến tiền liệt có tính kháng khuẩn và chưa có phì đại tuyến tiền liệt nên rất hiếm bị NKĐTN đơn giản.",
-      "page": "Trang 265, 280, 288"
+      "page": "Trang 265, 280, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-02",
+      "id": "uti-002",
       "topic": "Đại cương & Cơ chế bệnh sinh",
       "difficulty": "Dễ",
       "question": "Vi khuẩn gây bệnh thường gặp nhất trong viêm bàng quang đơn giản là gì?",
@@ -32,10 +33,11 @@
       ],
       "answer": 0,
       "explanation": "Escherichia coli là tác nhân gây bệnh phổ biến nhất trong viêm bàng quang đơn giản, chiếm khoảng 75–95% các trường hợp.",
-      "page": "Trang 266, 288"
+      "page": "Trang 266, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-03",
+      "id": "uti-003",
       "topic": "Đại cương & Cơ chế bệnh sinh",
       "difficulty": "Dễ",
       "question": "Điều nào sau đây là yếu tố nguy cơ của nhiễm khuẩn đường tiết niệu?",
@@ -47,10 +49,11 @@
       ],
       "answer": 1,
       "explanation": "Ở phụ nữ mãn kinh, giảm estrogen làm giảm độ dày lớp biểu mô và giảm Lactobacillus, giảm tính acid âm đạo, tạo điều kiện cho vi khuẩn gây NKĐTN tái diễn.",
-      "page": "Trang 270, 288"
+      "page": "Trang 270, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-04",
+      "id": "uti-004",
       "topic": "Triệu chứng & Chẩn đoán",
       "difficulty": "Dễ",
       "question": "Phát biểu nào sau đây về xét nghiệm nitrit trong nước tiểu là ĐÚNG?",
@@ -62,10 +65,11 @@
       ],
       "answer": 0,
       "explanation": "Nitrit phản ánh sự hiện diện của vi khuẩn họ Enterobacteriaceae (như E. coli) có khả năng chuyển nitrat thành nitrit. Pseudomonas và vi khuẩn Gram dương không có khả năng này nên cho nitrit âm tính giả.",
-      "page": "Trang 274, 288"
+      "page": "Trang 274, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-05",
+      "id": "uti-005",
       "topic": "Triệu chứng & Chẩn đoán",
       "difficulty": "Dễ",
       "question": "Xét nghiệm leukocyte esterase bằng que nhúng nước tiểu được dùng để xác định điều gì?",
@@ -77,10 +81,11 @@
       ],
       "answer": 0,
       "explanation": "Leukocyte esterase là enzym do bạch cầu phóng thích, phản ánh sự hiện diện của mủ niệu (≥ 10 tế bào bạch cầu/µL nước tiểu giữa dòng không ly tâm).",
-      "page": "Trang 273–274, 288"
+      "page": "Trang 273–274, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-06",
+      "id": "uti-006",
       "topic": "Điều trị Viêm bàng quang",
       "difficulty": "Dễ",
       "question": "Thuốc nào sau đây là lựa chọn đầu tay trong điều trị viêm bàng quang đơn giản ở người bệnh nữ không có yếu tố nguy cơ nhiễm vi khuẩn đa kháng?",
@@ -92,10 +97,11 @@
       ],
       "answer": 1,
       "explanation": "Ba kháng sinh lựa chọn đầu tay trong viêm bàng quang đơn giản ở nữ là nitrofurantoin (5 ngày), TMP/SMX (3 ngày, nếu tỷ lệ đề kháng E. coli ≤ 20%) và fosfomycin trometamol 3 g liều duy nhất.",
-      "page": "Trang 278–279, 288"
+      "page": "Trang 278–279, 288",
+      "type": "mcq"
     },
     {
-      "id": "uti-07",
+      "id": "uti-007",
       "topic": "Điều trị Viêm bàng quang",
       "difficulty": "Trung bình",
       "question": "Trường hợp điều trị viêm bàng quang bằng kháng sinh kinh nghiệm mà bệnh không thuyên giảm sau 48–72 giờ, cần xử trí như thế nào?",
@@ -107,10 +113,11 @@
       ],
       "answer": 3,
       "explanation": "Triệu chứng viêm bàng quang thường cải thiện sau 24–36 giờ. Nếu không thuyên giảm sau 48–72 giờ (hoặc tái diễn sớm), cần cấy nước tiểu và đổi kháng sinh theo kháng sinh đồ.",
-      "page": "Trang 279, 288–289"
+      "page": "Trang 279, 288–289",
+      "type": "mcq"
     },
     {
-      "id": "uti-08",
+      "id": "uti-008",
       "topic": "Triệu chứng & Chẩn đoán",
       "difficulty": "Trung bình",
       "question": "Trường hợp nào sau đây được xem là có yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng?",
@@ -122,10 +129,11 @@
       ],
       "answer": 0,
       "explanation": "Nguy cơ nhiễm Gram âm đa kháng được xác định khi có yếu tố trong vòng 3 tháng gần đây (cấy có VK đa kháng, điều trị nội trú/ở viện dưỡng lão, dùng FQ/TMP-SMX/β-lactam phổ rộng). Bệnh nhân A hiện đang ở viện dưỡng lão nên thỏa mãn tiêu chí.",
-      "page": "Trang 273, 280–281, 289"
+      "page": "Trang 273, 280–281, 289",
+      "type": "mcq"
     },
     {
-      "id": "uti-09",
+      "id": "uti-009",
       "topic": "Điều trị NKĐTN phức tạp",
       "difficulty": "Trung bình",
       "question": "Người bệnh nhiễm khuẩn đường tiết niệu phức tạp, nghi ngờ nhiễm khuẩn huyết nên được ưu tiên sử dụng phác đồ kháng sinh kinh nghiệm nào sau đây?",
@@ -137,10 +145,11 @@
       ],
       "answer": 1,
       "explanation": "NKĐTN phức tạp nặng/nhiễm khuẩn huyết/nhập ICU cần phối hợp kháng sinh phổ rộng bao phủ cả Enterobacterales tiết ESBL, P. aeruginosa (imipenem hoặc meropenem) và MRSA (vancomycin).",
-      "page": "Trang 283–284, 289"
+      "page": "Trang 283–284, 289",
+      "type": "mcq"
     },
     {
-      "id": "uti-10",
+      "id": "uti-010",
       "topic": "Điều trị NKĐTN phức tạp",
       "difficulty": "Trung bình",
       "question": "Trong điều trị NKĐTN phức tạp ngoại trú cho người bệnh không có yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng và tỷ lệ đề kháng của E. coli với quinolon trong cộng đồng là 15%, lựa chọn kháng sinh kinh nghiệm nào được ưu tiên?",
@@ -152,10 +161,11 @@
       ],
       "answer": 0,
       "explanation": "Khi tỷ lệ E. coli kháng FQ trong cộng đồng > 10% (ở đây là 15%), khuyến cáo dùng trước 1 liều kháng sinh tiêm tác dụng dài — ưu tiên Ceftriaxon 1–2 g IV/IM — sau đó chuyển sang FQ đường uống (ciprofloxacin/levofloxacin) 5–7 ngày.",
-      "page": "Trang 282, 289"
+      "page": "Trang 282, 289",
+      "type": "mcq"
     },
     {
-      "id": "uti-11",
+      "id": "uti-011",
       "topic": "Điều trị Viêm bàng quang",
       "difficulty": "Khó",
       "question": "Một phụ nữ mang thai tuần thứ 39 bị viêm bàng quang đơn giản. Kháng sinh nào sau đây bị CHỐNG CHỈ ĐỊNH tuyệt đối ở thời điểm thai kỳ này?",
@@ -167,10 +177,11 @@
       ],
       "answer": 2,
       "explanation": "Nitrofurantoin chống chỉ định cho phụ nữ mang thai ở những tuần cuối thai kỳ hoặc thời kỳ chu sinh (tuần 38–42) do nguy cơ gây thiếu máu tán huyết ở trẻ sơ sinh; ngoài ra còn chống chỉ định khi CrCl < 30 mL/phút.",
-      "page": "Trang 277, 279"
+      "page": "Trang 277, 279",
+      "type": "mcq"
     },
     {
-      "id": "uti-12",
+      "id": "uti-012",
       "topic": "Điều trị Viêm bàng quang",
       "difficulty": "Khó",
       "question": "Bệnh nhân nam 68 tuổi có tiểu buốt, tiểu gấp kèm đau vùng đáy chậu và nghi ngờ viêm tuyến tiền liệt. Vì sao KHÔNG nên lựa chọn nitrofurantoin hoặc fosfomycin trong trường hợp này?",
@@ -182,10 +193,11 @@
       ],
       "answer": 1,
       "explanation": "Nitrofurantoin, fosfomycin và các β-lactam không đạt được nồng độ mong muốn trong tuyến tiền liệt. Khi nam giới có triệu chứng nặng hoặc nghi ngờ viêm tuyến tiền liệt, ưu tiên fluoroquinolon đường uống (ciprofloxacin hoặc levofloxacin).",
-      "page": "Trang 280"
+      "page": "Trang 280",
+      "type": "mcq"
     },
     {
-      "id": "uti-13",
+      "id": "uti-013",
       "topic": "Điều trị NKĐTN phức tạp",
       "difficulty": "Khó",
       "question": "Theo cập nhật FDA năm 2026 được đề cập trong giáo trình, hai kháng sinh mới nào được phê duyệt cho điều trị NKĐTN phức tạp (trong đó có carbapenem đường uống đầu tiên)?",
@@ -197,10 +209,11 @@
       ],
       "answer": 1,
       "explanation": "Năm 2026, FDA chấp thuận cefepim/zidebactam đường tĩnh mạch và tebipenem (carbapenem đường uống đầu tiên, liều tebipenem pivoxil 600 mg × 4 lần/ngày) trong điều trị NKĐTN phức tạp.",
-      "page": "Trang 278, 281, 283"
+      "page": "Trang 278, 281, 283",
+      "type": "mcq"
     },
     {
-      "id": "uti-14",
+      "id": "uti-014",
       "topic": "Triệu chứng & Chẩn đoán",
       "difficulty": "Trung bình",
       "question": "Trường hợp nào sau đây có chỉ định tầm soát và điều trị khuẩn niệu không triệu chứng (asymptomatic bacteriuria)?",
@@ -212,10 +225,11 @@
       ],
       "answer": 2,
       "explanation": "Khuẩn niệu không triệu chứng thường không cần tầm soát và điều trị, ngoại trừ 2 nhóm đặc biệt: phụ nữ có thai và người bệnh trước khi thực hiện thủ thuật đường tiết niệu có xâm lấn niệu mạc.",
-      "page": "Trang 266, 273"
+      "page": "Trang 266, 273",
+      "type": "mcq"
     },
     {
-      "id": "uti-15",
+      "id": "uti-015",
       "topic": "Điều trị NKĐTN phức tạp",
       "difficulty": "Khó",
       "question": "Bệnh nhân nữ 52 tuổi bị NKĐTN phức tạp nhẹ–trung bình (điều trị ngoại trú), có tiền sử dùng ciprofloxacin cách đây 2 tháng (nguy cơ Gram âm đa kháng và đề kháng FQ), không dị ứng β-lactam. Theo lưu đồ UpToDate 2026, hướng xử trí khởi đầu phù hợp nhất là gì?",
@@ -227,7 +241,1767 @@
       ],
       "answer": 2,
       "explanation": "Bệnh nhân có nguy cơ cao nhiễm Gram âm đa kháng VÀ có tiền sử dùng FQ trong 3 tháng gần đây (nguy cơ cao kháng FQ): khởi đầu 1 liều ertapenem 1 g IV/IM và tiếp tục ertapenem 1 lần/ngày đến khi có kết quả vi sinh để điều chỉnh kháng sinh.",
+      "page": "Trang 282",
+      "type": "mcq"
+    },
+    {
+      "id": "uti-016",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Con đường xâm nhập phổ biến nhất của vi khuẩn gây nhiễm khuẩn đường tiết niệu (NKĐTN) là gì?",
+      "options": [
+        "Đường ngược dòng từ niệu đạo lên bàng quang và thận",
+        "Đường máu từ ổ nhiễm khuẩn ở răng miệng",
+        "Đường bạch huyết từ ruột già",
+        "Đường tiếp xúc trực tiếp qua da vùng thắt lưng"
+      ],
+      "answer": 0,
+      "explanation": "Đa số NKĐTN xảy ra theo đường ngược dòng: vi khuẩn từ vùng quanh hậu môn/âm đạo cư trú quanh lỗ niệu đạo, xâm nhập ngược dòng lên bàng quang và có thể lên bể thận.",
+      "page": "Bài 27 – Đại cương & Bệnh sinh"
+    },
+    {
+      "id": "uti-017",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Yếu tố giải phẫu nào khiến nữ giới có nguy cơ mắc NKĐTN cao hơn rất nhiều so với nam giới trẻ tuổi?",
+      "options": [
+        "Niệu đạo nữ ngắn hơn và nằm gần hậu môn hơn",
+        "Bàng quang nữ có dung tích lớn hơn nam giới gấp đôi",
+        "Nước tiểu nữ giới luôn có tính kiềm mạnh",
+        "Thận nữ giới nằm thấp hơn thận nam giới"
+      ],
+      "answer": 0,
+      "explanation": "Niệu đạo nữ ngắn (~3–4 cm) và lỗ niệu đạo nằm gần hậu môn tạo điều kiện thuận lợi cho vi khuẩn đường ruột (chủ yếu E. coli) xâm nhập ngược dòng vào bàng quang.",
+      "page": "Bài 27 – Dịch tễ & Bệnh sinh"
+    },
+    {
+      "id": "uti-018",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Vi khuẩn Gram dương nào thường đứng hàng thứ hai gây viêm bàng quang cấp không phức tạp ở phụ nữ trẻ có hoạt động tình dục?",
+      "options": [
+        "Staphylococcus saprophyticus",
+        "Streptococcus pneumoniae",
+        "Clostridium difficile",
+        "Bacillus anthracis"
+      ],
+      "answer": 0,
+      "explanation": "Sau E. coli (75–95%), Staphylococcus saprophyticus (tụ cầu không sinh coagulase) là tác nhân phổ biến gây viêm bàng quang cấp ở phụ nữ trẻ tuổi hoạt động tình dục (5–15%).",
+      "page": "Bài 27 – Tác nhân gây bệnh"
+    },
+    {
+      "id": "uti-019",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Trong phân loại NKĐTN theo vị trí giải phẫu, 'NKĐTN đường dưới' bao gồm những bệnh cảnh nào?",
+      "options": [
+        "Viêm bàng quang, viêm niệu đạo, viêm tuyến tiền liệt",
+        "Viêm đài bể thận cấp và áp xe thận",
+        "Viêm cầu thận cấp và hội chứng thận hư",
+        "Sỏi san hô thận và thận ứ nước"
+      ],
+      "answer": 0,
+      "explanation": "NKĐTN đường dưới gồm viêm bàng quang, viêm niệu đạo (và viêm tuyến tiền liệt ở nam); NKĐTN đường trên gồm viêm đài bể thận cấp/mạn, áp xe thận.",
+      "page": "Bài 27 – Phân loại NKĐTN"
+    },
+    {
+      "id": "uti-020",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Bệnh cảnh nào sau đây thuộc 'NKĐTN đường trên'?",
+      "options": [
+        "Viêm đài bể thận cấp",
+        "Viêm bàng quang đơn giản",
+        "Viêm niệu đạo do Chlamydia",
+        "Khuẩn niệu không triệu chứng"
+      ],
+      "answer": 0,
+      "explanation": "Viêm đài bể thận (pyelonephritis) là tình trạng nhiễm khuẩn nhu mô và đài bể thận (NKĐTN đường trên), thường kèm sốt, ớn lạnh, đau hông lưng.",
+      "page": "Bài 27 – Phân loại NKĐTN"
+    },
+    {
+      "id": "uti-021",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Cơ chế bảo vệ tự nhiên quan trọng nhất của đường tiết niệu chống lại sự bám dính và nhân lên của vi khuẩn là gì?",
+      "options": [
+        "Dòng chảy rửa trôi của nước tiểu khi đi tiểu hoàn toàn",
+        "Sự tăng tiết glucose vào nước tiểu",
+        "Tình trạng ứ đọng nước tiểu lâu trong bàng quang",
+        "Sự kiềm hóa mạnh nước tiểu lên pH > 8,5"
+      ],
+      "answer": 0,
+      "explanation": "Dòng chảy nước tiểu đi tiểu hết bàng quang giúp rửa trôi vi khuẩn; ngoài ra còn có pH acid nước tiểu, nồng độ ure cao, protein Tamm-Horsfall và hệ Lactobacillus ở âm đạo nữ giới.",
+      "page": "Bài 27 – Cơ chế bảo vệ"
+    },
+    {
+      "id": "uti-022",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Tác nhân vi khuẩn nào có khả năng tiết enzym urease làm kiềm hóa nước tiểu và thúc đẩy hình thành sỏi struvite (sỏi nhiễm trùng)?",
+      "options": [
+        "Proteus mirabilis",
+        "Escherichia coli",
+        "Enterococcus faecalis",
+        "Streptococcus agalactiae"
+      ],
+      "answer": 0,
+      "explanation": "Proteus mirabilis (và một số chủng Klebsiella, Morganella) tiết enzym urease thủy phân ure thành amoniac, làm kiềm hóa nước tiểu và kết tủa sỏi magie amoni phosphat (struvite).",
+      "page": "Bài 27 – Tác nhân gây bệnh"
+    },
+    {
+      "id": "uti-023",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Cấu trúc bám dính nào trên bề mặt E. coli gây bệnh đường tiết niệu (UPEC) đóng vai trò then chốt giúp vi khuẩn bám vào tế bào biểu mô niệu và đi ngược dòng lên thận?",
+      "options": [
+        "Lông bám (fimbriae/pili) type 1 và P-fimbriae",
+        "Vỏ sáp giàu acid mycolic",
+        "Protein gai (Spike) gắn thụ thể ACE2",
+        "Nội bào tử chịu nhiệt"
+      ],
+      "answer": 0,
+      "explanation": "UPEC sử dụng fimbriae type 1 bám vào mannose trên biểu mô bàng quang và P-fimbriae bám vào biểu mô thận, giúp vi khuẩn chống lại lực rửa trôi của dòng nước tiểu.",
+      "page": "Bài 27 – Cơ chế bệnh sinh"
+    },
+    {
+      "id": "uti-024",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Sự khác biệt giữa 'NKĐTN tái nhiễm' (reinfection) và 'NKĐTN tái phát' (relapse) là gì?",
+      "options": [
+        "Tái nhiễm do chủng vi khuẩn mới (thường > 2 tuần sau điều trị); Tái phát do cùng chủng vi khuẩn cũ chưa được tiệt trừ hoàn toàn (thường trong vòng 2 tuần sau ngừng KS)",
+        "Tái nhiễm luôn xảy ra trong 48 giờ; Tái phát chỉ xảy ra sau 1 năm",
+        "Tái nhiễm chỉ do nấm; Tái phát chỉ do virus",
+        "Hai khái niệm này hoàn toàn đồng nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "Tái phát (relapse) thường xảy ra trong vòng 2 tuần sau ngừng kháng sinh bởi cùng một chủng vi khuẩn (gợi ý ổ tồn lưu như sỏi, viêm tuyến tiền liệt); tái nhiễm (reinfection) do chủng mới xâm nhập sau đó.",
+      "page": "Bài 27 – Phân loại NKĐTN tái diễn"
+    },
+    {
+      "id": "uti-025",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Định nghĩa 'NKĐTN tái diễn' (recurrent UTI) ở phụ nữ theo hướng dẫn hiện hành là gì?",
+      "options": [
+        "≥ 2 đợt NKĐTN trong vòng 6 tháng HOẶC ≥ 3 đợt trong vòng 12 tháng",
+        "≥ 1 đợt NKĐTN trong suốt cuộc đời",
+        "≥ 5 đợt NKĐTN trong vòng 1 tháng",
+        "Chỉ tính khi có ít nhất 2 lần nhập viện ICU vì nhiễm khuẩn huyết"
+      ],
+      "answer": 0,
+      "explanation": "NKĐTN tái diễn được định nghĩa là có ít nhất 2 đợt NKĐTN có triệu chứng trong 6 tháng hoặc ít nhất 3 đợt trong 12 tháng.",
+      "page": "Bài 27 – NKĐTN tái diễn"
+    },
+    {
+      "id": "uti-026",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Biện pháp tránh thai nào sau đây làm TĂNG đáng kể nguy cơ mắc viêm bàng quang ở phụ nữ do làm thay đổi hệ vi sinh vật âm đạo?",
+      "options": [
+        "Màng ngăn âm đạo (diaphragm) và chất diệt tinh trùng (spermicide)",
+        "Thuốc tránh thai đường uống đơn thuần",
+        "Triệt sản nam ở bạn tình",
+        "Tính ngày rụng trứng tự nhiên"
+      ],
+      "answer": 0,
+      "explanation": "Chất diệt tinh trùng (nonoxynol-9) và màng ngăn âm đạo tiêu diệt Lactobacillus có lợi tại âm đạo, làm tăng pH âm đạo và tạo điều kiện cho E. coli khu trú.",
+      "page": "Bài 27 – Yếu tố nguy cơ"
+    },
+    {
+      "id": "uti-027",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Theo phân loại cập nhật (IDSA 2025 / UpToDate 2026), tiêu chí nào sau đây xếp một trường hợp NKĐTN vào nhóm 'NKĐTN phức tạp' (complicated UTI)?",
+      "options": [
+        "Có triệu chứng toàn thân (sốt, ớn lạnh, đau hông lưng nghi viêm bể thận), tắc nghẽn đường tiểu, đặt sonde tiểu, suy thận, đái tháo đường kiểm soát kém, mang thai hoặc suy giảm miễn dịch",
+        "Nữ giới trẻ tuổi không mang thai chỉ có tiểu buốt, tiểu rắt, không sốt",
+        "Bệnh nhân có tiền sử uống ít nước trong 1 ngày",
+        "Chỉ khi phân lập được Pseudomonas aeruginosa mới gọi là phức tạp"
+      ],
+      "answer": 0,
+      "explanation": "NKĐTN phức tạp bao gồm các trường hợp nhiễm khuẩn vượt ra ngoài bàng quang (sốt, viêm bể thận, nhiễm khuẩn huyết) hoặc xảy ra trên cơ địa bất thường giải phẫu/chức năng đường niệu, đặt ống thông, mang thai, suy giảm miễn dịch...",
+      "page": "Bài 27 – Phân loại phức tạp/đơn giản"
+    },
+    {
+      "id": "uti-028",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Ở bệnh nhân đặt ống thông tiểu lưu (CA-UTI), vì sao vi khuẩn rất khó bị tiệt trừ hoàn toàn nếu không thay hoặc rút ống thông tiểu?",
+      "options": [
+        "Vi khuẩn hình thành màng sinh học (biofilm) bám trên bề mặt ống thông, ngăn cản kháng sinh và tế bào miễn dịch tiếp cận",
+        "Ống thông tiểu trung hòa hóa học tất cả các kháng sinh đường tĩnh mạch",
+        "Ống thông tiểu làm ngừng hoàn toàn quá trình lọc cầu thận",
+        "Vi khuẩn trong ống thông tiểu chuyển hóa thành virus"
+      ],
+      "answer": 0,
+      "explanation": "Vi khuẩn tạo lớp biofilm bảo vệ bám chặt trên bề mặt catheter, làm giảm mạnh khả năng thấm của kháng sinh; do đó cần rút hoặc thay ống thông nếu đã lưu > 2 tuần khi điều trị CA-UTI.",
+      "page": "Bài 27 – NKĐTN liên quan ống thông"
+    },
+    {
+      "id": "uti-029",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Khi nào tình trạng nhiễm khuẩn đường tiết niệu theo đường máu (hematogenous) thường được nghi ngờ nhất?",
+      "options": [
+        "Khi phân lập được Staphylococcus aureus trong nước tiểu (cần tầm soát nhiễm khuẩn huyết hoặc viêm nội tâm mạc)",
+        "Khi phân lập được E. coli ở phụ nữ trẻ bị tiểu buốt",
+        "Khi phân lập được S. saprophyticus ở sinh viên nữ",
+        "Khi xét nghiệm nitrit dương tính đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "S. aureus hiếm khi gây NKĐTN ngược dòng đơn thuần (trừ khi có đặt dụng cụ/sonde tiểu); phát hiện S. aureus trong nước tiểu là dấu hiệu cảnh báo có thể lây lan theo đường máu từ nhiễm khuẩn huyết/viêm nội tâm mạc.",
+      "page": "Bài 27 – Đường lây truyền & Tác nhân"
+    },
+    {
+      "id": "uti-030",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 70 tuổi bị phì đại lành tính tuyến tiền liệt (BPH) có thể tích nước tiểu tồn lưu sau đi tiểu 180 mL, nhập viện vì NKĐTN tái phát lần thứ 3 trong 4 tháng. Cơ chế sinh lý bệnh chính thúc đẩy NKĐTN ở bệnh nhân này là gì?",
+      "options": [
+        "Tắc nghẽn đường ra bàng quang gây ứ đọng nước tiểu tồn lưu, làm mất cơ chế rửa trôi vi khuẩn và tạo môi trường thuận lợi cho vi khuẩn nhân lên",
+        "Thiếu hụt estrogen làm mất Lactobacillus niệu đạo",
+        "Tăng tiết dịch tuyến tiền liệt có tính sát khuẩn quá mức",
+        "Tăng lưu lượng nước tiểu quá nhanh làm tổn thương niêm mạc bàng quang"
+      ],
+      "answer": 0,
+      "explanation": "BPH ở nam giới lớn tuổi gây tắc nghẽn đường ra bàng quang và tăng nước tiểu tồn lưu, làm suy yếu cơ chế rửa trôi sinh lý và dẫn đến NKĐTN phức tạp/tái diễn.",
+      "page": "Bài 27 – Bệnh sinh ở nam giới"
+    },
+    {
+      "id": "uti-031",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 58 tuổi mắc đái tháo đường type 2 đang dùng Empagliflozin (SGLT-2i), HbA1c 8,9%, bị NKĐTN tái diễn. Hai cơ chế phối hợp nào giải thích nguy cơ NKĐTN tăng cao ở bệnh nhân này?",
+      "options": [
+        "Đường niệu cao (tạo môi trường dinh dưỡng cho vi khuẩn/nấm) kết hợp suy giảm chức năng bạch cầu và rối loạn làm rỗng bàng quang do bệnh thần kinh tự chủ ĐTĐ",
+        "SGLT-2i ức chế bài tiết acid uric làm kết tủa sỏi bàng quang",
+        "SGLT-2i làm giảm lượng nước tiểu xuống dưới 200 mL/ngày",
+        "ĐTĐ làm tăng mạnh nồng độ estrogen tại âm đạo"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân ĐTĐ kiểm soát kém kết hợp dùng SGLT-2i có glucose niệu cao, đồng thời ĐTĐ gây suy giảm chức năng bạch cầu đa nhân và bệnh lý bàng quang thần kinh (tăng tồn lưu nước tiểu).",
+      "page": "Bài 27 – Yếu tố nguy cơ ĐTĐ"
+    },
+    {
+      "id": "uti-032",
+      "type": "mcq",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân bị sỏi thận san hô tái phát nhiều lần, xét nghiệm nước tiểu có pH = 8,2 và cấy nước tiểu mọc Proteus mirabilis. Nếu chỉ dùng kháng sinh diệt vi khuẩn mà không xử lý viên sỏi, biến chứng nào rất dễ xảy ra?",
+      "options": [
+        "NKĐTN tái phát (relapse) liên tục do vi khuẩn ẩn náu bên trong cấu trúc sỏi struvite không bị kháng sinh tiệt trừ hết",
+        "Chuyển thành viêm cầu thận tự miễn",
+        "Nước tiểu tự động acid hóa xuống pH 4,5",
+        "Sỏi tự tan hoàn toàn sau 3 ngày dùng nitrofurantoin"
+      ],
+      "answer": 0,
+      "explanation": "Vi khuẩn tiết urease (Proteus) tạo sỏi struvite và ẩn náu sâu trong lõi sỏi; nếu không lấy sạch sỏi, vi khuẩn sẽ tiếp tục gây tái phát NKĐTN ngay sau khi ngừng kháng sinh.",
+      "page": "Bài 27 – Tác nhân & Tái phát"
+    },
+    {
+      "id": "uti-033",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Bộ triệu chứng lâm sàng điển hình của viêm bàng quang cấp không phức tạp bao gồm:",
+      "options": [
+        "Tiểu buốt, tiểu rắt (tiểu nhiều lần), tiểu gấp, đau tức vùng trên xương mu; KHÔNG sốt, KHÔNG đau hông lưng",
+        "Sốt cao 39,5°C, rét run, đau hông lưng dữ dội, buồn nôn và nôn",
+        "Phù toàn thân, tiểu ít, tăng huyết áp kịch phát",
+        "Đau khớp ngón chân cái kèm sưng nóng đỏ"
+      ],
+      "answer": 0,
+      "explanation": "Viêm bàng quang cấp đặc trưng bởi hội chứng kích thích bàng quang (tiểu buốt, tiểu rắt, tiểu gấp, đau hạ vị) và không có triệu chứng toàn thân (sốt, ớn lạnh, đau hông lưng).",
+      "page": "Bài 27 – Triệu chứng lâm sàng"
+    },
+    {
+      "id": "uti-034",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Triệu chứng lâm sàng nào sau đây gợi ý mạnh mẽ tình trạng VIÊM ĐÀI BỂ THẬN CẤP (NKĐTN đường trên) thay vì viêm bàng quang đơn thuần?",
+      "options": [
+        "Sốt > 38°C, ớn lạnh/rét run, đau hông lưng (dấu chạm thận/rung thận dương tính), buồn nôn/nôn",
+        "Chỉ có tiểu buốt nhẹ và không sốt",
+        "Chỉ có nước tiểu mùi khai buổi sáng",
+        "Ngứa âm hộ kèm khí hư trắng vón cục"
+      ],
+      "answer": 0,
+      "explanation": "Sốt, rét run, đau hông lưng (góc sườn-cột sống), buồn nôn/nôn là dấu hiệu của nhiễm khuẩn nhu mô thận (viêm đài bể thận cấp).",
+      "page": "Bài 27 – Triệu chứng lâm sàng"
+    },
+    {
+      "id": "uti-035",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Kỹ thuật lấy mẫu nước tiểu chuẩn để làm tổng phân tích và cấy nước tiểu ở bệnh nhân tự đi tiểu được là gì?",
+      "options": [
+        "Lấy nước tiểu giữa dòng sạch (clean-catch midstream urine) sau khi vệ sinh vùng sinh dục",
+        "Lấy nước tiểu đầu dòng ngay những giọt đầu tiên",
+        "Lấy nước tiểu từ túi chứa nước tiểu đã để qua đêm 24 giờ",
+        "Không cần vệ sinh vùng sinh dục trước khi lấy mẫu"
+      ],
+      "answer": 0,
+      "explanation": "Lấy nước tiểu giữa dòng sạch giúp giảm thiểu tối đa sự tạp nhiễm vi khuẩn từ da và niệu đạo đoạn ngoài.",
+      "page": "Bài 27 – Chẩn đoán cận lâm sàng"
+    },
+    {
+      "id": "uti-036",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào được xem là 'tiêu chuẩn vàng' để chẩn đoán xác định tác nhân gây NKĐTN và lựa chọn kháng sinh nhạy cảm?",
+      "options": [
+        "Cấy nước tiểu định lượng kèm kháng sinh đồ",
+        "Que nhúng nước tiểu tìm pH và tỷ trọng",
+        "Siêu âm ổ bụng tổng quát",
+        "Định lượng creatinin huyết thanh"
+      ],
+      "answer": 0,
+      "explanation": "Cấy nước tiểu định lượng (CFU/mL) và làm kháng sinh đồ là tiêu chuẩn vàng xác định vi khuẩn gây bệnh và mức độ nhạy cảm kháng sinh.",
+      "page": "Bài 27 – Cận lâm sàng"
+    },
+    {
+      "id": "uti-037",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Sự hiện diện của 'trụ bạch cầu' (white blood cell casts) khi soi cặn lắng nước tiểu có giá trị gợi ý bệnh cảnh nào?",
+      "options": [
+        "Viêm đài bể thận (nhiễm khuẩn đường tiết niệu trên)",
+        "Viêm niệu đạo do lậu cầu",
+        "Viêm bàng quang đơn giản",
+        "Khuẩn niệu không triệu chứng"
+      ],
+      "answer": 0,
+      "explanation": "Trụ bạch cầu được hình thành trong lòng ống thận nên sự hiện diện của chúng là dấu hiệu đặc hiệu gợi ý nhiễm khuẩn tại nhu mô thận (viêm đài bể thận).",
+      "page": "Bài 27 – Soi cặn lắng nước tiểu"
+    },
+    {
+      "id": "uti-038",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Ở người cao tuổi (đặc biệt sống tại viện dưỡng lão), biểu hiện lâm sàng của NKĐTN có thể KHÔNG điển hình với triệu chứng nào sau đây?",
+      "options": [
+        "Lú lẫn cấp tính, mệt mỏi, chán ăn, té ngã hoặc tiểu không tự chủ mới xuất hiện (có thể không sốt)",
+        "Luôn có sốt cao 40°C và đau hông lưng dữ dội",
+        "Luôn có tiểu máu đại thể rõ rệt",
+        "Không bao giờ có thay đổi tri giác"
+      ],
+      "answer": 0,
+      "explanation": "Người cao tuổi bị NKĐTN thường biểu hiện không điển hình như thay đổi tri giác (lú lẫn, sảng), mệt mỏi, ăn kém, té ngã mà có thể không sốt hay không than tiểu buốt rõ.",
+      "page": "Bài 27 – Triệu chứng ở người cao tuổi"
+    },
+    {
+      "id": "uti-039",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Ở phụ nữ trẻ không mang thai có triệu chứng điển hình của viêm bàng quang đơn giản (tiểu buốt, tiểu rắt, không tiết dịch âm đạo, không sốt), có bắt buộc phải cấy nước tiểu trước khi khởi trị kháng sinh không?",
+      "options": [
+        "Không bắt buộc cấy nước tiểu thường quy; có thể chẩn đoán lâm sàng (hoặc kết hợp que nhúng) và khởi trị kháng sinh kinh nghiệm ngay",
+        "Bắt buộc cấy nước tiểu và chờ 48 giờ có kháng sinh đồ mới được kê thuốc",
+        "Bắt buộc chụp CT bụng có cản quang trước khi điều trị",
+        "Bắt buộc cấy máu 2 vị trí"
+      ],
+      "answer": 0,
+      "explanation": "Trong viêm bàng quang đơn giản ở nữ giới khỏe mạnh không YTNC đa kháng, không cần cấy nước tiểu thường quy; chỉ cấy khi triệu chứng không điển hình, thất bại sau 48–72h, tái diễn sớm, mang thai hoặc nghi NKĐTN phức tạp.",
+      "page": "Bài 27 – Chẩn đoán viêm bàng quang"
+    },
+    {
+      "id": "uti-040",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng định lượng vi khuẩn trong mẫu nước tiểu giữa dòng sạch để chẩn đoán 'khuẩn niệu có ý nghĩa' ở phụ nữ có triệu chứng viêm bàng quang cấp và ở bệnh nhân viêm bể thận cấp thường được chấp nhận lần lượt là:",
+      "options": [
+        "Viêm bàng quang có triệu chứng: ≥ 10³ CFU/mL (hoặc ≥ 10² CFU/mL với E. coli); Viêm bể thận/khuẩn niệu không triệu chứng: ≥ 10⁴–10⁵ CFU/mL",
+        "Tất cả mọi trường hợp đều phải ≥ 10⁸ CFU/mL mới có ý nghĩa",
+        "Chỉ cần ≥ 10 CFU/mL ở mọi đối tượng",
+        "Số lượng CFU/mL không có ý nghĩa lâm sàng"
+      ],
+      "answer": 0,
+      "explanation": "Theo IDSA/EAU: phụ nữ có triệu chứng viêm bàng quang cấp có thể có khuẩn niệu có ý nghĩa từ ≥ 10³ CFU/mL; viêm bể thận thường ≥ 10⁴ CFU/mL; khuẩn niệu không triệu chứng ở nữ cần ≥ 10⁵ CFU/mL ở 2 mẫu liên tiếp.",
+      "page": "Bài 27 – Cấy nước tiểu"
+    },
+    {
+      "id": "uti-041",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Khi xét nghiệm que nhúng nước tiểu cho kết quả 'Leukocyte esterase (+) nhưng Nitrit (-)', nhận định nào sau đây là ĐÚNG?",
+      "options": [
+        "Vẫn KHÔNG loại trừ được NKĐTN — có thể do tác nhân không khử nitrat thành nitrit (Enterococcus, S. saprophyticus, Pseudomonas) hoặc nước tiểu lưu trong bàng quang < 4 giờ",
+        "Chắc chắn loại trừ hoàn toàn NKĐTN",
+        "Chứng tỏ bệnh nhân chắc chắn nhiễm E. coli đa kháng",
+        "Chứng tỏ mẫu nước tiểu bị hỏng cần bỏ đi"
+      ],
+      "answer": 0,
+      "explanation": "Nitrit có độ đặc hiệu cao nhưng độ nhạy thấp: âm tính giả xảy ra khi nhiễm Gram dương (Enterococcus, S. saprophyticus), Pseudomonas, ăn ít nitrat hoặc nước tiểu chưa đủ thời gian ủ (~4 giờ) trong bàng quang.",
+      "page": "Bài 27 – Xét nghiệm que nhúng"
+    },
+    {
+      "id": "uti-042",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Tình trạng 'tiểu mủ vô khuẩn' (bạch cầu niệu dương tính nhưng cấy nước tiểu thường quy âm tính) cần nghĩ đến các nguyên nhân nào sau đây?",
+      "options": [
+        "Bệnh nhân đã tự uống kháng sinh trước khi lấy mẫu, viêm niệu đạo do Chlamydia/lậu, lao tiết niệu, hoặc viêm kẽ thận/sỏi thận",
+        "Chắc chắn do nhiễm E. coli nhạy cảm",
+        "Do uống quá nhiều nước lọc",
+        "Do bệnh nhân bị tăng huyết áp vô căn"
+      ],
+      "answer": 0,
+      "explanation": "Tiểu mủ vô khuẩn thường gặp khi bệnh nhân đã dùng kháng sinh trước đó, nhiễm vi khuẩn không mọc trên môi trường thường quy (Chlamydia, Neisseria gonorrhoeae, Mycobacterium tuberculosis) hoặc nguyên nhân không nhiễm trùng (sỏi, viêm thận kẽ).",
+      "page": "Bài 27 – Biện giải xét nghiệm"
+    },
+    {
+      "id": "uti-043",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Trong số 4 yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng (ESBL/MDR) sau đây, mốc thời gian tiêu chuẩn được áp dụng trong giáo trình là bao lâu?",
+      "options": [
+        "Trong vòng 3 tháng gần đây (cấy có VK đa kháng, nằm viện/viện dưỡng lão, dùng FQ/TMP-SMX/β-lactam phổ rộng, hoặc du lịch vùng lưu hành cao)",
+        "Trong vòng 5 năm gần đây",
+        "Chỉ tính trong vòng 24 giờ gần đây",
+        "Trong vòng 10 năm gần đây"
+      ],
+      "answer": 0,
+      "explanation": "Mốc thời gian đánh giá yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng theo UpToDate 2026 / Giáo trình YDS 2026 là trong vòng 3 tháng gần đây.",
+      "page": "Trang 273, 280–281"
+    },
+    {
+      "id": "uti-044",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Một bệnh nhân đặt ống thông tiểu lưu đã 10 ngày cần lấy mẫu cấy nước tiểu vì nghi ngờ CA-UTI. Vị trí lấy mẫu nước tiểu ĐÚNG kỹ thuật là gì?",
+      "options": [
+        "Rút ống thông cũ, đặt ống thông mới vô khuẩn và lấy mẫu từ ống mới (hoặc chọc hút vô khuẩn qua cổng lấy mẫu chuyên dụng trên dây sonde, TUYỆT ĐỐI không lấy từ túi chứa nước tiểu)",
+        "Mở van đáy túi chứa nước tiểu và hứng trực tiếp vào lọ",
+        "Cắt đầu ống thông tiểu cũ cho vào lọ cấy",
+        "Chờ bệnh nhân tự tiểu rỉ ra ngoài ống thông"
+      ],
+      "answer": 0,
+      "explanation": "Nước tiểu trong túi chứa bị tạp nhiễm rất cao; mẫu cấy CA-UTI phải lấy qua cổng lấy mẫu vô khuẩn hoặc tốt nhất là lấy từ ống thông mới vừa đặt sau khi rút ống cũ (đặc biệt nếu ống đã lưu > 2 tuần).",
+      "page": "Bài 27 – Chẩn đoán CA-UTI"
+    },
+    {
+      "id": "uti-045",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ 26 tuổi đến khám vì tiểu buốt 2 ngày nay, nhưng kèm theo khí hư âm đạo bất thường và ngứa âm hộ nhiều, không tiểu gấp, không sốt. Que nhúng nước tiểu có leukocyte esterase (+), nitrit (-). Chẩn đoán phân biệt nào cần được bác sĩ đặc biệt kiểm tra trước khi kết luận viêm bàng quang đơn thuần?",
+      "options": [
+        "Viêm âm đạo hoặc viêm cổ tử cung (do nấm Candida, Trichomonas, Chlamydia hoặc lậu cầu)",
+        "Viêm đài bể thận cấp nặng",
+        "Suy thận mạn giai đoạn cuối",
+        "Viêm tuyến tiền liệt cấp"
+      ],
+      "answer": 0,
+      "explanation": "Tiết dịch âm đạo bất thường và ngứa âm hộ làm giảm mạnh xác suất viêm bàng quang đơn thuần và gợi ý cao viêm âm đạo/cổ tử cung hoặc bệnh lây truyền qua đường tình dục (STI).",
+      "page": "Bài 27 – Chẩn đoán phân biệt"
+    },
+    {
+      "id": "uti-046",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 75 tuổi bị đái tháo đường ổn định đi khám sức khỏe định kỳ, hoàn toàn KHÔNG có tiểu buốt, tiểu rắt hay sốt. Xét nghiệm nước tiểu tình cờ có bạch cầu (+), cấy nước tiểu mọc E. coli 10⁵ CFU/mL. Hướng xử trí ĐÚNG theo IDSA/EAU là gì?",
+      "options": [
+        "KHÔNG điều trị kháng sinh vì đây là khuẩn niệu không triệu chứng ở người cao tuổi/ĐTĐ (điều trị không giảm biến chứng mà chỉ tăng kháng thuốc và ADR)",
+        "Cho uống Nitrofurantoin 5 ngày ngay lập tức",
+        "Cho uống Ciprofloxacin 7 ngày để làm sạch nước tiểu",
+        "Tiêm 1 liều Ceftriaxon 1 g IV"
+      ],
+      "answer": 0,
+      "explanation": "Khuẩn niệu không triệu chứng ở người cao tuổi hoặc bệnh nhân ĐTĐ KHÔNG có chỉ định điều trị kháng sinh; chỉ điều trị ở phụ nữ mang thai hoặc trước thủ thuật tiết niệu xâm lấn niệu mạc.",
+      "page": "Trang 266, 273"
+    },
+    {
+      "id": "uti-047",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 60 tuổi chuẩn bị nội soi tán sỏi niệu quản ngược dòng (thủ thuật xâm lấn gây chảy máu niệu mạc). Xét nghiệm trước mổ phát hiện cấy nước tiểu mọc Klebsiella pneumoniae 10⁵ CFU/mL dù bệnh nhân không có triệu chứng tiểu buốt hay sốt. Quyết định đúng nhất là gì?",
+      "options": [
+        "Không cần xử trí vì là khuẩn niệu không triệu chứng",
+        "Cần điều trị kháng sinh dựa theo kháng sinh đồ trước khi tiến hành thủ thuật để phòng ngừa nhiễm khuẩn huyết sau nội soi",
+        "Hủy bỏ vĩnh viễn chỉ định tán sỏi",
+        "Chỉ cần uống nhiều nước trước khi lên bàn mổ"
+      ],
+      "answer": 1,
+      "explanation": "Người bệnh chuẩn bị làm thủ thuật đường tiết niệu có xâm lấn niệu mạc (gây chảy máu) là 1 trong 2 nhóm đặc biệt BẮT BUỘC tầm soát và điều trị khuẩn niệu không triệu chứng.",
+      "page": "Trang 266, 273"
+    },
+    {
+      "id": "uti-048",
+      "type": "mcq",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 40 tuổi đang điều trị viêm đài bể thận cấp nội trú bằng Ceftriaxon 2 g/ngày đã được 72 giờ nhưng vẫn sốt cao 39°C liên tục và đau hông lưng không giảm dù kháng sinh đồ cho thấy E. coli còn nhạy với Ceftriaxon. Bước tiếp theo quan trọng nhất cần thực hiện là gì?",
+      "options": [
+        "Chẩn đoán hình ảnh đường tiết niệu (siêu âm hoặc CT bụng) để tìm biến chứng tắc nghẽn, sỏi niệu quản hoặc áp xe thận/quanh thận",
+        "Tăng liều Ceftriaxon lên 8 g/ngày",
+        "Chuyển sang uống Nitrofurantoin tại nhà",
+        "Ngưng toàn bộ kháng sinh vì đã dùng đủ 72 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Khi bệnh nhân viêm bể thận không đáp ứng lâm sàng sau 48–72 giờ dù đã dùng kháng sinh nhạy cảm, cần chụp chẩn đoán hình ảnh (siêu âm/CT) để loại trừ tắc nghẽn đường niệu, sỏi hoặc áp xe thận.",
+      "page": "Bài 27 – Theo dõi & Biến chứng"
+    },
+    {
+      "id": "uti-049",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Liều dùng chuẩn của Nitrofurantoin dạng macrocrystal/monohydrat trong điều trị viêm bàng quang đơn giản ở phụ nữ là bao nhiêu?",
+      "options": [
+        "100 mg uống × 2 lần/ngày trong 5 ngày",
+        "500 mg uống × 2 lần/ngày trong 14 ngày",
+        "3 g uống 1 liều duy nhất",
+        "100 mg uống × 1 lần/ngày trong 3 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Nitrofurantoin monohydrat/macrocrystal dùng liều 100 mg uống × 2 lần/ngày trong 5 ngày (nên uống cùng thức ăn để tăng hấp thu và giảm kích ứng dạ dày).",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-050",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Liều dùng chuẩn của Fosfomycin trometamol trong điều trị viêm bàng quang đơn giản ở nữ giới là bao nhiêu?",
+      "options": [
+        "3 g (1 gói) pha nước uống một liều duy nhất",
+        "3 g uống mỗi ngày trong 5 ngày liên tiếp",
+        "500 mg uống × 3 lần/ngày trong 7 ngày",
+        "1 g tiêm tĩnh mạch mỗi 12 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Fosfomycin trometamol 3 g uống 1 liều duy nhất (nên uống vào buổi tối trước khi ngủ sau khi đi tiểu hết để thuốc lưu lâu trong bàng quang).",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-051",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Liều dùng chuẩn của TMP/SMX (Cotrimoxazol) trong điều trị viêm bàng quang đơn giản ở phụ nữ (khi tỷ lệ E. coli kháng ≤ 20%) là gì?",
+      "options": [
+        "160/800 mg (1 viên DS) uống × 2 lần/ngày trong 3 ngày",
+        "160/800 mg uống × 1 lần/ngày trong 1 ngày duy nhất",
+        "80/400 mg uống × 1 lần/ngày trong 14 ngày",
+        "320/1600 mg tiêm tĩnh mạch mỗi 6 giờ"
+      ],
+      "answer": 0,
+      "explanation": "TMP/SMX 160/800 mg uống × 2 lần/ngày trong 3 ngày là 1 trong 3 phác đồ đầu tay nếu tỷ lệ đề kháng E. coli tại địa phương ≤ 20% và bệnh nhân không dùng TMP/SMX trong 3 tháng qua.",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-052",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Ngưỡng độ thanh thải creatinin (CrCl) nào là CHỐNG CHỈ ĐỊNH sử dụng Nitrofurantoin do thuốc không đạt đủ nồng độ trong nước tiểu và tăng nguy cơ độc tính?",
+      "options": [
+        "CrCl < 30 mL/phút",
+        "CrCl < 90 mL/phút",
+        "CrCl < 60 mL/phút",
+        "Nitrofurantoin không cần quan tâm đến chức năng thận"
+      ],
+      "answer": 0,
+      "explanation": "Nitrofurantoin chống chỉ định khi CrCl < 30 mL/phút (nồng độ thuốc trong nước tiểu thấp làm giảm hiệu quả và tích lũy gây độc tính thần kinh ngoại biên, phổi).",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-053",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Thuốc giảm đau đường tiết niệu Phenazopyridin có thể dùng ngắn ngày (≤ 2 ngày) để giảm triệu chứng tiểu buốt trong viêm bàng quang, nhưng cần tư vấn bệnh nhân tác dụng phụ lành tính đặc trưng nào?",
+      "options": [
+        "Nước tiểu (và có thể nước mắt/kính áp tròng) đổi sang màu cam đỏ",
+        "Nước tiểu đổi sang màu đen sẫm do xuất huyết",
+        "Gây rụng tóc toàn bộ sau 2 ngày",
+        "Làm hạ đường huyết nặng"
+      ],
+      "answer": 0,
+      "explanation": "Phenazopyridin làm nước tiểu đổi màu cam đỏ (có thể làm ố quần áo và kính áp tròng); chỉ dùng tối đa 2 ngày kèm kháng sinh để tránh che lấp triệu chứng không đáp ứng.",
+      "page": "Bài 27 – Điều trị triệu chứng"
+    },
+    {
+      "id": "uti-054",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Vì sao Fluoroquinolon (như Ciprofloxacin, Levofloxacin) KHÔNG được khuyến cáo làm lựa chọn đầu tay trong viêm bàng quang đơn giản dù có hiệu quả cao?",
+      "options": [
+        "Do nguy cơ tổn hại hệ sinh thái vi khuẩn (collateral damage), thúc đẩy đề kháng kháng sinh và nguy cơ tác dụng phụ nghiêm trọng (đứt gân, thần kinh, phình động mạch chủ)",
+        "Vì Fluoroquinolon không có hoạt tính trên E. coli",
+        "Vì Fluoroquinolon chỉ có dạng tiêm tĩnh mạch",
+        "Vì Fluoroquinolon không đạt nồng độ trong nước tiểu"
+      ],
+      "answer": 0,
+      "explanation": "IDSA/FDA khuyến cáo để dành Fluoroquinolon cho các nhiễm khuẩn nặng hơn (như viêm bể thận, viêm tuyến tiền liệt), không dùng đầu tay cho viêm bàng quang đơn giản vì nguy cơ ADR nặng và kháng thuốc.",
+      "page": "Bài 27 – Nguyên tắc chọn KS"
+    },
+    {
+      "id": "uti-055",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Vì sao Amoxicillin đơn độc hoặc Ampicillin đường uống KHÔNG được khuyến cáo làm kháng sinh kinh nghiệm điều trị viêm bàng quang cấp?",
+      "options": [
+        "Vì tỷ lệ đề kháng rất cao của E. coli trên toàn cầu và hiệu quả tiệt trừ kém",
+        "Vì thuốc không thải trừ qua thận",
+        "Vì thuốc gây độc tính phổi cấp tính ở mọi bệnh nhân",
+        "Vì thuốc chỉ tác dụng trên virus"
+      ],
+      "answer": 0,
+      "explanation": "E. coli đề kháng rất cao với amoxicillin/ampicillin đơn độc nên không dùng theo kinh nghiệm; nếu dùng β-lactam thay thế trong viêm bàng quang phải chọn amoxicillin/clavulanat, cefpodoxim, cefdinir hoặc cefadroxil (5–7 ngày).",
+      "page": "Bài 27 – Kháng sinh thay thế"
+    },
+    {
+      "id": "uti-056",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Nhóm kháng sinh β-lactam đường uống (như Amoxicillin/clavulanat, Cefpodoxim, Cefuroxim) khi dùng làm lựa chọn THAY THẾ trong viêm bàng quang đơn giản thường cần thời gian điều trị bao lâu?",
+      "options": [
+        "5–7 ngày (dài hơn so với 3 ngày của TMP/SMX vì hiệu quả tiệt trừ thấp hơn)",
+        "1 liều duy nhất",
+        "2 ngày",
+        "21 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Các β-lactam đường uống có tỷ lệ tiệt trừ vi khuẩn và hiệu quả lâm sàng thấp hơn nhóm đầu tay nên cần dùng 5–7 ngày khi không dùng được nitrofurantoin, TMP/SMX hay fosfomycin.",
+      "page": "Bài 27 – Điều trị viêm bàng quang"
+    },
+    {
+      "id": "uti-057",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Vì sao KHÔNG nên sử dụng Nitrofurantoin hoặc Fosfomycin đường uống khi bệnh nhân có biểu hiện nghi ngờ viêm đài bể thận sớm (sốt nhẹ 38,2°C, đau âm ỉ hông lưng)?",
+      "options": [
+        "Vì hai thuốc này chỉ đạt nồng độ cao trong nước tiểu/bàng quang, KHÔNG đạt nồng độ điều trị trong nhu mô thận và máu",
+        "Vì hai thuốc này chống chỉ định tuyệt đối ở nữ giới",
+        "Vì hai thuốc này gây tăng huyết áp kịch phát",
+        "Vì hai thuốc này bị bất hoạt khi bệnh nhân có sốt"
+      ],
+      "answer": 0,
+      "explanation": "Nitrofurantoin và fosfomycin uống chỉ tập trung tốt ở nước tiểu (bàng quang), không đạt nồng độ đủ trong nhu mô thận hay huyết thanh nên tuyệt đối không dùng cho viêm đài bể thận.",
+      "page": "Bài 27 – Dược động học kháng sinh"
+    },
+    {
+      "id": "uti-058",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Kháng sinh đường uống Pivmecillinam (được FDA phê duyệt tại Mỹ và khuyến cáo trong EAU/IDSA) có vị trí như thế nào trong điều trị viêm bàng quang đơn giản?",
+      "options": [
+        "Là lựa chọn đầu tay (400 mg × 2–3 lần/ngày trong 3–5 ngày) ở những nơi có sẵn thuốc, ít ảnh hưởng hệ vi khuẩn ruột và vẫn còn hoạt tính tốt trên nhiều chủng E. coli sinh ESBL",
+        "Chỉ dùng để điều trị nhiễm khuẩn huyết tại ICU",
+        "Là thuốc kháng nấm đường uống",
+        "Chống chỉ định cho mọi trường hợp nhiễm E. coli"
+      ],
+      "answer": 0,
+      "explanation": "Pivmecillinam (tiền thuốc của mecillinam, nhóm amidinopenicillin) là lựa chọn đầu tay cho viêm bàng quang đơn giản tại châu Âu và đã được FDA phê duyệt, có phổ chọn lọc trên Gram âm đường niệu kể cả nhiều chủng ESBL.",
+      "page": "Bài 27 – Cập nhật điều trị viêm bàng quang"
+    },
+    {
+      "id": "uti-059",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Tác dụng không mong muốn nghiêm trọng (tuy hiếm gặp) cần đặc biệt cảnh giác khi dùng Nitrofurantoin kéo dài (như dự phòng tái phát) ở người cao tuổi là gì?",
+      "options": [
+        "Độc tính trên phổi (viêm phổi cấp/xơ phổi mạn), độc tính gan và bệnh lý thần kinh ngoại biên",
+        "Suy tim sung huyết cấp",
+        "Hội chứng Cushing",
+        "Gãy xương đùi do loãng xương cấp"
+      ],
+      "answer": 0,
+      "explanation": "Nitrofurantoin dùng kéo dài có nguy cơ gây phản ứng phổi (viêm phổi mô kẽ, xơ phổi), tổn thương gan và bệnh thần kinh ngoại biên (đặc biệt khi giảm chức năng thận).",
+      "page": "Bài 27 – An toàn thuốc"
+    },
+    {
+      "id": "uti-060",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Theo hướng dẫn hiện hành, thời gian điều trị viêm bàng quang ở NAM GIỚI (đã loại trừ viêm tuyến tiền liệt và viêm bể thận) thường kéo dài bao lâu so với nữ giới?",
+      "options": [
+        "7 ngày (dài hơn nữ giới 3–5 ngày)",
+        "1 liều duy nhất",
+        "2 ngày",
+        "28 ngày cho mọi trường hợp"
+      ],
+      "answer": 0,
+      "explanation": "Viêm bàng quang ở nam giới thường cần liệu trình 7 ngày (và luôn cần cấy nước tiểu trước điều trị để đánh giá nguyên nhân/kháng sinh đồ).",
+      "page": "Trang 280"
+    },
+    {
+      "id": "uti-061",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ 32 tuổi không mang thai bị tiểu buốt, tiểu rắt 2 ngày, không sốt, không đau lưng, CrCl 85 mL/phút. Tiền sử dị ứng nặng với Sulfonamid (sốc phản vệ) và 2 tháng trước từng uống Ciprofloxacin. Kháng sinh đầu tay nào phù hợp nhất cho bệnh nhân này?",
+      "options": [
+        "Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày (hoặc Fosfomycin 3 g liều duy nhất)",
+        "TMP/SMX 160/800 mg × 2 lần/ngày × 3 ngày",
+        "Ciprofloxacin 500 mg × 2 lần/ngày × 3 ngày",
+        "Ceftriaxon 2 g IV × 7 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân dị ứng nặng Sulfonamid (tránh TMP/SMX), chức năng thận tốt (CrCl 85 > 30) → chọn Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày hoặc Fosfomycin 3 g liều duy nhất.",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-062",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 64 tuổi mắc bệnh thận mạn giai đoạn 4 (CrCl 24 mL/phút), đến khám vì tiểu buốt, tiểu gấp, không sốt, không đau hông lưng. Tại địa phương tỷ lệ E. coli kháng TMP/SMX là 35%. Lựa chọn kháng sinh đường uống nào phù hợp nhất?",
+      "options": [
+        "Fosfomycin trometamol 3 g uống liều duy nhất (hoặc β-lactam uống chỉnh liều theo CrCl như Cefpodoxim)",
+        "Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày",
+        "TMP/SMX 160/800 mg × 2 lần/ngày × 3 ngày",
+        "Amoxicillin 500 mg × 3 lần/ngày đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "CrCl 24 mL/phút (< 30) chống chỉ định Nitrofurantoin; tỷ lệ kháng TMP/SMX > 20% (35%) nên tránh TMP/SMX kinh nghiệm → Fosfomycin 3 g uống 1 liều duy nhất là lựa chọn tối ưu (không cần chỉnh liều ở CrCl > 10–20 mL/phút).",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-063",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ 29 tuổi bị viêm bàng quang cấp không phức tạp, có tiền sử thiếu men G6PD bẩm sinh. Hai kháng sinh đầu tay nào cần TRÁNH do nguy cơ gây thiếu máu tán huyết cấp ở người thiếu G6PD?",
+      "options": [
+        "Nitrofurantoin và TMP/SMX (chọn Fosfomycin 3 g liều duy nhất hoặc β-lactam uống thay thế)",
+        "Fosfomycin và Amoxicillin/clavulanat",
+        "Cefpodoxim và Cefuroxim",
+        "Ceftriaxon và Meropenem"
+      ],
+      "answer": 0,
+      "explanation": "Cả Nitrofurantoin và Sulfamethoxazol (trong TMP/SMX) đều có nguy cơ khởi phát cơn tan máu cấp ở bệnh nhân thiếu men G6PD; Fosfomycin 3 g liều duy nhất là lựa chọn an toàn.",
+      "page": "Bài 27 – Chống chỉ định & Thận trọng"
+    },
+    {
+      "id": "uti-064",
+      "type": "mcq",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 40 tuổi đang uống Warfarin (INR ổn định 2,5) vì van tim cơ học, nay bị viêm bàng quang đơn giản. Nếu kê TMP/SMX cho bệnh nhân này, nguy cơ tương tác thuốc nghiêm trọng nhất là gì và nên chọn thuốc thay thế nào?",
+      "options": [
+        "TMP/SMX ức chế CYP2C9 làm tăng mạnh nồng độ Warfarin gây xuất huyết nặng (tăng vọt INR); nên ưu tiên chọn Nitrofurantoin hoặc Fosfomycin",
+        "TMP/SMX làm giảm tác dụng Warfarin gây huyết khối van tim",
+        "Không có tương tác giữa TMP/SMX và Warfarin",
+        "Chỉ cần tăng gấp đôi liều Warfarin trong 3 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Sulfamethoxazol ức chế mạnh CYP2C9 (chuyển hóa S-warfarin) làm tăng mạnh INR và nguy cơ chảy máu nghiêm trọng; nên chọn Nitrofurantoin hoặc Fosfomycin thay thế.",
+      "page": "Bài 27 – Tương tác thuốc lâm sàng"
+    },
+    {
+      "id": "uti-065",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị kháng sinh chuẩn đối với viêm đài bể thận cấp/NKĐTN phức tạp đáp ứng tốt bằng Fluoroquinolon đường uống (như Ciprofloxacin hoặc Levofloxacin) là bao lâu?",
+      "options": [
+        "5–7 ngày (Ciprofloxacin 7 ngày; Levofloxacin 750 mg/ngày × 5 ngày)",
+        "1 liều duy nhất",
+        "3 ngày",
+        "28 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Theo IDSA/UpToDate 2026: Ciprofloxacin 500 mg × 2 lần/ngày × 7 ngày hoặc Levofloxacin 750 mg × 1 lần/ngày × 5 ngày là phác đồ chuẩn cho viêm bể thận/NKĐTN phức tạp ngoại trú nhạy cảm.",
       "page": "Trang 282"
+    },
+    {
+      "id": "uti-066",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Trong điều trị viêm đài bể thận cấp/NKĐTN phức tạp ngoại trú, nếu tỷ lệ E. coli kháng Fluoroquinolon trong cộng đồng > 10%, chiến lược kinh nghiệm được khuyến cáo là gì?",
+      "options": [
+        "Tiêm 1 liều kháng sinh tác dụng dài (ưu tiên Ceftriaxon 1–2 g IV/IM) trước khi cho uống Fluoroquinolon (hoặc TMP/SMX theo KSĐ)",
+        "Vẫn cho uống Ciprofloxacin đơn thuần không cần liều tiêm khởi đầu",
+        "Chuyển sang uống Nitrofurantoin 5 ngày",
+        "Cho bệnh nhân uống Fosfomycin 1 gói duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "Khi tỷ lệ kháng FQ tại cộng đồng > 10%, cần tiêm 1 liều Ceftriaxon 1–2 g IV/IM (hoặc 1 liều aminoglycosid) để đảm bảo bao phủ ban đầu trong lúc chờ kháng sinh đồ.",
+      "page": "Trang 282"
+    },
+    {
+      "id": "uti-067",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Tiêu chuẩn nhập viện điều trị nội trú đối với bệnh nhân viêm đài bể thận cấp / NKĐTN phức tạp bao gồm:",
+      "options": [
+        "Sốt cao kéo dài, nôn nhiều không uống được thuốc, dấu hiệu nhiễm khuẩn huyết/huyết động không ổn định, mang thai, tắc nghẽn đường tiểu hoặc suy giảm miễn dịch nặng",
+        "Mọi bệnh nhân tiểu buốt đều phải nhập viện ICU",
+        "Chỉ nhập viện khi cấy nước tiểu dương tính sau 7 ngày",
+        "Chỉ nhập viện ở bệnh nhân dưới 20 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân nôn ói không dung nạp đường uống, nghi nhiễm khuẩn huyết, tụt huyết áp, mang thai, tắc nghẽn đường tiểu hoặc không tuân thủ ngoại trú cần nhập viện dùng kháng sinh tĩnh mạch.",
+      "page": "Bài 27 – Tiêu chuẩn nhập viện"
+    },
+    {
+      "id": "uti-068",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Trong số các Carbapenem sau đây, thuốc nào KHÔNG có hoạt tính trên Pseudomonas aeruginosa?",
+      "options": [
+        "Ertapenem",
+        "Meropenem",
+        "Imipenem/cilastatin",
+        "Doripenem"
+      ],
+      "answer": 0,
+      "explanation": "Ertapenem có hoạt tính tốt trên Enterobacterales sinh ESBL (dùng 1 lần/ngày rất tiện cho ngoại trú/nội trú nhẹ–TB) nhưng KHÔNG phủ được Pseudomonas aeruginosa và Acinetobacter.",
+      "page": "Trang 282–284"
+    },
+    {
+      "id": "uti-069",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị chuẩn của TMP/SMX đường uống trong viêm đài bể thận cấp (khi có bằng chứng vi khuẩn nhạy cảm trên kháng sinh đồ) là bao lâu?",
+      "options": [
+        "7–14 ngày (thường 14 ngày theo IDSA cổ điển, hoặc 7–10 ngày khi đáp ứng nhanh theo cập nhật mới)",
+        "3 ngày",
+        "1 liều duy nhất",
+        "30 ngày"
+      ],
+      "answer": 0,
+      "explanation": "TMP/SMX đường uống trong viêm bể thận cần thời gian dài hơn viêm bàng quang (7–14 ngày, và chỉ dùng khi biết chắc vi khuẩn nhạy cảm vì tỷ lệ kháng cao).",
+      "page": "Bài 27 – Điều trị viêm bể thận"
+    },
+    {
+      "id": "uti-070",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Nếu dùng kháng sinh β-lactam đường uống (như Amoxicillin/clavulanat, Cefpodoxim) để điều trị viêm đài bể thận cấp, thời gian điều trị khuyến cáo thường là bao lâu?",
+      "options": [
+        "10–14 ngày (nên có 1 liều Ceftriaxon IV khởi đầu)",
+        "3 ngày",
+        "5 ngày",
+        "1 liều duy nhất"
+      ],
+      "answer": 0,
+      "explanation": "β-lactam đường uống có hiệu quả kém hơn FQ trong viêm bể thận nên cần khởi đầu bằng 1 liều tiêm (Ceftriaxon IV) và duy trì 10–14 ngày.",
+      "page": "Bài 27 – Điều trị viêm bể thận"
+    },
+    {
+      "id": "uti-071",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Dễ",
+      "question": "Kháng sinh Carbapenem đường uống đầu tiên được FDA phê duyệt năm 2026 cho điều trị NKĐTN phức tạp được nhắc đến trong giáo trình là gì?",
+      "options": [
+        "Tebipenem (tebipenem pivoxil)",
+        "Meropenem đường uống",
+        "Imipenem đường uống",
+        "Ertapenem đường uống"
+      ],
+      "answer": 0,
+      "explanation": "Năm 2026, FDA phê duyệt Tebipenem (carbapenem đường uống đầu tiên, liều tebipenem pivoxil 600 mg × 4 lần/ngày) và Cefepim/zidebactam IV cho NKĐTN phức tạp.",
+      "page": "Trang 278, 281, 283"
+    },
+    {
+      "id": "uti-072",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị NKĐTN phức tạp nội trú (không sốc, chưa nhập ICU) ở bệnh nhân KHÔNG có yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng, phác đồ kháng sinh tiêm tĩnh mạch kinh nghiệm thường được ưu tiên là gì?",
+      "options": [
+        "Ceftriaxon 1–2 g IV mỗi 24 giờ (hoặc Piperacillin/tazobactam, Cefepim, hoặc Ciprofloxacin/Levofloxacin IV)",
+        "Meropenem + Vancomycin + Colistin ngay từ đầu",
+        "Nitrofurantoin đường uống",
+        "Amoxicillin/clavulanat uống đơn thuần"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân nội trú mức độ nhẹ–TB không có YTNC vi khuẩn đa kháng có thể khởi trị Ceftriaxon 1–2 g IV mỗi 24h rồi xuống thang sang đường uống theo kháng sinh đồ.",
+      "page": "Trang 282–283"
+    },
+    {
+      "id": "uti-073",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Khi bệnh nhân NKĐTN phức tạp nội trú có yếu tố nguy cơ nhiễm vi khuẩn đường ruột sinh ESBL (ví dụ cấy nước tiểu có ESBL trong 3 tháng gần đây) nhưng KHÔNG có nguy cơ Pseudomonas hay sốc nhiễm khuẩn, kháng sinh tiêm tĩnh mạch nào phù hợp để tiết kiệm phổ chống Pseudomonas?",
+      "options": [
+        "Ertapenem 1 g IV mỗi 24 giờ",
+        "Ceftriaxon 1 g IV mỗi 24 giờ",
+        "Cefazolin 1 g IV mỗi 8 giờ",
+        "Ampicillin 2 g IV mỗi 6 giờ"
+      ],
+      "answer": 0,
+      "explanation": "Ertapenem bền vững với men ESBL, dùng tiện lợi 1 lần/ngày và không gây áp lực chọn lọc kháng thuốc lên Pseudomonas (khác với Meropenem/Imipenem).",
+      "page": "Trang 282–283"
+    },
+    {
+      "id": "uti-074",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Đối với chủng vi khuẩn đường ruột sinh carbapenemase loại KPC (CRE-KPC) gây NKĐTN phức tạp, kháng sinh thế hệ mới nào sau đây được IDSA ưu tiên hàng đầu?",
+      "options": [
+        "Ceftazidim/avibactam hoặc Meropenem/vaborbactam hoặc Imipenem/cilastatin/relebactam",
+        "Ceftriaxon đơn độc",
+        "Ertapenem đơn độc",
+        "Vancomycin đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Theo IDSA (AMR guidance): Ceftazidim/avibactam, Meropenem/vaborbactam và Imipenem/cilastatin/relebactam là các lựa chọn ưu tiên cho nhiễm khuẩn tiết niệu phức tạp do CRE sinh KPC.",
+      "page": "Bài 27 – NKĐTN do vi khuẩn đa kháng"
+    },
+    {
+      "id": "uti-075",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Đối với chủng Enterobacterales sinh metallo-β-lactamase (như NDM) gây NKĐTN phức tạp, vì sao Ceftazidim/avibactam đơn độc KHÔNG có hiệu quả và cần phối hợp với thuốc nào?",
+      "options": [
+        "Vì avibactam không ức chế được metallo-β-lactamase (NDM); cần phối hợp Ceftazidim/avibactam + Aztreonam (hoặc dùng Cefiderocol)",
+        "Vì Ceftazidim không thải trừ qua nước tiểu",
+        "Cần phối hợp Ceftazidim/avibactam + Vancomycin",
+        "Cần phối hợp Ceftazidim/avibactam + Metronidazol"
+      ],
+      "answer": 0,
+      "explanation": "Aztreonam bền vững với men MBL (NDM) nhưng bị phá hủy bởi ESBL/AmpC đi kèm; avibactam bảo vệ aztreonam khỏi ESBL/AmpC nên phối hợp Ceftazidim/avibactam + Aztreonam (hoặc Cefiderocol) là lựa chọn ưu tiên cho CRE sinh NDM.",
+      "page": "Bài 27 – NKĐTN do CRE-MBL"
+    },
+    {
+      "id": "uti-076",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Điều kiện để chuyển đổi kháng sinh từ đường tĩnh mạch sang đường uống (IV-to-PO switch) ở bệnh nhân NKĐTN phức tạp nội trú là gì?",
+      "options": [
+        "Hết sốt ≥ 24–48 giờ, huyết động ổn định, triệu chứng lâm sàng cải thiện, dung nạp được đường uống và có kháng sinh uống phù hợp theo kháng sinh đồ",
+        "Phải truyền tĩnh mạch đủ 14 ngày cho mọi bệnh nhân bất kể đã hết sốt từ ngày thứ 2",
+        "Chuyển sang đường uống ngay sau 6 giờ nhập viện dù vẫn đang sốt cao và nôn ói",
+        "Chỉ chuyển sang đường uống khi cấy nước tiểu lần 2 âm tính"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển IV sang PO sớm khi bệnh nhân ổn định lâm sàng (hết sốt 24–48h, huyết động ổn, ăn uống được) và có kháng sinh đường uống nhạy cảm giúp giảm thời gian nằm viện và biến chứng catheter.",
+      "page": "Bài 27 – Xuống thang & Chuyển đường dùng"
+    },
+    {
+      "id": "uti-077",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Khi điều trị NKĐTN liên quan đến ống thông tiểu (CA-UTI) ở bệnh nhân đặt sonde lưu > 2 tuần, biện pháp can thiệp không dùng thuốc nào cần thực hiện đồng thời với kháng sinh?",
+      "options": [
+        "Rút bỏ ống thông tiểu nếu không còn chỉ định, hoặc thay ống thông tiểu mới trước khi lấy mẫu cấy và khởi trị kháng sinh",
+        "Bơm rửa bàng quang bằng dung dịch kháng sinh hàng ngày và giữ nguyên ống cũ",
+        "Giữ nguyên ống thông cũ cho đến khi kết thúc 14 ngày kháng sinh",
+        "Kẹp ống thông tiểu 12 giờ mỗi ngày"
+      ],
+      "answer": 0,
+      "explanation": "Rút hoặc thay sonde tiểu lưu > 2 tuần giúp loại bỏ lớp biofilm vi khuẩn, rút ngắn thời gian cải thiện lâm sàng và giảm nguy cơ tái phát CA-UTI.",
+      "page": "Bài 27 – Xử trí CA-UTI"
+    },
+    {
+      "id": "uti-078",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị viêm bể thận cấp/NKĐTN phức tạp do Enterococcus faecalis còn nhạy cảm Ampicillin, kháng sinh đường uống nào sau đây có thể dùng để xuống thang?",
+      "options": [
+        "Amoxicillin 500 mg × 3 lần/ngày (hoặc 875 mg × 2 lần/ngày)",
+        "Cefpodoxim 200 mg × 2 lần/ngày",
+        "Ceftriaxon tiêm tĩnh mạch",
+        "TMP/SMX đường uống"
+      ],
+      "answer": 0,
+      "explanation": "Enterococcus có đề kháng tự nhiên với tất cả Cephalosporin (ceftriaxon, cefpodoxim) và không đáp ứng in vivo với TMP/SMX; Amoxicillin là lựa chọn đường uống ưu tiên nếu nhạy Ampicillin.",
+      "page": "Bài 27 – Phổ kháng sinh trên Enterococcus"
+    },
+    {
+      "id": "uti-079",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Liều dùng của Cefepim/zidebactam hoặc Tebipenem pivoxil được đề cập trong cập nhật FDA 2026 của giáo trình nhắm đến đối tượng bệnh cảnh nào?",
+      "options": [
+        "NKĐTN phức tạp (cUTI), bao gồm cả các chủng Gram âm đa kháng",
+        "Khuẩn niệu không triệu chứng ở phụ nữ mãn kinh",
+        "Dự phòng viêm bàng quang sau quan hệ tình dục",
+        "Viêm âm đạo do nấm Candida"
+      ],
+      "answer": 0,
+      "explanation": "Cả Cefepim/zidebactam IV và Tebipenem pivoxil PO (600 mg × 4 lần/ngày) đều là các thuốc mới FDA 2026 phê duyệt cho NKĐTN phức tạp.",
+      "page": "Trang 278, 281, 283"
+    },
+    {
+      "id": "uti-080",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 72 tuổi nhập viện vì sốt 39,5°C, rét run, huyết áp 82/50 mmHg, nhịp thở 26 l/p, đau hông lưng phải, đang đặt sonde tiểu lưu 3 tuần, tiền sử nằm ICU 1 tháng trước vì viêm phổi. Phác đồ kháng sinh kinh nghiệm ban đầu phù hợp nhất là gì?",
+      "options": [
+        "Meropenem 1 g IV mỗi 8h (hoặc Imipenem) + Vancomycin (nạp 25 mg/kg, duy trì theo TDM/MLCT), đồng thời lấy máu/nước tiểu cấy và thay sonde tiểu mới",
+        "Ceftriaxon 1 g IV mỗi 24h đơn trị",
+        "Ertapenem 1 g IV mỗi 24h đơn trị",
+        "Ciprofloxacin 500 mg uống × 2 lần/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân sốc nhiễm khuẩn từ đường tiết niệu + đặt sonde lưu + tiền sử nằm ICU trong 3 tháng (nguy cơ cao ESBL, Pseudomonas, MRSA) → phối hợp Carbapenem chống Pseudomonas (Meropenem/Imipenem) + Vancomycin.",
+      "page": "Trang 283–284"
+    },
+    {
+      "id": "uti-081",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 48 tuổi nhập viện vì viêm đài bể thận cấp mức độ trung bình (sốt 38,8°C, nôn nhiều không uống được), không sốc, không có yếu tố nguy cơ vi khuẩn đa kháng. Sau 48 giờ truyền Ceftriaxon 1 g/ngày, bệnh nhân hết sốt, ăn uống tốt, kháng sinh đồ trả về E. coli nhạy cảm Ciprofloxacin, TMP/SMX và Ceftriaxon. Hướng xử trí tối ưu tiếp theo là gì?",
+      "options": [
+        "Chuyển sang Ciprofloxacin 500 mg uống × 2 lần/ngày (hoặc Levofloxacin 750 mg/ngày) cho đủ tổng liệu trình 5–7 ngày và cho xuất viện theo dõi",
+        "Tiếp tục nằm viện truyền Ceftriaxon đủ 14 ngày",
+        "Đổi sang Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày",
+        "Đổi sang Meropenem IV 7 ngày cho chắc chắn"
+      ],
+      "answer": 0,
+      "explanation": "Bệnh nhân đã hết sốt, ăn uống được và có kết quả KSĐ nhạy Ciprofloxacin → chuyển IV sang PO (Ciprofloxacin 500 mg × 2 lần/ngày đủ tổng 7 ngày). Không dùng Nitrofurantoin cho viêm bể thận.",
+      "page": "Trang 282–283"
+    },
+    {
+      "id": "uti-082",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 55 tuổi bị NKĐTN phức tạp điều trị ngoại trú, có kết quả cấy nước tiểu 1 tháng trước mọc E. coli sinh ESBL (kháng Ceftriaxon, kháng Ciprofloxacin, kháng TMP/SMX, nhạy Ertapenem). Bệnh nhân không dị ứng β-lactam, huyết động ổn định. Phác đồ phù hợp nhất theo UpToDate 2026 là gì?",
+      "options": [
+        "Ertapenem 1 g IV/IM mỗi 24 giờ trong 5–7 ngày (điều chỉnh theo kết quả cấy mới)",
+        "Ceftriaxon 1 g IV 1 liều rồi uống Ciprofloxacin 7 ngày",
+        "Uống Cefpodoxim 200 mg × 2 lần/ngày × 10 ngày",
+        "Uống Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Có nguy cơ cao nhiễm ESBL (cấy ESBL trong vòng 3 tháng) và kháng FQ → khởi đầu Ertapenem 1 g IV/IM mỗi 24h cho đến khi có kháng sinh đồ mới (tổng 5–7 ngày).",
+      "page": "Trang 282"
+    },
+    {
+      "id": "uti-083",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 62 tuổi bị viêm bể thận cấp kèm sỏi niệu quản trái 12 mm gây ứ nước thận độ 2 trên siêu âm, sốt 39,5°C, mạch 115 l/p. Bên cạnh kháng sinh tĩnh mạch phổ rộng, can thiệp nào có tính chất cấp cứu quyết định sinh mạng bệnh nhân?",
+      "options": [
+        "Giải áp đường tiết niệu khẩn cấp (đặt sonde JJ niệu quản hoặc dẫn lưu thận qua da)",
+        "Chỉ truyền kháng sinh và chờ 2 tuần cho sỏi tự rơi ra",
+        "Cho uống thuốc lợi tiểu Furosemid liều cao để đẩy sỏi",
+        "Uống nước kiềm hóa nước tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Viêm bể thận tắc nghẽn (obstructive pyelonephritis) là cấp cứu ngoại niệu: kháng sinh đơn thuần không thấm tốt vào bể thận bị bít tắc áp lực cao và dễ dẫn đến sốc nhiễm khuẩn; bắt buộc giải áp khẩn cấp (sonde JJ/dẫn lưu thận qua da).",
+      "page": "Bài 27 – NKĐTN phức tạp có tắc nghẽn"
+    },
+    {
+      "id": "uti-084",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 58 tuổi bị viêm tuyến tiền liệt cấp do vi khuẩn (sốt cao, tiểu buốt, đau vùng tầng sinh môn, tuyến tiền liệt sưng đau mềm khi thăm trực tràng). Kháng sinh đường uống nào thấm tốt vào mô tuyến tiền liệt và thời gian điều trị khuyến cáo là bao lâu?",
+      "options": [
+        "Fluoroquinolon (Ciprofloxacin/Levofloxacin) hoặc TMP/SMX theo KSĐ; thời gian điều trị 2–4 tuần (lâu hơn viêm bàng quang)",
+        "Nitrofurantoin 100 mg × 2 lần/ngày trong 5 ngày",
+        "Fosfomycin 3 g uống 1 liều duy nhất",
+        "Cefadroxil 500 mg × 2 lần/ngày trong 3 ngày"
+      ],
+      "answer": 0,
+      "explanation": "Viêm tuyến tiền liệt cấp cần kháng sinh thấm tốt qua hàng rào máu-tuyến tiền liệt (FQ hoặc TMP/SMX) và kéo dài 2–4 tuần (còn mạn tính thường 4–6 tuần). Nitrofurantoin và β-lactam uống thấm rất kém vào mô tuyến tiền liệt.",
+      "page": "Trang 280"
+    },
+    {
+      "id": "uti-085",
+      "type": "mcq",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nữ 60 tuổi nhập viện vì viêm đài bể thận cấp do E. coli, có CrCl = 25 mL/phút. Bác sĩ dự định dùng Levofloxacin 750 mg IV mỗi 24 giờ. Dược sĩ lâm sàng cần đề xuất hiệu chỉnh liều Levofloxacin như thế nào?",
+      "options": [
+        "Giãn khoảng cách liều thành Levofloxacin 750 mg mỗi 48 giờ (do CrCl 20–49 mL/phút)",
+        "Giữ nguyên 750 mg mỗi 24 giờ vì Levofloxacin thải trừ hoàn toàn qua gan",
+        "Tăng liều lên 750 mg mỗi 12 giờ",
+        "Chống chỉ định tuyệt đối Levofloxacin khi CrCl < 50 mL/phút"
+      ],
+      "answer": 0,
+      "explanation": "Levofloxacin thải trừ chủ yếu qua thận: với liều 750 mg, khi CrCl 20–49 mL/phút cần giãn khoảng cách thành 750 mg mỗi 48 giờ để tránh tích lũy gây độc thần kinh/kéo dài QT.",
+      "page": "Bài 27 – Chỉnh liều theo chức năng thận"
+    },
+    {
+      "id": "uti-086",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Dễ",
+      "question": "Vì sao phụ nữ mang thai BẮT BUỘC phải tầm soát và điều trị khuẩn niệu không triệu chứng ngay từ tam cá nguyệt đầu tiên?",
+      "options": [
+        "Vì 20–40% khuẩn niệu không triệu chứng ở thai phụ nếu không điều trị sẽ tiến triển thành viêm đài bể thận cấp, tăng nguy cơ sinh non và trẻ nhẹ cân",
+        "Vì mọi thai phụ đều bị nhiễm nấm Candida tiết niệu",
+        "Vì khuẩn niệu không triệu chứng gây dị tật bẩm sinh tim thai",
+        "Chỉ để làm giảm triệu chứng phù chân cuối thai kỳ"
+      ],
+      "answer": 0,
+      "explanation": "Ở thai phụ, giãn niệu quản sinh lý do progesteron và chèn ép tử cung làm tăng mạnh nguy cơ khuẩn niệu không triệu chứng tiến triển thành viêm bể thận cấp (20–40%), gây chuyển dạ sinh non và nhẹ cân.",
+      "page": "Trang 266, 273"
+    },
+    {
+      "id": "uti-087",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Dễ",
+      "question": "Nhóm kháng sinh nào sau đây nói chung AN TOÀN và thường được lựa chọn trong điều trị viêm bàng quang / khuẩn niệu không triệu chứng ở phụ nữ mang thai?",
+      "options": [
+        "Các β-lactam đường uống (Amoxicillin/clavulanat, Cephalexin, Cefpodoxim, Cefuroxim) hoặc Fosfomycin 3 g liều duy nhất",
+        "Fluoroquinolon (Ciprofloxacin, Levofloxacin)",
+        "Tetracyclin / Doxycyclin",
+        "Aminoglycosid đường uống"
+      ],
+      "answer": 0,
+      "explanation": "β-lactam (Cephalexin, Amox/clav, Cefpodoxim, Cefuroxim) và Fosfomycin an toàn trong thai kỳ; tránh Fluoroquinolon (độc sụn khớp thai nhi) và Tetracyclin (độc xương/răng thai nhi).",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-088",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Dễ",
+      "question": "TMP/SMX (Cotrimoxazol) cần TRÁNH sử dụng ở giai đoạn nào của thai kỳ?",
+      "options": [
+        "Tam cá nguyệt 1 (nguy cơ dị tật ống thần kinh do đối kháng acid folic) và gần ngày sinh/cuối tam cá nguyệt 3 (nguy cơ vàng da nhân ở trẻ sơ sinh)",
+        "An toàn tuyệt đối trong suốt 9 tháng thai kỳ",
+        "Chỉ tránh ở tam cá nguyệt 2",
+        "Chỉ tránh khi mẹ bị tăng huyết áp thai kỳ"
+      ],
+      "answer": 0,
+      "explanation": "Trimethoprim đối kháng acid folic (tránh tam cá nguyệt 1); Sulfamethoxazol cạnh tranh gắn albumin đẩy bilirubin tự do gây vàng da nhân (kernicterus) ở trẻ sơ sinh (tránh cuối tam cá nguyệt 3/gần sinh).",
+      "page": "Bài 27 – NKĐTN ở phụ nữ có thai"
+    },
+    {
+      "id": "uti-089",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Dễ",
+      "question": "Biện pháp dự phòng không dùng kháng sinh có bằng chứng mạnh nhất cho phụ nữ SAU MÃN KINH bị NKĐTN tái diễn là gì?",
+      "options": [
+        "Estrogen đặt âm đạo tại chỗ (kem, viên đặt hoặc vòng âm đạo)",
+        "Estrogen đường uống liều cao kéo dài",
+        "Uống nước chanh pha muối mỗi sáng",
+        "Đặt ống thông tiểu lưu tại nhà"
+      ],
+      "answer": 0,
+      "explanation": "Estrogen tại chỗ âm đạo phục hồi biểu mô âm đạo, khôi phục hệ Lactobacillus và hạ pH âm đạo giúp giảm rõ rệt NKĐTN tái diễn ở phụ nữ sau mãn kinh (estrogen đường uống không có hiệu quả tương tự và nhiều nguy cơ toàn thân).",
+      "page": "Trang 270"
+    },
+    {
+      "id": "uti-090",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Dễ",
+      "question": "Biện pháp thay đổi hành vi nào sau đây được khuyến cáo đầu tiên để phòng ngừa NKĐTN tái diễn ở phụ nữ?",
+      "options": [
+        "Tăng lượng nước uống hàng ngày (thêm ~1,5 L/ngày ở người uống ít nước), không nhịn tiểu, vệ sinh từ trước ra sau, tránh chất diệt tinh trùng",
+        "Hạn chế uống nước dưới 500 mL/ngày để giảm số lần đi tiểu",
+        "Thụt rửa âm đạo bằng dung dịch sát khuẩn mạnh mỗi ngày",
+        "Uống kháng sinh Ciprofloxacin dự phòng mỗi tuần cho mọi phụ nữ"
+      ],
+      "answer": 0,
+      "explanation": "Tăng uống nước (RCT chứng minh tăng thêm 1,5 L/ngày giúp giảm gần 50% đợt viêm bàng quang tái diễn), tránh chất diệt tinh trùng và không nhịn tiểu là các biện pháp nền tảng an toàn.",
+      "page": "Bài 27 – Dự phòng NKĐTN tái diễn"
+    },
+    {
+      "id": "uti-091",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Thuốc sát khuẩn đường tiết niệu không phải kháng sinh nào sau đây (chuyển thành formaldehyd trong nước tiểu acid) đã được chứng minh không thua kém kháng sinh liều thấp trong dự phòng NKĐTN tái diễn (thử nghiệm ALTAR)?",
+      "options": [
+        "Methenamin hippurat (1 g × 2 lần/ngày)",
+        "Phenazopyridin 200 mg × 3 lần/ngày",
+        "Allopurinol 300 mg/ngày",
+        "Furosemid 40 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Methenamin hippurat (uống 1 g × 2 lần/ngày, cần pH nước tiểu acid < 5,5–6) tạo formaldehyd tại bàng quang giúp dự phòng NKĐTN tái diễn mà không gây đề kháng kháng sinh (cần tránh khi CrCl < 30 hoặc tắc nghẽn).",
+      "page": "Bài 27 – Dự phòng không kháng sinh"
+    },
+    {
+      "id": "uti-092",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Ở phụ nữ mang thai bị viêm đài bể thận cấp, phác đồ xử trí chuẩn ban đầu là gì?",
+      "options": [
+        "Nhập viện điều trị nội trú và khởi trị kháng sinh tĩnh mạch an toàn trong thai kỳ (ưu tiên Ceftriaxon 1–2 g IV mỗi 24h hoặc Cefepim/Ampicillin + Gentamicin tùy nguy cơ), tổng thời gian 10–14 ngày",
+        "Điều trị ngoại trú bằng Ciprofloxacin 500 mg uống 5 ngày",
+        "Điều trị ngoại trú bằng Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày",
+        "Chỉ hạ sốt bằng Paracetamol và chờ sinh xong mới dùng kháng sinh"
+      ],
+      "answer": 0,
+      "explanation": "Viêm bể thận cấp ở thai phụ có nguy cơ cao nhiễm khuẩn huyết, ARDS và chuyển dạ sinh non nên cần nhập viện truyền kháng sinh IV an toàn (như Ceftriaxon) rồi chuyển uống theo KSĐ đủ 10–14 ngày.",
+      "page": "Bài 27 – Viêm bể thận ở thai phụ"
+    },
+    {
+      "id": "uti-093",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Cơ chế giả thuyết của sản phẩm từ quả nam việt quất (Cranberry chứa proanthocyanidin - PAC) trong hỗ trợ dự phòng NKĐTN tái diễn là gì?",
+      "options": [
+        "Ngăn cản sự bám dính của P-fimbriae của E. coli lên tế bào biểu mô đường tiết niệu",
+        "Tiêu diệt trực tiếp vi khuẩn như một kháng sinh carbapenem",
+        "Kiềm hóa nước tiểu lên pH > 8,0",
+        "Ức chế tổng hợp acid folic của vi khuẩn"
+      ],
+      "answer": 0,
+      "explanation": "Proanthocyanidin (PAC) trong quả nam việt quất giúp ức chế sự bám dính của E. coli lên biểu mô bàng quang; là biện pháp hỗ trợ không kháng sinh an toàn (nhưng không dùng để điều trị đợt cấp).",
+      "page": "Bài 27 – Dự phòng không kháng sinh"
+    },
+    {
+      "id": "uti-094",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Chiến lược 'dự phòng kháng sinh sau giao hợp' (postcoital prophylaxis) thường áp dụng cho đối tượng nào và cách dùng như thế nào?",
+      "options": [
+        "Phụ nữ bị NKĐTN tái diễn có mối liên quan rõ rệt với quan hệ tình dục; uống 1 liều đơn kháng sinh (như Nitrofurantoin 50–100 mg, TMP/SMX 40/200 mg hoặc Cephalexin 250 mg) trong vòng 2 giờ sau giao hợp",
+        "Tất cả phụ nữ trong độ tuổi sinh sản uống Ciprofloxacin 500 mg trước mỗi lần giao hợp",
+        "Nam giới bị phì đại tuyến tiền liệt uống Meropenem mỗi tuần",
+        "Chỉ áp dụng cho phụ nữ đã mãn kinh trên 70 tuổi"
+      ],
+      "answer": 0,
+      "explanation": "Khi các đợt viêm bàng quang tái diễn liên quan rõ đến giao hợp và các biện pháp không kháng sinh thất bại, dùng 1 liều đơn kháng sinh trong vòng 2 giờ sau giao hợp giúp giảm phơi nhiễm kháng sinh so với dự phòng hàng ngày.",
+      "page": "Bài 27 – Dự phòng kháng sinh"
+    },
+    {
+      "id": "uti-095",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Khi nào cần xử trí 'nấm niệu' (phát hiện Candida spp. trong nước tiểu)?",
+      "options": [
+        "Đa số nấm niệu không triệu chứng KHÔNG cần điều trị (chỉ cần rút/thay sonde tiểu); chỉ điều trị khi có triệu chứng thực sự, giảm bạch cầu trung tính, trẻ sơ sinh nhẹ cân hoặc chuẩn bị làm thủ thuật tiết niệu xâm lấn",
+        "Mọi trường hợp phát hiện Candida trong nước tiểu đều phải truyền Caspofungin 14 ngày",
+        "Chỉ cần dùng kháng sinh Ciprofloxacin 5 ngày là diệt được Candida",
+        "Luôn phải truyền Amphotericin B tĩnh mạch cho mọi bệnh nhân đặt sonde tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Nấm niệu không triệu chứng rất hay gặp ở bệnh nhân đặt sonde tiểu/dùng KS phổ rộng và không cần điều trị (ưu tiên rút sonde). Khi cần điều trị viêm bàng quang do Candida nhạy cảm, Fluconazol uống là lựa chọn hàng đầu (Echinocandin thấm kém vào nước tiểu).",
+      "page": "Bài 27 – Nhiễm nấm tiết niệu"
+    },
+    {
+      "id": "uti-096",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ mang thai tuần thứ 18 bị viêm bàng quang cấp (tiểu buốt, tiểu rắt, không sốt), cấy nước tiểu mọc E. coli nhạy cảm với Nitrofurantoin, Cephalexin, Amoxicillin/clavulanat và Ciprofloxacin. Phác đồ nào AN TOÀN và phù hợp cho thai phụ ở tuần thai này?",
+      "options": [
+        "Nitrofurantoin 100 mg × 2 lần/ngày × 5 ngày, HOẶC Cephalexin/Amoxicillin-clavulanat (5–7 ngày), HOẶC Fosfomycin 3 g liều duy nhất",
+        "Ciprofloxacin 500 mg × 2 lần/ngày × 3 ngày",
+        "Doxycyclin 100 mg × 2 lần/ngày × 7 ngày",
+        "Không điều trị vì sợ ảnh hưởng thai nhi"
+      ],
+      "answer": 0,
+      "explanation": "Ở tam cá nguyệt 2 (tuần 18), Nitrofurantoin (chỉ chống chỉ định tuần 38–42/chu sinh và nên tránh tam cá nguyệt 1 nếu có lựa chọn khác), β-lactam uống (Cephalexin, Amox/clav) và Fosfomycin đều an toàn; tuyệt đối tránh Ciprofloxacin và Doxycyclin.",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-097",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ 62 tuổi đã mãn kinh, không dùng liệu pháp hormon, bị 4 đợt viêm bàng quang do E. coli trong 10 tháng qua dù đã tăng uống nước đầy đủ. Kháng sinh đồ lần gần nhất còn nhạy nhiều thuốc, không có bất thường giải phẫu đường niệu. Biện pháp dự phòng KHÔNG dùng kháng sinh nào nên ưu tiên khởi trị đầu tiên?",
+      "options": [
+        "Estrogen đặt âm đạo tại chỗ (kem/viên đặt/vòng âm đạo) — có thể kết hợp cân nhắc Methenamin hippurat nếu cần",
+        "Ciprofloxacin 250 mg uống mỗi ngày suốt 12 tháng",
+        "Estrogen đường uống liều cao kết hợp Progestin",
+        "Nitrofurantoin 100 mg uống mỗi tối suốt 2 năm ngay từ đầu"
+      ],
+      "answer": 0,
+      "explanation": "Ở phụ nữ sau mãn kinh bị NKĐTN tái diễn, Estrogen âm đạo tại chỗ là biện pháp dự phòng không kháng sinh ưu tiên hàng đầu (khôi phục Lactobacillus và pH acid âm đạo), tránh lạm dụng kháng sinh dự phòng sớm.",
+      "page": "Trang 270"
+    },
+    {
+      "id": "uti-098",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nằm ICU đang đặt sonde tiểu, cấy nước tiểu có Candida albicans 10⁵ CFU/mL kèm triệu chứng viêm bàng quang rõ rệt và sốt (đã loại trừ ổ nhiễm khác). Vì sao Fluconazol đường uống/IV được ưu tiên hơn Caspofungin hoặc Micafungin trong điều trị viêm bàng quang do Candida nhạy cảm?",
+      "options": [
+        "Vì Fluconazol đạt nồng độ dạng có hoạt tính rất cao trong nước tiểu, trong khi các Echinocandin (Caspofungin, Micafungin) bài tiết qua nước tiểu ở dạng hoạt tính rất thấp",
+        "Vì Echinocandin không có hoạt tính trên Candida albicans",
+        "Vì Fluconazol tiêu diệt đồng thời cả E. coli và MRSA",
+        "Vì Caspofungin chống chỉ định ở bệnh nhân đặt sonde tiểu"
+      ],
+      "answer": 0,
+      "explanation": "Fluconazol bài tiết chủ yếu qua thận ở dạng còn hoạt tính nên đạt nồng độ rất cao trong nước tiểu (200 mg/ngày × 14 ngày); các Echinocandin và Voriconazol thải trừ rất ít dạng hoạt tính vào nước tiểu nên không dùng cho nhiễm nấm đường tiểu.",
+      "page": "Bài 27 – Nhiễm nấm tiết niệu"
+    },
+    {
+      "id": "uti-099",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Một phụ nữ 35 tuổi mang thai tuần thứ 12 vừa hoàn tất điều trị khuẩn niệu không triệu chứng bằng Cephalexin 500 mg × 2 lần/ngày × 5 ngày. Bước theo dõi nào cần thực hiện sau khi kết thúc liệu trình kháng sinh ở thai phụ?",
+      "options": [
+        "Cấy nước tiểu kiểm tra lại (test of cure) sau khi kết thúc điều trị 1–2 tuần và theo dõi định kỳ trong thai kỳ để đảm bảo vi khuẩn đã được tiệt trừ",
+        "Không cần bất kỳ xét nghiệm nào nữa cho đến khi sinh",
+        "Cho uống Nitrofurantoin liên tục đến tuần thứ 40",
+        "Chụp CT thận có cản quang để kiểm tra"
+      ],
+      "answer": 0,
+      "explanation": "Khác với phụ nữ không mang thai (không cần cấy lại sau điều trị nếu hết triệu chứng), ở thai phụ cần cấy nước tiểu kiểm tra sau điều trị để khẳng định tiệt trừ vi khuẩn và phát hiện tái phát sớm.",
+      "page": "Bài 27 – Theo dõi NKĐTN thai kỳ"
+    },
+    {
+      "id": "uti-100",
+      "type": "mcq",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Một bệnh nhân nam 65 tuổi bị suy thận mạn (CrCl 25 mL/phút) có tiền sử NKĐTN tái diễn nhiều lần, muốn xin dùng Methenamin hippurat 1 g × 2 lần/ngày để dự phòng không kháng sinh. Nhận định của dược sĩ lâm sàng là gì?",
+      "options": [
+        "Không khuyến cáo dùng Methenamin hippurat vì thuốc chống chỉ định/kém hiệu quả khi CrCl < 30 mL/phút (không đạt đủ nồng độ tạo formaldehyd trong nước tiểu và nguy cơ tích lũy độc tính)",
+        "Đồng ý dùng liều 1 g × 2 lần/ngày và kết hợp thêm Natri bicarbonat để kiềm hóa nước tiểu",
+        "Tăng liều Methenamin lên 2 g × 3 lần/ngày",
+        "Methenamin có thể dùng thay thế kháng sinh điều trị đợt viêm bể thận cấp"
+      ],
+      "answer": 0,
+      "explanation": "Methenamin hippurat không nên dùng khi CrCl < 30 mL/phút (và cần môi trường nước tiểu acid, không được kiềm hóa nước tiểu; chỉ dùng dự phòng chứ không dùng điều trị đợt cấp).",
+      "page": "Bài 27 – Dự phòng không kháng sinh"
+    },
+    {
+      "id": "uti-101",
+      "type": "fill",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Dễ",
+      "question": "Vi khuẩn gây bệnh thường gặp nhất trong viêm bàng quang đơn giản (chiếm khoảng 75–95% trường hợp) là _____.",
+      "answerText": "E. coli (Escherichia coli)",
+      "acceptedAnswers": [
+        "e. coli",
+        "e.coli",
+        "ecoli",
+        "escherichia coli"
+      ],
+      "placeholder": "Nhập tên vi khuẩn (vd: E. coli)...",
+      "explanation": "Escherichia coli (E. coli) là tác nhân phổ biến nhất gây viêm bàng quang đơn giản, chiếm 75–95% các trường hợp.",
+      "page": "Trang 266, 288"
+    },
+    {
+      "id": "uti-102",
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm que nhúng nước tiểu tìm enzym _____ được dùng để xác định sự hiện diện của mủ niệu (bạch cầu niệu).",
+      "answerText": "leukocyte esterase",
+      "acceptedAnswers": [
+        "leukocyte esterase",
+        "leukocyte",
+        "esterase bạch cầu",
+        "bạch cầu esterase"
+      ],
+      "placeholder": "Nhập tên enzym...",
+      "explanation": "Leukocyte esterase là enzym do bạch cầu phóng thích, phản ánh sự hiện diện của mủ niệu (≥ 10 bạch cầu/µL nước tiểu giữa dòng không ly tâm).",
+      "page": "Trang 273–274"
+    },
+    {
+      "id": "uti-103",
+      "type": "fill",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Liều chuẩn của Fosfomycin trometamol trong điều trị viêm bàng quang đơn giản ở phụ nữ là _____ g uống một liều duy nhất.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3g",
+        "3 g",
+        "3 gam"
+      ],
+      "placeholder": "Nhập con số (vd: 3)...",
+      "explanation": "Fosfomycin trometamol dùng 3 g (1 gói) pha nước uống một liều duy nhất là 1 trong 3 kháng sinh đầu tay cho viêm bàng quang đơn giản.",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-104",
+      "type": "fill",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Nitrofurantoin chống chỉ định sử dụng ở bệnh nhân suy thận có độ thanh thải creatinin (CrCl) dưới _____ mL/phút.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30",
+        "<30",
+        "< 30",
+        "30 ml/phút",
+        "30 ml/phut",
+        "30 ml/min"
+      ],
+      "placeholder": "Nhập con số (mL/phút)...",
+      "explanation": "Nitrofurantoin chống chỉ định khi CrCl < 30 mL/phút do không đạt nồng độ điều trị trong nước tiểu và tăng nguy cơ độc tính.",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-105",
+      "type": "fill",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Thời gian điều trị chuẩn của Nitrofurantoin (100 mg × 2 lần/ngày) trong viêm bàng quang đơn giản ở nữ giới là _____ ngày.",
+      "answerText": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 ngày",
+        "5 ngay"
+      ],
+      "placeholder": "Nhập số ngày...",
+      "explanation": "Phác đồ đầu tay viêm bàng quang đơn giản: Nitrofurantoin 100 mg × 2 lần/ngày trong 5 ngày; TMP/SMX trong 3 ngày; Fosfomycin 1 liều duy nhất.",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-106",
+      "type": "fill",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "TMP/SMX chỉ được khuyến cáo làm lựa chọn đầu tay trong viêm bàng quang đơn giản khi tỷ lệ đề kháng của E. coli tại địa phương không vượt quá _____%.",
+      "answerText": "20",
+      "acceptedAnswers": [
+        "20",
+        "20%",
+        "<=20",
+        "<= 20",
+        "≤20",
+        "≤ 20"
+      ],
+      "placeholder": "Nhập tỷ lệ (%)...",
+      "explanation": "Ngưỡng đề kháng cộng đồng cho phép dùng TMP/SMX kinh nghiệm trong viêm bàng quang đơn giản là ≤ 20%.",
+      "page": "Trang 278–279"
+    },
+    {
+      "id": "uti-107",
+      "type": "fill",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Trong điều trị NKĐTN phức tạp ngoại trú không có YTNC vi khuẩn đa kháng, khi tỷ lệ E. coli kháng fluoroquinolon trong cộng đồng vượt quá _____%, cần tiêm trước 1 liều Ceftriaxon IV/IM trước khi uống fluoroquinolon.",
+      "answerText": "10",
+      "acceptedAnswers": [
+        "10",
+        "10%",
+        ">10",
+        "> 10"
+      ],
+      "placeholder": "Nhập tỷ lệ (%)...",
+      "explanation": "Khi tỷ lệ E. coli kháng FQ trong cộng đồng > 10%, khuyến cáo tiêm 1 liều Ceftriaxon 1–2 g IV/IM (kháng sinh tác dụng dài) rồi chuyển sang FQ đường uống.",
+      "page": "Trang 282"
+    },
+    {
+      "id": "uti-108",
+      "type": "fill",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Trung bình",
+      "question": "Mốc thời gian đánh giá các yếu tố nguy cơ nhiễm vi khuẩn Gram âm đa kháng (cấy có VK đa kháng, nằm viện/viện dưỡng lão, dùng FQ/TMP-SMX/β-lactam phổ rộng) là trong vòng _____ tháng gần đây.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 tháng",
+        "3 thang",
+        "90 ngày",
+        "90 ngay"
+      ],
+      "placeholder": "Nhập số tháng...",
+      "explanation": "Yếu tố nguy cơ nhiễm Gram âm đa kháng được xác định khi xuất hiện trong vòng 3 tháng (90 ngày) gần đây.",
+      "page": "Trang 273, 280–281"
+    },
+    {
+      "id": "uti-109",
+      "type": "fill",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Trong các thuốc nhóm Carbapenem đường tiêm, _____ là thuốc có hoạt tính tốt trên Enterobacterales sinh ESBL (dùng 1 lần/ngày) nhưng KHÔNG có hoạt tính trên Pseudomonas aeruginosa.",
+      "answerText": "Ertapenem",
+      "acceptedAnswers": [
+        "ertapenem"
+      ],
+      "placeholder": "Nhập tên kháng sinh...",
+      "explanation": "Ertapenem không phủ được Pseudomonas aeruginosa và Acinetobacter, nên rất hữu ích cho NKĐTN do ESBL không nghi ngờ Pseudomonas.",
+      "page": "Trang 282–284"
+    },
+    {
+      "id": "uti-110",
+      "type": "fill",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Theo cập nhật FDA năm 2026, kháng sinh carbapenem đường uống đầu tiên được phê duyệt cho điều trị NKĐTN phức tạp là _____.",
+      "answerText": "Tebipenem (Tebipenem pivoxil)",
+      "acceptedAnswers": [
+        "tebipenem",
+        "tebipenem pivoxil"
+      ],
+      "placeholder": "Nhập tên hoạt chất...",
+      "explanation": "Năm 2026, FDA phê duyệt Tebipenem (tebipenem pivoxil 600 mg × 4 lần/ngày) — carbapenem đường uống đầu tiên — cùng với Cefepim/zidebactam IV cho NKĐTN phức tạp.",
+      "page": "Trang 278, 281, 283"
+    },
+    {
+      "id": "uti-111",
+      "type": "fill",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "NKĐTN tái diễn ở phụ nữ được định nghĩa là có ít nhất 2 đợt trong vòng 6 tháng hoặc ít nhất _____ đợt trong vòng 12 tháng.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3",
+        "3 đợt",
+        "3 dot",
+        "3 lần",
+        "3 lan"
+      ],
+      "placeholder": "Nhập số đợt...",
+      "explanation": "Định nghĩa NKĐTN tái diễn: ≥ 2 đợt trong 6 tháng hoặc ≥ 3 đợt trong 12 tháng.",
+      "page": "Bài 27 – NKĐTN tái diễn"
+    },
+    {
+      "id": "uti-112",
+      "type": "fill",
+      "topic": "Đại cương & Cơ chế bệnh sinh",
+      "difficulty": "Trung bình",
+      "question": "Vi khuẩn _____ có khả năng tiết enzym urease mạnh làm kiềm hóa nước tiểu và thúc đẩy hình thành sỏi nhiễm trùng (sỏi struvite).",
+      "answerText": "Proteus mirabilis (Proteus)",
+      "acceptedAnswers": [
+        "proteus mirabilis",
+        "proteus",
+        "p. mirabilis",
+        "p.mirabilis",
+        "proteus spp",
+        "proteus spp."
+      ],
+      "placeholder": "Nhập tên vi khuẩn...",
+      "explanation": "Proteus mirabilis tiết urease phân hủy ure thành NH3 làm tăng pH nước tiểu và tạo sỏi struvite.",
+      "page": "Bài 27 – Tác nhân gây bệnh"
+    },
+    {
+      "id": "uti-113",
+      "type": "fill",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Nitrofurantoin chống chỉ định tuyệt đối cho phụ nữ mang thai ở những tuần cuối thai kỳ hoặc thời kỳ chu sinh (tuần 38–42) do nguy cơ gây _____ ở trẻ sơ sinh.",
+      "answerText": "thiếu máu tán huyết",
+      "acceptedAnswers": [
+        "thiếu máu tán huyết",
+        "thieu mau tan huyet",
+        "tán huyết",
+        "tan huyet",
+        "thiếu máu tan máu",
+        "thieu mau tan mau",
+        "tan máu",
+        "tan mau"
+      ],
+      "placeholder": "Nhập tên biến chứng...",
+      "explanation": "Nitrofurantoin chống chỉ định ở tuần 38–42 thai kỳ/chuyển dạ do hệ enzym hồng cầu trẻ sơ sinh chưa hoàn thiện, dễ gây thiếu máu tán huyết.",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-114",
+      "type": "fill",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Ở phụ nữ sau mãn kinh bị NKĐTN tái diễn, biện pháp dự phòng không kháng sinh có bằng chứng mạnh nhất là sử dụng _____ đặt âm đạo tại chỗ.",
+      "answerText": "Estrogen",
+      "acceptedAnswers": [
+        "estrogen",
+        "oestrogen",
+        "estradiol",
+        "estriol"
+      ],
+      "placeholder": "Nhập tên hoạt chất/hormon...",
+      "explanation": "Estrogen âm đạo tại chỗ phục hồi biểu mô, tăng Lactobacillus và acid hóa pH âm đạo, giúp giảm rõ rệt NKĐTN tái diễn ở phụ nữ sau mãn kinh.",
+      "page": "Trang 270"
+    },
+    {
+      "id": "uti-115",
+      "type": "fill",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Trong điều trị viêm bàng quang do nấm Candida nhạy cảm có triệu chứng, thuốc kháng nấm đạt nồng độ hoạt tính cao trong nước tiểu và được ưu tiên hàng đầu là _____.",
+      "answerText": "Fluconazol",
+      "acceptedAnswers": [
+        "fluconazol",
+        "fluconazole"
+      ],
+      "placeholder": "Nhập tên thuốc kháng nấm...",
+      "explanation": "Fluconazol bài tiết qua thận ở dạng còn hoạt tính với nồng độ rất cao trong nước tiểu (khác với nhóm Echinocandin và Voriconazol thấm rất kém vào nước tiểu).",
+      "page": "Bài 27 – Nhiễm nấm tiết niệu"
+    },
+    {
+      "id": "uti-116",
+      "type": "tf",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Xét nghiệm nitrit trong nước tiểu âm tính có thể loại trừ hoàn toàn chẩn đoán nhiễm khuẩn đường tiết niệu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Nitrit âm tính giả thường gặp khi tác nhân không khử nitrat thành nitrit (vi khuẩn Gram dương như Enterococcus, S. saprophyticus, hoặc Pseudomonas) hoặc nước tiểu lưu trong bàng quang chưa đủ 4 giờ.",
+      "page": "Trang 274"
+    },
+    {
+      "id": "uti-117",
+      "type": "tf",
+      "topic": "Triệu chứng & Chẩn đoán",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Tất cả phụ nữ cao tuổi mắc đái tháo đường có cấy nước tiểu ≥ 10⁵ CFU/mL nhưng không có triệu chứng đều phải điều trị kháng sinh để phòng viêm bể thận.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Khuẩn niệu không triệu chứng ở phụ nữ lớn tuổi, bệnh nhân ĐTĐ hoặc bệnh nhân đặt sonde tiểu KHÔNG có chỉ định điều trị; chỉ điều trị ở phụ nữ có thai và trước thủ thuật tiết niệu xâm lấn niệu mạc.",
+      "page": "Trang 266, 273"
+    },
+    {
+      "id": "uti-118",
+      "type": "tf",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Nitrofurantoin và Fosfomycin đường uống đều là lựa chọn đầu tay trong viêm bàng quang đơn giản ở phụ nữ, nhưng KHÔNG được dùng để điều trị viêm đài bể thận cấp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Cả hai thuốc chỉ đạt nồng độ điều trị cao trong nước tiểu/bàng quang mà không đạt đủ nồng độ trong nhu mô thận và máu nên không dùng cho viêm đài bể thận.",
+      "page": "Trang 278–280"
+    },
+    {
+      "id": "uti-119",
+      "type": "tf",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Ở nam giới nghi ngờ viêm tuyến tiền liệt cấp, Nitrofurantoin và các β-lactam đường uống là lựa chọn ưu tiên hàng đầu vì thấm rất tốt vào mô tuyến tiền liệt.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Nitrofurantoin, fosfomycin và các β-lactam không đạt nồng độ điều trị mong muốn trong tuyến tiền liệt; khi nghi ngờ viêm tuyến tiền liệt cần ưu tiên Fluoroquinolon (hoặc TMP/SMX theo KSĐ).",
+      "page": "Trang 280"
+    },
+    {
+      "id": "uti-120",
+      "type": "tf",
+      "topic": "Điều trị Viêm bàng quang",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Nếu bệnh nhân viêm bàng quang cấp đã điều trị bằng kháng sinh kinh nghiệm nhưng triệu chứng không thuyên giảm sau 48–72 giờ, cần cấy nước tiểu và làm kháng sinh đồ để điều chỉnh kháng sinh.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Triệu chứng viêm bàng quang thường cải thiện sau 24–36 giờ; nếu không thuyên giảm sau 48–72 giờ cần cấy nước tiểu và điều chỉnh theo kháng sinh đồ.",
+      "page": "Trang 279"
+    },
+    {
+      "id": "uti-121",
+      "type": "tf",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Đối với bệnh nhân NKĐTN phức tạp nặng, nghi ngờ nhiễm khuẩn huyết hoặc nhập ICU, phác đồ kinh nghiệm ưu tiên là Meropenem (hoặc Imipenem) phối hợp với Vancomycin để bao phủ cả ESBL, P. aeruginosa và MRSA.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. NKĐTN phức tạp nặng/nhiễm khuẩn huyết cần phối hợp Carbapenem chống Pseudomonas (Meropenem/Imipenem) + Vancomycin bao phủ MRSA.",
+      "page": "Trang 283–284"
+    },
+    {
+      "id": "uti-122",
+      "type": "tf",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Estrogen đường uống có hiệu quả tương đương và được ưu tiên hơn Estrogen đặt âm đạo tại chỗ trong dự phòng NKĐTN tái diễn ở phụ nữ sau mãn kinh.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Chỉ Estrogen tại chỗ âm đạo mới chứng minh hiệu quả rõ rệt trong dự phòng NKĐTN tái diễn sau mãn kinh và ít tác dụng phụ toàn thân; estrogen đường uống không được khuyến cáo cho chỉ định này.",
+      "page": "Trang 270"
+    },
+    {
+      "id": "uti-123",
+      "type": "tf",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Nhận định: Ở bệnh nhân NKĐTN phức tạp ngoại trú có yếu tố nguy cơ cao nhiễm vi khuẩn Gram âm đa kháng VÀ có tiền sử dùng fluoroquinolon trong 3 tháng gần đây, nên khởi đầu 1 liều Ertapenem 1 g IV/IM và tiếp tục Ertapenem 1 lần/ngày đến khi có kết quả kháng sinh đồ.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Theo lưu đồ UpToDate 2026 trong giáo trình, khi vừa có nguy cơ ESBL vừa có tiền sử dùng FQ trong 3 tháng gần đây, khởi trị và duy trì Ertapenem 1 g IV/IM mỗi ngày cho đến khi có kháng sinh đồ.",
+      "page": "Trang 282"
+    },
+    {
+      "id": "uti-124",
+      "type": "tf",
+      "topic": "Đối tượng đặc biệt & Dự phòng",
+      "difficulty": "Khó",
+      "question": "Nhận định: Phụ nữ mang thai ở tuần thứ 39 bị viêm bàng quang đơn giản có thể sử dụng an toàn Nitrofurantoin 100 mg × 2 lần/ngày trong 5 ngày.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Nitrofurantoin CHỐNG CHỈ ĐỊNH tuyệt đối ở những tuần cuối thai kỳ và thời kỳ chu sinh (tuần 38–42) do nguy cơ gây thiếu máu tán huyết ở trẻ sơ sinh.",
+      "page": "Trang 277, 279"
+    },
+    {
+      "id": "uti-125",
+      "type": "tf",
+      "topic": "Điều trị NKĐTN phức tạp",
+      "difficulty": "Khó",
+      "question": "Nhận định: Trong điều trị NKĐTN liên quan đến ống thông tiểu (CA-UTI) ở bệnh nhân đã lưu sonde > 2 tuần, việc thay ống thông tiểu mới trước khi lấy mẫu cấy và khởi trị kháng sinh giúp loại bỏ biofilm và cải thiện kết quả điều trị.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG. Sonde tiểu lưu lâu ngày hình thành lớp biofilm vi khuẩn kháng kháng sinh; rút hoặc thay sonde mới giúp lấy mẫu cấy chính xác hơn và tăng hiệu quả điều trị.",
+      "page": "Bài 27 – Xử trí CA-UTI"
     }
   ]
 }

@@ -1,0 +1,1967 @@
+{
+  "id": "bai-11-thieu-mau",
+  "title": "Bài 11. Thiếu máu",
+  "category": "Huyết học",
+  "source": "Giáo trình Dược lâm sàng và Điều trị (YDS 2026) · WHO 2024 · QĐ 1832/QĐ-BYT 2022 · ASH 2026",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Theo WHO 2024, ngưỡng Hb xác định thiếu máu ở nam giới và nữ giới trưởng thành (không mang thai) là bao nhiêu?",
+      "options": [
+        "Nam < 13 g/dL; Nữ < 12 g/dL",
+        "Nam < 10 g/dL; Nữ < 9 g/dL",
+        "Nam < 16 g/dL; Nữ < 15 g/dL",
+        "Cả hai < 14 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 11.1 (WHO 2024).",
+      "page": "Tr. 343",
+      "id": "tm-001"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Ba nhóm nguyên nhân chính gây thiếu máu gồm những nhóm nào?",
+      "options": [
+        "Mất máu, tăng hủy hồng cầu, giảm sản xuất hồng cầu",
+        "Suy gan, tăng huyết áp, gout",
+        "Nhiễm nấm, loét dạ dày, trào ngược",
+        "Tăng tiểu cầu, giảm bạch cầu, suy giáp"
+      ],
+      "answer": 0,
+      "explanation": "Có thể phối hợp nhiều nguyên nhân cùng lúc.",
+      "page": "Tr. 344, 348",
+      "id": "tm-002"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Đời sống trung bình của hồng cầu trong tuần hoàn là bao lâu?",
+      "options": [
+        "Khoảng 120 ngày",
+        "Khoảng 3 ngày",
+        "Khoảng 14 ngày",
+        "Khoảng 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tăng hủy hồng cầu khi đời sống ngắn hơn ~100 ngày.",
+      "page": "Tr. 344, 348",
+      "id": "tm-003"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Khoảng bao nhiêu phần trăm erythropoietin (EPO) được sản xuất tại thận?",
+      "options": [
+        "Khoảng 90%",
+        "Khoảng 10%",
+        "Khoảng 2%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "EPO ngăn apoptosis tiền thân hồng cầu và kích thích biệt hóa.",
+      "page": "Tr. 345",
+      "id": "tm-004"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Công thức tính thể tích trung bình hồng cầu (MCV) và khoảng bình thường là gì?",
+      "options": [
+        "MCV = Hct × 10 / RBC (80–100 fL)",
+        "MCV = Hb × 100 / Hct",
+        "MCV = RBC / Hb",
+        "MCV = Ferritin × 2"
+      ],
+      "answer": 0,
+      "explanation": "MCV < 80 fL: hồng cầu nhỏ; > 100 fL: hồng cầu to.",
+      "page": "Tr. 348–349",
+      "id": "tm-005"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Khó",
+      "question": "Trong bệnh lý nào số lượng hồng cầu (RBC) có thể vẫn nằm trong khoảng tham chiếu dù có thiếu máu hồng cầu nhỏ?",
+      "options": [
+        "Thalassemia (hồng cầu quá nhỏ)",
+        "Xuất huyết tiêu hóa cấp",
+        "Thiếu vitamin B12 nặng",
+        "Suy tủy bất sản"
+      ],
+      "answer": 0,
+      "explanation": "Cần phân biệt với thiếu máu thiếu sắt.",
+      "page": "Tr. 344, 349",
+      "id": "tm-006"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 7 (ôn tập Định nghĩa, Sinh lý bệnh): Theo WHO 2024, ngưỡng Hb xác định thiếu máu ở nam giới và nữ giới trưởng thành (không mang thai) là bao nhiêu?",
+      "options": [
+        "Nam < 13 g/dL; Nữ < 12 g/dL",
+        "Nam < 10 g/dL; Nữ < 9 g/dL",
+        "Nam < 16 g/dL; Nữ < 15 g/dL",
+        "Cả hai < 14 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 11.1 (WHO 2024).",
+      "page": "Tr. 343",
+      "id": "tm-007"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 8 (ôn tập Định nghĩa, Sinh lý bệnh): Ba nhóm nguyên nhân chính gây thiếu máu gồm những nhóm nào?",
+      "options": [
+        "Mất máu, tăng hủy hồng cầu, giảm sản xuất hồng cầu",
+        "Suy gan, tăng huyết áp, gout",
+        "Nhiễm nấm, loét dạ dày, trào ngược",
+        "Tăng tiểu cầu, giảm bạch cầu, suy giáp"
+      ],
+      "answer": 0,
+      "explanation": "Có thể phối hợp nhiều nguyên nhân cùng lúc.",
+      "page": "Tr. 344, 348",
+      "id": "tm-008"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 9 (ôn tập Định nghĩa, Sinh lý bệnh): Đời sống trung bình của hồng cầu trong tuần hoàn là bao lâu?",
+      "options": [
+        "Khoảng 120 ngày",
+        "Khoảng 3 ngày",
+        "Khoảng 14 ngày",
+        "Khoảng 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tăng hủy hồng cầu khi đời sống ngắn hơn ~100 ngày.",
+      "page": "Tr. 344, 348",
+      "id": "tm-009"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Câu 10 (ôn tập Định nghĩa, Sinh lý bệnh): Khoảng bao nhiêu phần trăm erythropoietin (EPO) được sản xuất tại thận?",
+      "options": [
+        "Khoảng 90%",
+        "Khoảng 10%",
+        "Khoảng 2%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "EPO ngăn apoptosis tiền thân hồng cầu và kích thích biệt hóa.",
+      "page": "Tr. 345",
+      "id": "tm-010"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Câu 11 (ôn tập Định nghĩa, Sinh lý bệnh): Công thức tính thể tích trung bình hồng cầu (MCV) và khoảng bình thường là gì?",
+      "options": [
+        "MCV = Hct × 10 / RBC (80–100 fL)",
+        "MCV = Hb × 100 / Hct",
+        "MCV = RBC / Hb",
+        "MCV = Ferritin × 2"
+      ],
+      "answer": 0,
+      "explanation": "MCV < 80 fL: hồng cầu nhỏ; > 100 fL: hồng cầu to.",
+      "page": "Tr. 348–349",
+      "id": "tm-011"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Khó",
+      "question": "Câu 12 (ôn tập Định nghĩa, Sinh lý bệnh): Trong bệnh lý nào số lượng hồng cầu (RBC) có thể vẫn nằm trong khoảng tham chiếu dù có thiếu máu hồng cầu nhỏ?",
+      "options": [
+        "Thalassemia (hồng cầu quá nhỏ)",
+        "Xuất huyết tiêu hóa cấp",
+        "Thiếu vitamin B12 nặng",
+        "Suy tủy bất sản"
+      ],
+      "answer": 0,
+      "explanation": "Cần phân biệt với thiếu máu thiếu sắt.",
+      "page": "Tr. 344, 349",
+      "id": "tm-012"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 13 (ôn tập Định nghĩa, Sinh lý bệnh): Theo WHO 2024, ngưỡng Hb xác định thiếu máu ở nam giới và nữ giới trưởng thành (không mang thai) là bao nhiêu?",
+      "options": [
+        "Nam < 13 g/dL; Nữ < 12 g/dL",
+        "Nam < 10 g/dL; Nữ < 9 g/dL",
+        "Nam < 16 g/dL; Nữ < 15 g/dL",
+        "Cả hai < 14 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 11.1 (WHO 2024).",
+      "page": "Tr. 343",
+      "id": "tm-013"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 14 (ôn tập Định nghĩa, Sinh lý bệnh): Ba nhóm nguyên nhân chính gây thiếu máu gồm những nhóm nào?",
+      "options": [
+        "Mất máu, tăng hủy hồng cầu, giảm sản xuất hồng cầu",
+        "Suy gan, tăng huyết áp, gout",
+        "Nhiễm nấm, loét dạ dày, trào ngược",
+        "Tăng tiểu cầu, giảm bạch cầu, suy giáp"
+      ],
+      "answer": 0,
+      "explanation": "Có thể phối hợp nhiều nguyên nhân cùng lúc.",
+      "page": "Tr. 344, 348",
+      "id": "tm-014"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 15 (ôn tập Định nghĩa, Sinh lý bệnh): Đời sống trung bình của hồng cầu trong tuần hoàn là bao lâu?",
+      "options": [
+        "Khoảng 120 ngày",
+        "Khoảng 3 ngày",
+        "Khoảng 14 ngày",
+        "Khoảng 5 năm"
+      ],
+      "answer": 0,
+      "explanation": "Tăng hủy hồng cầu khi đời sống ngắn hơn ~100 ngày.",
+      "page": "Tr. 344, 348",
+      "id": "tm-015"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Câu 16 (ôn tập Định nghĩa, Sinh lý bệnh): Khoảng bao nhiêu phần trăm erythropoietin (EPO) được sản xuất tại thận?",
+      "options": [
+        "Khoảng 90%",
+        "Khoảng 10%",
+        "Khoảng 2%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "EPO ngăn apoptosis tiền thân hồng cầu và kích thích biệt hóa.",
+      "page": "Tr. 345",
+      "id": "tm-016"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Câu 17 (ôn tập Định nghĩa, Sinh lý bệnh): Công thức tính thể tích trung bình hồng cầu (MCV) và khoảng bình thường là gì?",
+      "options": [
+        "MCV = Hct × 10 / RBC (80–100 fL)",
+        "MCV = Hb × 100 / Hct",
+        "MCV = RBC / Hb",
+        "MCV = Ferritin × 2"
+      ],
+      "answer": 0,
+      "explanation": "MCV < 80 fL: hồng cầu nhỏ; > 100 fL: hồng cầu to.",
+      "page": "Tr. 348–349",
+      "id": "tm-017"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Khó",
+      "question": "Câu 18 (ôn tập Định nghĩa, Sinh lý bệnh): Trong bệnh lý nào số lượng hồng cầu (RBC) có thể vẫn nằm trong khoảng tham chiếu dù có thiếu máu hồng cầu nhỏ?",
+      "options": [
+        "Thalassemia (hồng cầu quá nhỏ)",
+        "Xuất huyết tiêu hóa cấp",
+        "Thiếu vitamin B12 nặng",
+        "Suy tủy bất sản"
+      ],
+      "answer": 0,
+      "explanation": "Cần phân biệt với thiếu máu thiếu sắt.",
+      "page": "Tr. 344, 349",
+      "id": "tm-018"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 19 (ôn tập Định nghĩa, Sinh lý bệnh): Theo WHO 2024, ngưỡng Hb xác định thiếu máu ở nam giới và nữ giới trưởng thành (không mang thai) là bao nhiêu?",
+      "options": [
+        "Nam < 13 g/dL; Nữ < 12 g/dL",
+        "Nam < 10 g/dL; Nữ < 9 g/dL",
+        "Nam < 16 g/dL; Nữ < 15 g/dL",
+        "Cả hai < 14 g/dL"
+      ],
+      "answer": 0,
+      "explanation": "Bảng 11.1 (WHO 2024).",
+      "page": "Tr. 343",
+      "id": "tm-019"
+    },
+    {
+      "type": "mcq",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Câu 20 (ôn tập Định nghĩa, Sinh lý bệnh): Ba nhóm nguyên nhân chính gây thiếu máu gồm những nhóm nào?",
+      "options": [
+        "Mất máu, tăng hủy hồng cầu, giảm sản xuất hồng cầu",
+        "Suy gan, tăng huyết áp, gout",
+        "Nhiễm nấm, loét dạ dày, trào ngược",
+        "Tăng tiểu cầu, giảm bạch cầu, suy giáp"
+      ],
+      "answer": 0,
+      "explanation": "Có thể phối hợp nhiều nguyên nhân cùng lúc.",
+      "page": "Tr. 344, 348",
+      "id": "tm-020"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào được thực hiện thường quy đầu tiên trong chẩn đoán thiếu máu?",
+      "options": [
+        "Hemoglobin (Hb) / Công thức máu (CBC)",
+        "Haptoglobin",
+        "Homocystein",
+        "Schilling test"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá Hb, Hct, RBC, MCV, MCH, MCHC.",
+      "page": "Tr. 343, 351, 362",
+      "id": "tm-021"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Xét nghiệm nào phản ánh chính xác nhất tình trạng dự trữ sắt của cơ thể?",
+      "options": [
+        "Ferritin huyết thanh",
+        "TIBC",
+        "Hồng cầu lưới",
+        "Sắt huyết thanh đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Ferritin ≤ 30 ng/mL gợi ý thiếu sắt (≤ 50 ng/mL khi có triệu chứng/nguy cơ cao).",
+      "page": "Tr. 346, 353, 363",
+      "id": "tm-022"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Chỉ số nào đáng tin cậy hơn để đánh giá màu sắc (nhược sắc/đẳng sắc) của hồng cầu?",
+      "options": [
+        "MCHC (không phụ thuộc thể tích hồng cầu)",
+        "MCV",
+        "RDW",
+        "Hct"
+      ],
+      "answer": 0,
+      "explanation": "MCHC bình thường ~34 ± 1 g/dL.",
+      "page": "Tr. 349, 352, 363",
+      "id": "tm-023"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Trong thiếu máu thiếu sắt, RDW và TIBC thường thay đổi ra sao?",
+      "options": [
+        "RDW tăng (> 15%), TIBC tăng, TSAT giảm",
+        "RDW giảm, TIBC giảm",
+        "Tất cả bình thường",
+        "Chỉ tăng haptoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Khác với Thalassemia thường có RDW bình thường.",
+      "page": "Tr. 352–353, 355",
+      "id": "tm-024"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Xét nghiệm nào chuyên biệt hơn để phân biệt thiếu vitamin B12 với thiếu acid folic?",
+      "options": [
+        "Acid methylmalonic (MMA) — tăng trong thiếu B12, không tăng do thiếu folat",
+        "Hct",
+        "CRP",
+        "Amylase"
+      ],
+      "answer": 0,
+      "explanation": "Homocystein tăng ở cả thiếu B12 và folat.",
+      "page": "Tr. 354",
+      "id": "tm-025"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Khó",
+      "question": "Trong tán huyết nội mạch, haptoglobin và bilirubin gián tiếp thay đổi thế nào?",
+      "options": [
+        "Haptoglobin giảm, bilirubin gián tiếp tăng",
+        "Haptoglobin tăng, bilirubin trực tiếp giảm",
+        "Cả hai đều giảm",
+        "Không thay đổi"
+      ],
+      "answer": 0,
+      "explanation": "Haptoglobin gắn Hb tự do đưa về gan.",
+      "page": "Tr. 347, 354–355",
+      "id": "tm-026"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 27 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào được thực hiện thường quy đầu tiên trong chẩn đoán thiếu máu?",
+      "options": [
+        "Hemoglobin (Hb) / Công thức máu (CBC)",
+        "Haptoglobin",
+        "Homocystein",
+        "Schilling test"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá Hb, Hct, RBC, MCV, MCH, MCHC.",
+      "page": "Tr. 343, 351, 362",
+      "id": "tm-027"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 28 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào phản ánh chính xác nhất tình trạng dự trữ sắt của cơ thể?",
+      "options": [
+        "Ferritin huyết thanh",
+        "TIBC",
+        "Hồng cầu lưới",
+        "Sắt huyết thanh đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Ferritin ≤ 30 ng/mL gợi ý thiếu sắt (≤ 50 ng/mL khi có triệu chứng/nguy cơ cao).",
+      "page": "Tr. 346, 353, 363",
+      "id": "tm-028"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 29 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Chỉ số nào đáng tin cậy hơn để đánh giá màu sắc (nhược sắc/đẳng sắc) của hồng cầu?",
+      "options": [
+        "MCHC (không phụ thuộc thể tích hồng cầu)",
+        "MCV",
+        "RDW",
+        "Hct"
+      ],
+      "answer": 0,
+      "explanation": "MCHC bình thường ~34 ± 1 g/dL.",
+      "page": "Tr. 349, 352, 363",
+      "id": "tm-029"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 30 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Trong thiếu máu thiếu sắt, RDW và TIBC thường thay đổi ra sao?",
+      "options": [
+        "RDW tăng (> 15%), TIBC tăng, TSAT giảm",
+        "RDW giảm, TIBC giảm",
+        "Tất cả bình thường",
+        "Chỉ tăng haptoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Khác với Thalassemia thường có RDW bình thường.",
+      "page": "Tr. 352–353, 355",
+      "id": "tm-030"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 31 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào chuyên biệt hơn để phân biệt thiếu vitamin B12 với thiếu acid folic?",
+      "options": [
+        "Acid methylmalonic (MMA) — tăng trong thiếu B12, không tăng do thiếu folat",
+        "Hct",
+        "CRP",
+        "Amylase"
+      ],
+      "answer": 0,
+      "explanation": "Homocystein tăng ở cả thiếu B12 và folat.",
+      "page": "Tr. 354",
+      "id": "tm-031"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Khó",
+      "question": "Câu 32 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Trong tán huyết nội mạch, haptoglobin và bilirubin gián tiếp thay đổi thế nào?",
+      "options": [
+        "Haptoglobin giảm, bilirubin gián tiếp tăng",
+        "Haptoglobin tăng, bilirubin trực tiếp giảm",
+        "Cả hai đều giảm",
+        "Không thay đổi"
+      ],
+      "answer": 0,
+      "explanation": "Haptoglobin gắn Hb tự do đưa về gan.",
+      "page": "Tr. 347, 354–355",
+      "id": "tm-032"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 33 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào được thực hiện thường quy đầu tiên trong chẩn đoán thiếu máu?",
+      "options": [
+        "Hemoglobin (Hb) / Công thức máu (CBC)",
+        "Haptoglobin",
+        "Homocystein",
+        "Schilling test"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá Hb, Hct, RBC, MCV, MCH, MCHC.",
+      "page": "Tr. 343, 351, 362",
+      "id": "tm-033"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 34 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào phản ánh chính xác nhất tình trạng dự trữ sắt của cơ thể?",
+      "options": [
+        "Ferritin huyết thanh",
+        "TIBC",
+        "Hồng cầu lưới",
+        "Sắt huyết thanh đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Ferritin ≤ 30 ng/mL gợi ý thiếu sắt (≤ 50 ng/mL khi có triệu chứng/nguy cơ cao).",
+      "page": "Tr. 346, 353, 363",
+      "id": "tm-034"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 35 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Chỉ số nào đáng tin cậy hơn để đánh giá màu sắc (nhược sắc/đẳng sắc) của hồng cầu?",
+      "options": [
+        "MCHC (không phụ thuộc thể tích hồng cầu)",
+        "MCV",
+        "RDW",
+        "Hct"
+      ],
+      "answer": 0,
+      "explanation": "MCHC bình thường ~34 ± 1 g/dL.",
+      "page": "Tr. 349, 352, 363",
+      "id": "tm-035"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 36 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Trong thiếu máu thiếu sắt, RDW và TIBC thường thay đổi ra sao?",
+      "options": [
+        "RDW tăng (> 15%), TIBC tăng, TSAT giảm",
+        "RDW giảm, TIBC giảm",
+        "Tất cả bình thường",
+        "Chỉ tăng haptoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Khác với Thalassemia thường có RDW bình thường.",
+      "page": "Tr. 352–353, 355",
+      "id": "tm-036"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Câu 37 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào chuyên biệt hơn để phân biệt thiếu vitamin B12 với thiếu acid folic?",
+      "options": [
+        "Acid methylmalonic (MMA) — tăng trong thiếu B12, không tăng do thiếu folat",
+        "Hct",
+        "CRP",
+        "Amylase"
+      ],
+      "answer": 0,
+      "explanation": "Homocystein tăng ở cả thiếu B12 và folat.",
+      "page": "Tr. 354",
+      "id": "tm-037"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Khó",
+      "question": "Câu 38 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Trong tán huyết nội mạch, haptoglobin và bilirubin gián tiếp thay đổi thế nào?",
+      "options": [
+        "Haptoglobin giảm, bilirubin gián tiếp tăng",
+        "Haptoglobin tăng, bilirubin trực tiếp giảm",
+        "Cả hai đều giảm",
+        "Không thay đổi"
+      ],
+      "answer": 0,
+      "explanation": "Haptoglobin gắn Hb tự do đưa về gan.",
+      "page": "Tr. 347, 354–355",
+      "id": "tm-038"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 39 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào được thực hiện thường quy đầu tiên trong chẩn đoán thiếu máu?",
+      "options": [
+        "Hemoglobin (Hb) / Công thức máu (CBC)",
+        "Haptoglobin",
+        "Homocystein",
+        "Schilling test"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá Hb, Hct, RBC, MCV, MCH, MCHC.",
+      "page": "Tr. 343, 351, 362",
+      "id": "tm-039"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Câu 40 (ôn tập Chẩn đoán, Chỉ số hồng cầu): Xét nghiệm nào phản ánh chính xác nhất tình trạng dự trữ sắt của cơ thể?",
+      "options": [
+        "Ferritin huyết thanh",
+        "TIBC",
+        "Hồng cầu lưới",
+        "Sắt huyết thanh đơn độc"
+      ],
+      "answer": 0,
+      "explanation": "Ferritin ≤ 30 ng/mL gợi ý thiếu sắt (≤ 50 ng/mL khi có triệu chứng/nguy cơ cao).",
+      "page": "Tr. 346, 353, 363",
+      "id": "tm-040"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Tỷ lệ phần trăm sắt nguyên tố trong viên sắt (II) fumarat theo Bảng 11.3 là bao nhiêu?",
+      "options": [
+        "33%",
+        "12%",
+        "20%",
+        "5%"
+      ],
+      "answer": 0,
+      "explanation": "Fe(II) sulfat ngậm nước ~20%, khan ~30%, gluconat ~12%, fumarat ~33%.",
+      "page": "Bảng 11.3, Tr. 357, 363",
+      "id": "tm-041"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Điều nào cần tư vấn cho người bệnh khi cấp phát viên sắt đường uống?",
+      "options": [
+        "Phân có màu đen; tránh uống gần sữa/trà/cà phê/antacid; để xa trẻ em",
+        "Uống dạng phóng thích chậm tối ưu nhất",
+        "Ngừng ngay sau 3 ngày",
+        "Uống liều gấp 5 để khỏi nhanh"
+      ],
+      "answer": 0,
+      "explanation": "Phân đen là tác dụng phụ thường gặp, vô hại.",
+      "page": "Tr. 357–358, 363",
+      "id": "tm-042"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Thời điểm uống viên sắt nào giúp tăng dung nạp cho người bệnh dễ bị kích ứng dạ dày?",
+      "options": [
+        "Ngay trong hoặc sau bữa ăn",
+        "Trước ăn 1 giờ khi đói tuyệt đối",
+        "2 giờ trước khi đi ngủ cùng sữa",
+        "Cùng antacid"
+      ],
+      "answer": 0,
+      "explanation": "Dù hấp thu tối ưu nhất khi đói (trước ăn 1h), thực tế thường uống trong/sau ăn để giảm kích ứng.",
+      "page": "Tr. 357, 363",
+      "id": "tm-043"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Liều sắt nguyên tố đường uống thường dùng cho người lớn thiếu máu thiếu sắt là bao nhiêu?",
+      "options": [
+        "100–200 mg/ngày (có thể chia 2–3 lần hoặc cân nhắc liều thấp/cách ngày nếu kém dung nạp)",
+        "1–2 mg/ngày",
+        "1.000 mg/ngày",
+        "5 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi Hb về bình thường, duy trì 3–6 tháng để bù dự trữ.",
+      "page": "Tr. 357–358",
+      "id": "tm-044"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Sau khi khởi trị sắt, hồng cầu lưới thường bắt đầu tăng sau bao lâu?",
+      "options": [
+        "Khoảng 72 giờ (đỉnh 7–10 ngày)",
+        "Sau 6 tháng",
+        "Sau 10 phút",
+        "Không tăng"
+      ],
+      "answer": 0,
+      "explanation": "Hb cải thiện sau 2–4 tuần (~1–2 g/dL).",
+      "page": "Tr. 357–358",
+      "id": "tm-045"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Khó",
+      "question": "Khi dùng sắt carboxymaltose đường tiêm, cần theo dõi đặc biệt chỉ số nào?",
+      "options": [
+        "Phosphat máu (nguy cơ hạ phosphat máu, loãng xương/gãy xương)",
+        "INR",
+        "Amylase",
+        "TSH"
+      ],
+      "answer": 0,
+      "explanation": "Đo và điều chỉnh phosphat trước và trong điều trị.",
+      "page": "Tr. 358–359",
+      "id": "tm-046"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 47 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Tỷ lệ phần trăm sắt nguyên tố trong viên sắt (II) fumarat theo Bảng 11.3 là bao nhiêu?",
+      "options": [
+        "33%",
+        "12%",
+        "20%",
+        "5%"
+      ],
+      "answer": 0,
+      "explanation": "Fe(II) sulfat ngậm nước ~20%, khan ~30%, gluconat ~12%, fumarat ~33%.",
+      "page": "Bảng 11.3, Tr. 357, 363",
+      "id": "tm-047"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 48 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Điều nào cần tư vấn cho người bệnh khi cấp phát viên sắt đường uống?",
+      "options": [
+        "Phân có màu đen; tránh uống gần sữa/trà/cà phê/antacid; để xa trẻ em",
+        "Uống dạng phóng thích chậm tối ưu nhất",
+        "Ngừng ngay sau 3 ngày",
+        "Uống liều gấp 5 để khỏi nhanh"
+      ],
+      "answer": 0,
+      "explanation": "Phân đen là tác dụng phụ thường gặp, vô hại.",
+      "page": "Tr. 357–358, 363",
+      "id": "tm-048"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 49 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Thời điểm uống viên sắt nào giúp tăng dung nạp cho người bệnh dễ bị kích ứng dạ dày?",
+      "options": [
+        "Ngay trong hoặc sau bữa ăn",
+        "Trước ăn 1 giờ khi đói tuyệt đối",
+        "2 giờ trước khi đi ngủ cùng sữa",
+        "Cùng antacid"
+      ],
+      "answer": 0,
+      "explanation": "Dù hấp thu tối ưu nhất khi đói (trước ăn 1h), thực tế thường uống trong/sau ăn để giảm kích ứng.",
+      "page": "Tr. 357, 363",
+      "id": "tm-049"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Câu 50 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Liều sắt nguyên tố đường uống thường dùng cho người lớn thiếu máu thiếu sắt là bao nhiêu?",
+      "options": [
+        "100–200 mg/ngày (có thể chia 2–3 lần hoặc cân nhắc liều thấp/cách ngày nếu kém dung nạp)",
+        "1–2 mg/ngày",
+        "1.000 mg/ngày",
+        "5 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi Hb về bình thường, duy trì 3–6 tháng để bù dự trữ.",
+      "page": "Tr. 357–358",
+      "id": "tm-050"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Câu 51 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Sau khi khởi trị sắt, hồng cầu lưới thường bắt đầu tăng sau bao lâu?",
+      "options": [
+        "Khoảng 72 giờ (đỉnh 7–10 ngày)",
+        "Sau 6 tháng",
+        "Sau 10 phút",
+        "Không tăng"
+      ],
+      "answer": 0,
+      "explanation": "Hb cải thiện sau 2–4 tuần (~1–2 g/dL).",
+      "page": "Tr. 357–358",
+      "id": "tm-051"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Khó",
+      "question": "Câu 52 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Khi dùng sắt carboxymaltose đường tiêm, cần theo dõi đặc biệt chỉ số nào?",
+      "options": [
+        "Phosphat máu (nguy cơ hạ phosphat máu, loãng xương/gãy xương)",
+        "INR",
+        "Amylase",
+        "TSH"
+      ],
+      "answer": 0,
+      "explanation": "Đo và điều chỉnh phosphat trước và trong điều trị.",
+      "page": "Tr. 358–359",
+      "id": "tm-052"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 53 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Tỷ lệ phần trăm sắt nguyên tố trong viên sắt (II) fumarat theo Bảng 11.3 là bao nhiêu?",
+      "options": [
+        "33%",
+        "12%",
+        "20%",
+        "5%"
+      ],
+      "answer": 0,
+      "explanation": "Fe(II) sulfat ngậm nước ~20%, khan ~30%, gluconat ~12%, fumarat ~33%.",
+      "page": "Bảng 11.3, Tr. 357, 363",
+      "id": "tm-053"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 54 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Điều nào cần tư vấn cho người bệnh khi cấp phát viên sắt đường uống?",
+      "options": [
+        "Phân có màu đen; tránh uống gần sữa/trà/cà phê/antacid; để xa trẻ em",
+        "Uống dạng phóng thích chậm tối ưu nhất",
+        "Ngừng ngay sau 3 ngày",
+        "Uống liều gấp 5 để khỏi nhanh"
+      ],
+      "answer": 0,
+      "explanation": "Phân đen là tác dụng phụ thường gặp, vô hại.",
+      "page": "Tr. 357–358, 363",
+      "id": "tm-054"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 55 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Thời điểm uống viên sắt nào giúp tăng dung nạp cho người bệnh dễ bị kích ứng dạ dày?",
+      "options": [
+        "Ngay trong hoặc sau bữa ăn",
+        "Trước ăn 1 giờ khi đói tuyệt đối",
+        "2 giờ trước khi đi ngủ cùng sữa",
+        "Cùng antacid"
+      ],
+      "answer": 0,
+      "explanation": "Dù hấp thu tối ưu nhất khi đói (trước ăn 1h), thực tế thường uống trong/sau ăn để giảm kích ứng.",
+      "page": "Tr. 357, 363",
+      "id": "tm-055"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Câu 56 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Liều sắt nguyên tố đường uống thường dùng cho người lớn thiếu máu thiếu sắt là bao nhiêu?",
+      "options": [
+        "100–200 mg/ngày (có thể chia 2–3 lần hoặc cân nhắc liều thấp/cách ngày nếu kém dung nạp)",
+        "1–2 mg/ngày",
+        "1.000 mg/ngày",
+        "5 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Sau khi Hb về bình thường, duy trì 3–6 tháng để bù dự trữ.",
+      "page": "Tr. 357–358",
+      "id": "tm-056"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Câu 57 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Sau khi khởi trị sắt, hồng cầu lưới thường bắt đầu tăng sau bao lâu?",
+      "options": [
+        "Khoảng 72 giờ (đỉnh 7–10 ngày)",
+        "Sau 6 tháng",
+        "Sau 10 phút",
+        "Không tăng"
+      ],
+      "answer": 0,
+      "explanation": "Hb cải thiện sau 2–4 tuần (~1–2 g/dL).",
+      "page": "Tr. 357–358",
+      "id": "tm-057"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Khó",
+      "question": "Câu 58 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Khi dùng sắt carboxymaltose đường tiêm, cần theo dõi đặc biệt chỉ số nào?",
+      "options": [
+        "Phosphat máu (nguy cơ hạ phosphat máu, loãng xương/gãy xương)",
+        "INR",
+        "Amylase",
+        "TSH"
+      ],
+      "answer": 0,
+      "explanation": "Đo và điều chỉnh phosphat trước và trong điều trị.",
+      "page": "Tr. 358–359",
+      "id": "tm-058"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 59 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Tỷ lệ phần trăm sắt nguyên tố trong viên sắt (II) fumarat theo Bảng 11.3 là bao nhiêu?",
+      "options": [
+        "33%",
+        "12%",
+        "20%",
+        "5%"
+      ],
+      "answer": 0,
+      "explanation": "Fe(II) sulfat ngậm nước ~20%, khan ~30%, gluconat ~12%, fumarat ~33%.",
+      "page": "Bảng 11.3, Tr. 357, 363",
+      "id": "tm-059"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Câu 60 (ôn tập Điều trị thiếu máu thiếu sắt (Uống): Điều nào cần tư vấn cho người bệnh khi cấp phát viên sắt đường uống?",
+      "options": [
+        "Phân có màu đen; tránh uống gần sữa/trà/cà phê/antacid; để xa trẻ em",
+        "Uống dạng phóng thích chậm tối ưu nhất",
+        "Ngừng ngay sau 3 ngày",
+        "Uống liều gấp 5 để khỏi nhanh"
+      ],
+      "answer": 0,
+      "explanation": "Phân đen là tác dụng phụ thường gặp, vô hại.",
+      "page": "Tr. 357–358, 363",
+      "id": "tm-060"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Dễ",
+      "question": "Liều dùng thông thường của acid folic trong điều trị thiếu máu thiếu acid folic là gì?",
+      "options": [
+        "1 mg/ngày đường uống (có thể tới 5 mg/ngày nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "1 mg/ngày đường tiêm bắt buộc",
+        "100 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Thường kéo dài ~4 tháng hoặc đến khi phục hồi huyết học.",
+      "page": "Tr. 361, 363",
+      "id": "tm-061"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Vì sao KHÔNG nên dùng acid folic đơn độc khi chưa loại trừ thiếu vitamin B12?",
+      "options": [
+        "Acid folic cải thiện huyết học tạm thời nhưng che giấu/làm nặng thêm tổn thương thần kinh do thiếu B12",
+        "Gây tăng huyết áp cấp",
+        "Gây sỏi mật",
+        "Làm mất tác dụng sắt"
+      ],
+      "answer": 0,
+      "explanation": "Biến chứng thần kinh do B12 khó hoặc không hồi phục.",
+      "page": "Tr. 350, 360",
+      "id": "tm-062"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Trong thiếu máu ác tính (thiếu yếu tố nội tại), cần dùng vitamin B12 như thế nào?",
+      "options": [
+        "Suốt đời (đường tiêm hoặc liều uống cao phù hợp theo hướng dẫn)",
+        "Chỉ 5 ngày",
+        "Chỉ 2 tuần",
+        "Không cần điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi kali máu giai đoạn đầu tạo máu mới.",
+      "page": "Tr. 360",
+      "id": "tm-063"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Liều đường uống hàng ngày của vitamin B12 (cyanocobalamin) được nêu là bao nhiêu?",
+      "options": [
+        "1.000 mcg/ngày (có thể cao hơn nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "10 mcg/ngày",
+        "50.000 mcg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Không dùng dạng phóng thích chậm/kéo dài.",
+      "page": "Tr. 359–360",
+      "id": "tm-064"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Thuốc nhóm nào làm giảm phóng thích và hấp thu vitamin B12 từ thức ăn?",
+      "options": [
+        "PPI và H2RA (thuốc ức chế tiết acid dạ dày)",
+        "Paracetamol",
+        "Vitamin C",
+        "Amlodipin"
+      ],
+      "answer": 0,
+      "explanation": "Cần lưu ý khi khai thác tiền sử dùng thuốc.",
+      "page": "Tr. 359",
+      "id": "tm-065"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Trong thiếu máu thiếu acid folic do thuốc chống co giật, thường cân nhắc bổ sung folat liều nào?",
+      "options": [
+        "Liều thấp hàng ngày (500 mcg/ngày) trong thời gian dùng thuốc",
+        "50 mg/ngày",
+        "Không bổ sung",
+        "Tiêm bắp mỗi giờ"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi đáp ứng và tương tác.",
+      "page": "Tr. 360",
+      "id": "tm-066"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Dễ",
+      "question": "Câu 67 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Liều dùng thông thường của acid folic trong điều trị thiếu máu thiếu acid folic là gì?",
+      "options": [
+        "1 mg/ngày đường uống (có thể tới 5 mg/ngày nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "1 mg/ngày đường tiêm bắt buộc",
+        "100 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Thường kéo dài ~4 tháng hoặc đến khi phục hồi huyết học.",
+      "page": "Tr. 361, 363",
+      "id": "tm-067"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 68 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Vì sao KHÔNG nên dùng acid folic đơn độc khi chưa loại trừ thiếu vitamin B12?",
+      "options": [
+        "Acid folic cải thiện huyết học tạm thời nhưng che giấu/làm nặng thêm tổn thương thần kinh do thiếu B12",
+        "Gây tăng huyết áp cấp",
+        "Gây sỏi mật",
+        "Làm mất tác dụng sắt"
+      ],
+      "answer": 0,
+      "explanation": "Biến chứng thần kinh do B12 khó hoặc không hồi phục.",
+      "page": "Tr. 350, 360",
+      "id": "tm-068"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 69 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Trong thiếu máu ác tính (thiếu yếu tố nội tại), cần dùng vitamin B12 như thế nào?",
+      "options": [
+        "Suốt đời (đường tiêm hoặc liều uống cao phù hợp theo hướng dẫn)",
+        "Chỉ 5 ngày",
+        "Chỉ 2 tuần",
+        "Không cần điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi kali máu giai đoạn đầu tạo máu mới.",
+      "page": "Tr. 360",
+      "id": "tm-069"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 70 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Liều đường uống hàng ngày của vitamin B12 (cyanocobalamin) được nêu là bao nhiêu?",
+      "options": [
+        "1.000 mcg/ngày (có thể cao hơn nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "10 mcg/ngày",
+        "50.000 mcg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Không dùng dạng phóng thích chậm/kéo dài.",
+      "page": "Tr. 359–360",
+      "id": "tm-070"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Câu 71 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Thuốc nhóm nào làm giảm phóng thích và hấp thu vitamin B12 từ thức ăn?",
+      "options": [
+        "PPI và H2RA (thuốc ức chế tiết acid dạ dày)",
+        "Paracetamol",
+        "Vitamin C",
+        "Amlodipin"
+      ],
+      "answer": 0,
+      "explanation": "Cần lưu ý khi khai thác tiền sử dùng thuốc.",
+      "page": "Tr. 359",
+      "id": "tm-071"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Câu 72 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Trong thiếu máu thiếu acid folic do thuốc chống co giật, thường cân nhắc bổ sung folat liều nào?",
+      "options": [
+        "Liều thấp hàng ngày (500 mcg/ngày) trong thời gian dùng thuốc",
+        "50 mg/ngày",
+        "Không bổ sung",
+        "Tiêm bắp mỗi giờ"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi đáp ứng và tương tác.",
+      "page": "Tr. 360",
+      "id": "tm-072"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Dễ",
+      "question": "Câu 73 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Liều dùng thông thường của acid folic trong điều trị thiếu máu thiếu acid folic là gì?",
+      "options": [
+        "1 mg/ngày đường uống (có thể tới 5 mg/ngày nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "1 mg/ngày đường tiêm bắt buộc",
+        "100 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Thường kéo dài ~4 tháng hoặc đến khi phục hồi huyết học.",
+      "page": "Tr. 361, 363",
+      "id": "tm-073"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 74 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Vì sao KHÔNG nên dùng acid folic đơn độc khi chưa loại trừ thiếu vitamin B12?",
+      "options": [
+        "Acid folic cải thiện huyết học tạm thời nhưng che giấu/làm nặng thêm tổn thương thần kinh do thiếu B12",
+        "Gây tăng huyết áp cấp",
+        "Gây sỏi mật",
+        "Làm mất tác dụng sắt"
+      ],
+      "answer": 0,
+      "explanation": "Biến chứng thần kinh do B12 khó hoặc không hồi phục.",
+      "page": "Tr. 350, 360",
+      "id": "tm-074"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 75 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Trong thiếu máu ác tính (thiếu yếu tố nội tại), cần dùng vitamin B12 như thế nào?",
+      "options": [
+        "Suốt đời (đường tiêm hoặc liều uống cao phù hợp theo hướng dẫn)",
+        "Chỉ 5 ngày",
+        "Chỉ 2 tuần",
+        "Không cần điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi kali máu giai đoạn đầu tạo máu mới.",
+      "page": "Tr. 360",
+      "id": "tm-075"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 76 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Liều đường uống hàng ngày của vitamin B12 (cyanocobalamin) được nêu là bao nhiêu?",
+      "options": [
+        "1.000 mcg/ngày (có thể cao hơn nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "10 mcg/ngày",
+        "50.000 mcg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Không dùng dạng phóng thích chậm/kéo dài.",
+      "page": "Tr. 359–360",
+      "id": "tm-076"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Câu 77 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Thuốc nhóm nào làm giảm phóng thích và hấp thu vitamin B12 từ thức ăn?",
+      "options": [
+        "PPI và H2RA (thuốc ức chế tiết acid dạ dày)",
+        "Paracetamol",
+        "Vitamin C",
+        "Amlodipin"
+      ],
+      "answer": 0,
+      "explanation": "Cần lưu ý khi khai thác tiền sử dùng thuốc.",
+      "page": "Tr. 359",
+      "id": "tm-077"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Câu 78 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Trong thiếu máu thiếu acid folic do thuốc chống co giật, thường cân nhắc bổ sung folat liều nào?",
+      "options": [
+        "Liều thấp hàng ngày (500 mcg/ngày) trong thời gian dùng thuốc",
+        "50 mg/ngày",
+        "Không bổ sung",
+        "Tiêm bắp mỗi giờ"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi đáp ứng và tương tác.",
+      "page": "Tr. 360",
+      "id": "tm-078"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Dễ",
+      "question": "Câu 79 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Liều dùng thông thường của acid folic trong điều trị thiếu máu thiếu acid folic là gì?",
+      "options": [
+        "1 mg/ngày đường uống (có thể tới 5 mg/ngày nếu kém hấp thu)",
+        "1 mcg/ngày",
+        "1 mg/ngày đường tiêm bắt buộc",
+        "100 mg/ngày"
+      ],
+      "answer": 0,
+      "explanation": "Thường kéo dài ~4 tháng hoặc đến khi phục hồi huyết học.",
+      "page": "Tr. 361, 363",
+      "id": "tm-079"
+    },
+    {
+      "type": "mcq",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Câu 80 (ôn tập Điều trị thiếu máu thiếu Vitamin B12): Vì sao KHÔNG nên dùng acid folic đơn độc khi chưa loại trừ thiếu vitamin B12?",
+      "options": [
+        "Acid folic cải thiện huyết học tạm thời nhưng che giấu/làm nặng thêm tổn thương thần kinh do thiếu B12",
+        "Gây tăng huyết áp cấp",
+        "Gây sỏi mật",
+        "Làm mất tác dụng sắt"
+      ],
+      "answer": 0,
+      "explanation": "Biến chứng thần kinh do B12 khó hoặc không hồi phục.",
+      "page": "Tr. 350, 360",
+      "id": "tm-080"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Dễ",
+      "question": "Biểu hiện đặc trưng nào có thể gặp ở thiếu máu thiếu sắt nặng (hội chứng Pica)?",
+      "options": [
+        "Thèm ăn chất không phải thức ăn (đất sét, phấn, nước đá), móng tay lõm muỗng, viêm lưỡi",
+        "Vàng da đậm",
+        "Tăng đường huyết",
+        "Co giật toàn thể"
+      ],
+      "answer": 0,
+      "explanation": "Kèm mệt mỏi, hoa mắt, khó thở gắng sức.",
+      "page": "Tr. 350",
+      "id": "tm-081"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Nữ 25t, RBC 4,2×10⁶/mm³, Hb 10,5 g/dL, Hct 33%, Fe 40 mcg/dL, ferritin 25 ng/mL. Chọn gì?",
+      "options": [
+        "Sắt (II) sulfat 325 mg, 1 viên × 2 lần/ngày (uống ngay sau ăn hoặc điều chỉnh phù hợp)",
+        "Truyền 1 đơn vị hồng cầu lắng",
+        "Sắt sucrose 1.000 mg IV ngay",
+        "Không điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Thiếu máu thiếu sắt nhẹ–trung bình ưu tiên sắt uống.",
+      "page": "Tr. 357, 364",
+      "id": "tm-082"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Thuốc nào có cấu trúc/tương tác tạo phức chelat làm giảm hấp thu sắt uống nếu dùng gần nhau?",
+      "options": [
+        "Tetracyclin, doxycyclin, levodopa, antacid, cholestyramin",
+        "Vitamin D3",
+        "Insulin",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Uống cách xa nhau ít nhất 2 giờ.",
+      "page": "Tr. 358",
+      "id": "tm-083"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Khi bệnh nhân không đáp ứng với sắt uống, nguyên nhân thường gặp cần rà soát là gì?",
+      "options": [
+        "Kém tuân thủ, kém hấp thu, chẩn đoán chưa đúng (Thalassemia/bệnh mạn), xuất huyết mạn",
+        "Uống nhiều nước lọc",
+        "Ngủ đủ giấc",
+        "Ăn rau xanh"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá lại nguyên nhân nền.",
+      "page": "Tr. 358",
+      "id": "tm-084"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Trong công thức tính liều sắt tiêm Liều sắt (mg) = Hb thiếu hụt (g/L) × cân nặng × 0,22, nếu béo phì dùng cân nặng nào?",
+      "options": [
+        "Cân nặng lý tưởng (IBW)",
+        "Cân nặng thực tế × 2",
+        "Chiều cao (cm)",
+        "Không cần cân nặng"
+      ],
+      "answer": 0,
+      "explanation": "Cộng thêm dự trữ sắt (600 mg nữ, 1.000 mg nam; tổng thường ~1.000 mg).",
+      "page": "Tr. 359",
+      "id": "tm-085"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Khi truyền sắt đường tiêm, biến cố đáng ngại nhất cần chuẩn bị xử trí kịp thời là gì?",
+      "options": [
+        "Sốc phản vệ (< 1%, đặc biệt lưu ý test dị ứng với sắt dextran)",
+        "Tăng huyết áp ác tính",
+        "Hạ đường huyết",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi sát trong và sau truyền.",
+      "page": "Tr. 358",
+      "id": "tm-086"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Dễ",
+      "question": "Câu 87 (ôn tập Chăm sóc dược): Biểu hiện đặc trưng nào có thể gặp ở thiếu máu thiếu sắt nặng (hội chứng Pica)?",
+      "options": [
+        "Thèm ăn chất không phải thức ăn (đất sét, phấn, nước đá), móng tay lõm muỗng, viêm lưỡi",
+        "Vàng da đậm",
+        "Tăng đường huyết",
+        "Co giật toàn thể"
+      ],
+      "answer": 0,
+      "explanation": "Kèm mệt mỏi, hoa mắt, khó thở gắng sức.",
+      "page": "Tr. 350",
+      "id": "tm-087"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 88 (ôn tập Chăm sóc dược): Nữ 25t, RBC 4,2×10⁶/mm³, Hb 10,5 g/dL, Hct 33%, Fe 40 mcg/dL, ferritin 25 ng/mL. Chọn gì?",
+      "options": [
+        "Sắt (II) sulfat 325 mg, 1 viên × 2 lần/ngày (uống ngay sau ăn hoặc điều chỉnh phù hợp)",
+        "Truyền 1 đơn vị hồng cầu lắng",
+        "Sắt sucrose 1.000 mg IV ngay",
+        "Không điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Thiếu máu thiếu sắt nhẹ–trung bình ưu tiên sắt uống.",
+      "page": "Tr. 357, 364",
+      "id": "tm-088"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 89 (ôn tập Chăm sóc dược): Thuốc nào có cấu trúc/tương tác tạo phức chelat làm giảm hấp thu sắt uống nếu dùng gần nhau?",
+      "options": [
+        "Tetracyclin, doxycyclin, levodopa, antacid, cholestyramin",
+        "Vitamin D3",
+        "Insulin",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Uống cách xa nhau ít nhất 2 giờ.",
+      "page": "Tr. 358",
+      "id": "tm-089"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 90 (ôn tập Chăm sóc dược): Khi bệnh nhân không đáp ứng với sắt uống, nguyên nhân thường gặp cần rà soát là gì?",
+      "options": [
+        "Kém tuân thủ, kém hấp thu, chẩn đoán chưa đúng (Thalassemia/bệnh mạn), xuất huyết mạn",
+        "Uống nhiều nước lọc",
+        "Ngủ đủ giấc",
+        "Ăn rau xanh"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá lại nguyên nhân nền.",
+      "page": "Tr. 358",
+      "id": "tm-090"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Câu 91 (ôn tập Chăm sóc dược): Trong công thức tính liều sắt tiêm Liều sắt (mg) = Hb thiếu hụt (g/L) × cân nặng × 0,22, nếu béo phì dùng cân nặng nào?",
+      "options": [
+        "Cân nặng lý tưởng (IBW)",
+        "Cân nặng thực tế × 2",
+        "Chiều cao (cm)",
+        "Không cần cân nặng"
+      ],
+      "answer": 0,
+      "explanation": "Cộng thêm dự trữ sắt (600 mg nữ, 1.000 mg nam; tổng thường ~1.000 mg).",
+      "page": "Tr. 359",
+      "id": "tm-091"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Câu 92 (ôn tập Chăm sóc dược): Khi truyền sắt đường tiêm, biến cố đáng ngại nhất cần chuẩn bị xử trí kịp thời là gì?",
+      "options": [
+        "Sốc phản vệ (< 1%, đặc biệt lưu ý test dị ứng với sắt dextran)",
+        "Tăng huyết áp ác tính",
+        "Hạ đường huyết",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi sát trong và sau truyền.",
+      "page": "Tr. 358",
+      "id": "tm-092"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Dễ",
+      "question": "Câu 93 (ôn tập Chăm sóc dược): Biểu hiện đặc trưng nào có thể gặp ở thiếu máu thiếu sắt nặng (hội chứng Pica)?",
+      "options": [
+        "Thèm ăn chất không phải thức ăn (đất sét, phấn, nước đá), móng tay lõm muỗng, viêm lưỡi",
+        "Vàng da đậm",
+        "Tăng đường huyết",
+        "Co giật toàn thể"
+      ],
+      "answer": 0,
+      "explanation": "Kèm mệt mỏi, hoa mắt, khó thở gắng sức.",
+      "page": "Tr. 350",
+      "id": "tm-093"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 94 (ôn tập Chăm sóc dược): Nữ 25t, RBC 4,2×10⁶/mm³, Hb 10,5 g/dL, Hct 33%, Fe 40 mcg/dL, ferritin 25 ng/mL. Chọn gì?",
+      "options": [
+        "Sắt (II) sulfat 325 mg, 1 viên × 2 lần/ngày (uống ngay sau ăn hoặc điều chỉnh phù hợp)",
+        "Truyền 1 đơn vị hồng cầu lắng",
+        "Sắt sucrose 1.000 mg IV ngay",
+        "Không điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Thiếu máu thiếu sắt nhẹ–trung bình ưu tiên sắt uống.",
+      "page": "Tr. 357, 364",
+      "id": "tm-094"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 95 (ôn tập Chăm sóc dược): Thuốc nào có cấu trúc/tương tác tạo phức chelat làm giảm hấp thu sắt uống nếu dùng gần nhau?",
+      "options": [
+        "Tetracyclin, doxycyclin, levodopa, antacid, cholestyramin",
+        "Vitamin D3",
+        "Insulin",
+        "Metformin"
+      ],
+      "answer": 0,
+      "explanation": "Uống cách xa nhau ít nhất 2 giờ.",
+      "page": "Tr. 358",
+      "id": "tm-095"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 96 (ôn tập Chăm sóc dược): Khi bệnh nhân không đáp ứng với sắt uống, nguyên nhân thường gặp cần rà soát là gì?",
+      "options": [
+        "Kém tuân thủ, kém hấp thu, chẩn đoán chưa đúng (Thalassemia/bệnh mạn), xuất huyết mạn",
+        "Uống nhiều nước lọc",
+        "Ngủ đủ giấc",
+        "Ăn rau xanh"
+      ],
+      "answer": 0,
+      "explanation": "Đánh giá lại nguyên nhân nền.",
+      "page": "Tr. 358",
+      "id": "tm-096"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Câu 97 (ôn tập Chăm sóc dược): Trong công thức tính liều sắt tiêm Liều sắt (mg) = Hb thiếu hụt (g/L) × cân nặng × 0,22, nếu béo phì dùng cân nặng nào?",
+      "options": [
+        "Cân nặng lý tưởng (IBW)",
+        "Cân nặng thực tế × 2",
+        "Chiều cao (cm)",
+        "Không cần cân nặng"
+      ],
+      "answer": 0,
+      "explanation": "Cộng thêm dự trữ sắt (600 mg nữ, 1.000 mg nam; tổng thường ~1.000 mg).",
+      "page": "Tr. 359",
+      "id": "tm-097"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Câu 98 (ôn tập Chăm sóc dược): Khi truyền sắt đường tiêm, biến cố đáng ngại nhất cần chuẩn bị xử trí kịp thời là gì?",
+      "options": [
+        "Sốc phản vệ (< 1%, đặc biệt lưu ý test dị ứng với sắt dextran)",
+        "Tăng huyết áp ác tính",
+        "Hạ đường huyết",
+        "Rụng tóc"
+      ],
+      "answer": 0,
+      "explanation": "Theo dõi sát trong và sau truyền.",
+      "page": "Tr. 358",
+      "id": "tm-098"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Dễ",
+      "question": "Câu 99 (ôn tập Chăm sóc dược): Biểu hiện đặc trưng nào có thể gặp ở thiếu máu thiếu sắt nặng (hội chứng Pica)?",
+      "options": [
+        "Thèm ăn chất không phải thức ăn (đất sét, phấn, nước đá), móng tay lõm muỗng, viêm lưỡi",
+        "Vàng da đậm",
+        "Tăng đường huyết",
+        "Co giật toàn thể"
+      ],
+      "answer": 0,
+      "explanation": "Kèm mệt mỏi, hoa mắt, khó thở gắng sức.",
+      "page": "Tr. 350",
+      "id": "tm-099"
+    },
+    {
+      "type": "mcq",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Câu 100 (ôn tập Chăm sóc dược): Nữ 25t, RBC 4,2×10⁶/mm³, Hb 10,5 g/dL, Hct 33%, Fe 40 mcg/dL, ferritin 25 ng/mL. Chọn gì?",
+      "options": [
+        "Sắt (II) sulfat 325 mg, 1 viên × 2 lần/ngày (uống ngay sau ăn hoặc điều chỉnh phù hợp)",
+        "Truyền 1 đơn vị hồng cầu lắng",
+        "Sắt sucrose 1.000 mg IV ngay",
+        "Không điều trị"
+      ],
+      "answer": 0,
+      "explanation": "Thiếu máu thiếu sắt nhẹ–trung bình ưu tiên sắt uống.",
+      "page": "Tr. 357, 364",
+      "id": "tm-100"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Theo WHO 2024, thiếu máu ở nam giới trưởng thành khi Hb < _____ g/dL.",
+      "answerText": "13",
+      "acceptedAnswers": [
+        "13",
+        "13 g/dl"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "Nam < 13 g/dL; Nữ < 12 g/dL.",
+      "page": "Tr. 343",
+      "id": "tm-101"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Đời sống trung bình của hồng cầu trong tuần hoàn khoảng _____ ngày.",
+      "answerText": "120",
+      "acceptedAnswers": [
+        "120"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "~120 ngày.",
+      "page": "Tr. 344",
+      "id": "tm-102"
+    },
+    {
+      "type": "fill",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Khoảng _____% erythropoietin (EPO) được sản xuất bởi thận.",
+      "answerText": "90",
+      "acceptedAnswers": [
+        "90",
+        "90%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "~90% tại thận.",
+      "page": "Tr. 345",
+      "id": "tm-103"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Khoảng bình thường của MCV là 80– _____ fL.",
+      "answerText": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "80–100 fL.",
+      "page": "Tr. 348",
+      "id": "tm-104"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Ngưỡng ferritin gợi ý thiếu sắt thông thường là ≤ _____ ng/mL.",
+      "answerText": "30",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≤ 30 ng/mL (≤ 50 khi có triệu chứng/nguy cơ).",
+      "page": "Tr. 353",
+      "id": "tm-105"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Trong bệnh viêm/mạn tính, thiếu sắt có thể được xác định khi ferritin < _____ ng/mL.",
+      "answerText": "100",
+      "acceptedAnswers": [
+        "100"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "< 100 ng/mL.",
+      "page": "Tr. 353",
+      "id": "tm-106"
+    },
+    {
+      "type": "fill",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Khó",
+      "question": "Nồng độ acid folic huyết thanh giảm thường < _____ ng/mL.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "< 4 ng/mL.",
+      "page": "Tr. 353",
+      "id": "tm-107"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Tỷ lệ sắt nguyên tố trong sắt (II) fumarat khoảng _____% .",
+      "answerText": "33",
+      "acceptedAnswers": [
+        "33",
+        "33%"
+      ],
+      "placeholder": "Nhập %...",
+      "explanation": "Bảng 11.3.",
+      "page": "Tr. 357, 363",
+      "id": "tm-108"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Sau khi Hb về bình thường, duy trì sắt uống thêm _____ –6 tháng để bù dự trữ.",
+      "answerText": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "3–6 tháng.",
+      "page": "Tr. 358",
+      "id": "tm-109"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Hồng cầu lưới thường tăng sau khởi trị sắt khoảng _____ giờ.",
+      "answerText": "72",
+      "acceptedAnswers": [
+        "72",
+        "72 giờ"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "~72 giờ.",
+      "page": "Tr. 357",
+      "id": "tm-110"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Dễ",
+      "question": "Liều dùng thông thường của acid folic đường uống là _____ mg/ngày.",
+      "answerText": "1",
+      "acceptedAnswers": [
+        "1",
+        "1 mg"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "1 mg/ngày.",
+      "page": "Tr. 361, 363",
+      "id": "tm-111"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Liều uống hàng ngày của vitamin B12 (cyanocobalamin) thường là _____ mcg.",
+      "answerText": "1.000",
+      "acceptedAnswers": [
+        "1.000",
+        "1000",
+        "1 000"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "1.000 mcg/ngày.",
+      "page": "Tr. 359–360",
+      "id": "tm-112"
+    },
+    {
+      "type": "fill",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Điều trị thiếu acid folic thường kéo dài khoảng _____ tháng hoặc đến khi phục hồi huyết học.",
+      "answerText": "4",
+      "acceptedAnswers": [
+        "4",
+        "4 tháng"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "~4 tháng.",
+      "page": "Tr. 361",
+      "id": "tm-113"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Trung bình",
+      "question": "Tetracyclin/doxycyclin/antacid nên uống cách sắt ít nhất _____ giờ.",
+      "answerText": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 giờ"
+      ],
+      "placeholder": "Nhập số...",
+      "explanation": "≥ 2 giờ.",
+      "page": "Tr. 358",
+      "id": "tm-114"
+    },
+    {
+      "type": "fill",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Trong thiếu máu thiếu sắt, tình trạng thèm ăn chất không phải thức ăn gọi là hội chứng _____ .",
+      "answerText": "Pica",
+      "acceptedAnswers": [
+        "pica"
+      ],
+      "placeholder": "Nhập tên hội chứng...",
+      "explanation": "Hội chứng Pica.",
+      "page": "Tr. 350",
+      "id": "tm-115"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Ngưỡng Hb xác định thiếu máu ở nữ mang thai tam cá nguyệt 2 là 10,5 g/dL.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Bảng 11.1, Tr. 343",
+      "id": "tm-116"
+    },
+    {
+      "type": "tf",
+      "topic": "Định nghĩa, Sinh lý bệnh & Phân loại thiếu máu",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Một người có thể đồng thời có nhiều nguyên nhân thiếu máu (như thiếu sắt và xuất huyết tiêu hóa).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 348",
+      "id": "tm-117"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Dễ",
+      "question": "Nhận định: MCHC là chỉ số đáng tin cậy để đánh giá màu sắc hồng cầu.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 349, 363",
+      "id": "tm-118"
+    },
+    {
+      "type": "tf",
+      "topic": "Chẩn đoán, Chỉ số hồng cầu & Xét nghiệm sắt/B12/Folat",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Trong thiếu máu thiếu sắt, RDW thường bình thường trong khi Thalassemia luôn tăng RDW.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Ngược lại: thiếu sắt thường RDW > 15%, Thalassemia thường RDW bình thường.",
+      "page": "Tr. 352",
+      "id": "tm-119"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Dạng viên sắt phóng thích chậm/kéo dài hấp thu tốt hơn viên thường tại ruột non.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Giảm hấp thu ở môi trường kiềm ruột non.",
+      "page": "Tr. 357",
+      "id": "tm-120"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị thiếu máu thiếu sắt (Uống & Tiêm)",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Sắt đường tiêm chỉ dùng khi cần thiết (không dung nạp, kém hấp thu, mất máu không bù kịp...).",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 358, 363",
+      "id": "tm-121"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Trung bình",
+      "question": "Nhận định: Acid folic có thể che giấu thiếu máu do thiếu B12 nhưng không cải thiện biến chứng thần kinh.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 350, 360",
+      "id": "tm-122"
+    },
+    {
+      "type": "tf",
+      "topic": "Điều trị thiếu máu thiếu Vitamin B12 & Acid folic",
+      "difficulty": "Khó",
+      "question": "Nhận định: Thiếu máu ác tính (thiếu yếu tố nội tại) chỉ cần dùng B12 trong 7 ngày là khỏi vĩnh viễn.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Cần điều trị B12 suốt đời.",
+      "page": "Tr. 360",
+      "id": "tm-123"
+    },
+    {
+      "type": "tf",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Dễ",
+      "question": "Nhận định: Uống sắt ngay sau ăn giúp tăng dung nạp tiêu hóa dù có thể giảm hấp thu so với lúc đói.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "ĐÚNG.",
+      "page": "Tr. 357, 363",
+      "id": "tm-124"
+    },
+    {
+      "type": "tf",
+      "topic": "Chăm sóc dược & Ca lâm sàng huyết học",
+      "difficulty": "Khó",
+      "question": "Nhận định: Sắt dextran không có nguy cơ sốc phản vệ nên không cần theo dõi khi tiêm truyền.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "SAI. Có nguy cơ phản vệ (< 1%), cần test dị ứng và theo dõi sát.",
+      "page": "Tr. 358",
+      "id": "tm-125"
+    }
+  ]
+}

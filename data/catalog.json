@@ -328,6 +328,38 @@
       "summary": "Phân loại, Xpert/MGIT, thuốc hàng 1 & 2, phác đồ A/B/C/BPaLM/D, lao tiềm ẩn, điền khuyết và đúng/sai.",
       "file": "data/bai-31-lao.json",
       "accent": "#7C2D12"
+    },
+    {
+      "id": "bai-26-viem-phoi",
+      "course": "dls-yds-2026",
+      "code": "Bài 26",
+      "title": "Viêm phổi",
+      "category": "Nhiễm trùng - KS",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "NHIỄM TRÙNG - KS · 125 CÂU",
+      "guideline": "QĐ 2147/QĐ-BYT 2026 · IDSA/ATS · ESCMID 2023",
+      "summary": "CAP & HAP/VAP, CURB-65/PSI/PES, phác đồ kháng sinh, MRSA/Pseudomonas/CRE, điền khuyết và đúng/sai.",
+      "file": "data/bai-26-viem-phoi.json",
+      "accent": "#0F4C81"
+    },
+    {
+      "id": "bai-11-thieu-mau",
+      "course": "dls-yds-2026",
+      "code": "Bài 11",
+      "title": "Thiếu máu",
+      "category": "Huyết học",
+      "dateDay": "31",
+      "dateMonth": "TH12",
+      "dateFull": "31 tháng 12, 2026",
+      "featured": false,
+      "badge": "HUYẾT HỌC · 125 CÂU",
+      "guideline": "WHO 2024 · QĐ 1832/QĐ-BYT 2022 · ASH 2026",
+      "summary": "Ngưỡng Hb WHO 2024, MCV/MCH/MCHC/RDW, ferritin/TSAT/MMA, sắt uống & tiêm, B12, acid folic, điền khuyết và đúng/sai.",
+      "file": "data/bai-11-thieu-mau.json",
+      "accent": "#8D3B24"
     }
   ]
 }

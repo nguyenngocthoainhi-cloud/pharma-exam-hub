@@ -38,6 +38,23 @@
         "Bệnh Lao (TB)",
         "HIV/AIDS"
       ]
+    },
+    {
+      "id": "duoc-ly-yds",
+      "name": "DƯỢC LÝ YDS",
+      "subcategories": [
+        "Tất cả",
+        "Đại cương",
+        "Thần kinh thực vật",
+        "Thần kinh trung ương",
+        "Tiêu hóa",
+        "Hô hấp",
+        "Miễn dịch",
+        "Vitamin - Khác",
+        "Tim mạch",
+        "Hormon - Nội tiết",
+        "Điều trị bệnh nhiễm"
+      ]
     }
   ],
   "subjects": [

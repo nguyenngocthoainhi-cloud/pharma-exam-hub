@@ -320,34 +320,6 @@
       padding: 3px 10px;
       border-radius: 6px;
     }
-    .tag-pill.course-dls {
-      background: #FFCC33;
-      color: #3B2800;
-    }
-    .tag-pill.course-bn {
-      background: #FF2D51;
-      color: #FFFFFF;
-    }
-    .subnav-bar[data-course="dls-yds-2026"] .subnav-pill:hover {
-      border-color: #FFCC33;
-      color: #8A6500;
-      background: #FFFDF0;
-    }
-    .subnav-bar[data-course="dls-yds-2026"] .subnav-pill.active {
-      background: #FFCC33;
-      border-color: #E0AE14;
-      color: #2D1F00;
-    }
-    .subnav-bar[data-course="benh-nhiem"] .subnav-pill:hover {
-      border-color: #FF2D51;
-      color: #FF2D51;
-      background: #FFF0F3;
-    }
-    .subnav-bar[data-course="benh-nhiem"] .subnav-pill.active {
-      background: #FF2D51;
-      border-color: #FF2D51;
-      color: #FFFFFF;
-    }
     .featured-title {
       font-family: 'Lora', serif;
       font-size: 30px;
@@ -1388,12 +1360,6 @@
       ];
     }
 
-    function getCourseTagClass(courseId) {
-      if (courseId === 'dls-yds-2026') return ' course-dls';
-      if (courseId === 'benh-nhiem') return ' course-bn';
-      return '';
-    }
-
     function renderCategories() {
       const wrap = document.getElementById('categoryTabs');
       const subWrap = document.getElementById('subCategoryBar');
@@ -1417,7 +1383,6 @@
 
       const currentCourse = courses.find(c => c.id === appState.activeCourse);
       if (currentCourse && Array.isArray(currentCourse.subcategories) && currentCourse.subcategories.length > 0) {
-        subWrap.dataset.course = currentCourse.id;
         subWrap.classList.remove('hidden');
         currentCourse.subcategories.forEach(sub => {
           const pill = document.createElement('button');
@@ -1432,7 +1397,6 @@
           subWrap.appendChild(pill);
         });
       } else {
-        delete subWrap.dataset.course;
         subWrap.classList.add('hidden');
       }
     }
@@ -1465,7 +1429,7 @@
         const curCourse = getCoursesList().find(c => c.id === appState.activeCourse);
         document.getElementById('featuredCard').innerHTML = `
           <div class="featured-body" style="padding:36px 28px; text-align:center;">
-            <span class="tag-pill${getCourseTagClass(appState.activeCourse)}">${curCourse ? curCourse.name : 'HỌC PHẦN MỚI'}</span>
+            <span class="tag-pill">${curCourse ? curCourse.name : 'HỌC PHẦN MỚI'}</span>
             <h2 class="featured-title" style="font-size:24px; margin-top:14px;">Chưa có bài học nào trong mục này</h2>
             <p class="featured-desc">Bạn có thể thêm tệp đề <code>.json</code> vào thư mục <code>data/</code> và khai báo trong <code>data/catalog.json</code>, hoặc bấm <strong>+ Nạp JSON</strong> ở góc trên để luyện ngay.</p>
           </div>
@@ -1490,7 +1454,7 @@
           </div>
         </div>
         <div class="featured-body">
-          <span class="tag-pill${getCourseTagClass(featured.course || 'dls-yds-2026')}">${featured.category}</span>
+          <span class="tag-pill">${featured.category}</span>
           <h1 class="featured-title">${featured.code}. ${featured.title}</h1>
           <p class="featured-desc">${featured.summary}</p>
           <div class="featured-actions">
@@ -1534,7 +1498,7 @@
           </div>
           <div>
             <div class="subject-meta-row">
-              <span class="tag-pill${getCourseTagClass(s.course || 'dls-yds-2026')}">${s.category}</span>
+              <span class="tag-pill">${s.category}</span>
               <span style="color:var(--muted); font-size:14px;">↗</span>
             </div>
             <div class="subject-item-title">${s.code}: ${s.title}</div>
@@ -1554,7 +1518,6 @@
       if (!data) return alert('Chưa tải được dữ liệu câu hỏi.');
       openBuilderWithData({
         id: subjectId,
-        course: meta ? (meta.course || 'dls-yds-2026') : 'dls-yds-2026',
         title: data.title || meta.title,
         category: data.category || meta.category,
         source: data.source || meta.guideline,
@@ -1589,9 +1552,7 @@
 
     function openBuilderWithData(subjectData) {
       appState.currentSubjectData = subjectData;
-      const bCatEl = document.getElementById('builderCategory');
-      bCatEl.textContent = subjectData.category;
-      bCatEl.className = 'tag-pill' + getCourseTagClass(subjectData.course);
+      document.getElementById('builderCategory').textContent = subjectData.category;
       document.getElementById('builderTitle').textContent = subjectData.title;
       document.getElementById('builderDesc').textContent = subjectData.desc;
       document.getElementById('builderSource').textContent = subjectData.source || '';
@@ -1789,9 +1750,7 @@
       const answered = isQuestionAnswered(q, chosen);
       const showFeedback = (appState.builderMode === 'practice' && answered) || appState.submitted;
 
-      const qTopicEl = document.getElementById('qTopicTag');
-      qTopicEl.textContent = q.topic;
-      qTopicEl.className = 'tag-pill' + getCourseTagClass(appState.currentSubjectData ? appState.currentSubjectData.course : '');
+      document.getElementById('qTopicTag').textContent = q.topic;
       const tBadge = document.getElementById('qTypeBadge');
       tBadge.textContent = qtype === 'fill' ? 'Điền khuyết' : qtype === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm';
       tBadge.className = 'type-badge ' + (qtype === 'fill' ? 'type-fill' : qtype === 'tf' ? 'type-tf' : '');
